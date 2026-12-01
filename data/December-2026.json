@@ -1,4 +1,673 @@
 {
     "month": "October 2026",
-    "days": []
+    "days": [
+          {
+            "id": "2026-12-01",
+            "date": "1 December 2026",
+            "totalNews": 10,
+            "description": "1 December 2026 Current Affairs from The Indian Express for UPSC, SSC, Banking, Railway and Defence examinations.",
+            "news": [
+                {
+                    "id": 1,
+                    "category": "Polity",
+                    "title": "Delimitation Bill and 50% Increase in Lok Sabha Seats | परिसीमन विधेयक और लोकसभा सीटों में 50% वृद्धि",
+                    "summary": "The government defended its proposed Constitution Amendment Bill related to delimitation and women's reservation in Parliament. Union Home Minister Amit Shah said that a 50% increase in Lok Sabha seats had been demanded by the Opposition and that representation of Scheduled Castes and Scheduled Tribes would also increase. | सरकार ने परिसीमन और संसद में महिला आरक्षण से जुड़े प्रस्तावित संविधान संशोधन विधेयक का बचाव किया। केंद्रीय गृह मंत्री अमित शाह ने कहा कि लोकसभा सीटों में 50% वृद्धि की मांग विपक्ष ने भी की थी और अनुसूचित जातियों तथा अनुसूचित जनजातियों का प्रतिनिधित्व भी बढ़ेगा।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "The Lok Sabha is the Lower House of the Indian Parliament. | लोकसभा भारतीय संसद का निचला सदन है।",
+                        "The maximum strength of the Lok Sabha is 550 members under Article 81, subject to constitutional provisions. | अनुच्छेद 81 के तहत लोकसभा की अधिकतम सदस्य संख्या 550 है, जो संवैधानिक प्रावधानों के अधीन है।",
+                        "Article 82 deals with the readjustment of constituencies after each Census. | अनुच्छेद 82 प्रत्येक जनगणना के बाद निर्वाचन क्षेत्रों के पुनर्समायोजन से संबंधित है।",
+                        "The 106th Constitutional Amendment Act, 2023 provides for 33% reservation for women in the Lok Sabha and State Legislative Assemblies. | 106वां संविधान संशोधन अधिनियम, 2023 लोकसभा और राज्य विधानसभाओं में महिलाओं के लिए 33% आरक्षण का प्रावधान करता है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "What does delimitation mean? | परिसीमन का क्या अर्थ है?",
+                            "options": [
+                                "Redrawing constituency boundaries",
+                                "Conducting elections",
+                                "Appointing Governors",
+                                "Changing citizenship rules"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Which Article deals with readjustment of constituencies? | निर्वाचन क्षेत्रों के पुनर्समायोजन से कौन-सा अनुच्छेद संबंधित है?",
+                            "options": [
+                                "Article 80",
+                                "Article 81",
+                                "Article 82",
+                                "Article 85"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "Which Constitutional Amendment provides for women's reservation? | महिला आरक्षण किस संविधान संशोधन से संबंधित है?",
+                            "options": [
+                                "103rd",
+                                "104th",
+                                "105th",
+                                "106th"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "question": "What percentage of seats is provided for women under the 106th Amendment? | 106वें संशोधन के तहत महिलाओं के लिए कितने प्रतिशत सीटों का प्रावधान है?",
+                            "options": [
+                                "10%",
+                                "25%",
+                                "33%",
+                                "50%"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "Who is the Union Home Minister mentioned in the report? | रिपोर्ट में उल्लिखित केंद्रीय गृह मंत्री कौन हैं?",
+                            "options": [
+                                "Rajnath Singh",
+                                "Amit Shah",
+                                "Nitin Gadkari",
+                                "Piyush Goyal"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                },
+                {
+                    "id": 2,
+                    "category": "Economy",
+                    "title": "India's GDP Grows at 7.9% in July–September Quarter | जुलाई–सितंबर तिमाही में भारत की GDP वृद्धि 7.9% रही",
+                    "summary": "India's real GDP grew by 7.9% in the July–September quarter of FY 2026–27. Manufacturing recorded 9.3% growth, while nominal GDP growth reached 12.5%. Rising inflation and strong economic growth have increased expectations of another RBI interest-rate hike. | वित्त वर्ष 2026–27 की जुलाई–सितंबर तिमाही में भारत की वास्तविक GDP में 7.9% की वृद्धि हुई। विनिर्माण क्षेत्र में 9.3% की वृद्धि दर्ज की गई, जबकि नाममात्र GDP वृद्धि 12.5% रही। बढ़ती महंगाई और मजबूत आर्थिक विकास के कारण RBI द्वारा ब्याज दर में एक और वृद्धि की संभावना बढ़ गई है।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "GDP stands for Gross Domestic Product. | GDP का पूरा नाम सकल घरेलू उत्पाद है।",
+                        "GDP measures the value of final goods and services produced within a country's domestic territory. | GDP किसी देश की घरेलू सीमा के भीतर उत्पादित अंतिम वस्तुओं और सेवाओं के मूल्य को मापता है।",
+                        "The Reserve Bank of India was established on 1 April 1935. | भारतीय रिजर्व बैंक की स्थापना 1 अप्रैल 1935 को हुई थी।",
+                        "The Monetary Policy Committee of RBI decides India's monetary policy. | RBI की मौद्रिक नीति समिति भारत की मौद्रिक नीति निर्धारित करती है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "What was India's real GDP growth in the July–September quarter of FY 2026–27? | वित्त वर्ष 2026–27 की जुलाई–सितंबर तिमाही में भारत की वास्तविक GDP वृद्धि कितनी रही?",
+                            "options": [
+                                "6.5%",
+                                "7.2%",
+                                "7.8%",
+                                "7.9%"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "question": "Which sector recorded 9.3% growth? | किस क्षेत्र ने 9.3% की वृद्धि दर्ज की?",
+                            "options": [
+                                "Agriculture",
+                                "Manufacturing",
+                                "Mining",
+                                "Banking"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "What was the nominal GDP growth reported for the quarter? | तिमाही के लिए नाममात्र GDP वृद्धि कितनी दर्ज की गई?",
+                            "options": [
+                                "7.9%",
+                                "9.3%",
+                                "10.5%",
+                                "12.5%"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "question": "When was the RBI established? | RBI की स्थापना कब हुई थी?",
+                            "options": [
+                                "1 April 1935",
+                                "1 January 1949",
+                                "15 August 1947",
+                                "26 January 1950"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Which institution decides India's monetary policy? | भारत की मौद्रिक नीति का निर्णय कौन-सी संस्था करती है?",
+                            "options": [
+                                "SEBI",
+                                "NITI Aayog",
+                                "RBI Monetary Policy Committee",
+                                "Finance Commission"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                },
+                {
+                    "id": 3,
+                    "category": "Corporate Affairs",
+                    "title": "Tata Sons Board Clears IPO Plan | टाटा संस बोर्ड ने IPO योजना को मंजूरी दी",
+                    "summary": "The Tata Sons board approved a plan to submit an implementation proposal for listing the holding company to the Reserve Bank of India. Tata Trusts Chairman Noel Tata opposed the proposal. The decision could move Tata Sons closer to entering the stock market, subject to regulatory and legal requirements. | टाटा संस के बोर्ड ने होल्डिंग कंपनी को शेयर बाजार में सूचीबद्ध करने की कार्ययोजना भारतीय रिजर्व बैंक को सौंपने की मंजूरी दी। टाटा ट्रस्ट्स के अध्यक्ष नोएल टाटा ने इस प्रस्ताव का विरोध किया। नियामकीय और कानूनी आवश्यकताओं के अधीन यह फैसला टाटा संस को शेयर बाजार में सूचीबद्ध होने के करीब ला सकता है।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "Tata Sons is the principal holding company of the Tata Group. | टाटा संस, टाटा समूह की प्रमुख होल्डिंग कंपनी है।",
+                        "IPO stands for Initial Public Offering. | IPO का पूरा नाम इनिशियल पब्लिक ऑफरिंग है।",
+                        "SEBI regulates the securities market in India. | SEBI भारत में प्रतिभूति बाजार का नियमन करता है।",
+                        "The Reserve Bank of India is India's central bank. | भारतीय रिजर्व बैंक भारत का केंद्रीय बैंक है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Which company received board approval for an IPO implementation plan? | किस कंपनी के IPO कार्ययोजना को बोर्ड की मंजूरी मिली?",
+                            "options": [
+                                "Reliance Industries",
+                                "Tata Sons",
+                                "Infosys",
+                                "Wipro"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "What is the full form of IPO? | IPO का पूरा नाम क्या है?",
+                            "options": [
+                                "Initial Public Offering",
+                                "International Purchase Order",
+                                "Indian Private Organisation",
+                                "Initial Payment Option"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "To which institution was the listing implementation plan to be submitted? | लिस्टिंग कार्ययोजना किस संस्था को सौंपी जानी थी?",
+                            "options": [
+                                "SEBI",
+                                "NABARD",
+                                "RBI",
+                                "NITI Aayog"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "Who is the Chairman of Tata Trusts mentioned in the report? | रिपोर्ट में टाटा ट्रस्ट्स के अध्यक्ष के रूप में किसका उल्लेख है?",
+                            "options": [
+                                "Ratan Tata",
+                                "Noel Tata",
+                                "N. Chandrasekaran",
+                                "S. N. Subrahmanyan"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "Which organisation regulates the securities market in India? | भारत में प्रतिभूति बाजार का नियमन कौन करता है?",
+                            "options": [
+                                "RBI",
+                                "SEBI",
+                                "IRDAI",
+                                "SIDBI"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                },
+                {
+                    "id": 4,
+                    "category": "Environment",
+                    "title": "2026 El Niño Becomes the Strongest Ever, Says IMD | IMD के अनुसार 2026 का अल नीनो अब तक का सबसे शक्तिशाली",
+                    "summary": "The India Meteorological Department reported that the 2026 El Niño event had become the strongest ever and had surpassed its peak in November. Forecasts indicated that the phenomenon might remain around its present intensity until April. El Niño is associated with changes in ocean temperatures in the Pacific Ocean and can influence global weather patterns. | भारतीय मौसम विज्ञान विभाग के अनुसार 2026 का अल नीनो अब तक का सबसे शक्तिशाली बन गया है और नवंबर में अपने चरम स्तर को पार कर चुका है। पूर्वानुमानों के अनुसार इसकी तीव्रता अप्रैल तक लगभग वर्तमान स्तर पर रह सकती है। अल नीनो प्रशांत महासागर के तापमान में बदलाव से जुड़ी घटना है, जो वैश्विक मौसम को प्रभावित कर सकती है।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "El Niño is associated with the unusual warming of sea surface temperatures in the central and eastern equatorial Pacific Ocean. | अल नीनो मध्य और पूर्वी भूमध्यरेखीय प्रशांत महासागर की सतह के तापमान में असामान्य वृद्धि से संबंधित है।",
+                        "The opposite phase of El Niño is known as La Niña. | अल नीनो की विपरीत अवस्था को ला नीना कहा जाता है।",
+                        "IMD stands for India Meteorological Department. | IMD का पूरा नाम भारतीय मौसम विज्ञान विभाग है।",
+                        "The headquarters of IMD is located in New Delhi. | IMD का मुख्यालय नई दिल्ली में स्थित है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Which organisation reported the 2026 El Niño development? | 2026 के अल नीनो की जानकारी किस संगठन ने दी?",
+                            "options": [
+                                "ISRO",
+                                "IMD",
+                                "DRDO",
+                                "CSIR"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "El Niño is associated with warming of which ocean? | अल नीनो किस महासागर के गर्म होने से संबंधित है?",
+                            "options": [
+                                "Indian Ocean",
+                                "Atlantic Ocean",
+                                "Pacific Ocean",
+                                "Arctic Ocean"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "What is the opposite phase of El Niño called? | अल नीनो की विपरीत अवस्था क्या कहलाती है?",
+                            "options": [
+                                "La Niña",
+                                "Monsoon",
+                                "Cyclone",
+                                "Tsunami"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "What is the full form of IMD? | IMD का पूरा नाम क्या है?",
+                            "options": [
+                                "Indian Meteorological Division",
+                                "India Meteorological Department",
+                                "International Meteorological Department",
+                                "Indian Marine Department"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "Where is the headquarters of IMD located? | IMD का मुख्यालय कहाँ स्थित है?",
+                            "options": [
+                                "Mumbai",
+                                "Chennai",
+                                "New Delhi",
+                                "Kolkata"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                },
+                {
+                    "id": 5,
+                    "category": "Environment and Biodiversity",
+                    "title": "Five Rescued Baby Orangutans in Odisha Confirmed as Critically Endangered Sumatran Species | ओडिशा में बचाए गए पांच शिशु ओरंगुटान गंभीर रूप से संकटग्रस्त सुमात्राई प्रजाति के पाए गए",
+                    "summary": "Five rescued baby orangutans in Odisha were confirmed to belong to the critically endangered Sumatran species. Orangutans are native to the rainforests of Indonesia and Malaysia, particularly the islands of Sumatra and Borneo. Their conservation is important because habitat destruction and illegal wildlife trade threaten their survival. | ओडिशा में बचाए गए पांच शिशु ओरंगुटान गंभीर रूप से संकटग्रस्त सुमात्राई प्रजाति के पाए गए। ओरंगुटान इंडोनेशिया और मलेशिया के वर्षावनों, विशेष रूप से सुमात्रा और बोर्नियो द्वीपों में पाए जाते हैं। आवास विनाश और अवैध वन्यजीव व्यापार इनके अस्तित्व के लिए खतरा हैं।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "Orangutans are great apes native to Southeast Asia. | ओरंगुटान दक्षिण-पूर्व एशिया में पाए जाने वाले बड़े कपि हैं।",
+                        "Sumatran orangutans are native to the Indonesian island of Sumatra. | सुमात्राई ओरंगुटान इंडोनेशिया के सुमात्रा द्वीप के मूल निवासी हैं।",
+                        "Borneo is shared by Indonesia, Malaysia and Brunei. | बोर्नियो द्वीप इंडोनेशिया, मलेशिया और ब्रुनेई के बीच साझा है।",
+                        "The IUCN Red List assesses the conservation status of species. | IUCN रेड लिस्ट प्रजातियों की संरक्षण स्थिति का आकलन करती है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Where were the five rescued baby orangutans reported? | पांच बचाए गए शिशु ओरंगुटान कहाँ पाए गए?",
+                            "options": [
+                                "Bihar",
+                                "Odisha",
+                                "Kerala",
+                                "Assam"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "Which species were the rescued orangutans confirmed to be? | बचाए गए ओरंगुटान किस प्रजाति के पाए गए?",
+                            "options": [
+                                "Bornean",
+                                "Sumatran",
+                                "African",
+                                "Indian"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "Sumatra is part of which country? | सुमात्रा किस देश का हिस्सा है?",
+                            "options": [
+                                "Thailand",
+                                "Indonesia",
+                                "Japan",
+                                "India"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "Which organisation maintains the Red List of Threatened Species? | संकटग्रस्त प्रजातियों की रेड लिस्ट कौन-सा संगठन जारी करता है?",
+                            "options": [
+                                "UNESCO",
+                                "UNICEF",
+                                "IUCN",
+                                "WHO"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "What is a major threat to orangutans? | ओरंगुटान के लिए एक प्रमुख खतरा क्या है?",
+                            "options": [
+                                "Habitat destruction",
+                                "Rainwater harvesting",
+                                "Afforestation",
+                                "Solar energy"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "id": 6,
+                    "category": "Judiciary and Education",
+                    "title": "Allahabad High Court Quashes UPPSC PCS 2024 Examination Result | इलाहाबाद हाई कोर्ट ने UPPSC PCS 2024 परीक्षा परिणाम रद्द किया",
+                    "summary": "The Allahabad High Court set aside the Uttar Pradesh Public Service Commission's PCS 2024 examination result after finding errors in the preparation of the category-wise reservation list. The decision was reported as the third UPPSC examination-related result to be quashed by the court in less than a week. | इलाहाबाद हाई कोर्ट ने श्रेणीवार आरक्षण सूची तैयार करने में त्रुटियां पाए जाने के बाद उत्तर प्रदेश लोक सेवा आयोग की PCS 2024 परीक्षा का परिणाम रद्द कर दिया। एक सप्ताह से भी कम समय में UPPSC की परीक्षा से संबंधित यह तीसरा परिणाम था जिसे अदालत ने रद्द किया।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "UPPSC stands for Uttar Pradesh Public Service Commission. | UPPSC का पूरा नाम उत्तर प्रदेश लोक सेवा आयोग है।",
+                        "The Uttar Pradesh Public Service Commission is headquartered in Prayagraj. | उत्तर प्रदेश लोक सेवा आयोग का मुख्यालय प्रयागराज में है।",
+                        "Article 315 provides for the establishment of Public Service Commissions for the Union and States. | अनुच्छेद 315 संघ और राज्यों के लिए लोक सेवा आयोगों की स्थापना का प्रावधान करता है।",
+                        "The Allahabad High Court is one of the oldest High Courts in India. | इलाहाबाद हाई कोर्ट भारत के सबसे पुराने उच्च न्यायालयों में से एक है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Which examination result was quashed by the Allahabad High Court? | इलाहाबाद हाई कोर्ट ने किस परीक्षा का परिणाम रद्द किया?",
+                            "options": [
+                                "UPPSC PCS 2023",
+                                "UPPSC PCS 2024",
+                                "UPPSC PCS 2025",
+                                "UPTET 2024"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "What was the main reason for quashing the result? | परिणाम रद्द करने का मुख्य कारण क्या था?",
+                            "options": [
+                                "Paper leakage",
+                                "Incorrect category-wise reservation list",
+                                "Examination delay",
+                                "Technical failure"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "What is the full form of UPPSC? | UPPSC का पूरा नाम क्या है?",
+                            "options": [
+                                "Uttar Pradesh Public Service Commission",
+                                "United Public Service Commission",
+                                "Uttar Pradesh Police Selection Council",
+                                "Union Public Service Commission"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Which Article provides for Public Service Commissions? | लोक सेवा आयोगों का प्रावधान किस अनुच्छेद में है?",
+                            "options": [
+                                "Article 280",
+                                "Article 315",
+                                "Article 324",
+                                "Article 356"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "Where is the UPPSC headquarters located? | UPPSC का मुख्यालय कहाँ स्थित है?",
+                            "options": [
+                                "Lucknow",
+                                "Kanpur",
+                                "Prayagraj",
+                                "Varanasi"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                },
+                {
+                    "id": 7,
+                    "category": "Science and Technology",
+                    "title": "ICMR Develops Test to Detect HIV-2 | ICMR ने HIV-2 की पहचान के लिए परीक्षण विकसित किया",
+                    "summary": "The Indian Council of Medical Research developed a test to detect HIV-2, a less common strain of the virus that causes AIDS. HIV-2 can sometimes be missed by tests designed specifically for HIV-1. The development is important for improving diagnosis and detection of different HIV strains. | भारतीय आयुर्विज्ञान अनुसंधान परिषद ने HIV-2 की पहचान के लिए एक परीक्षण विकसित किया। HIV-2, AIDS पैदा करने वाले वायरस का अपेक्षाकृत कम पाया जाने वाला प्रकार है। केवल HIV-1 के लिए बनाए गए परीक्षण कभी-कभी HIV-2 की पहचान नहीं कर पाते। यह विकास विभिन्न HIV प्रकारों के बेहतर निदान के लिए महत्वपूर्ण है।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "ICMR stands for Indian Council of Medical Research. | ICMR का पूरा नाम भारतीय आयुर्विज्ञान अनुसंधान परिषद है।",
+                        "The headquarters of ICMR is located in New Delhi. | ICMR का मुख्यालय नई दिल्ली में स्थित है।",
+                        "HIV stands for Human Immunodeficiency Virus. | HIV का पूरा नाम ह्यूमन इम्यूनोडेफिशिएंसी वायरस है।",
+                        "AIDS stands for Acquired Immunodeficiency Syndrome. | AIDS का पूरा नाम एक्वायर्ड इम्यूनोडेफिशिएंसी सिंड्रोम है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Which organisation developed the HIV-2 detection test? | HIV-2 की पहचान के लिए परीक्षण किस संगठन ने विकसित किया?",
+                            "options": [
+                                "ISRO",
+                                "ICMR",
+                                "DRDO",
+                                "NITI Aayog"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "What is the full form of HIV? | HIV का पूरा नाम क्या है?",
+                            "options": [
+                                "Human Immunodeficiency Virus",
+                                "Human Infection Vaccine",
+                                "Health Immunity Virus",
+                                "Human Internal Virus"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Which disease is caused by HIV? | HIV किस बीमारी का कारण बनता है?",
+                            "options": [
+                                "Malaria",
+                                "Tuberculosis",
+                                "AIDS",
+                                "Dengue"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "What is the full form of ICMR? | ICMR का पूरा नाम क्या है?",
+                            "options": [
+                                "Indian Council of Medical Research",
+                                "International Centre for Medical Research",
+                                "Indian Committee of Medical Rules",
+                                "Institute of Clinical Medical Research"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Where is the headquarters of ICMR located? | ICMR का मुख्यालय कहाँ है?",
+                            "options": [
+                                "Mumbai",
+                                "New Delhi",
+                                "Hyderabad",
+                                "Pune"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                },
+                {
+                    "id": 8,
+                    "category": "Sports",
+                    "title": "D. Gukesh Trails Javokhir Sindarov 2–4 in World Chess Championship | विश्व शतरंज चैंपियनशिप में डी. गुकेश जावोखिर सिंदारोव से 2–4 से पीछे",
+                    "summary": "Indian chess world champion D. Gukesh lost Game 6 of the 2026 World Chess Championship against Uzbekistan's Javokhir Sindarov in Geneva. Gukesh resigned after 25 moves with the white pieces, allowing Sindarov to take a 4–2 lead in the 14-game championship match. | भारतीय शतरंज विश्व चैंपियन डी. गुकेश 2026 विश्व शतरंज चैंपियनशिप के छठे गेम में उज्बेकिस्तान के जावोखिर सिंदारोव से हार गए। सफेद मोहरों से खेलते हुए गुकेश ने 25 चालों के बाद हार स्वीकार कर ली, जिससे सिंदारोव को 14 गेम के मुकाबले में 4–2 की बढ़त मिल गई।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "D. Gukesh became the youngest undisputed World Chess Champion in 2024. | डी. गुकेश 2024 में सबसे कम उम्र के निर्विवाद विश्व शतरंज चैंपियन बने।",
+                        "FIDE is the international governing body of chess. | FIDE शतरंज की अंतरराष्ट्रीय नियामक संस्था है।",
+                        "The standard chessboard has 64 squares. | सामान्य शतरंज बोर्ड में 64 खाने होते हैं।",
+                        "Geneva is a city in Switzerland. | जिनेवा स्विट्जरलैंड का एक शहर है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Who defeated D. Gukesh in Game 6? | छठे गेम में डी. गुकेश को किसने हराया?",
+                            "options": [
+                                "Magnus Carlsen",
+                                "Javokhir Sindarov",
+                                "R Praggnanandhaa",
+                                "Viswanathan Anand"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "Which country does Javokhir Sindarov represent? | जावोखिर सिंदारोव किस देश का प्रतिनिधित्व करते हैं?",
+                            "options": [
+                                "India",
+                                "Russia",
+                                "Uzbekistan",
+                                "China"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "Where is the 2026 World Chess Championship being held? | 2026 विश्व शतरंज चैंपियनशिप कहाँ आयोजित हो रही है?",
+                            "options": [
+                                "Paris",
+                                "Geneva",
+                                "London",
+                                "New Delhi"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "What was the score after Game 6? | छठे गेम के बाद स्कोर क्या था?",
+                            "options": [
+                                "3–3",
+                                "4–2 in favour of Sindarov",
+                                "5–1 in favour of Gukesh",
+                                "2–2"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "Which organisation governs international chess? | अंतरराष्ट्रीय शतरंज का संचालन कौन-सी संस्था करती है?",
+                            "options": [
+                                "FIFA",
+                                "ICC",
+                                "FIDE",
+                                "IOC"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                },
+                {
+                    "id": 9,
+                    "category": "Election and Governance",
+                    "title": "Election Commission to Visit Manipur on December 10–11 | चुनाव आयोग 10–11 दिसंबर को मणिपुर का दौरा करेगा",
+                    "summary": "The Election Commission of India is scheduled to visit Manipur on December 10 and 11 as part of preparations for the upcoming election cycle in five states. The visiting team includes Chief Election Commissioner Gyanesh Kumar and Election Commissioners Sukhbir Singh Sandhu and Vivek Joshi. | भारत निर्वाचन आयोग आगामी पांच राज्यों के चुनाव चक्र की तैयारियों के तहत 10 और 11 दिसंबर को मणिपुर का दौरा करेगा। इस दौरे में मुख्य चुनाव आयुक्त ज्ञानेश कुमार और चुनाव आयुक्त सुखबीर सिंह संधू तथा विवेक जोशी शामिल होंगे।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "The Election Commission of India is a constitutional body. | भारत निर्वाचन आयोग एक संवैधानिक निकाय है।",
+                        "Article 324 deals with the superintendence, direction and control of elections. | अनुच्छेद 324 चुनावों के अधीक्षण, निर्देशन और नियंत्रण से संबंधित है।",
+                        "The Election Commission of India was established on 25 January 1950. | भारत निर्वाचन आयोग की स्थापना 25 जनवरी 1950 को हुई थी।",
+                        "Manipur became a full-fledged state of India on 21 January 1972. | मणिपुर 21 जनवरी 1972 को भारत का पूर्ण राज्य बना।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "When is the Election Commission scheduled to visit Manipur? | चुनाव आयोग मणिपुर का दौरा कब करेगा?",
+                            "options": [
+                                "5–6 December",
+                                "10–11 December",
+                                "15–16 December",
+                                "20–21 December"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "Which Article deals with the Election Commission of India? | भारत निर्वाचन आयोग किस अनुच्छेद से संबंधित है?",
+                            "options": [
+                                "Article 280",
+                                "Article 315",
+                                "Article 324",
+                                "Article 356"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "When was the Election Commission of India established? | भारत निर्वाचन आयोग की स्थापना कब हुई थी?",
+                            "options": [
+                                "15 August 1947",
+                                "25 January 1950",
+                                "26 January 1950",
+                                "2 October 1950"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "Who is the Chief Election Commissioner mentioned in the report? | रिपोर्ट में उल्लिखित मुख्य चुनाव आयुक्त कौन हैं?",
+                            "options": [
+                                "Rajiv Kumar",
+                                "Gyanesh Kumar",
+                                "Sukhbir Singh Sandhu",
+                                "Vivek Joshi"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "On which date did Manipur become a full-fledged state? | मणिपुर किस तारीख को पूर्ण राज्य बना?",
+                            "options": [
+                                "15 August 1947",
+                                "26 January 1950",
+                                "21 January 1972",
+                                "1 November 1966"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                },
+                {
+                    "id": 10,
+                    "category": "Education and Social Development",
+                    "title": "Delhi Nursery Admissions to Begin: Schools Announce Admission Criteria | दिल्ली में नर्सरी दाखिले शुरू होने की तैयारी, स्कूलों ने प्रवेश मानदंड घोषित किए",
+                    "summary": "Nursery admissions in Delhi are set to begin, with schools announcing their admission criteria. The criteria include points for siblings of current students, children of alumni, single-parent families and other categories. Parents have been advised to check the individual admission guidelines issued by schools. | दिल्ली में नर्सरी कक्षाओं में प्रवेश प्रक्रिया शुरू होने वाली है और स्कूलों ने अपने प्रवेश मानदंड घोषित किए हैं। इन मानदंडों में वर्तमान विद्यार्थियों के भाई-बहनों, पूर्व विद्यार्थियों के बच्चों, एकल अभिभावक वाले परिवारों और अन्य श्रेणियों को अंक दिए गए हैं। अभिभावकों को स्कूलों द्वारा जारी अलग-अलग प्रवेश दिशानिर्देश देखने की सलाह दी गई है।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "The Right to Education Act was enacted in 2009. | शिक्षा का अधिकार अधिनियम 2009 में बनाया गया था।",
+                        "Article 21A provides free and compulsory education for children aged 6 to 14 years. | अनुच्छेद 21A के तहत 6 से 14 वर्ष के बच्चों को निःशुल्क और अनिवार्य शिक्षा का अधिकार दिया गया है।",
+                        "The Ministry of Education is responsible for national-level education policy in India. | शिक्षा मंत्रालय भारत में राष्ट्रीय स्तर की शिक्षा नीति के लिए जिम्मेदार है।",
+                        "Delhi is a National Capital Territory of India. | दिल्ली भारत का राष्ट्रीय राजधानी क्षेत्र है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Which admission process is scheduled to begin in Delhi? | दिल्ली में कौन-सी प्रवेश प्रक्रिया शुरू होने वाली है?",
+                            "options": [
+                                "College admissions",
+                                "Nursery admissions",
+                                "University admissions",
+                                "ITI admissions"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "Which category is considered in the nursery admission criteria? | नर्सरी प्रवेश मानदंड में किस श्रेणी पर विचार किया जाता है?",
+                            "options": [
+                                "Siblings of current students",
+                                "Only government employees",
+                                "Only foreign students",
+                                "Only sports players"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "In which year was the Right to Education Act enacted? | शिक्षा का अधिकार अधिनियम किस वर्ष बनाया गया?",
+                            "options": [
+                                "2005",
+                                "2007",
+                                "2009",
+                                "2012"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "Which Article provides free and compulsory education for children aged 6–14 years? | 6–14 वर्ष के बच्चों को निःशुल्क और अनिवार्य शिक्षा किस अनुच्छेद के तहत मिलती है?",
+                            "options": [
+                                "Article 14",
+                                "Article 19",
+                                "Article 21A",
+                                "Article 32"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "Which ministry is responsible for education policy at the national level? | राष्ट्रीय स्तर पर शिक्षा नीति के लिए कौन-सा मंत्रालय जिम्मेदार है?",
+                            "options": [
+                                "Ministry of Home Affairs",
+                                "Ministry of Education",
+                                "Ministry of Finance",
+                                "Ministry of Defence"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
 }
