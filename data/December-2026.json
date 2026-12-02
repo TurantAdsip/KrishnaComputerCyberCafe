@@ -668,6 +668,674 @@
                     ]
                 }
             ]
+        },
+         {
+            "id": "2026-12-02",
+            "date": "2 December 2026",
+            "totalNews": 10,
+            "description": "2 December 2026 Current Affairs from The Indian Express for UPSC, SSC, Banking, Railway and Defence examinations.",
+            "news": [
+                {
+                    "id": 1,
+                    "category": "Polity",
+                    "title": "Delimitation and Women's Reservation Bill Passes Lok Sabha | परिसीमन और महिला आरक्षण विधेयक लोकसभा में पारित",
+                    "summary": "The Constitution (One Hundred and Thirty Second Amendment) Bill, 2026 received the required two-thirds majority in the Lok Sabha. A total of 363 members voted in favour, 166 against and one abstained. The proposed legislation aims to facilitate constituency delimitation, increase the strength of Parliament and implement 33% reservation for women in the Lok Sabha and State Legislative Assemblies. | संविधान (एक सौ बत्तीसवां संशोधन) विधेयक, 2026 को लोकसभा में आवश्यक दो-तिहाई बहुमत मिला। कुल 363 सदस्यों ने पक्ष में, 166 ने विरोध में मतदान किया और एक सदस्य अनुपस्थित रहा। इस विधेयक का उद्देश्य निर्वाचन क्षेत्रों का परिसीमन, संसद की सदस्य संख्या में वृद्धि और लोकसभा तथा राज्य विधानसभाओं में महिलाओं के लिए 33% आरक्षण लागू करना है।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "The Lok Sabha is the Lower House of the Indian Parliament. | लोकसभा भारतीय संसद का निचला सदन है।",
+                        "Article 82 deals with the readjustment of constituencies after each Census. | अनुच्छेद 82 प्रत्येक जनगणना के बाद निर्वाचन क्षेत्रों के पुनर्समायोजन से संबंधित है।",
+                        "The 106th Constitutional Amendment Act, 2023 provides for 33% reservation for women in legislative bodies. | 106वां संविधान संशोधन अधिनियम, 2023 विधायी निकायों में महिलाओं के लिए 33% आरक्षण का प्रावधान करता है।",
+                        "The Parliament of India consists of the President, Lok Sabha and Rajya Sabha. | भारतीय संसद राष्ट्रपति, लोकसभा और राज्यसभा से मिलकर बनती है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Which Constitutional Amendment Bill was passed by the Lok Sabha? | लोकसभा द्वारा कौन-सा संविधान संशोधन विधेयक पारित किया गया?",
+                            "options": [
+                                "130th Amendment Bill",
+                                "131st Amendment Bill",
+                                "132nd Amendment Bill",
+                                "133rd Amendment Bill"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "How many members voted in favour of the Bill? | विधेयक के पक्ष में कितने सदस्यों ने मतदान किया?",
+                            "options": [
+                                "298",
+                                "363",
+                                "166",
+                                "530"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "What percentage of reservation is proposed for women? | महिलाओं के लिए कितने प्रतिशत आरक्षण का प्रावधान है?",
+                            "options": [
+                                "10%",
+                                "25%",
+                                "33%",
+                                "50%"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "Which Article deals with the readjustment of constituencies? | निर्वाचन क्षेत्रों के पुनर्समायोजन से कौन-सा अनुच्छेद संबंधित है?",
+                            "options": [
+                                "Article 80",
+                                "Article 81",
+                                "Article 82",
+                                "Article 85"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "Which House of Parliament is known as the Lower House? | संसद का कौन-सा सदन निचला सदन कहलाता है?",
+                            "options": [
+                                "Rajya Sabha",
+                                "Lok Sabha",
+                                "Vidhan Parishad",
+                                "Supreme Court"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                },
+                {
+                    "id": 2,
+                    "category": "Environment",
+                    "title": "Supreme Court Panel Rejects 100-Metre Rule for Aravalli Hills | सुप्रीम कोर्ट पैनल ने अरावली पहाड़ियों के लिए 100 मीटर नियम को खारिज किया",
+                    "summary": "A Supreme Court-appointed High-Powered Committee recommended that the 100-metre local-relief threshold and 500-metre inter-hill rule should not be used as definitive criteria for defining the Aravalli Hills. The panel found that the 100-metre formula would exclude 94.4% of the 14,992 mapped landforms. It recommended scientific mapping, graded conservation and stronger regulation of mining activities. | सुप्रीम कोर्ट द्वारा गठित उच्चस्तरीय समिति ने सिफारिश की कि अरावली पहाड़ियों की पहचान के लिए 100 मीटर स्थानीय ऊंचाई और 500 मीटर अंतर-पहाड़ी नियम को अंतिम मानदंड नहीं बनाया जाना चाहिए। समिति के अनुसार 100 मीटर के नियम से मानचित्रित 14,992 भू-आकृतियों में से 94.4% बाहर हो जाएंगी। समिति ने वैज्ञानिक मानचित्रण, चरणबद्ध संरक्षण और खनन गतिविधियों पर कड़े नियंत्रण की सिफारिश की।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "The Aravalli Range is one of the oldest fold mountain ranges in the world. | अरावली पर्वतमाला विश्व की सबसे पुरानी वलित पर्वतमालाओं में से एक है।",
+                        "The Aravalli Range extends across Rajasthan, Haryana, Delhi and Gujarat. | अरावली पर्वतमाला राजस्थान, हरियाणा, दिल्ली और गुजरात तक फैली हुई है।",
+                        "The Indian Council of Forestry Research and Education (ICFRE) is headquartered in Dehradun. | भारतीय वानिकी अनुसंधान एवं शिक्षा परिषद (ICFRE) का मुख्यालय देहरादून में है।",
+                        "The Supreme Court of India is the highest judicial authority in the country. | भारत का सर्वोच्च न्यायालय देश का सर्वोच्च न्यायिक प्राधिकरण है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Which mountain range was the subject of the Supreme Court panel's report? | सुप्रीम कोर्ट पैनल की रिपोर्ट किस पर्वतमाला से संबंधित थी?",
+                            "options": [
+                                "Himalayas",
+                                "Aravalli Range",
+                                "Western Ghats",
+                                "Satpura Range"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "What percentage of mapped landforms would be excluded by the 100-metre rule? | 100 मीटर नियम से कितने प्रतिशत मानचित्रित भू-आकृतियां बाहर हो जाएंगी?",
+                            "options": [
+                                "50%",
+                                "75%",
+                                "90%",
+                                "94.4%"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "question": "How many mapped landforms were considered by the committee? | समिति ने कितनी मानचित्रित भू-आकृतियों पर विचार किया?",
+                            "options": [
+                                "10,000",
+                                "12,500",
+                                "14,992",
+                                "20,000"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "Where is the headquarters of ICFRE located? | ICFRE का मुख्यालय कहाँ स्थित है?",
+                            "options": [
+                                "New Delhi",
+                                "Dehradun",
+                                "Jaipur",
+                                "Bhopal"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "Which organisation appointed the High-Powered Committee? | उच्चस्तरीय समिति का गठन किस संस्था ने किया?",
+                            "options": [
+                                "Election Commission",
+                                "Supreme Court",
+                                "NITI Aayog",
+                                "Parliament"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                },
+                {
+                    "id": 3,
+                    "category": "Science and Health",
+                    "title": "India's First Dedicated Human Metabolic Chamber at CMC Vellore | CMC वेल्लोर में भारत का पहला मानव मेटाबॉलिक चैंबर",
+                    "summary": "India's first dedicated Human Metabolic Chamber was inaugurated at Christian Medical College (CMC), Vellore, on November 23, 2026. The facility was developed through collaboration between the Tata Institute of Fundamental Research's Advanced Research Unit on Metabolism, Development and Aging and CMC Vellore. It measures oxygen consumption and carbon dioxide production to understand how the human body uses energy. The research may help in studying diabetes, obesity and malnutrition. | भारत का पहला समर्पित मानव मेटाबॉलिक चैंबर 23 नवंबर 2026 को क्रिश्चियन मेडिकल कॉलेज (CMC), वेल्लोर में शुरू किया गया। यह सुविधा टाटा इंस्टीट्यूट ऑफ फंडामेंटल रिसर्च की एडवांस्ड रिसर्च यूनिट और CMC वेल्लोर के सहयोग से विकसित की गई है। इसमें ऑक्सीजन की खपत और कार्बन डाइऑक्साइड के उत्सर्जन को मापकर शरीर में ऊर्जा के उपयोग का अध्ययन किया जाता है। यह शोध मधुमेह, मोटापा और कुपोषण को समझने में मदद कर सकता है।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "CMC stands for Christian Medical College. | CMC का पूरा नाम क्रिश्चियन मेडिकल कॉलेज है।",
+                        "Vellore is located in Tamil Nadu. | वेल्लोर तमिलनाडु में स्थित है।",
+                        "TIFR stands for Tata Institute of Fundamental Research. | TIFR का पूरा नाम टाटा इंस्टीट्यूट ऑफ फंडामेंटल रिसर्च है।",
+                        "Indirect calorimetry estimates energy expenditure by measuring oxygen consumption and carbon dioxide production. | अप्रत्यक्ष कैलोरीमेट्री ऑक्सीजन की खपत और कार्बन डाइऑक्साइड के उत्सर्जन को मापकर ऊर्जा खर्च का अनुमान लगाती है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Where was India's first dedicated Human Metabolic Chamber inaugurated? | भारत का पहला मानव मेटाबॉलिक चैंबर कहाँ शुरू किया गया?",
+                            "options": [
+                                "AIIMS Delhi",
+                                "CMC Vellore",
+                                "IIT Bombay",
+                                "PGIMER Chandigarh"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "On which date was the facility inaugurated? | इस सुविधा का उद्घाटन किस तारीख को हुआ?",
+                            "options": [
+                                "15 August 2026",
+                                "23 November 2026",
+                                "26 November 2026",
+                                "1 December 2026"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "Which gas is measured along with oxygen consumption in a metabolic chamber? | मेटाबॉलिक चैंबर में ऑक्सीजन की खपत के साथ किस गैस को मापा जाता है?",
+                            "options": [
+                                "Nitrogen",
+                                "Hydrogen",
+                                "Carbon dioxide",
+                                "Helium"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "What is the full form of TIFR? | TIFR का पूरा नाम क्या है?",
+                            "options": [
+                                "Tata Institute of Fundamental Research",
+                                "Technical Institute of Food Research",
+                                "Tamil Institute of Fundamental Research",
+                                "Technology Institute for Future Research"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "In which Indian state is Vellore located? | वेल्लोर भारत के किस राज्य में स्थित है?",
+                            "options": [
+                                "Kerala",
+                                "Karnataka",
+                                "Tamil Nadu",
+                                "Andhra Pradesh"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                },
+                {
+                    "id": 4,
+                    "category": "Health",
+                    "title": "Dengue Cases Rise 12-Fold Globally Since 1990 | 1990 के बाद दुनिया में डेंगू के मामले 12 गुना बढ़े",
+                    "summary": "A Global Burden of Disease study published in The Lancet Infectious Diseases reported a significant increase in dengue cases worldwide. An estimated 37.5 million people suffered symptomatic dengue in 2023, with 52,700 deaths. The study found that symptomatic infections increased by 1,200% between 1990 and 2023. Dengue is mainly transmitted by Aedes aegypti mosquitoes, while climate change and urbanisation are contributing to its spread. | द लैंसेट इंफेक्शियस डिजीज में प्रकाशित ग्लोबल बर्डन ऑफ डिजीज अध्ययन के अनुसार दुनिया भर में डेंगू के मामलों में उल्लेखनीय वृद्धि हुई है। वर्ष 2023 में लगभग 3.75 करोड़ लोग डेंगू से प्रभावित हुए और 52,700 लोगों की मृत्यु हुई। अध्ययन के अनुसार 1990 से 2023 के बीच डेंगू संक्रमण में 1,200% की वृद्धि हुई। डेंगू मुख्य रूप से एडीज एजिप्टी मच्छर से फैलता है और जलवायु परिवर्तन तथा शहरीकरण इसके प्रसार में योगदान दे रहे हैं।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "Dengue is a mosquito-borne viral disease. | डेंगू मच्छरों से फैलने वाला एक वायरल रोग है।",
+                        "Aedes aegypti is the primary mosquito responsible for dengue transmission. | एडीज एजिप्टी डेंगू फैलाने वाला प्रमुख मच्छर है।",
+                        "The World Health Organization (WHO) is a specialised agency of the United Nations. | विश्व स्वास्थ्य संगठन (WHO) संयुक्त राष्ट्र की एक विशेष एजेंसी है।",
+                        "The Lancet is a well-known medical journal. | द लैंसेट एक प्रसिद्ध चिकित्सा पत्रिका है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "How many people suffered symptomatic dengue globally in 2023? | वर्ष 2023 में दुनिया भर में कितने लोग डेंगू से प्रभावित हुए?",
+                            "options": [
+                                "10 million",
+                                "25 million",
+                                "37.5 million",
+                                "50 million"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "How many dengue-related deaths were estimated in 2023? | वर्ष 2023 में डेंगू से कितनी मौतों का अनुमान लगाया गया?",
+                            "options": [
+                                "25,000",
+                                "37,500",
+                                "52,700",
+                                "75,000"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "Which mosquito is primarily responsible for dengue transmission? | डेंगू फैलाने के लिए मुख्य रूप से कौन-सा मच्छर जिम्मेदार है?",
+                            "options": [
+                                "Anopheles",
+                                "Aedes aegypti",
+                                "Culex",
+                                "Sandfly"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "In which journal was the Global Burden of Disease study published? | ग्लोबल बर्डन ऑफ डिजीज अध्ययन किस पत्रिका में प्रकाशित हुआ?",
+                            "options": [
+                                "Nature",
+                                "The Lancet Infectious Diseases",
+                                "Science",
+                                "WHO Bulletin"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "Between which years did the study report a 1,200% increase in symptomatic dengue infections? | अध्ययन में डेंगू संक्रमण में 1,200% वृद्धि किन वर्षों के बीच दर्ज की गई?",
+                            "options": [
+                                "1980–2020",
+                                "1990–2023",
+                                "2000–2025",
+                                "2010–2026"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                },
+                {
+                    "id": 5,
+                    "category": "Health and Social Development",
+                    "title": "India Reports Decline in HIV Infections and AIDS-Related Deaths | भारत में HIV संक्रमण और AIDS से संबंधित मौतों में कमी दर्ज",
+                    "summary": "According to the government's 2026 estimates, the number of people living with HIV in India declined to 25.2 lakh, representing 0.18% of the adult population. New HIV infections fell to 49,759 in 2026 compared with 64,465 in 2024. AIDS-related deaths also declined to 17,976. Ten states and 250 districts achieved the UNAIDS 95-95-95 target, which focuses on HIV diagnosis, treatment and viral suppression. | सरकार के 2026 के अनुमानों के अनुसार भारत में HIV के साथ रहने वाले लोगों की संख्या घटकर 25.2 लाख हो गई, जो वयस्क आबादी का 0.18% है। नए HIV संक्रमण 2024 के 64,465 से घटकर 2026 में 49,759 हो गए। AIDS से संबंधित मौतों की संख्या भी घटकर 17,976 हो गई। दस राज्यों और 250 जिलों ने UNAIDS के 95-95-95 लक्ष्य को हासिल किया, जो HIV की पहचान, उपचार और वायरस नियंत्रण पर केंद्रित है।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "HIV stands for Human Immunodeficiency Virus. | HIV का पूरा नाम ह्यूमन इम्यूनोडेफिशिएंसी वायरस है।",
+                        "AIDS stands for Acquired Immunodeficiency Syndrome. | AIDS का पूरा नाम एक्वायर्ड इम्यूनोडेफिशिएंसी सिंड्रोम है।",
+                        "UNAIDS is the Joint United Nations Programme on HIV/AIDS. | UNAIDS HIV/AIDS पर संयुक्त राष्ट्र का संयुक्त कार्यक्रम है।",
+                        "ART stands for Antiretroviral Therapy. | ART का पूरा नाम एंटीरेट्रोवायरल थेरेपी है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "How many people were estimated to be living with HIV in India in 2026? | 2026 में भारत में HIV के साथ रहने वाले लोगों की अनुमानित संख्या कितनी थी?",
+                            "options": [
+                                "15.2 lakh",
+                                "20.5 lakh",
+                                "25.2 lakh",
+                                "30.2 lakh"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "How many new HIV infections were estimated in India in 2026? | 2026 में भारत में कितने नए HIV संक्रमणों का अनुमान लगाया गया?",
+                            "options": [
+                                "49,759",
+                                "64,465",
+                                "32,162",
+                                "17,976"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "What is the UNAIDS target mentioned in the report? | रिपोर्ट में उल्लिखित UNAIDS लक्ष्य क्या है?",
+                            "options": [
+                                "90-90-90",
+                                "95-95-95",
+                                "80-80-80",
+                                "100-100-100"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "What is the full form of ART? | ART का पूरा नाम क्या है?",
+                            "options": [
+                                "Advanced Research Therapy",
+                                "Antiretroviral Therapy",
+                                "Anti-Risk Treatment",
+                                "Applied Recovery Treatment"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "Which programme is jointly run by the United Nations to address HIV/AIDS? | HIV/AIDS से संबंधित संयुक्त राष्ट्र का संयुक्त कार्यक्रम कौन-सा है?",
+                            "options": [
+                                "UNESCO",
+                                "UNICEF",
+                                "UNAIDS",
+                                "UNDP"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                },
+                {
+                    "id": 6,
+                    "category": "Judiciary and Governance",
+                    "title": "Supreme Court Issues New Guidelines for Appointment of State DGPs | सुप्रीम कोर्ट ने राज्य के DGP की नियुक्ति के लिए नए दिशा-निर्देश जारी किए",
+                    "summary": "The Supreme Court directed states to send only eligible Director General of Police-rank officers in Level-16 of the Pay Matrix to the Union Public Service Commission for empanelment. Officers in Level-15 may be considered only when no eligible Level-16 officer is available or when reasons for their unsuitability are recorded. The court also directed the UPSC to incorporate the changes into its guidelines within eight weeks. | सुप्रीम कोर्ट ने राज्यों को निर्देश दिया कि वे पुलिस महानिदेशक स्तर के केवल पात्र लेवल-16 पे मैट्रिक्स अधिकारियों के नाम पैनल तैयार करने के लिए संघ लोक सेवा आयोग को भेजें। लेवल-15 के अधिकारियों पर तभी विचार किया जा सकता है जब कोई पात्र लेवल-16 अधिकारी उपलब्ध न हो या उनकी अनुपयुक्तता के कारण लिखित रूप में दर्ज हों। अदालत ने UPSC को आठ सप्ताह के भीतर अपने दिशा-निर्देशों में बदलाव शामिल करने का निर्देश दिया।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "DGP stands for Director General of Police. | DGP का पूरा नाम डायरेक्टर जनरल ऑफ पुलिस है।",
+                        "UPSC stands for Union Public Service Commission. | UPSC का पूरा नाम संघ लोक सेवा आयोग है।",
+                        "The Prakash Singh judgment on police reforms was delivered by the Supreme Court in 2006. | पुलिस सुधारों से संबंधित प्रकाश सिंह निर्णय सुप्रीम कोर्ट ने 2006 में दिया था।",
+                        "The Supreme Court of India is located in New Delhi. | भारत का सर्वोच्च न्यायालय नई दिल्ली में स्थित है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Which court issued new guidelines for the appointment of State DGPs? | राज्य के DGP की नियुक्ति के लिए नए दिशा-निर्देश किस न्यायालय ने जारी किए?",
+                            "options": [
+                                "Delhi High Court",
+                                "Supreme Court",
+                                "Allahabad High Court",
+                                "Bombay High Court"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "Which pay matrix level should generally be included in the state proposal for DGP appointment? | DGP नियुक्ति के लिए राज्य के प्रस्ताव में सामान्यतः किस पे मैट्रिक्स स्तर के अधिकारियों को शामिल किया जाना चाहिए?",
+                            "options": [
+                                "Level-14",
+                                "Level-15",
+                                "Level-16",
+                                "Level-17"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "Which organisation prepares the panel for the appointment of State DGPs? | राज्य के DGP की नियुक्ति के लिए पैनल कौन-सी संस्था तैयार करती है?",
+                            "options": [
+                                "SSC",
+                                "UPSC",
+                                "NITI Aayog",
+                                "Election Commission"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "In which year was the landmark Prakash Singh judgment delivered? | ऐतिहासिक प्रकाश सिंह निर्णय किस वर्ष दिया गया था?",
+                            "options": [
+                                "2000",
+                                "2004",
+                                "2006",
+                                "2010"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "What is the full form of DGP? | DGP का पूरा नाम क्या है?",
+                            "options": [
+                                "Deputy General Police",
+                                "Director General of Police",
+                                "District General Police",
+                                "Director Government Police"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                },
+                {
+                    "id": 7,
+                    "category": "Science and Technology",
+                    "title": "India Aims to Strengthen Its Position in Global Technology Value Chains | भारत वैश्विक प्रौद्योगिकी मूल्य श्रृंखलाओं में अपनी स्थिति मजबूत करेगा",
+                    "summary": "Deputy National Security Advisor Pavan Kapoor emphasised that India must become deeply integrated into global technology value chains so that excluding India becomes strategically difficult. He was speaking at the third edition of the Technology Dialogue, jointly organised by the Office of the Principal Scientific Adviser, the Ministry of External Affairs and the Indian Institute of Science, among others. He highlighted the growing connection between technological capabilities, national security and strategic influence. | उप राष्ट्रीय सुरक्षा सलाहकार पवन कपूर ने जोर दिया कि भारत को वैश्विक प्रौद्योगिकी मूल्य श्रृंखलाओं में गहराई से शामिल होना चाहिए, ताकि भारत को बाहर रखना रणनीतिक रूप से कठिन हो जाए। उन्होंने प्रौद्योगिकी संवाद के तीसरे संस्करण में यह बात कही, जिसका आयोजन प्रधान वैज्ञानिक सलाहकार कार्यालय, विदेश मंत्रालय और भारतीय विज्ञान संस्थान सहित अन्य संस्थाओं ने मिलकर किया। उन्होंने तकनीकी क्षमता, राष्ट्रीय सुरक्षा और रणनीतिक प्रभाव के बढ़ते संबंध पर प्रकाश डाला।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "The Ministry of External Affairs handles India's foreign relations. | विदेश मंत्रालय भारत के विदेशी संबंधों का संचालन करता है।",
+                        "The Indian Institute of Science is located in Bengaluru, Karnataka. | भारतीय विज्ञान संस्थान कर्नाटक के बेंगलुरु में स्थित है।",
+                        "The Principal Scientific Adviser provides scientific advice to the Government of India. | प्रधान वैज्ञानिक सलाहकार भारत सरकार को वैज्ञानिक सलाह देते हैं।",
+                        "Technology value chains involve different stages of production, development and distribution of technology-based products. | प्रौद्योगिकी मूल्य श्रृंखलाओं में तकनीकी उत्पादों के विकास, उत्पादन और वितरण के विभिन्न चरण शामिल होते हैं।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Who emphasised strengthening India's position in global technology value chains? | वैश्विक प्रौद्योगिकी मूल्य श्रृंखलाओं में भारत की स्थिति मजबूत करने पर किसने जोर दिया?",
+                            "options": [
+                                "Pavan Kapoor",
+                                "Ajit Doval",
+                                "S. Jaishankar",
+                                "N. Chandrasekaran"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Which edition of the Technology Dialogue was being organised? | प्रौद्योगिकी संवाद का कौन-सा संस्करण आयोजित किया जा रहा था?",
+                            "options": [
+                                "First",
+                                "Second",
+                                "Third",
+                                "Fourth"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "Where is the Indian Institute of Science located? | भारतीय विज्ञान संस्थान कहाँ स्थित है?",
+                            "options": [
+                                "Mumbai",
+                                "Bengaluru",
+                                "Chennai",
+                                "Hyderabad"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "Which ministry handles India's foreign relations? | भारत के विदेशी संबंधों को कौन-सा मंत्रालय संभालता है?",
+                            "options": [
+                                "Ministry of Home Affairs",
+                                "Ministry of Defence",
+                                "Ministry of External Affairs",
+                                "Ministry of Finance"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "Technology is increasingly considered an important component of which area? | प्रौद्योगिकी को तेजी से किस क्षेत्र का महत्वपूर्ण घटक माना जा रहा है?",
+                            "options": [
+                                "National security",
+                                "Only entertainment",
+                                "Only tourism",
+                                "Only sports"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "id": 8,
+                    "category": "International Relations and History",
+                    "title": "India Defends Its Role in Bangladesh Liberation War of 1971 | भारत ने 1971 के बांग्लादेश मुक्ति संग्राम में अपनी भूमिका का बचाव किया",
+                    "summary": "India rejected remarks questioning its role in the 1971 Bangladesh Liberation War. Ministry of External Affairs spokesperson Randhir Jaiswal stated that India's support for Bangladesh's Liberation War was a matter of documented history. India is preparing to observe Vijay Diwas in December to commemorate the historic victory of 1971. | भारत ने 1971 के बांग्लादेश मुक्ति संग्राम में अपनी भूमिका पर सवाल उठाने वाली टिप्पणियों को खारिज किया। विदेश मंत्रालय के प्रवक्ता रणधीर जायसवाल ने कहा कि बांग्लादेश के मुक्ति संग्राम में भारत का समर्थन दर्ज ऐतिहासिक तथ्य है। भारत दिसंबर में 1971 की ऐतिहासिक विजय की स्मृति में विजय दिवस मनाने की तैयारी कर रहा है।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "Bangladesh became independent in 1971. | बांग्लादेश 1971 में स्वतंत्र हुआ था।",
+                        "India celebrates Vijay Diwas on 16 December every year. | भारत प्रत्येक वर्ष 16 दिसंबर को विजय दिवस मनाता है।",
+                        "The Bangladesh Liberation War took place in 1971. | बांग्लादेश मुक्ति संग्राम 1971 में हुआ था।",
+                        "The Ministry of External Affairs is responsible for India's diplomatic relations. | विदेश मंत्रालय भारत के राजनयिक संबंधों के लिए जिम्मेदार है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "In which year did the Bangladesh Liberation War take place? | बांग्लादेश मुक्ति संग्राम किस वर्ष हुआ था?",
+                            "options": [
+                                "1965",
+                                "1971",
+                                "1975",
+                                "1980"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "When is Vijay Diwas celebrated in India? | भारत में विजय दिवस कब मनाया जाता है?",
+                            "options": [
+                                "15 August",
+                                "26 January",
+                                "16 December",
+                                "2 October"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "Which country's independence is associated with the Liberation War of 1971? | 1971 का मुक्ति संग्राम किस देश की स्वतंत्रता से संबंधित है?",
+                            "options": [
+                                "Nepal",
+                                "Bangladesh",
+                                "Bhutan",
+                                "Sri Lanka"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "Who was the MEA spokesperson mentioned in the report? | रिपोर्ट में विदेश मंत्रालय के प्रवक्ता के रूप में किसका उल्लेख किया गया?",
+                            "options": [
+                                "Arindam Bagchi",
+                                "Randhir Jaiswal",
+                                "Vikram Misri",
+                                "Harsh Vardhan Shringla"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "Which ministry deals with India's diplomatic relations? | भारत के राजनयिक संबंधों से संबंधित मंत्रालय कौन-सा है?",
+                            "options": [
+                                "Ministry of Defence",
+                                "Ministry of External Affairs",
+                                "Ministry of Education",
+                                "Ministry of Commerce"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                },
+                {
+                    "id": 9,
+                    "category": "Agriculture and Society",
+                    "title": "IIT Bombay Study Highlights Declining Grazing Lands of Dhangar Shepherds | IIT बॉम्बे के अध्ययन में धनगर चरवाहों की चरागाह भूमि में कमी का खुलासा",
+                    "summary": "An IIT Bombay study found that irrigation projects and multi-crop farming have reduced traditional grazing lands used by Dhangar shepherds in central Maharashtra. The loss of pastureland has forced some families to sell their sheep and shift towards farming, while others travel longer distances to find fodder. The study highlights the impact of agricultural expansion on the livelihoods and seasonal mobility of pastoral communities. | IIT बॉम्बे के एक अध्ययन में पाया गया कि सिंचाई परियोजनाओं और बहुफसली खेती के कारण मध्य महाराष्ट्र में धनगर चरवाहों की पारंपरिक चरागाह भूमि कम हो गई है। चरागाह भूमि की कमी के कारण कुछ परिवारों को अपनी भेड़ें बेचकर खेती की ओर जाना पड़ा है, जबकि अन्य परिवार चारे की तलाश में अधिक दूरी तय कर रहे हैं। यह अध्ययन कृषि विस्तार के कारण पशुपालक समुदायों की आजीविका और मौसमी आवागमन पर पड़ने वाले प्रभाव को दर्शाता है।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "IIT Bombay is located in Powai, Mumbai, Maharashtra. | IIT बॉम्बे महाराष्ट्र के मुंबई के पवई में स्थित है।",
+                        "The Dhangar community is traditionally associated with pastoralism and sheep rearing. | धनगर समुदाय परंपरागत रूप से पशुपालन और भेड़ पालन से जुड़ा है।",
+                        "Pastoralism is a livelihood based on raising and moving livestock. | पशुपालन आधारित चरवाहा जीवनशैली में पशुओं को पालना और चराना शामिल है।",
+                        "Maharashtra is one of the major states of western India. | महाराष्ट्र पश्चिमी भारत के प्रमुख राज्यों में से एक है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Which institution conducted the study on Dhangar shepherds? | धनगर चरवाहों पर अध्ययन किस संस्थान ने किया?",
+                            "options": [
+                                "IIT Delhi",
+                                "IIT Bombay",
+                                "IIT Kanpur",
+                                "IIT Madras"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "Which community was highlighted in the study? | अध्ययन में किस समुदाय का उल्लेख किया गया?",
+                            "options": [
+                                "Bhil",
+                                "Dhangar",
+                                "Toda",
+                                "Gaddi"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "What is a major reason for the reduction of traditional grazing lands? | पारंपरिक चरागाह भूमि में कमी का प्रमुख कारण क्या है?",
+                            "options": [
+                                "Industrial tourism",
+                                "Irrigation and multi-crop farming",
+                                "Fishing activities",
+                                "Mining in coastal areas"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "In which state was the study conducted? | यह अध्ययन किस राज्य में किया गया?",
+                            "options": [
+                                "Gujarat",
+                                "Rajasthan",
+                                "Maharashtra",
+                                "Madhya Pradesh"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "IIT Bombay is located in which city? | IIT बॉम्बे किस शहर में स्थित है?",
+                            "options": [
+                                "Pune",
+                                "Nagpur",
+                                "Mumbai",
+                                "Nashik"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                },
+                {
+                    "id": 10,
+                    "category": "Environment and Water Conservation",
+                    "title": "Maharashtra Restricts Use of Drinking Water for Non-Drinking Activities | महाराष्ट्र ने गैर-पीने वाले कार्यों के लिए पेयजल के उपयोग पर प्रतिबंध लगाया",
+                    "summary": "The Maharashtra government prohibited the use of potable water for construction work, cement road projects, gardening and vehicle washing due to fears of worsening water shortages. The restrictions were introduced after drought conditions were declared in 310 talukas. Local authorities have been directed to use treated sewage water or other non-potable water for these activities. | महाराष्ट्र सरकार ने बढ़ते जल संकट की आशंका के कारण निर्माण कार्य, सीमेंट सड़क परियोजनाओं, बागवानी और वाहन धोने के लिए पेयजल के उपयोग पर प्रतिबंध लगा दिया। यह प्रतिबंध 310 तालुकाओं में सूखे की स्थिति घोषित किए जाने के बाद लगाया गया। स्थानीय प्रशासन को इन कार्यों के लिए उपचारित सीवेज जल या अन्य गैर-पेयजल का उपयोग करने का निर्देश दिया गया है।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "Maharashtra is the third-largest state of India by area. | क्षेत्रफल के आधार पर महाराष्ट्र भारत का तीसरा सबसे बड़ा राज्य है।",
+                        "A taluka is an administrative subdivision used in several Indian states. | तालुका भारत के कई राज्यों में उपयोग होने वाली एक प्रशासनिक उप-इकाई है।",
+                        "Treated sewage water can be reused for non-drinking purposes. | उपचारित सीवेज जल का पुनः उपयोग गैर-पेयजल कार्यों के लिए किया जा सकता है।",
+                        "Rainwater harvesting helps conserve water and recharge groundwater. | वर्षा जल संचयन पानी बचाने और भूजल पुनर्भरण में मदद करता है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Which state restricted the use of drinking water for non-drinking activities? | किस राज्य ने गैर-पीने वाले कार्यों के लिए पेयजल के उपयोग पर प्रतिबंध लगाया?",
+                            "options": [
+                                "Gujarat",
+                                "Maharashtra",
+                                "Rajasthan",
+                                "Karnataka"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "How many talukas were declared drought-affected in the report? | रिपोर्ट के अनुसार कितने तालुकाओं में सूखा घोषित किया गया?",
+                            "options": [
+                                "110",
+                                "210",
+                                "310",
+                                "410"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "Which type of water was recommended for construction and other non-drinking activities? | निर्माण और अन्य गैर-पेयजल कार्यों के लिए किस प्रकार के पानी की सिफारिश की गई?",
+                            "options": [
+                                "Bottled water",
+                                "Treated sewage water",
+                                "Mineral water",
+                                "Sea water without treatment"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "Which of the following activities was covered by the restriction? | निम्नलिखित में से किस गतिविधि पर प्रतिबंध लगाया गया?",
+                            "options": [
+                                "Drinking water supply",
+                                "Vehicle washing",
+                                "Cooking food",
+                                "Medical treatment"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "What is the main purpose of rainwater harvesting? | वर्षा जल संचयन का मुख्य उद्देश्य क्या है?",
+                            "options": [
+                                "Increase air pollution",
+                                "Conserve water and recharge groundwater",
+                                "Increase soil erosion",
+                                "Reduce agricultural land"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                }
+            ]
         }
     ]
 }
