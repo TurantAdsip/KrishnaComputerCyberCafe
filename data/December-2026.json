@@ -1336,6 +1336,674 @@
                     ]
                 }
             ]
+        },
+           {
+            "id": "2026-12-03",
+            "date": "3 December 2026",
+            "totalNews": 10,
+            "description": "3 December 2026 Current Affairs from The Indian Express for UPSC, SSC, Banking, Railway and Defence examinations.",
+            "news": [
+                {
+                    "id": 1,
+                    "category": "Science and Technology",
+                    "title": "K. Vijay Raghavan Becomes First Indian Foreign Secretary of UK Royal Society | के. विजय राघवन बने यूके की रॉयल सोसाइटी के पहले भारतीय फॉरेन सेक्रेटरी",
+                    "summary": "Developmental biologist Professor K. Vijay Raghavan has been appointed as the foreign secretary of the Royal Society, the United Kingdom’s national academy of sciences. He is the first Indian to hold this position and will succeed Professor Sir Mark Walport. | विकासात्मक जीवविज्ञानी प्रोफेसर के. विजय राघवन को यूनाइटेड किंगडम की राष्ट्रीय विज्ञान अकादमी रॉयल सोसाइटी का फॉरेन सेक्रेटरी नियुक्त किया गया है। इस पद पर नियुक्त होने वाले वे पहले भारतीय हैं और वे प्रोफेसर सर मार्क वालपोर्ट का स्थान लेंगे।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "The Royal Society is the United Kingdom’s national academy of sciences. | रॉयल सोसाइटी यूनाइटेड किंगडम की राष्ट्रीय विज्ञान अकादमी है।",
+                        "Developmental biology studies the growth and development of organisms. | विकासात्मक जीवविज्ञान जीवों की वृद्धि और विकास का अध्ययन करता है।",
+                        "K. Vijay Raghavan is a developmental biologist. | के. विजय राघवन एक विकासात्मक जीवविज्ञानी हैं।",
+                        "The Royal Society is based in London, United Kingdom. | रॉयल सोसाइटी का मुख्यालय लंदन, यूनाइटेड किंगडम में है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Who became the first Indian foreign secretary of the Royal Society? | रॉयल सोसाइटी के पहले भारतीय फॉरेन सेक्रेटरी कौन बने?",
+                            "options": [
+                                "K. Vijay Raghavan",
+                                "A. P. J. Abdul Kalam",
+                                "Venki Ramakrishnan",
+                                "R. A. Mashelkar"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "The Royal Society is the national academy of sciences of which country? | रॉयल सोसाइटी किस देश की राष्ट्रीय विज्ञान अकादमी है?",
+                            "options": [
+                                "India",
+                                "United Kingdom",
+                                "United States",
+                                "France"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "Which field is associated with Professor K. Vijay Raghavan? | प्रोफेसर के. विजय राघवन किस क्षेत्र से संबंधित हैं?",
+                            "options": [
+                                "Astrophysics",
+                                "Developmental biology",
+                                "Geology",
+                                "Oceanography"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "Whom will K. Vijay Raghavan succeed? | के. विजय राघवन किसका स्थान लेंगे?",
+                            "options": [
+                                "Sir Mark Walport",
+                                "Sir Isaac Newton",
+                                "Venki Ramakrishnan",
+                                "Paul Nurse"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "The Royal Society is based in which city? | रॉयल सोसाइटी किस शहर में स्थित है?",
+                            "options": [
+                                "Oxford",
+                                "Edinburgh",
+                                "London",
+                                "Manchester"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                },
+                {
+                    "id": 2,
+                    "category": "Education",
+                    "title": "IIT Kanpur Records 817 Offers on First Placement Day | IIT कानपुर में प्लेसमेंट के पहले दिन 817 ऑफर का रिकॉर्ड",
+                    "summary": "IIT Kanpur recorded its highest-ever number of offers on a single placement day, with 817 offers. Qualcomm and IBM were among the recruiters. The institute also reported that 732 students had secured placements by the end of December 1. | IIT कानपुर ने प्लेसमेंट के एक दिन में अब तक के सबसे अधिक 817 ऑफर दर्ज किए। क्वालकॉम और IBM भर्ती करने वाली कंपनियों में शामिल थीं। संस्थान के अनुसार 1 दिसंबर के अंत तक 732 छात्रों को प्लेसमेंट मिल चुका था।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "IIT Kanpur is located in Uttar Pradesh. | IIT कानपुर उत्तर प्रदेश में स्थित है।",
+                        "IITs are Institutes of National Importance in India. | IIT भारत में राष्ट्रीय महत्व के संस्थान हैं।",
+                        "Qualcomm is a technology company known for semiconductor and wireless technologies. | क्वालकॉम सेमीकंडक्टर और वायरलेस तकनीक के लिए जानी जाने वाली कंपनी है।",
+                        "IBM stands for International Business Machines. | IBM का पूरा नाम इंटरनेशनल बिजनेस मशीनें है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "How many offers did IIT Kanpur record on the placement day? | IIT कानपुर ने प्लेसमेंट के दिन कितने ऑफर दर्ज किए?",
+                            "options": [
+                                "617",
+                                "717",
+                                "817",
+                                "917"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "Which institute reported the placement record? | प्लेसमेंट रिकॉर्ड किस संस्थान ने दर्ज किया?",
+                            "options": [
+                                "IIT Delhi",
+                                "IIT Kanpur",
+                                "IIT Bombay",
+                                "IIT Madras"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "Which of the following was among the recruiters? | निम्न में से कौन भर्ती करने वाली कंपनियों में शामिल थी?",
+                            "options": [
+                                "Qualcomm",
+                                "ISRO",
+                                "DRDO",
+                                "UNESCO"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "How many students had secured placements by December 1? | 1 दिसंबर तक कितने छात्रों को प्लेसमेंट मिला था?",
+                            "options": [
+                                "632",
+                                "702",
+                                "732",
+                                "817"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "IIT Kanpur is located in which state? | IIT कानपुर किस राज्य में स्थित है?",
+                            "options": [
+                                "Madhya Pradesh",
+                                "Uttar Pradesh",
+                                "Bihar",
+                                "Rajasthan"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                },
+                {
+                    "id": 3,
+                    "category": "Health and Education",
+                    "title": "NMC Announces 51,121 Internship Slots for Foreign Medical Graduates | NMC ने विदेशी मेडिकल स्नातकों के लिए 51,121 इंटर्नशिप स्लॉट घोषित किए",
+                    "summary": "The National Medical Commission announced 51,121 Compulsory Rotating Medical Internship (CRMI) slots for Foreign Medical Graduates for 2026-27. The seat matrix covers 839 medical colleges with 1,40,737 approved MBBS seats. Uttar Pradesh has the highest number of slots at 6,149. | राष्ट्रीय चिकित्सा आयोग ने 2026-27 के लिए विदेशी मेडिकल स्नातकों हेतु 51,121 अनिवार्य रोटेटिंग मेडिकल इंटर्नशिप (CRMI) स्लॉट घोषित किए। इस सीट मैट्रिक्स में 1,40,737 स्वीकृत MBBS सीटों वाले 839 मेडिकल कॉलेज शामिल हैं। उत्तर प्रदेश में सबसे अधिक 6,149 स्लॉट हैं।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "NMC stands for National Medical Commission. | NMC का पूरा नाम राष्ट्रीय चिकित्सा आयोग है।",
+                        "CRMI stands for Compulsory Rotating Medical Internship. | CRMI का पूरा नाम कम्पल्सरी रोटेटिंग मेडिकल इंटर्नशिप है।",
+                        "UGMEB stands for Undergraduate Medical Education Board. | UGMEB का पूरा नाम अंडरग्रेजुएट मेडिकल एजुकेशन बोर्ड है।",
+                        "MBBS stands for Bachelor of Medicine and Bachelor of Surgery. | MBBS का पूरा नाम बैचलर ऑफ मेडिसिन एंड बैचलर ऑफ सर्जरी है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "How many CRMI slots were announced for Foreign Medical Graduates? | विदेशी मेडिकल स्नातकों के लिए कितने CRMI स्लॉट घोषित किए गए?",
+                            "options": [
+                                "41,121",
+                                "51,121",
+                                "61,121",
+                                "71,121"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "For which academic year are the slots announced? | ये स्लॉट किस शैक्षणिक वर्ष के लिए घोषित किए गए?",
+                            "options": [
+                                "2025-26",
+                                "2026-27",
+                                "2027-28",
+                                "2028-29"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "How many medical colleges were included in the seat matrix? | सीट मैट्रिक्स में कितने मेडिकल कॉलेज शामिल थे?",
+                            "options": [
+                                "739",
+                                "839",
+                                "939",
+                                "1,039"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "Which state had the highest number of slots? | किस राज्य में सबसे अधिक स्लॉट थे?",
+                            "options": [
+                                "Karnataka",
+                                "Maharashtra",
+                                "Uttar Pradesh",
+                                "Tamil Nadu"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "What is the full form of NMC? | NMC का पूरा नाम क्या है?",
+                            "options": [
+                                "National Medical Council",
+                                "National Medical Commission",
+                                "New Medical Council",
+                                "National Medicine Committee"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                },
+                {
+                    "id": 4,
+                    "category": "Sports and Governance",
+                    "title": "Gagan Narang Set to Become Indian Olympic Association President | गगन नारंग भारतीय ओलंपिक संघ के अध्यक्ष बनने की राह पर",
+                    "summary": "Olympic medallist Gagan Narang is set to become the next president of the Indian Olympic Association after rival candidates withdrew their nominations ahead of the December 5 election. Narang won a bronze medal in the 10m air rifle event at the 2012 London Olympics. | ओलंपिक पदक विजेता गगन नारंग 5 दिसंबर के चुनाव से पहले प्रतिद्वंद्वी उम्मीदवारों के नामांकन वापस लेने के बाद भारतीय ओलंपिक संघ के अगले अध्यक्ष बनने की स्थिति में हैं। नारंग ने 2012 लंदन ओलंपिक में 10 मीटर एयर राइफल स्पर्धा में कांस्य पदक जीता था।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "The Indian Olympic Association is the national Olympic committee of India. | भारतीय ओलंपिक संघ भारत की राष्ट्रीय ओलंपिक समिति है।",
+                        "Gagan Narang won an Olympic bronze medal in 2012. | गगन नारंग ने 2012 में ओलंपिक कांस्य पदक जीता था।",
+                        "The 2012 Summer Olympics were held in London. | 2012 ग्रीष्मकालीन ओलंपिक लंदन में आयोजित हुए थे।",
+                        "The 10m air rifle is a shooting sport event. | 10 मीटर एयर राइफल निशानेबाजी की एक स्पर्धा है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Who is set to become the next IOA president? | IOA के अगले अध्यक्ष कौन बनने वाले हैं?",
+                            "options": [
+                                "Gagan Narang",
+                                "Abhinav Bindra",
+                                "Yogeshwar Dutt",
+                                "Rajeev Mehta"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "When is the IOA election scheduled? | IOA का चुनाव कब निर्धारित है?",
+                            "options": [
+                                "December 3",
+                                "December 5",
+                                "December 10",
+                                "December 16"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "Which medal did Gagan Narang win at the 2012 Olympics? | गगन नारंग ने 2012 ओलंपिक में कौन-सा पदक जीता?",
+                            "options": [
+                                "Gold",
+                                "Silver",
+                                "Bronze",
+                                "No medal"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "In which event did he win the medal? | उन्होंने किस स्पर्धा में पदक जीता?",
+                            "options": [
+                                "Archery",
+                                "10m air rifle",
+                                "Wrestling",
+                                "Boxing"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "The 2012 Summer Olympics were held in which city? | 2012 ग्रीष्मकालीन ओलंपिक किस शहर में हुए थे?",
+                            "options": [
+                                "Paris",
+                                "Tokyo",
+                                "London",
+                                "Beijing"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                },
+                {
+                    "id": 5,
+                    "category": "Sports",
+                    "title": "Gukesh and Sindarov Draw Game 7 of World Chess Championship | विश्व शतरंज चैंपियनशिप के सातवें गेम में गुकेश और सिंदारोव के बीच ड्रॉ",
+                    "summary": "India’s reigning world champion D. Gukesh and Uzbekistan’s challenger Javokhir Sindarov drew Game 7 of the 2026 FIDE World Chess Championship in Geneva. Sindarov retained a 4.5–2.5 lead after defending against Gukesh’s sustained pressure. | भारत के मौजूदा विश्व चैंपियन डी. गुकेश और उज्बेकिस्तान के चैलेंजर जावोखिर सिंदारोव के बीच जिनेवा में 2026 FIDE विश्व शतरंज चैंपियनशिप का सातवां गेम ड्रॉ रहा। गुकेश के लगातार दबाव के बावजूद सिंदारोव ने बचाव किया और 4.5–2.5 की बढ़त बनाए रखी।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "FIDE is the international governing body of chess. | FIDE शतरंज की अंतरराष्ट्रीय नियामक संस्था है।",
+                        "D. Gukesh became the youngest world chess champion in 2024. | डी. गुकेश 2024 में सबसे कम उम्र के विश्व शतरंज चैंपियन बने।",
+                        "Javokhir Sindarov represents Uzbekistan. | जावोखिर सिंदारोव उज्बेकिस्तान का प्रतिनिधित्व करते हैं।",
+                        "Geneva is a city in Switzerland. | जिनेवा स्विट्जरलैंड का एक शहर है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Which game of the 2026 World Chess Championship ended in a draw? | 2026 विश्व शतरंज चैंपियनशिप का कौन-सा गेम ड्रॉ रहा?",
+                            "options": [
+                                "Game 5",
+                                "Game 6",
+                                "Game 7",
+                                "Game 8"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "Who is India's reigning world champion? | भारत के मौजूदा विश्व चैंपियन कौन हैं?",
+                            "options": [
+                                "R. Praggnanandhaa",
+                                "D. Gukesh",
+                                "Viswanathan Anand",
+                                "Arjun Erigaisi"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "Javokhir Sindarov represents which country? | जावोखिर सिंदारोव किस देश का प्रतिनिधित्व करते हैं?",
+                            "options": [
+                                "Kazakhstan",
+                                "Russia",
+                                "Uzbekistan",
+                                "India"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "Where is the championship being held? | चैंपियनशिप कहाँ आयोजित हो रही है?",
+                            "options": [
+                                "Geneva",
+                                "Paris",
+                                "London",
+                                "Dubai"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "What was the score after Game 7? | सातवें गेम के बाद स्कोर क्या था?",
+                            "options": [
+                                "4.5–2.5 in Sindarov's favour",
+                                "4–3 in Gukesh's favour",
+                                "3.5–3.5",
+                                "5–2 in Gukesh's favour"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "id": 6,
+                    "category": "Polity and Governance",
+                    "title": "Over 63,000 Delhi Electors Found at Same Address During SIR Drive | SIR अभियान में दिल्ली के 63,000 से अधिक मतदाता उसी पते पर मिले",
+                    "summary": "A special verification drive in Delhi found 63,751 people, earlier classified as absent, shifted, dead or duplicate in the draft electoral roll, still living at the same address. The Election Commission extended the deadline for distributing and collecting enumeration forms to December 7. The final electoral roll is scheduled for December 22. | दिल्ली में विशेष सत्यापन अभियान के दौरान 63,751 ऐसे लोग उसी पते पर मिले जिन्हें प्रारूप मतदाता सूची में अनुपस्थित, स्थानांतरित, मृत या डुप्लिकेट के रूप में दर्ज किया गया था। चुनाव आयोग ने गणना प्रपत्रों के वितरण और संग्रह की समय-सीमा बढ़ाकर 7 दिसंबर कर दी। अंतिम मतदाता सूची 22 दिसंबर को प्रकाशित होनी है।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "SIR stands for Special Intensive Revision. | SIR का पूरा नाम स्पेशल इंटेंसिव रिवीजन है।",
+                        "The Election Commission of India is a constitutional body. | भारत निर्वाचन आयोग एक संवैधानिक निकाय है।",
+                        "Article 324 deals with the superintendence, direction and control of elections. | अनुच्छेद 324 चुनावों के अधीक्षण, निर्देशन और नियंत्रण से संबंधित है।",
+                        "A Booth Level Officer assists in electoral roll-related work at the polling-station level. | बूथ लेवल ऑफिसर मतदान केंद्र स्तर पर मतदाता सूची से जुड़े कार्यों में सहायता करता है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "How many electors were found at the same address in the Delhi drive? | दिल्ली अभियान में कितने मतदाता उसी पते पर मिले?",
+                            "options": [
+                                "53,751",
+                                "63,751",
+                                "73,751",
+                                "83,751"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "What does SIR stand for? | SIR का पूरा नाम क्या है?",
+                            "options": [
+                                "Special Intensive Revision",
+                                "State Identity Register",
+                                "Special Indian Review",
+                                "Systematic Identity Record"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Until which date was the enumeration-form deadline extended? | गणना प्रपत्र की समय-सीमा किस तारीख तक बढ़ाई गई?",
+                            "options": [
+                                "December 5",
+                                "December 7",
+                                "December 15",
+                                "December 22"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "When is the final electoral roll scheduled to be published? | अंतिम मतदाता सूची कब प्रकाशित होनी है?",
+                            "options": [
+                                "December 7",
+                                "December 15",
+                                "December 22",
+                                "December 31"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "Which Article deals with the Election Commission's powers? | निर्वाचन आयोग की शक्तियों से कौन-सा अनुच्छेद संबंधित है?",
+                            "options": [
+                                "Article 280",
+                                "Article 324",
+                                "Article 356",
+                                "Article 368"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                },
+                {
+                    "id": 7,
+                    "category": "International Relations",
+                    "title": "Sheikh Hasina Says She May Return to Bangladesh by Land on December 16 | शेख हसीना ने 16 दिसंबर को जमीनी रास्ते से बांग्लादेश लौटने की संभावना जताई",
+                    "summary": "Former Bangladesh Prime Minister Sheikh Hasina has said she may return to Bangladesh from India on December 16 and has not ruled out a land route. Her proposed date coincides with Bangladesh’s Victory Day, which marks the surrender of Pakistani forces in 1971. The issue adds a diplomatic challenge to India-Bangladesh relations. | बांग्लादेश की पूर्व प्रधानमंत्री शेख हसीना ने कहा है कि वे 16 दिसंबर को भारत से बांग्लादेश लौट सकती हैं और उन्होंने जमीनी रास्ते की संभावना से इनकार नहीं किया है। उनकी प्रस्तावित तारीख बांग्लादेश के विजय दिवस के साथ मेल खाती है, जो 1971 में पाकिस्तानी सेना के आत्मसमर्पण की याद दिलाता है। यह मुद्दा भारत-बांग्लादेश संबंधों के लिए कूटनीतिक चुनौती है।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "Bangladesh celebrates Victory Day on 16 December. | बांग्लादेश 16 दिसंबर को विजय दिवस मनाता है।",
+                        "Bangladesh became independent in 1971. | बांग्लादेश 1971 में स्वतंत्र हुआ था।",
+                        "The India-Bangladesh border is about 4,096.7 km long. | भारत-बांग्लादेश सीमा लगभग 4,096.7 किलोमीटर लंबी है।",
+                        "Petrapole in West Bengal and Benapole in Bangladesh are important land ports. | पश्चिम बंगाल का पेट्रापोल और बांग्लादेश का बेनापोल महत्वपूर्ण भूमि बंदरगाह हैं।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "On which date has Sheikh Hasina indicated she may return to Bangladesh? | शेख हसीना ने बांग्लादेश लौटने के लिए कौन-सी तारीख बताई है?",
+                            "options": [
+                                "December 10",
+                                "December 12",
+                                "December 16",
+                                "December 26"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "Which day is observed in Bangladesh on December 16? | बांग्लादेश में 16 दिसंबर को कौन-सा दिवस मनाया जाता है?",
+                            "options": [
+                                "Independence Day",
+                                "Victory Day",
+                                "Language Day",
+                                "Republic Day"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "Bangladesh became independent in which year? | बांग्लादेश किस वर्ष स्वतंत्र हुआ?",
+                            "options": [
+                                "1947",
+                                "1965",
+                                "1971",
+                                "1975"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "Petrapole land port is located in which Indian state? | पेट्रापोल भूमि बंदरगाह भारत के किस राज्य में है?",
+                            "options": [
+                                "Assam",
+                                "Tripura",
+                                "West Bengal",
+                                "Meghalaya"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "Sheikh Hasina is the former Prime Minister of which country? | शेख हसीना किस देश की पूर्व प्रधानमंत्री हैं?",
+                            "options": [
+                                "Nepal",
+                                "Bangladesh",
+                                "Sri Lanka",
+                                "Maldives"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                },
+                {
+                    "id": 8,
+                    "category": "Parliament and Constitution",
+                    "title": "Delimitation Bills Scheduled for Rajya Sabha Consideration | परिसीमन विधेयकों पर राज्यसभा में विचार निर्धारित",
+                    "summary": "Three delimitation-linked Bills are scheduled for consideration in the Rajya Sabha on December 3. If the Constitution (132nd Amendment) Bill, 2026 is cleared by the Upper House, it will require ratification by at least 14 of India’s 28 state legislatures before being presented to the President for assent. | परिसीमन से जुड़े तीन विधेयकों पर 3 दिसंबर को राज्यसभा में विचार होना निर्धारित है। यदि संविधान (132वां संशोधन) विधेयक, 2026 उच्च सदन से पारित होता है, तो राष्ट्रपति की मंजूरी के लिए प्रस्तुत किए जाने से पहले भारत के 28 राज्यों में से कम-से-कम 14 राज्य विधानसभाओं की पुष्टि आवश्यक होगी।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "Rajya Sabha is the Upper House of the Indian Parliament. | राज्यसभा भारतीय संसद का उच्च सदन है।",
+                        "Article 368 deals with the procedure for amending the Constitution. | अनुच्छेद 368 संविधान संशोधन की प्रक्रिया से संबंधित है।",
+                        "India has 28 states. | भारत में 28 राज्य हैं।",
+                        "The President of India is a part of Parliament under Article 79. | अनुच्छेद 79 के तहत भारत के राष्ट्रपति संसद का हिस्सा हैं।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Where are the delimitation-linked Bills scheduled for consideration on December 3? | 3 दिसंबर को परिसीमन से जुड़े विधेयकों पर कहाँ विचार होना है?",
+                            "options": [
+                                "Lok Sabha",
+                                "Rajya Sabha",
+                                "Supreme Court",
+                                "NITI Aayog"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "Which Constitutional Amendment Bill is mentioned? | किस संविधान संशोधन विधेयक का उल्लेख है?",
+                            "options": [
+                                "130th",
+                                "131st",
+                                "132nd",
+                                "133rd"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "How many state legislatures must ratify the Bill? | विधेयक की पुष्टि कितनी राज्य विधानसभाओं से आवश्यक है?",
+                            "options": [
+                                "10",
+                                "12",
+                                "14",
+                                "16"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "How many states does India have? | भारत में कितने राज्य हैं?",
+                            "options": [
+                                "27",
+                                "28",
+                                "29",
+                                "30"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "Which Article deals with constitutional amendment procedure? | संविधान संशोधन की प्रक्रिया किस अनुच्छेद में है?",
+                            "options": [
+                                "Article 32",
+                                "Article 110",
+                                "Article 324",
+                                "Article 368"
+                            ],
+                            "answer": 3
+                        }
+                    ]
+                },
+                {
+                    "id": 9,
+                    "category": "Economy and Energy",
+                    "title": "Oil Prices Rise Amid Shipping Security Concerns in Strait of Hormuz | होर्मुज जलडमरूमध्य में जहाजरानी सुरक्षा चिंताओं के बीच तेल की कीमतें बढ़ीं",
+                    "summary": "Oil prices rose after attacks on shipping in the Strait of Hormuz raised concerns about global supply. Brent crude increased by 0.95 per cent to 95.69 US dollars per barrel, while US West Texas Intermediate rose 1.2 per cent to 87.45 dollars per barrel. | होर्मुज जलडमरूमध्य में जहाजों पर हमलों के बाद वैश्विक आपूर्ति को लेकर चिंता बढ़ने से तेल की कीमतों में वृद्धि हुई। ब्रेंट क्रूड 0.95 प्रतिशत बढ़कर 95.69 अमेरिकी डॉलर प्रति बैरल और अमेरिकी वेस्ट टेक्सास इंटरमीडिएट 1.2 प्रतिशत बढ़कर 87.45 डॉलर प्रति बैरल हो गया।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "The Strait of Hormuz connects the Persian Gulf with the Gulf of Oman. | होर्मुज जलडमरूमध्य फारस की खाड़ी को ओमान की खाड़ी से जोड़ता है।",
+                        "Brent crude is a major global oil price benchmark. | ब्रेंट क्रूड वैश्विक तेल कीमतों का एक प्रमुख मानक है।",
+                        "WTI stands for West Texas Intermediate. | WTI का पूरा नाम वेस्ट टेक्सास इंटरमीडिएट है।",
+                        "A barrel of crude oil is a standard unit used in the oil industry. | कच्चे तेल का बैरल तेल उद्योग में उपयोग की जाने वाली मानक इकाई है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Which waterway was linked to concerns over oil supply? | तेल आपूर्ति की चिंता किस जलमार्ग से जुड़ी थी?",
+                            "options": [
+                                "Suez Canal",
+                                "Strait of Hormuz",
+                                "Panama Canal",
+                                "Malacca Strait"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "By how much did Brent crude rise in the report? | रिपोर्ट के अनुसार ब्रेंट क्रूड कितने प्रतिशत बढ़ा?",
+                            "options": [
+                                "0.5%",
+                                "0.75%",
+                                "0.95%",
+                                "1.5%"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "What was the reported Brent crude price per barrel? | ब्रेंट क्रूड की बताई गई कीमत प्रति बैरल कितनी थी?",
+                            "options": [
+                                "$85.69",
+                                "$90.45",
+                                "$95.69",
+                                "$105.69"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "What is the full form of WTI? | WTI का पूरा नाम क्या है?",
+                            "options": [
+                                "World Trade Index",
+                                "West Texas Intermediate",
+                                "Western Transport Indicator",
+                                "World Tanker Inventory"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "The Strait of Hormuz connects the Persian Gulf with which gulf? | होर्मुज जलडमरूमध्य फारस की खाड़ी को किस खाड़ी से जोड़ता है?",
+                            "options": [
+                                "Gulf of Aden",
+                                "Gulf of Oman",
+                                "Gulf of Bengal",
+                                "Gulf of Thailand"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                },
+                {
+                    "id": 10,
+                    "category": "Education and Culture",
+                    "title": "Kashi Tamil Sangam and CICT Sign MoU for Tamil Language Courses | काशी तमिल संगमम और CICT ने तमिल भाषा पाठ्यक्रमों के लिए समझौता किया",
+                    "summary": "The Central Institute of Classical Tamil (CICT), Chennai, and Kashi Tamil Sangam have signed an MoU to enable students in Varanasi to learn Tamil through certificate and diploma courses offered in Hindi. The initiative aims to strengthen linguistic and cultural connections between Tamil Nadu and the Kashi region. | चेन्नई के केंद्रीय शास्त्रीय तमिल संस्थान (CICT) और काशी तमिल संगमम ने वाराणसी के विद्यार्थियों को हिंदी माध्यम से प्रमाणपत्र और डिप्लोमा पाठ्यक्रमों के जरिए तमिल सीखने का अवसर देने के लिए समझौता ज्ञापन पर हस्ताक्षर किए हैं। इस पहल का उद्देश्य तमिलनाडु और काशी क्षेत्र के भाषाई एवं सांस्कृतिक संबंधों को मजबूत करना है।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "CICT stands for Central Institute of Classical Tamil. | CICT का पूरा नाम केंद्रीय शास्त्रीय तमिल संस्थान है।",
+                        "The Central Institute of Classical Tamil is located in Chennai. | केंद्रीय शास्त्रीय तमिल संस्थान चेन्नई में स्थित है।",
+                        "Varanasi is located in Uttar Pradesh. | वाराणसी उत्तर प्रदेश में स्थित है।",
+                        "Tamil is a classical language of India. | तमिल भारत की एक शास्त्रीय भाषा है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Which institute signed the MoU with Kashi Tamil Sangam? | काशी तमिल संगमम के साथ किस संस्थान ने समझौता किया?",
+                            "options": [
+                                "CICT",
+                                "NCERT",
+                                "UGC",
+                                "IIT Madras"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "What is the full form of CICT? | CICT का पूरा नाम क्या है?",
+                            "options": [
+                                "Central Institute of Classical Tamil",
+                                "Council of Indian Classical Texts",
+                                "Centre for International Culture and Tamil",
+                                "Central Indian College of Technology"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Where is CICT located? | CICT कहाँ स्थित है?",
+                            "options": [
+                                "Varanasi",
+                                "Chennai",
+                                "New Delhi",
+                                "Madurai"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "In which city will students be able to learn Tamil through the courses? | इन पाठ्यक्रमों के माध्यम से विद्यार्थी किस शहर में तमिल सीख सकेंगे?",
+                            "options": [
+                                "Lucknow",
+                                "Varanasi",
+                                "Patna",
+                                "Bhopal"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "Which types of courses are mentioned? | किस प्रकार के पाठ्यक्रमों का उल्लेख है?",
+                            "options": [
+                                "Only degree courses",
+                                "Certificate and diploma courses",
+                                "Only PhD courses",
+                                "Only online workshops"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                }
+            ]
         }
     ]
 }
