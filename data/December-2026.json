@@ -2672,6 +2672,674 @@
                     ]
                 }
             ]
+        },
+              {
+            "id": "2026-12-05",
+            "date": "5 December 2026",
+            "totalNews": 10,
+            "description": "5 December 2026 Current Affairs from The Indian Express for UPSC, SSC, Banking, Railway and Defence examinations.",
+            "news": [
+                {
+                    "id": 1,
+                    "category": "Banking and Economy",
+                    "title": "RBI Raises Repo Rate by 50 Basis Points to 6% | RBI ने रेपो रेट 50 बेसिस पॉइंट बढ़ाकर 6% किया",
+                    "summary": "The Reserve Bank of India increased the benchmark repo rate by 50 basis points to 6% to control rising inflation. The decision was taken by the Monetary Policy Committee (MPC). The RBI also increased its GDP growth forecast for FY 2026-27 to 7.5%, while projecting retail inflation at 5.3%. Higher interest rates may increase borrowing costs for home loans, vehicle loans and businesses. | भारतीय रिजर्व बैंक ने बढ़ती महंगाई को नियंत्रित करने के लिए प्रमुख रेपो रेट में 50 बेसिस पॉइंट की वृद्धि करके इसे 6% कर दिया। यह निर्णय मौद्रिक नीति समिति (MPC) द्वारा लिया गया। RBI ने वित्त वर्ष 2026-27 के लिए GDP वृद्धि का अनुमान बढ़ाकर 7.5% कर दिया और खुदरा महंगाई का अनुमान 5.3% रखा। ब्याज दर बढ़ने से होम लोन, वाहन लोन और व्यवसायों के लिए कर्ज महंगा हो सकता है।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "The Reserve Bank of India was established on 1 April 1935. | भारतीय रिजर्व बैंक की स्थापना 1 अप्रैल 1935 को हुई थी।",
+                        "The RBI headquarters is located in Mumbai, Maharashtra. | RBI का मुख्यालय मुंबई, महाराष्ट्र में स्थित है।",
+                        "The Monetary Policy Committee consists of six members. | मौद्रिक नीति समिति में छह सदस्य होते हैं।",
+                        "Repo rate is the rate at which RBI lends short-term funds to commercial banks against eligible securities. | रेपो रेट वह दर है जिस पर RBI पात्र प्रतिभूतियों के बदले वाणिज्यिक बैंकों को अल्पकालिक ऋण देता है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "What is the new repo rate announced by RBI? | RBI द्वारा घोषित नई रेपो रेट कितनी है?",
+                            "options": [
+                                "5.00%",
+                                "5.50%",
+                                "6.00%",
+                                "6.50%"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "By how many basis points did RBI increase the repo rate? | RBI ने रेपो रेट में कितने बेसिस पॉइंट की वृद्धि की?",
+                            "options": [
+                                "25",
+                                "40",
+                                "50",
+                                "75"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "Which committee decides the monetary policy rate in India? | भारत में मौद्रिक नीति दर का निर्णय कौन-सी समिति करती है?",
+                            "options": [
+                                "Finance Commission",
+                                "Monetary Policy Committee",
+                                "NITI Aayog",
+                                "SEBI"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "In which year was RBI established? | RBI की स्थापना किस वर्ष हुई थी?",
+                            "options": [
+                                "1930",
+                                "1935",
+                                "1947",
+                                "1950"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "What is the RBI's revised GDP growth forecast for FY 2026-27? | वित्त वर्ष 2026-27 के लिए RBI का संशोधित GDP वृद्धि अनुमान कितना है?",
+                            "options": [
+                                "6.5%",
+                                "7.0%",
+                                "7.1%",
+                                "7.5%"
+                            ],
+                            "answer": 3
+                        }
+                    ]
+                },
+                {
+                    "id": 2,
+                    "category": "Education and Government Initiatives",
+                    "title": "Government Launches Free Online Portal for Job and Entrance Exam Preparation | सरकार ने नौकरी और प्रवेश परीक्षाओं की तैयारी के लिए मुफ्त ऑनलाइन पोर्टल शुरू किया",
+                    "summary": "The Ministry of Education launched a dedicated free online portal named Exam Prep Karo for students preparing for recruitment and entrance examinations. The portal provides free crash courses, mock tests, live doubt-clearing sessions, personalised study plans and recorded video lectures that can be downloaded for offline viewing. For students of Classes IX and X, it also offers an aptitude test developed by NCERT. | शिक्षा मंत्रालय ने भर्ती और प्रवेश परीक्षाओं की तैयारी करने वाले विद्यार्थियों के लिए Exam Prep Karo नामक मुफ्त ऑनलाइन पोर्टल शुरू किया। इस पोर्टल पर मुफ्त क्रैश कोर्स, मॉक टेस्ट, लाइव डाउट-क्लियरिंग सेशन, व्यक्तिगत अध्ययन योजनाएं और ऑफलाइन देखने के लिए डाउनलोड किए जा सकने वाले रिकॉर्डेड वीडियो लेक्चर उपलब्ध हैं। कक्षा 9 और 10 के विद्यार्थियों के लिए इसमें NCERT द्वारा विकसित एप्टीट्यूड टेस्ट भी उपलब्ध है।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "NCERT stands for National Council of Educational Research and Training. | NCERT का पूरा नाम राष्ट्रीय शैक्षिक अनुसंधान और प्रशिक्षण परिषद है।",
+                        "NCERT was established in 1961. | NCERT की स्थापना 1961 में हुई थी।",
+                        "The Ministry of Education is responsible for education-related policies at the national level. | शिक्षा मंत्रालय राष्ट्रीय स्तर पर शिक्षा संबंधी नीतियों के लिए जिम्मेदार है।",
+                        "JEE Main and NEET are important entrance examinations in India. | JEE Main और NEET भारत की प्रमुख प्रवेश परीक्षाएं हैं।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "What is the name of the newly launched online preparation portal? | नए शुरू किए गए ऑनलाइन तैयारी पोर्टल का नाम क्या है?",
+                            "options": [
+                                "DigiLearn India",
+                                "Exam Prep Karo",
+                                "Study Bharat",
+                                "National Exam Portal"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "Which ministry launched the portal? | इस पोर्टल को किस मंत्रालय ने शुरू किया?",
+                            "options": [
+                                "Ministry of Finance",
+                                "Ministry of Home Affairs",
+                                "Ministry of Education",
+                                "Ministry of Labour"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "Which organisation developed the aptitude test for Classes IX and X? | कक्षा 9 और 10 के लिए एप्टीट्यूड टेस्ट किस संस्था ने विकसित किया?",
+                            "options": [
+                                "UGC",
+                                "NCERT",
+                                "AICTE",
+                                "NTA"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "Which of the following is a feature of the portal? | निम्नलिखित में से कौन-सी इस पोर्टल की विशेषता है?",
+                            "options": [
+                                "Mock tests",
+                                "Live doubt-clearing sessions",
+                                "Recorded lectures",
+                                "All of the above"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "question": "In which year was NCERT established? | NCERT की स्थापना किस वर्ष हुई थी?",
+                            "options": [
+                                "1956",
+                                "1961",
+                                "1965",
+                                "1972"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                },
+                {
+                    "id": 3,
+                    "category": "Polity and Governance",
+                    "title": "Ladakh Hill Council Elections Record 71.85% Voter Turnout | लद्दाख हिल काउंसिल चुनाव में 71.85% मतदान दर्ज",
+                    "summary": "Ladakh recorded a voter turnout of 71.85% in elections held across its eight districts for the Autonomous Hill Development Councils. The elections covered 95 elected seats out of 100 council seats. A total of 266 candidates, including 100 women, contested the elections. Counting of votes was scheduled for December 6, 2026. The election exercise also included 33% reservation for women. | लद्दाख के आठ जिलों में स्वायत्त पर्वतीय विकास परिषदों के चुनाव में 71.85% मतदान दर्ज किया गया। इन चुनावों में परिषद की कुल 100 सीटों में से 95 निर्वाचित सीटों के लिए मतदान हुआ। चुनाव में 100 महिलाओं सहित कुल 266 उम्मीदवार मैदान में थे। मतगणना 6 दिसंबर 2026 को निर्धारित की गई। इस चुनाव में महिलाओं के लिए 33% आरक्षण भी शामिल था।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "Ladakh became a Union Territory on 31 October 2019. | लद्दाख 31 अक्टूबर 2019 को केंद्र शासित प्रदेश बना।",
+                        "Leh and Kargil are the two major towns of Ladakh. | लेह और कारगिल लद्दाख के दो प्रमुख शहर हैं।",
+                        "The Ladakh Autonomous Hill Development Council Act was enacted in 1997. | लद्दाख स्वायत्त पर्वतीय विकास परिषद अधिनियम 1997 में बनाया गया था।",
+                        "The Lieutenant Governor is the constitutional head of a Union Territory administered under this arrangement. | उपराज्यपाल इस व्यवस्था के अंतर्गत प्रशासित केंद्र शासित प्रदेश का प्रशासनिक प्रमुख होता है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "What was the voter turnout recorded in the Ladakh Hill Council elections? | लद्दाख हिल काउंसिल चुनाव में कितना मतदान दर्ज किया गया?",
+                            "options": [
+                                "61.85%",
+                                "65.50%",
+                                "71.85%",
+                                "75.85%"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "How many districts participated in the elections? | चुनाव में कितने जिलों ने भाग लिया?",
+                            "options": [
+                                "5",
+                                "6",
+                                "7",
+                                "8"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "question": "How many candidates contested the elections? | चुनाव में कितने उम्मीदवारों ने भाग लिया?",
+                            "options": [
+                                "166",
+                                "200",
+                                "266",
+                                "300"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "When was Ladakh established as a Union Territory? | लद्दाख को केंद्र शासित प्रदेश कब बनाया गया?",
+                            "options": [
+                                "15 August 2018",
+                                "31 October 2019",
+                                "26 January 2020",
+                                "1 November 2020"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "On which date was vote counting scheduled? | मतगणना किस तारीख को निर्धारित की गई थी?",
+                            "options": [
+                                "4 December 2026",
+                                "5 December 2026",
+                                "6 December 2026",
+                                "10 December 2026"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                },
+                {
+                    "id": 4,
+                    "category": "International Relations and Governance",
+                    "title": "India Ranks 52nd in First IIAS Governance Index | पहले IIAS गवर्नेंस इंडेक्स में भारत 52वें स्थान पर",
+                    "summary": "The International Institute of Administrative Sciences released its first Governance Index, in which India ranked 52nd among 164 countries. The index evaluates 50 indicators related to governance, including digital public institutions, public trust and the contribution of public administration to the Sustainable Development Goals. Denmark, Australia and Norway occupied the top three positions. | इंटरनेशनल इंस्टीट्यूट ऑफ एडमिनिस्ट्रेटिव साइंसेज ने अपना पहला गवर्नेंस इंडेक्स जारी किया, जिसमें 164 देशों में भारत को 52वां स्थान मिला। यह इंडेक्स डिजिटल सार्वजनिक संस्थानों, जनता के विश्वास और सतत विकास लक्ष्यों में लोक प्रशासन के योगदान सहित शासन से जुड़े 50 संकेतकों का मूल्यांकन करता है। डेनमार्क, ऑस्ट्रेलिया और नॉर्वे ने शीर्ष तीन स्थान प्राप्त किए।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "IIAS stands for International Institute of Administrative Sciences. | IIAS का पूरा नाम इंटरनेशनल इंस्टीट्यूट ऑफ एडमिनिस्ट्रेटिव साइंसेज है।",
+                        "The United Nations adopted the 17 Sustainable Development Goals in 2015. | संयुक्त राष्ट्र ने 2015 में 17 सतत विकास लक्ष्य अपनाए थे।",
+                        "The headquarters of the United Nations is in New York, USA. | संयुक्त राष्ट्र का मुख्यालय न्यूयॉर्क, अमेरिका में है।",
+                        "Good governance includes transparency, accountability and public participation. | सुशासन में पारदर्शिता, जवाबदेही और जनभागीदारी शामिल हैं।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "What was India's rank in the first IIAS Governance Index? | पहले IIAS गवर्नेंस इंडेक्स में भारत की रैंक क्या थी?",
+                            "options": [
+                                "32nd",
+                                "42nd",
+                                "52nd",
+                                "62nd"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "Among how many countries was the ranking prepared? | यह रैंकिंग कितने देशों के बीच तैयार की गई?",
+                            "options": [
+                                "144",
+                                "154",
+                                "164",
+                                "174"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "Which country ranked first in the index? | इस इंडेक्स में कौन-सा देश पहले स्थान पर रहा?",
+                            "options": [
+                                "Australia",
+                                "Denmark",
+                                "Norway",
+                                "Finland"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "How many indicators were used in the Governance Index? | गवर्नेंस इंडेक्स में कितने संकेतकों का उपयोग किया गया?",
+                            "options": [
+                                "30",
+                                "40",
+                                "50",
+                                "60"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "In which year were the Sustainable Development Goals adopted by the UN? | संयुक्त राष्ट्र ने सतत विकास लक्ष्य किस वर्ष अपनाए?",
+                            "options": [
+                                "2012",
+                                "2015",
+                                "2018",
+                                "2020"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                },
+                {
+                    "id": 5,
+                    "category": "Economy and Taxation",
+                    "title": "Government Notifies New Tax Residency Rules for Treaty Benefits | सरकार ने टैक्स संधि लाभ के लिए नए कर निवास नियम अधिसूचित किए",
+                    "summary": "The Ministry of Finance notified the Income-tax (Eleventh Amendment) Rules to bring greater clarity to the process of establishing tax residency for claiming benefits under international tax treaties. The rules provide a document-based process for non-resident investors, in addition to a Tax Residency Certificate. The changes aim to improve transparency, predictability and uniformity in the assessment of treaty benefits. | वित्त मंत्रालय ने अंतरराष्ट्रीय कर संधियों के तहत लाभ प्राप्त करने के लिए कर निवास निर्धारित करने की प्रक्रिया को स्पष्ट बनाने हेतु आयकर (ग्यारहवां संशोधन) नियम अधिसूचित किए। इन नियमों के तहत गैर-निवासी निवेशकों को टैक्स रेजिडेंसी सर्टिफिकेट के अतिरिक्त दस्तावेजों के आधार पर अपनी कर निवास स्थिति प्रमाणित करने की प्रक्रिया दी गई है। इसका उद्देश्य कर संधि लाभों के मूल्यांकन में पारदर्शिता, पूर्वानुमान और एकरूपता बढ़ाना है।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "TRC stands for Tax Residency Certificate. | TRC का पूरा नाम टैक्स रेजिडेंसी सर्टिफिकेट है।",
+                        "CBDT stands for Central Board of Direct Taxes. | CBDT का पूरा नाम केंद्रीय प्रत्यक्ष कर बोर्ड है।",
+                        "CBDT functions under the Department of Revenue, Ministry of Finance. | CBDT वित्त मंत्रालय के राजस्व विभाग के अंतर्गत कार्य करता है।",
+                        "Double Taxation Avoidance Agreements are designed to provide relief from taxation in two countries on the same income. | दोहरा कराधान बचाव समझौते एक ही आय पर दो देशों में कर लगने से राहत देने के लिए बनाए जाते हैं।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Which ministry notified the new tax residency rules? | नए कर निवास नियम किस मंत्रालय ने अधिसूचित किए?",
+                            "options": [
+                                "Ministry of Commerce",
+                                "Ministry of Finance",
+                                "Ministry of Corporate Affairs",
+                                "Ministry of External Affairs"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "What is the full form of TRC? | TRC का पूरा नाम क्या है?",
+                            "options": [
+                                "Tax Registration Code",
+                                "Tax Residency Certificate",
+                                "Tax Revenue Commission",
+                                "Treaty Registration Certificate"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "Which board is responsible for administering direct taxes in India? | भारत में प्रत्यक्ष करों के प्रशासन के लिए कौन-सा बोर्ड जिम्मेदार है?",
+                            "options": [
+                                "RBI",
+                                "SEBI",
+                                "CBDT",
+                                "CBIC"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "What is the main objective of the new rules? | नए नियमों का मुख्य उद्देश्य क्या है?",
+                            "options": [
+                                "Increase import duty",
+                                "Improve clarity in tax treaty benefits",
+                                "Reduce GST rates",
+                                "Control bank lending"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "Double Taxation Avoidance Agreements are related to which subject? | दोहरा कराधान बचाव समझौते किस विषय से संबंधित हैं?",
+                            "options": [
+                                "International taxation",
+                                "Defence cooperation",
+                                "Environmental protection",
+                                "Sports development"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "id": 6,
+                    "category": "Economy and Aviation",
+                    "title": "SpiceJet Suspends Scheduled Flights Until December 10 | SpiceJet ने 10 दिसंबर तक निर्धारित उड़ानें निलंबित कीं",
+                    "summary": "Financially troubled airline SpiceJet announced a temporary suspension of all scheduled flight operations from December 5 to December 10, 2026. The airline stated that it would continue operating charter flights during this period and resume scheduled services from December 11 with a revised schedule. The move was intended to provide time to reorganise operations and improve financial stability. | आर्थिक संकट से जूझ रही एयरलाइन SpiceJet ने 5 दिसंबर से 10 दिसंबर 2026 तक अपनी सभी निर्धारित उड़ानों को अस्थायी रूप से निलंबित करने की घोषणा की। एयरलाइन ने बताया कि इस अवधि में चार्टर उड़ानें जारी रहेंगी और 11 दिसंबर से संशोधित समय-सारणी के साथ निर्धारित सेवाएं दोबारा शुरू होंगी। इस कदम का उद्देश्य परिचालन को व्यवस्थित करना और वित्तीय स्थिति में सुधार करना है।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "SpiceJet is an Indian low-cost airline. | SpiceJet एक भारतीय कम लागत वाली एयरलाइन है।",
+                        "The Directorate General of Civil Aviation regulates civil aviation in India. | नागरिक उड्डयन महानिदेशालय भारत में नागरिक उड्डयन को नियंत्रित करता है।",
+                        "DGCA functions under the Ministry of Civil Aviation. | DGCA नागरिक उड्डयन मंत्रालय के अंतर्गत कार्य करता है।",
+                        "Aviation Turbine Fuel is commonly abbreviated as ATF. | एविएशन टर्बाइन फ्यूल का संक्षिप्त नाम ATF है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Which airline announced the suspension of scheduled flights? | किस एयरलाइन ने निर्धारित उड़ानें निलंबित करने की घोषणा की?",
+                            "options": [
+                                "Air India",
+                                "IndiGo",
+                                "SpiceJet",
+                                "Akasa Air"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "Until which date were scheduled flights suspended? | निर्धारित उड़ानें किस तारीख तक निलंबित की गईं?",
+                            "options": [
+                                "December 7",
+                                "December 8",
+                                "December 10",
+                                "December 15"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "When did SpiceJet plan to resume scheduled operations? | SpiceJet ने निर्धारित उड़ानें कब दोबारा शुरू करने की योजना बनाई?",
+                            "options": [
+                                "December 9",
+                                "December 10",
+                                "December 11",
+                                "December 12"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "Which organisation regulates civil aviation in India? | भारत में नागरिक उड्डयन को कौन नियंत्रित करता है?",
+                            "options": [
+                                "RBI",
+                                "DGCA",
+                                "SEBI",
+                                "IRDAI"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "What is the full form of ATF? | ATF का पूरा नाम क्या है?",
+                            "options": [
+                                "Aviation Technical Fuel",
+                                "Air Transport Facility",
+                                "Aviation Turbine Fuel",
+                                "Aircraft Travel Fuel"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                },
+                {
+                    "id": 7,
+                    "category": "Education and State Governance",
+                    "title": "UPPSC Aspirants Protest After Cancellation of Three Exam Results | तीन परीक्षा परिणाम रद्द होने के बाद UPPSC अभ्यर्थियों का विरोध प्रदर्शन",
+                    "summary": "The Allahabad High Court declined to stay the Uttar Pradesh Public Service Commission preliminary examination scheduled for December 6, 2026. The development came after the court cancelled three examination results over issues concerning reservation rules and the treatment of reserved-category candidates in unreserved vacancies. The controversy increased anxiety among aspirants in Prayagraj, a major competitive examination preparation centre. | इलाहाबाद हाई कोर्ट ने 6 दिसंबर 2026 को निर्धारित उत्तर प्रदेश लोक सेवा आयोग की प्रारंभिक परीक्षा पर रोक लगाने से इनकार कर दिया। यह घटनाक्रम आरक्षण नियमों और अनारक्षित रिक्तियों में आरक्षित वर्ग के अभ्यर्थियों के समायोजन से संबंधित मुद्दों के कारण तीन परीक्षा परिणाम रद्द किए जाने के बाद सामने आया। इस विवाद से प्रतियोगी परीक्षाओं के प्रमुख केंद्र प्रयागराज में अभ्यर्थियों की चिंता बढ़ गई।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "UPPSC stands for Uttar Pradesh Public Service Commission. | UPPSC का पूरा नाम उत्तर प्रदेश लोक सेवा आयोग है।",
+                        "The headquarters of UPPSC is located in Prayagraj. | UPPSC का मुख्यालय प्रयागराज में स्थित है।",
+                        "Article 315 provides for Public Service Commissions for the Union and States. | अनुच्छेद 315 संघ और राज्यों के लिए लोक सेवा आयोगों का प्रावधान करता है।",
+                        "The Allahabad High Court is located in Prayagraj, Uttar Pradesh. | इलाहाबाद हाई कोर्ट उत्तर प्रदेश के प्रयागराज में स्थित है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Which commission was associated with the examination controversy? | परीक्षा विवाद किस आयोग से संबंधित था?",
+                            "options": [
+                                "UPSC",
+                                "UPPSC",
+                                "BPSC",
+                                "SSC"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "Which High Court declined to stay the preliminary examination? | किस हाई कोर्ट ने प्रारंभिक परीक्षा पर रोक लगाने से इनकार किया?",
+                            "options": [
+                                "Delhi High Court",
+                                "Patna High Court",
+                                "Allahabad High Court",
+                                "Lucknow High Court"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "How many examination results were cancelled in the controversy? | इस विवाद में कितने परीक्षा परिणाम रद्द किए गए?",
+                            "options": [
+                                "One",
+                                "Two",
+                                "Three",
+                                "Four"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "Where is the UPPSC headquarters located? | UPPSC का मुख्यालय कहाँ स्थित है?",
+                            "options": [
+                                "Lucknow",
+                                "Kanpur",
+                                "Prayagraj",
+                                "Varanasi"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "Which Article provides for State Public Service Commissions? | राज्य लोक सेवा आयोगों का प्रावधान किस अनुच्छेद में है?",
+                            "options": [
+                                "Article 280",
+                                "Article 315",
+                                "Article 324",
+                                "Article 368"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                },
+                {
+                    "id": 8,
+                    "category": "Polity and Parliament",
+                    "title": "Parliament's Winter Session Scheduled from December 21 to 30 | संसद का शीतकालीन सत्र 21 से 30 दिसंबर तक निर्धारित",
+                    "summary": "The Winter Session of Parliament is scheduled to take place from December 21 to December 30, 2026. President Droupadi Murmu approved the summoning of the 272nd session of the Rajya Sabha. The announcement followed the prorogation of the extended Monsoon Session. The second phase of the Monsoon Session witnessed the passage of three Bills related to delimitation and women's reservation. | संसद का शीतकालीन सत्र 21 दिसंबर से 30 दिसंबर 2026 तक आयोजित होना निर्धारित किया गया है। राष्ट्रपति द्रौपदी मुर्मू ने राज्यसभा के 272वें सत्र को बुलाने की मंजूरी दी। यह घोषणा विस्तारित मानसून सत्र के सत्रावसान के बाद की गई। मानसून सत्र के दूसरे चरण में परिसीमन और महिला आरक्षण से संबंधित तीन विधेयक पारित किए गए थे।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "The President of India summons and prorogues Parliament under Article 85. | भारत का राष्ट्रपति अनुच्छेद 85 के तहत संसद का सत्र बुलाता और सत्रावसान करता है।",
+                        "The Rajya Sabha is the Upper House of Parliament. | राज्यसभा संसद का उच्च सदन है।",
+                        "The Lok Sabha is the Lower House of Parliament. | लोकसभा संसद का निम्न सदन है।",
+                        "The Parliament of India consists of the President, Lok Sabha and Rajya Sabha. | भारतीय संसद में राष्ट्रपति, लोकसभा और राज्यसभा शामिल हैं।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "When is the Winter Session of Parliament scheduled to begin? | संसद का शीतकालीन सत्र कब शुरू होना निर्धारित है?",
+                            "options": [
+                                "December 15",
+                                "December 18",
+                                "December 21",
+                                "December 25"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "When is the Winter Session scheduled to conclude? | शीतकालीन सत्र कब समाप्त होना निर्धारित है?",
+                            "options": [
+                                "December 28",
+                                "December 29",
+                                "December 30",
+                                "December 31"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "Which session of the Rajya Sabha was scheduled to be convened? | राज्यसभा का कौन-सा सत्र बुलाया जाना निर्धारित था?",
+                            "options": [
+                                "270th",
+                                "271st",
+                                "272nd",
+                                "273rd"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "Which Article deals with the summoning and prorogation of Parliament? | संसद का सत्र बुलाने और सत्रावसान करने से कौन-सा अनुच्छेद संबंधित है?",
+                            "options": [
+                                "Article 72",
+                                "Article 85",
+                                "Article 110",
+                                "Article 123"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "Who approved the summoning of the Rajya Sabha session? | राज्यसभा सत्र बुलाने की मंजूरी किसने दी?",
+                            "options": [
+                                "Prime Minister",
+                                "Lok Sabha Speaker",
+                                "President of India",
+                                "Chief Justice of India"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                },
+                {
+                    "id": 9,
+                    "category": "Science and Technology and Railways",
+                    "title": "Indian Railways Plans Smart Monitoring System to Prevent Overhead Wire Theft | भारतीय रेलवे ने ओवरहेड तारों की चोरी रोकने के लिए स्मार्ट निगरानी प्रणाली की योजना बनाई",
+                    "summary": "Indian Railways is planning to introduce a smart monitoring system to detect theft of overhead electrical wires. The proposed system aims to protect critical railway electrical infrastructure and improve the security of railway operations. Overhead electrical equipment plays an important role in supplying power to electric trains. | भारतीय रेलवे ओवरहेड बिजली के तारों की चोरी का पता लगाने के लिए एक स्मार्ट निगरानी प्रणाली शुरू करने की योजना बना रहा है। प्रस्तावित प्रणाली का उद्देश्य रेलवे के महत्वपूर्ण विद्युत बुनियादी ढांचे की सुरक्षा करना और रेल परिचालन की सुरक्षा में सुधार करना है। ओवरहेड विद्युत उपकरण इलेक्ट्रिक ट्रेनों को बिजली उपलब्ध कराने में महत्वपूर्ण भूमिका निभाते हैं।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "Indian Railways operates under the Ministry of Railways. | भारतीय रेलवे रेल मंत्रालय के अंतर्गत कार्य करता है।",
+                        "The first passenger train in India ran between Bombay and Thane in 1853. | भारत की पहली यात्री ट्रेन 1853 में बॉम्बे और ठाणे के बीच चली थी।",
+                        "Electric locomotives receive power through an overhead electric supply system or other approved traction systems. | इलेक्ट्रिक लोकोमोटिव ओवरहेड विद्युत आपूर्ति प्रणाली या अन्य स्वीकृत ट्रैक्शन प्रणालियों से बिजली प्राप्त करते हैं।",
+                        "The Railway Board is the apex administrative body of Indian Railways. | रेलवे बोर्ड भारतीय रेलवे की सर्वोच्च प्रशासनिक संस्था है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Which organisation is planning the smart monitoring system? | स्मार्ट निगरानी प्रणाली की योजना कौन-सा संगठन बना रहा है?",
+                            "options": [
+                                "NHAI",
+                                "Indian Railways",
+                                "ISRO",
+                                "NTPC"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "What is the main purpose of the proposed system? | प्रस्तावित प्रणाली का मुख्य उद्देश्य क्या है?",
+                            "options": [
+                                "Increase ticket prices",
+                                "Prevent overhead wire theft",
+                                "Increase train speed",
+                                "Reduce railway stations"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "Indian Railways operates under which ministry? | भारतीय रेलवे किस मंत्रालय के अंतर्गत कार्य करता है?",
+                            "options": [
+                                "Ministry of Home Affairs",
+                                "Ministry of Transport",
+                                "Ministry of Railways",
+                                "Ministry of Commerce"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "In which year did India's first passenger train operate? | भारत में पहली यात्री ट्रेन किस वर्ष चली थी?",
+                            "options": [
+                                "1850",
+                                "1853",
+                                "1860",
+                                "1872"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "What is the apex administrative body of Indian Railways? | भारतीय रेलवे की सर्वोच्च प्रशासनिक संस्था कौन-सी है?",
+                            "options": [
+                                "NITI Aayog",
+                                "Railway Board",
+                                "RBI",
+                                "NCRB"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                },
+                {
+                    "id": 10,
+                    "category": "Agriculture and State Government",
+                    "title": "Madhya Pradesh Announces New Cow Protection Measures | मध्य प्रदेश ने गौ संरक्षण के लिए नए उपायों की घोषणा की",
+                    "summary": "Madhya Pradesh Chief Minister Mohan Yadav announced several measures to strengthen cow protection and support cattle welfare. The proposals include protecting grazing land in every panchayat, introducing a fodder security policy and renaming the Animal Husbandry Department as the Gopalana and Animal Husbandry Department. The government also announced increased financial support for gaushalas and assistance for eligible natural-farming farmers who rear cows. | मध्य प्रदेश के मुख्यमंत्री मोहन यादव ने गौ संरक्षण और पशु कल्याण को मजबूत करने के लिए कई उपायों की घोषणा की। प्रस्तावों में प्रत्येक पंचायत में चरागाह भूमि की सुरक्षा, चारा सुरक्षा नीति लागू करना और पशुपालन विभाग का नाम बदलकर गोपालन एवं पशुपालन विभाग करना शामिल है। सरकार ने गौशालाओं के लिए वित्तीय सहायता बढ़ाने और गाय पालने वाले पात्र प्राकृतिक खेती करने वाले किसानों को सहायता देने की भी घोषणा की।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "Bhopal is the capital of Madhya Pradesh. | भोपाल मध्य प्रदेश की राजधानी है।",
+                        "Madhya Pradesh was formed on 1 November 1956. | मध्य प्रदेश का गठन 1 नवंबर 1956 को हुआ था।",
+                        "The 73rd Constitutional Amendment Act, 1992 deals with Panchayati Raj institutions. | 73वां संविधान संशोधन अधिनियम, 1992 पंचायती राज संस्थाओं से संबंधित है।",
+                        "The Ministry of Fisheries, Animal Husbandry and Dairying is a Union Government ministry. | मत्स्य पालन, पशुपालन और डेयरी मंत्रालय केंद्र सरकार का एक मंत्रालय है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Who announced the new cow protection measures in Madhya Pradesh? | मध्य प्रदेश में नए गौ संरक्षण उपायों की घोषणा किसने की?",
+                            "options": [
+                                "Shivraj Singh Chouhan",
+                                "Mohan Yadav",
+                                "Vishnu Deo Sai",
+                                "Bhajan Lal Sharma"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "Which department is proposed to be renamed? | किस विभाग का नाम बदलने का प्रस्ताव है?",
+                            "options": [
+                                "Agriculture Department",
+                                "Animal Husbandry Department",
+                                "Rural Development Department",
+                                "Forest Department"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "What is the capital of Madhya Pradesh? | मध्य प्रदेश की राजधानी क्या है?",
+                            "options": [
+                                "Indore",
+                                "Gwalior",
+                                "Bhopal",
+                                "Jabalpur"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "The 73rd Constitutional Amendment is related to which institutions? | 73वां संविधान संशोधन किस संस्था से संबंधित है?",
+                            "options": [
+                                "Municipal Corporations",
+                                "Panchayati Raj Institutions",
+                                "High Courts",
+                                "Parliament"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "On which date was Madhya Pradesh formed? | मध्य प्रदेश का गठन किस तारीख को हुआ था?",
+                            "options": [
+                                "1 November 1956",
+                                "15 August 1947",
+                                "26 January 1950",
+                                "1 May 1960"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                }
+            ]
         }
     ]
 }
