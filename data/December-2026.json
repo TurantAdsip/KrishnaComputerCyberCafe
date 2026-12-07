@@ -3340,6 +3340,1342 @@
                     ]
                 }
             ]
+        },
+          {
+            "id": "2026-11-06",
+            "date": "6 November 2026",
+            "totalNews": 10,
+            "description": "6 November 2026 Current Affairs from The Indian Express for UPSC, SSC, Banking, Railway and Defence examinations.",
+            "news": [
+                {
+                    "id": 1,
+                    "category": "Education and Governance",
+                    "title": "Centre Plans Committee to Revisit UGC Equity Regulations | केंद्र ने UGC इक्विटी नियमों की समीक्षा के लिए समिति बनाने की योजना बनाई",
+                    "summary": "The Centre informed the Supreme Court that it is considering appointing a committee to review the University Grants Commission (Promotion of Equity in Higher Education Institutions) Regulations, 2026. The regulations had been stayed by the Supreme Court on January 29, 2026, after petitions raised concerns about their provisions and neutrality. The issue concerns safeguards against discrimination and the constitutional principles of equality and dignity in higher education institutions. | केंद्र ने सुप्रीम कोर्ट को बताया कि वह विश्वविद्यालय अनुदान आयोग (उच्च शिक्षण संस्थानों में समानता को बढ़ावा) विनियम, 2026 की समीक्षा के लिए एक समिति बनाने पर विचार कर रहा है। इन नियमों के प्रावधानों और निष्पक्षता पर याचिकाओं के बाद सुप्रीम कोर्ट ने 29 जनवरी 2026 को इन पर रोक लगा दी थी। यह मामला उच्च शिक्षण संस्थानों में भेदभाव से सुरक्षा तथा समानता और गरिमा के संवैधानिक सिद्धांतों से संबंधित है।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "The University Grants Commission (UGC) was established in 1956. | विश्वविद्यालय अनुदान आयोग (UGC) की स्थापना 1956 में हुई थी।",
+                        "UGC is a statutory body under the UGC Act, 1956. | UGC, UGC अधिनियम, 1956 के तहत एक वैधानिक निकाय है।",
+                        "Article 14 of the Constitution guarantees equality before the law. | संविधान का अनुच्छेद 14 कानून के समक्ष समानता की गारंटी देता है।",
+                        "Article 15 prohibits discrimination on specified grounds. | अनुच्छेद 15 निर्दिष्ट आधारों पर भेदभाव को प्रतिबंधित करता है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Which body issued the 2026 equity regulations? | 2026 के इक्विटी विनियम किस संस्था ने जारी किए?",
+                            "options": [
+                                "UPSC",
+                                "UGC",
+                                "AICTE",
+                                "NCERT"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "Which court stayed the UGC regulations? | UGC विनियमों पर किस न्यायालय ने रोक लगाई?",
+                            "options": [
+                                "Delhi High Court",
+                                "Allahabad High Court",
+                                "Supreme Court of India",
+                                "Bombay High Court"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "On which date were the regulations stayed, as reported? | रिपोर्ट के अनुसार विनियमों पर किस तारीख को रोक लगाई गई थी?",
+                            "options": [
+                                "13 January 2026",
+                                "29 January 2026",
+                                "1 February 2026",
+                                "15 March 2026"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "UGC was established in which year? | UGC की स्थापना किस वर्ष हुई थी?",
+                            "options": [
+                                "1948",
+                                "1950",
+                                "1956",
+                                "1961"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "Which Article guarantees equality before law? | कानून के समक्ष समानता किस अनुच्छेद में दी गई है?",
+                            "options": [
+                                "Article 14",
+                                "Article 19",
+                                "Article 21",
+                                "Article 32"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "id": 2,
+                    "category": "Science and Health",
+                    "title": "Serious Adverse Events Linked to Medical Devices Rise Sharply | चिकित्सा उपकरणों से जुड़े गंभीर प्रतिकूल मामलों में तेज वृद्धि",
+                    "summary": "The Indian Pharmacopoeia Commission disclosed data on serious adverse events associated with medical devices in India since 2020. It reported 9,373 such events, with the annual number rising from 808 in 2020 to 2,176 in 2025. The data highlights the importance of monitoring medical-device safety, reporting complications and strengthening post-market surveillance. | भारतीय फार्माकोपिया आयोग ने 2020 से भारत में चिकित्सा उपकरणों से जुड़े गंभीर प्रतिकूल मामलों के आंकड़े जारी किए। आयोग के अनुसार ऐसे कुल 9,373 मामले दर्ज किए गए और वार्षिक संख्या 2020 के 808 से बढ़कर 2025 में 2,176 हो गई। ये आंकड़े चिकित्सा उपकरणों की सुरक्षा की निगरानी, समस्याओं की रिपोर्टिंग और बाजार में उपलब्ध होने के बाद उनकी निगरानी मजबूत करने के महत्व को दर्शाते हैं।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "The Indian Pharmacopoeia Commission (IPC) works under the Ministry of Health and Family Welfare. | भारतीय फार्माकोपिया आयोग (IPC), स्वास्थ्य एवं परिवार कल्याण मंत्रालय के अंतर्गत कार्य करता है।",
+                        "The Indian Pharmacopoeia provides official standards for drugs manufactured or marketed in India. | भारतीय फार्माकोपिया भारत में निर्मित या बेची जाने वाली दवाओं के आधिकारिक मानक प्रदान करता है।",
+                        "Pharmacovigilance is the monitoring of medicines for safety-related problems. | फार्माकोविजिलेंस दवाओं से जुड़ी सुरक्षा समस्याओं की निगरानी की प्रक्रिया है।",
+                        "Medical devices include products used for diagnosis, prevention, monitoring or treatment. | चिकित्सा उपकरणों में निदान, रोकथाम, निगरानी या उपचार में उपयोग होने वाले उत्पाद शामिल हैं।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Which organisation disclosed the medical-device adverse-event data? | चिकित्सा उपकरणों से जुड़े प्रतिकूल मामलों का डेटा किस संस्था ने जारी किया?",
+                            "options": [
+                                "ICMR",
+                                "Indian Pharmacopoeia Commission",
+                                "NITI Aayog",
+                                "AIIMS"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "How many serious adverse events were reported since 2020? | 2020 से कितने गंभीर प्रतिकूल मामले दर्ज किए गए?",
+                            "options": [
+                                "7,373",
+                                "8,373",
+                                "9,373",
+                                "10,373"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "How many such events were reported in 2025? | 2025 में ऐसे कितने मामले दर्ज किए गए?",
+                            "options": [
+                                "808",
+                                "1,276",
+                                "2,176",
+                                "3,176"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "IPC is associated with which broad field? | IPC किस व्यापक क्षेत्र से संबंधित है?",
+                            "options": [
+                                "Agriculture",
+                                "Pharmaceutical standards",
+                                "Space research",
+                                "Railway safety"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "What is the main purpose of post-market surveillance? | बाजार में उत्पाद आने के बाद निगरानी का मुख्य उद्देश्य क्या है?",
+                            "options": [
+                                "To monitor product safety",
+                                "To fix retail prices",
+                                "To promote exports only",
+                                "To issue driving licences"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "id": 3,
+                    "category": "Polity and Constitution",
+                    "title": "Supreme Court Says 24-Hour Production Deadline Begins from Detention | सुप्रीम कोर्ट ने कहा: मजिस्ट्रेट के सामने पेश करने की 24 घंटे की समय-सीमा हिरासत से शुरू होगी",
+                    "summary": "The Supreme Court ruled that the constitutional 24-hour deadline for producing a detained person before a magistrate begins from the time the person is actually detained, not from the later formal recording of arrest. The Court observed that creating an artificial distinction between detention and arrest could weaken the protection under Article 22(2). The ruling reinforces safeguards against arbitrary deprivation of personal liberty. | सुप्रीम कोर्ट ने फैसला दिया कि किसी व्यक्ति को मजिस्ट्रेट के सामने पेश करने की संवैधानिक 24 घंटे की समय-सीमा वास्तविक हिरासत के समय से शुरू होगी, न कि बाद में गिरफ्तारी औपचारिक रूप से दर्ज किए जाने से। न्यायालय ने कहा कि हिरासत और गिरफ्तारी के बीच कृत्रिम अंतर करना अनुच्छेद 22(2) के संरक्षण को कमजोर कर सकता है। यह फैसला व्यक्तिगत स्वतंत्रता के मनमाने हनन के विरुद्ध सुरक्षा को मजबूत करता है।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "Article 22 of the Constitution provides safeguards against arbitrary arrest and detention. | संविधान का अनुच्छेद 22 मनमानी गिरफ्तारी और हिरासत के विरुद्ध सुरक्षा प्रदान करता है।",
+                        "Article 22(2) requires an arrested person to be produced before the nearest magistrate within 24 hours, excluding journey time. | अनुच्छेद 22(2) के अनुसार यात्रा के समय को छोड़कर गिरफ्तार व्यक्ति को 24 घंटे के भीतर निकटतम मजिस्ट्रेट के सामने पेश करना आवश्यक है।",
+                        "The Constitution of India came into effect on 26 January 1950. | भारत का संविधान 26 जनवरी 1950 को लागू हुआ।",
+                        "The Supreme Court of India is located in New Delhi. | भारत का सर्वोच्च न्यायालय नई दिल्ली में स्थित है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Which Article was central to the Supreme Court ruling? | सुप्रीम कोर्ट के फैसले में कौन-सा अनुच्छेद प्रमुख था?",
+                            "options": [
+                                "Article 14",
+                                "Article 19",
+                                "Article 22",
+                                "Article 32"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "When does the 24-hour period begin according to the ruling? | फैसले के अनुसार 24 घंटे की अवधि कब शुरू होती है?",
+                            "options": [
+                                "When the FIR is filed",
+                                "At actual detention",
+                                "When the charge sheet is filed",
+                                "At the first court hearing"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "Before whom must the detained person be produced? | हिरासत में लिए गए व्यक्ति को किसके सामने पेश करना आवश्यक है?",
+                            "options": [
+                                "District Collector",
+                                "Nearest Magistrate",
+                                "Governor",
+                                "Election Commissioner"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "Which clause of Article 22 was specifically discussed? | अनुच्छेद 22 के किस खंड पर विशेष रूप से चर्चा हुई?",
+                            "options": [
+                                "22(1)",
+                                "22(2)",
+                                "22(3)",
+                                "22(4)"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "The ruling primarily protects which right? | यह फैसला मुख्य रूप से किस अधिकार की रक्षा करता है?",
+                            "options": [
+                                "Right to property",
+                                "Personal liberty",
+                                "Right to vote",
+                                "Right to trade"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                },
+                {
+                    "id": 4,
+                    "category": "Government Policy and International Affairs",
+                    "title": "MHA Relaxes Passport and Visa Rules for Certain Foreign Nationals | गृह मंत्रालय ने कुछ विदेशी नागरिकों के लिए पासपोर्ट और वीजा नियमों में छूट दी",
+                    "summary": "The Union Government notified the Immigration and Foreigners (Exemption) (Amendment) Order, 2026, relaxing specified passport and visa requirements for certain categories of foreign nationals living in India. The reported groups include some Pakistani citizens, minority refugees, Sri Lankan Tamils and Tibetans. The changes concern exemptions under immigration rules and should be understood according to the specific categories and conditions in the notified order. | केंद्र सरकार ने इमिग्रेशन एंड फॉरेनर्स (एक्जेम्प्शन) (अमेंडमेंट) आदेश, 2026 अधिसूचित किया, जिसके तहत भारत में रहने वाले कुछ श्रेणियों के विदेशी नागरिकों के लिए निर्धारित पासपोर्ट और वीजा आवश्यकताओं में छूट दी गई। रिपोर्ट में कुछ पाकिस्तानी नागरिकों, अल्पसंख्यक शरणार्थियों, श्रीलंकाई तमिलों और तिब्बतियों का उल्लेख है। ये बदलाव अधिसूचित आदेश में दी गई विशेष श्रेणियों और शर्तों के अनुसार लागू होंगे।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "The Ministry of Home Affairs is responsible for internal security and several immigration-related matters. | गृह मंत्रालय आंतरिक सुरक्षा और आव्रजन से जुड़े कई मामलों के लिए जिम्मेदार है।",
+                        "Immigration rules govern the entry, stay and departure of foreign nationals. | आव्रजन नियम विदेशी नागरिकों के प्रवेश, ठहराव और प्रस्थान को नियंत्रित करते हैं।",
+                        "A refugee is a person who seeks protection outside their country due to a well-founded fear of persecution or serious harm. | शरणार्थी वह व्यक्ति होता है जो उत्पीड़न या गंभीर नुकसान के वास्तविक भय के कारण अपने देश के बाहर सुरक्षा मांगता है।",
+                        "India shares land borders with Nepal, Bhutan, Bangladesh, Myanmar, China and Pakistan. | भारत की स्थलीय सीमाएँ नेपाल, भूटान, बांग्लादेश, म्यांमार, चीन और पाकिस्तान से लगती हैं।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Which ministry issued the amendment order? | संशोधन आदेश किस मंत्रालय ने जारी किया?",
+                            "options": [
+                                "Ministry of External Affairs",
+                                "Ministry of Home Affairs",
+                                "Ministry of Defence",
+                                "Ministry of Finance"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "What is the name of the notified order? | अधिसूचित आदेश का नाम क्या है?",
+                            "options": [
+                                "Citizenship Amendment Order, 2026",
+                                "Immigration and Foreigners (Exemption) (Amendment) Order, 2026",
+                                "Passport Services Order, 2026",
+                                "Foreign Trade Order, 2026"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "Which of the following groups was mentioned in the report? | रिपोर्ट में निम्नलिखित में से किस समूह का उल्लेख था?",
+                            "options": [
+                                "Sri Lankan Tamils",
+                                "Canadian tourists",
+                                "European students",
+                                "Australian workers"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Immigration rules mainly regulate which matter? | आव्रजन नियम मुख्य रूप से किस विषय को नियंत्रित करते हैं?",
+                            "options": [
+                                "Foreign nationals' entry and stay",
+                                "Domestic crop prices",
+                                "Bank interest rates",
+                                "School examinations"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Which ministry handles internal security in India? | भारत में आंतरिक सुरक्षा का दायित्व किस मंत्रालय के पास है?",
+                            "options": [
+                                "Ministry of Home Affairs",
+                                "Ministry of Education",
+                                "Ministry of Agriculture",
+                                "Ministry of Tourism"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "id": 5,
+                    "category": "International Relations",
+                    "title": "Nepal Prime Minister Balendra Shah to Visit India from November 22 | नेपाल के प्रधानमंत्री बालेन्द्र शाह 22 नवंबर से भारत दौरे पर आएंगे",
+                    "summary": "Nepal Prime Minister Balendra Shah is scheduled to undertake a three-day official visit to India beginning November 22, 2026. It will be his first bilateral visit since taking office in March. The visit was discussed during a meeting in Kathmandu with India's Foreign Secretary Vikram Misri. India and Nepal share close people-to-people ties, an open border and cooperation in trade, connectivity, energy and security. | नेपाल के प्रधानमंत्री बालेन्द्र शाह 22 नवंबर 2026 से भारत की तीन दिवसीय आधिकारिक यात्रा पर आने वाले हैं। मार्च में पदभार संभालने के बाद यह उनकी पहली द्विपक्षीय यात्रा होगी। इस यात्रा पर काठमांडू में भारत के विदेश सचिव विक्रम मिसरी के साथ हुई बैठक में चर्चा हुई। भारत और नेपाल के बीच जन-से-जन संबंध, खुली सीमा तथा व्यापार, संपर्क, ऊर्जा और सुरक्षा के क्षेत्रों में सहयोग है।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "India and Nepal share an open border under long-standing bilateral arrangements. | भारत और नेपाल के बीच लंबे समय से चली आ रही द्विपक्षीय व्यवस्थाओं के तहत खुली सीमा है।",
+                        "Kathmandu is the capital of Nepal. | काठमांडू नेपाल की राजधानी है।",
+                        "India and Nepal are members of the South Asian Association for Regional Cooperation (SAARC). | भारत और नेपाल दक्षिण एशियाई क्षेत्रीय सहयोग संगठन (SAARC) के सदस्य हैं।",
+                        "The 1950 India-Nepal Treaty of Peace and Friendship is an important foundation of bilateral relations. | 1950 की भारत-नेपाल शांति और मैत्री संधि द्विपक्षीय संबंधों का एक महत्वपूर्ण आधार है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Who is the Prime Minister of Nepal mentioned in the report? | रिपोर्ट में नेपाल के किस प्रधानमंत्री का उल्लेख है?",
+                            "options": [
+                                "Pushpa Kamal Dahal",
+                                "Balendra Shah",
+                                "Sher Bahadur Deuba",
+                                "K P Sharma Oli"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "On which date was the India visit scheduled to begin? | भारत यात्रा किस तारीख से शुरू होने वाली थी?",
+                            "options": [
+                                "15 November 2026",
+                                "20 November 2026",
+                                "22 November 2026",
+                                "30 November 2026"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "How long was the official visit scheduled to last? | आधिकारिक यात्रा कितने दिनों की निर्धारित थी?",
+                            "options": [
+                                "One day",
+                                "Two days",
+                                "Three days",
+                                "Five days"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "Who was the Indian Foreign Secretary who met the Nepalese PM? | नेपाली प्रधानमंत्री से मिलने वाले भारत के विदेश सचिव कौन थे?",
+                            "options": [
+                                "Harsh Vardhan Shringla",
+                                "Vikram Misri",
+                                "Vinay Kwatra",
+                                "S Jaishankar"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "What is the capital of Nepal? | नेपाल की राजधानी क्या है?",
+                            "options": [
+                                "Pokhara",
+                                "Lumbini",
+                                "Kathmandu",
+                                "Biratnagar"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                },
+                {
+                    "id": 6,
+                    "category": "Science and Defence",
+                    "title": "India Successfully Test-Fires Pralay Quasi-Ballistic Missile | भारत ने प्रलय क्वासी-बैलिस्टिक मिसाइल का सफल परीक्षण किया",
+                    "summary": "India successfully test-fired the Pralay quasi-ballistic missile from Dr APJ Abdul Kalam Island off the Odisha coast. Developed by the Defence Research and Development Organisation (DRDO), Pralay is a short-range, surface-to-surface missile capable of carrying conventional warheads. The reported payload capacity is 500–1,000 kg. The test formed part of the system's user-evaluation process. | भारत ने ओडिशा तट के पास स्थित डॉ. एपीजे अब्दुल कलाम द्वीप से प्रलय क्वासी-बैलिस्टिक मिसाइल का सफल परीक्षण किया। रक्षा अनुसंधान एवं विकास संगठन (DRDO) द्वारा विकसित प्रलय कम दूरी की सतह-से-सतह मार करने वाली मिसाइल है, जो पारंपरिक वारहेड ले जाने में सक्षम है। इसकी बताई गई पेलोड क्षमता 500–1,000 किलोग्राम है। यह परीक्षण प्रणाली के उपयोगकर्ता-मूल्यांकन की प्रक्रिया का हिस्सा था।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "DRDO was established in 1958. | DRDO की स्थापना 1958 में हुई थी।",
+                        "DRDO functions under the Ministry of Defence. | DRDO रक्षा मंत्रालय के अंतर्गत कार्य करता है।",
+                        "Dr APJ Abdul Kalam Island is located off the coast of Odisha. | डॉ. एपीजे अब्दुल कलाम द्वीप ओडिशा के तट के पास स्थित है।",
+                        "A surface-to-surface missile is launched from a surface platform to strike a target on land or sea. | सतह-से-सतह मिसाइल को किसी सतही मंच से भूमि या समुद्र पर स्थित लक्ष्य को निशाना बनाने के लिए छोड़ा जाता है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Which missile was successfully test-fired? | किस मिसाइल का सफल परीक्षण किया गया?",
+                            "options": [
+                                "Akash",
+                                "Pralay",
+                                "Agni-V",
+                                "Astra"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "Which organisation developed Pralay? | प्रलय का विकास किस संगठन ने किया?",
+                            "options": [
+                                "ISRO",
+                                "HAL",
+                                "DRDO",
+                                "BHEL"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "From which state’s coast was the missile test conducted? | मिसाइल परीक्षण किस राज्य के तट के पास किया गया?",
+                            "options": [
+                                "Gujarat",
+                                "Odisha",
+                                "Tamil Nadu",
+                                "Goa"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "Pralay is described as which type of missile? | प्रलय को किस प्रकार की मिसाइल बताया गया है?",
+                            "options": [
+                                "Long-range air-to-air",
+                                "Short-range surface-to-surface",
+                                "Submarine-launched cruise",
+                                "Anti-satellite"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "In which year was DRDO established? | DRDO की स्थापना किस वर्ष हुई थी?",
+                            "options": [
+                                "1947",
+                                "1952",
+                                "1958",
+                                "1969"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                },
+                {
+                    "id": 7,
+                    "category": "Environment and Renewable Energy",
+                    "title": "Government Plans Guidelines for Solar Module Waste Recycling | सरकार सौर मॉड्यूल कचरे के पुनर्चक्रण के लिए दिशानिर्देश बनाने की योजना में",
+                    "summary": "The Government is preparing guidelines for recycling waste generated from solar modules, according to the Minister for New and Renewable Energy, Pralhad Joshi. The initiative aims to support a domestic circular economy as India's solar energy capacity expands. Proper collection, material recovery and recycling can reduce waste and help recover useful materials from discarded panels. | नवीन एवं नवीकरणीय ऊर्जा मंत्री प्रह्लाद जोशी के अनुसार सरकार सौर मॉड्यूल से उत्पन्न कचरे के पुनर्चक्रण के लिए दिशानिर्देश तैयार कर रही है। इस पहल का उद्देश्य भारत की सौर ऊर्जा क्षमता बढ़ने के साथ घरेलू चक्रीय अर्थव्यवस्था को प्रोत्साहन देना है। उचित संग्रह, उपयोगी पदार्थों की पुनर्प्राप्ति और पुनर्चक्रण से कचरा कम करने तथा पुराने पैनलों से उपयोगी सामग्री वापस प्राप्त करने में मदद मिल सकती है।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "Solar photovoltaic modules convert sunlight directly into electricity. | सौर फोटोवोल्टिक मॉड्यूल सूर्य के प्रकाश को सीधे बिजली में बदलते हैं।",
+                        "The Ministry of New and Renewable Energy is responsible for promoting renewable energy in India. | नवीन एवं नवीकरणीय ऊर्जा मंत्रालय भारत में नवीकरणीय ऊर्जा को बढ़ावा देने के लिए जिम्मेदार है।",
+                        "A circular economy aims to minimise waste by reusing, repairing and recycling materials. | चक्रीय अर्थव्यवस्था का उद्देश्य वस्तुओं का पुनः उपयोग, मरम्मत और पुनर्चक्रण करके कचरे को कम करना है।",
+                        "Solar energy is a renewable source of energy. | सौर ऊर्जा नवीकरणीय ऊर्जा का स्रोत है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Which waste is the Government preparing recycling guidelines for? | सरकार किस कचरे के पुनर्चक्रण के लिए दिशानिर्देश तैयार कर रही है?",
+                            "options": [
+                                "Solar module waste",
+                                "Coal ash only",
+                                "Plastic bottles only",
+                                "Used cooking oil"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Who was named as the Minister for New and Renewable Energy? | नवीन एवं नवीकरणीय ऊर्जा मंत्री के रूप में किसका नाम दिया गया?",
+                            "options": [
+                                "R K Singh",
+                                "Pralhad Joshi",
+                                "Piyush Goyal",
+                                "Bhupender Yadav"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "What economic model does the initiative aim to promote? | इस पहल का उद्देश्य किस आर्थिक मॉडल को बढ़ावा देना है?",
+                            "options": [
+                                "Linear economy",
+                                "Circular economy",
+                                "Barter economy",
+                                "Subsistence economy"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "Solar photovoltaic modules convert sunlight into what? | सौर फोटोवोल्टिक मॉड्यूल सूर्य के प्रकाश को किसमें बदलते हैं?",
+                            "options": [
+                                "Petroleum",
+                                "Electricity",
+                                "Coal",
+                                "Natural gas"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "Solar energy is classified as which type of energy? | सौर ऊर्जा किस प्रकार की ऊर्जा है?",
+                            "options": [
+                                "Non-renewable",
+                                "Renewable",
+                                "Fossil fuel",
+                                "Nuclear fuel"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                },
+                {
+                    "id": 8,
+                    "category": "Banking and Digital Payments",
+                    "title": "NPCI Defends UPI Merchant Discount Rate in Supreme Court | NPCI ने सुप्रीम कोर्ट में UPI मर्चेंट डिस्काउंट रेट का बचाव किया",
+                    "summary": "The National Payments Corporation of India (NPCI) defended in the Supreme Court a Merchant Discount Rate (MDR) of 0.04% on specified person-to-merchant UPI transactions above ₹2,000. NPCI stated that merchants cannot pass this charge on to customers. MDR is a fee associated with processing a digital payment and the issue relates to the cost and sustainability of payment infrastructure. | भारतीय राष्ट्रीय भुगतान निगम (NPCI) ने सुप्रीम कोर्ट में ₹2,000 से अधिक के कुछ व्यक्ति-से-व्यापारी UPI लेनदेन पर 0.04% मर्चेंट डिस्काउंट रेट (MDR) का बचाव किया। NPCI ने कहा कि व्यापारी यह शुल्क ग्राहकों पर नहीं डाल सकते। MDR डिजिटल भुगतान को संसाधित करने से जुड़ा शुल्क है और यह मुद्दा भुगतान बुनियादी ढांचे की लागत तथा स्थिरता से संबंधित है।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "NPCI was incorporated in 2008 as an umbrella organisation for retail payment systems in India. | NPCI को 2008 में भारत में खुदरा भुगतान प्रणालियों के लिए एक प्रमुख संस्था के रूप में स्थापित किया गया था।",
+                        "UPI was developed by the National Payments Corporation of India. | UPI का विकास भारतीय राष्ट्रीय भुगतान निगम ने किया।",
+                        "UPI enables instant bank-to-bank payments through mobile applications. | UPI मोबाइल एप्लिकेशन के माध्यम से तुरंत बैंक-से-बैंक भुगतान की सुविधा देता है।",
+                        "MDR is a fee charged to a merchant for processing a payment transaction. | MDR भुगतान लेनदेन को संसाधित करने के लिए व्यापारी से लिया जाने वाला शुल्क है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Which organisation defended the MDR framework? | MDR व्यवस्था का बचाव किस संगठन ने किया?",
+                            "options": [
+                                "RBI",
+                                "SEBI",
+                                "NPCI",
+                                "IRDAI"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "What MDR rate was mentioned in the report? | रिपोर्ट में कितनी MDR दर का उल्लेख किया गया?",
+                            "options": [
+                                "0.01%",
+                                "0.04%",
+                                "0.4%",
+                                "1.0%"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "The specified UPI transactions were above which amount? | निर्दिष्ट UPI लेनदेन किस राशि से अधिक के थे?",
+                            "options": [
+                                "₹500",
+                                "₹1,000",
+                                "₹2,000",
+                                "₹5,000"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "What is the full form of NPCI? | NPCI का पूरा नाम क्या है?",
+                            "options": [
+                                "National Payments Corporation of India",
+                                "National Public Credit Institution",
+                                "New Payment Council of India",
+                                "National Public Currency Institute"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "UPI is primarily used for what? | UPI का मुख्य उपयोग किस लिए किया जाता है?",
+                            "options": [
+                                "Instant digital payments",
+                                "Passport verification",
+                                "Railway signalling",
+                                "Weather forecasting"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "id": 9,
+                    "category": "Health and Intellectual Property",
+                    "title": "India’s Rejection of a TB Drug Patent Could Improve Access to Treatment | TB दवा के पेटेंट को भारत द्वारा अस्वीकार करना उपचार की पहुंच बढ़ा सकता है",
+                    "summary": "The Indian Express highlighted the public-health significance of India's rejection of a patent related to a tuberculosis drug. The decision can help public health programmes procure treatment at a lower cost, potentially allowing the same budget to cover more patients with drug-resistant TB. The issue connects access to essential medicines with patent law, affordability and India's public-health priorities. | द इंडियन एक्सप्रेस ने तपेदिक (TB) की एक दवा से संबंधित पेटेंट को भारत द्वारा अस्वीकार किए जाने के सार्वजनिक स्वास्थ्य महत्व को रेखांकित किया। इस निर्णय से सार्वजनिक स्वास्थ्य कार्यक्रमों को कम कीमत पर उपचार खरीदने में मदद मिल सकती है, जिससे समान बजट में दवा-प्रतिरोधी TB के अधिक मरीजों का इलाज संभव हो सकता है। यह मुद्दा आवश्यक दवाओं तक पहुंच, पेटेंट कानून, किफायत और भारत की सार्वजनिक स्वास्थ्य प्राथमिकताओं से जुड़ा है।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "Tuberculosis is an infectious disease caused by bacteria, most commonly affecting the lungs. | तपेदिक एक संक्रामक बीमारी है, जो बैक्टीरिया से होती है और आमतौर पर फेफड़ों को प्रभावित करती है।",
+                        "Drug-resistant TB is caused by TB bacteria that do not respond to one or more standard medicines. | दवा-प्रतिरोधी TB ऐसे बैक्टीरिया के कारण होता है जो एक या अधिक सामान्य दवाओं से प्रभावित नहीं होते।",
+                        "The World Health Organization (WHO) is a specialised agency of the United Nations. | विश्व स्वास्थ्य संगठन (WHO), संयुक्त राष्ट्र की एक विशेष एजेंसी है।",
+                        "India's Patents Act was enacted in 1970. | भारत का पेटेंट अधिनियम 1970 में लागू किया गया था।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Which disease was discussed in relation to the drug patent? | दवा पेटेंट के संदर्भ में किस बीमारी की चर्चा हुई?",
+                            "options": [
+                                "Malaria",
+                                "Tuberculosis",
+                                "Dengue",
+                                "Polio"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "What could rejection of the patent help public programmes achieve? | पेटेंट अस्वीकार किए जाने से सार्वजनिक कार्यक्रमों को क्या लाभ हो सकता है?",
+                            "options": [
+                                "Higher medicine costs",
+                                "Lower procurement costs",
+                                "End all hospital services",
+                                "Stop disease surveillance"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "Which patients were specifically mentioned as potentially benefiting? | विशेष रूप से किन मरीजों को लाभ होने की संभावना बताई गई?",
+                            "options": [
+                                "Drug-resistant TB patients",
+                                "Seasonal flu patients",
+                                "Diabetes patients",
+                                "Malaria patients"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "In which year was India's Patents Act enacted? | भारत का पेटेंट अधिनियम किस वर्ष लागू हुआ?",
+                            "options": [
+                                "1950",
+                                "1962",
+                                "1970",
+                                "1991"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "WHO is an agency of which organisation? | WHO किस संगठन की एजेंसी है?",
+                            "options": [
+                                "World Bank",
+                                "United Nations",
+                                "WTO",
+                                "IMF"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                },
+                {
+                    "id": 10,
+                    "category": "Environment and National Affairs",
+                    "title": "Delhi Records Very Poor Air Quality Ahead of Diwali; GRAP Stage III Imposed | दिवाली से पहले दिल्ली की वायु गुणवत्ता बेहद खराब; GRAP का तीसरा चरण लागू",
+                    "summary": "Delhi's air quality deteriorated sharply on November 6, 2026. The overall Air Quality Index was reported at 391 in the morning, close to the severe category, while several monitoring stations recorded severe pollution levels. Authorities imposed Stage III of the Graded Response Action Plan (GRAP) in the National Capital Region. Stubble burning, local emissions and firecracker-related pollution were among the concerns ahead of Diwali. | 6 नवंबर 2026 को दिल्ली की वायु गुणवत्ता में तेज गिरावट दर्ज की गई। सुबह समग्र वायु गुणवत्ता सूचकांक (AQI) 391 बताया गया, जो गंभीर श्रेणी के करीब था, जबकि कई निगरानी केंद्रों पर प्रदूषण का स्तर गंभीर दर्ज किया गया। अधिकारियों ने राष्ट्रीय राजधानी क्षेत्र में ग्रेडेड रिस्पॉन्स एक्शन प्लान (GRAP) का तीसरा चरण लागू किया। दिवाली से पहले पराली जलाना, स्थानीय उत्सर्जन और पटाखों से होने वाला प्रदूषण प्रमुख चिंताओं में शामिल थे।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "The Air Quality Index (AQI) communicates the level of air pollution and its likely health impact. | वायु गुणवत्ता सूचकांक (AQI) वायु प्रदूषण के स्तर और उसके संभावित स्वास्थ्य प्रभाव को बताता है।",
+                        "GRAP stands for Graded Response Action Plan. | GRAP का पूरा नाम ग्रेडेड रिस्पॉन्स एक्शन प्लान है।",
+                        "The Commission for Air Quality Management (CAQM) coordinates air-quality management in the National Capital Region and adjoining areas. | वायु गुणवत्ता प्रबंधन आयोग (CAQM), राष्ट्रीय राजधानी क्षेत्र और आसपास के इलाकों में वायु गुणवत्ता प्रबंधन का समन्वय करता है।",
+                        "Particulate matter such as PM2.5 and PM10 is a major component of air pollution. | PM2.5 और PM10 जैसे सूक्ष्म कण वायु प्रदूषण के प्रमुख घटक हैं।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "What AQI was reported for Delhi on the morning of November 6? | 6 नवंबर की सुबह दिल्ली का AQI कितना बताया गया?",
+                            "options": [
+                                "291",
+                                "341",
+                                "391",
+                                "451"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "Which stage of GRAP was imposed in the NCR? | NCR में GRAP का कौन-सा चरण लागू किया गया?",
+                            "options": [
+                                "Stage I",
+                                "Stage II",
+                                "Stage III",
+                                "Stage IV"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "What is the full form of GRAP? | GRAP का पूरा नाम क्या है?",
+                            "options": [
+                                "General Road Action Programme",
+                                "Graded Response Action Plan",
+                                "Green Regulation and Pollution",
+                                "Government Regional Air Policy"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "Which index measures ambient air quality? | परिवेशी वायु गुणवत्ता को कौन-सा सूचकांक मापता है?",
+                            "options": [
+                                "CPI",
+                                "WPI",
+                                "AQI",
+                                "HDI"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "Which of the following was cited as a pollution concern? | निम्नलिखित में से किसे प्रदूषण की चिंता के रूप में बताया गया?",
+                            "options": [
+                                "Stubble burning",
+                                "Ocean currents",
+                                "Solar eclipses",
+                                "Groundwater recharge"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "2026-11-07",
+            "date": "7 November 2026",
+            "totalNews": 10,
+            "description": "7 November 2026 Current Affairs from The Indian Express for UPSC, SSC, Banking, Railway and Defence examinations.",
+            "news": [
+                {
+                    "id": 1,
+                    "category": "Polity and Social Justice",
+                    "title": "Supreme Court Says Parent's Income Alone Cannot Decide OBC Creamy Layer Status | सुप्रीम कोर्ट ने कहा, केवल माता-पिता की आय से OBC क्रीमी लेयर तय नहीं होगी",
+                    "summary": "The Supreme Court reiterated that the creamy layer status among Other Backward Classes cannot be determined solely on the basis of parents' income. The issue relates to the criteria used to identify relatively advanced sections within OBC communities for reservation purposes. The Court also extended the Centre's deadline to implement its earlier judgment by eight weeks. | सुप्रीम कोर्ट ने दोहराया कि अन्य पिछड़ा वर्ग (OBC) में क्रीमी लेयर की स्थिति केवल माता-पिता की आय के आधार पर तय नहीं की जा सकती। यह मामला आरक्षण के उद्देश्य से OBC समुदायों के अपेक्षाकृत संपन्न वर्गों की पहचान के मानदंडों से संबंधित है। न्यायालय ने अपने पहले के फैसले को लागू करने के लिए केंद्र सरकार की समय-सीमा आठ सप्ताह बढ़ा दी।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "The Constitution provides reservation-related safeguards for socially and educationally backward classes. | संविधान सामाजिक और शैक्षणिक रूप से पिछड़े वर्गों के लिए आरक्षण संबंधी प्रावधान करता है।",
+                        "Article 15(4) enables special provisions for socially and educationally backward classes. | अनुच्छेद 15(4) सामाजिक और शैक्षणिक रूप से पिछड़े वर्गों के लिए विशेष प्रावधान की अनुमति देता है।",
+                        "Article 16(4) deals with reservation in public employment for backward classes. | अनुच्छेद 16(4) पिछड़े वर्गों के लिए सरकारी रोजगार में आरक्षण से संबंधित है।",
+                        "The creamy layer concept is used to exclude relatively advanced sections from OBC reservation benefits. | क्रीमी लेयर की अवधारणा का उपयोग OBC आरक्षण के लाभ से अपेक्षाकृत उन्नत वर्गों को बाहर रखने के लिए किया जाता है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Which court discussed the OBC creamy layer criteria? | OBC क्रीमी लेयर के मानदंडों पर किस न्यायालय ने चर्चा की?",
+                            "options": [
+                                "High Court",
+                                "Supreme Court of India",
+                                "District Court",
+                                "Family Court"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "According to the report, can parents' income alone decide creamy layer status? | रिपोर्ट के अनुसार, क्या केवल माता-पिता की आय से क्रीमी लेयर तय हो सकती है?",
+                            "options": [
+                                "Yes",
+                                "No",
+                                "Only for government employees",
+                                "Only for private employees"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "The creamy layer concept is associated with which category? | क्रीमी लेयर की अवधारणा किस वर्ग से संबंधित है?",
+                            "options": [
+                                "OBC",
+                                "Scheduled Tribes only",
+                                "General category only",
+                                "Minority institutions"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Which Article deals with reservation in public employment for backward classes? | पिछड़े वर्गों के लिए सरकारी रोजगार में आरक्षण किस अनुच्छेद से संबंधित है?",
+                            "options": [
+                                "Article 14",
+                                "Article 16(4)",
+                                "Article 20",
+                                "Article 32"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "By how many weeks was the Centre's implementation deadline extended? | केंद्र सरकार की समय-सीमा कितने सप्ताह बढ़ाई गई?",
+                            "options": [
+                                "Two weeks",
+                                "Four weeks",
+                                "Six weeks",
+                                "Eight weeks"
+                            ],
+                            "answer": 3
+                        }
+                    ]
+                },
+                {
+                    "id": 2,
+                    "category": "Environment and Governance",
+                    "title": "Delhi Sees Very Poor Air Quality; GRAP Stage III Imposed in NCR | दिल्ली में वायु गुणवत्ता बेहद खराब; NCR में GRAP का तीसरा चरण लागू",
+                    "summary": "Delhi's air quality remained in the very poor category on November 7, with the overall Air Quality Index reported at 363. Several monitoring stations recorded severe pollution levels. The Commission for Air Quality Management's Graded Response Action Plan Stage III measures were in force across Delhi-NCR. The measures include restrictions intended to reduce pollution from different sources. | 7 नवंबर को दिल्ली की वायु गुणवत्ता बेहद खराब श्रेणी में रही और समग्र वायु गुणवत्ता सूचकांक (AQI) 363 दर्ज किया गया। कई निगरानी केंद्रों पर प्रदूषण का स्तर गंभीर श्रेणी में पहुंचा। दिल्ली-NCR में वायु गुणवत्ता प्रबंधन आयोग की ग्रेडेड रिस्पॉन्स एक्शन प्लान (GRAP) के तीसरे चरण के उपाय लागू रहे। इन उपायों का उद्देश्य प्रदूषण के विभिन्न स्रोतों को नियंत्रित करना है।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "AQI stands for Air Quality Index. | AQI का पूरा नाम एयर क्वालिटी इंडेक्स है।",
+                        "The Commission for Air Quality Management is responsible for coordinating air-quality management in the NCR and adjoining areas. | वायु गुणवत्ता प्रबंधन आयोग NCR और आसपास के क्षेत्रों में वायु गुणवत्ता प्रबंधन के समन्वय के लिए जिम्मेदार है।",
+                        "GRAP stands for Graded Response Action Plan. | GRAP का पूरा नाम ग्रेडेड रिस्पॉन्स एक्शन प्लान है।",
+                        "The Central Pollution Control Board operates under the Ministry of Environment, Forest and Climate Change. | केंद्रीय प्रदूषण नियंत्रण बोर्ड पर्यावरण, वन एवं जलवायु परिवर्तन मंत्रालय के अंतर्गत कार्य करता है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "What was Delhi's overall AQI reported on November 7? | 7 नवंबर को दिल्ली का समग्र AQI कितना दर्ज किया गया?",
+                            "options": [
+                                "263",
+                                "313",
+                                "363",
+                                "433"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "Which GRAP stage was in force across Delhi-NCR? | दिल्ली-NCR में GRAP का कौन-सा चरण लागू था?",
+                            "options": [
+                                "Stage I",
+                                "Stage II",
+                                "Stage III",
+                                "Stage IV"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "What is the full form of AQI? | AQI का पूरा नाम क्या है?",
+                            "options": [
+                                "Air Quality Index",
+                                "Air Quantity Indicator",
+                                "Atmospheric Quality Inspection",
+                                "Air Quota Index"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Which organisation coordinates air-quality management in Delhi-NCR? | दिल्ली-NCR में वायु गुणवत्ता प्रबंधन का समन्वय कौन-सा संगठन करता है?",
+                            "options": [
+                                "NITI Aayog",
+                                "CAQM",
+                                "SEBI",
+                                "UGC"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "GRAP is mainly related to which issue? | GRAP मुख्य रूप से किस समस्या से संबंधित है?",
+                            "options": [
+                                "Water conservation",
+                                "Air pollution",
+                                "Forest protection",
+                                "Noise pollution only"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                },
+                {
+                    "id": 3,
+                    "category": "Defence and Technology",
+                    "title": "IAF IL-76 Heavy-Lift Aircraft Lands at Nyoma Airbase | भारतीय वायुसेना का IL-76 भारी परिवहन विमान न्योमा एयरबेस पर उतरा",
+                    "summary": "The Indian Air Force's IL-76 heavy-lift aircraft landed at the Mudh-Nyoma airbase in eastern Ladakh. The development highlights the strategic importance of air infrastructure in high-altitude border areas. The IL-76 is used by the Indian Air Force for heavy transport and strategic airlift operations. | भारतीय वायुसेना का IL-76 भारी परिवहन विमान पूर्वी लद्दाख के मुध-न्योमा एयरबेस पर उतरा। यह घटना ऊंचाई वाले सीमावर्ती क्षेत्रों में हवाई बुनियादी ढांचे के रणनीतिक महत्व को दर्शाती है। IL-76 का उपयोग भारतीय वायुसेना भारी परिवहन और रणनीतिक एयरलिफ्ट अभियानों के लिए करती है।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "The Indian Air Force was officially established on 8 October 1932. | भारतीय वायुसेना की आधिकारिक स्थापना 8 अक्टूबर 1932 को हुई थी।",
+                        "The IL-76 is a military heavy transport aircraft. | IL-76 एक सैन्य भारी परिवहन विमान है।",
+                        "Nyoma is located in the Union Territory of Ladakh. | न्योमा केंद्र शासित प्रदेश लद्दाख में स्थित है।",
+                        "The Indian Air Force functions under the Ministry of Defence. | भारतीय वायुसेना रक्षा मंत्रालय के अंतर्गत कार्य करती है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Which aircraft landed at the Nyoma airbase? | न्योमा एयरबेस पर कौन-सा विमान उतरा?",
+                            "options": [
+                                "C-17",
+                                "IL-76",
+                                "Rafale",
+                                "Tejas"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "Nyoma airbase is located in which Union Territory? | न्योमा एयरबेस किस केंद्र शासित प्रदेश में स्थित है?",
+                            "options": [
+                                "Jammu and Kashmir",
+                                "Ladakh",
+                                "Chandigarh",
+                                "Delhi"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "The IL-76 is primarily known as what type of aircraft? | IL-76 मुख्य रूप से किस प्रकार के विमान के रूप में जाना जाता है?",
+                            "options": [
+                                "Fighter aircraft",
+                                "Heavy transport aircraft",
+                                "Training aircraft",
+                                "Passenger helicopter"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "When is Indian Air Force Day observed? | भारतीय वायुसेना दिवस कब मनाया जाता है?",
+                            "options": [
+                                "15 January",
+                                "8 October",
+                                "4 December",
+                                "26 January"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "The Indian Air Force functions under which ministry? | भारतीय वायुसेना किस मंत्रालय के अंतर्गत कार्य करती है?",
+                            "options": [
+                                "Ministry of Home Affairs",
+                                "Ministry of Defence",
+                                "Ministry of Civil Aviation",
+                                "Ministry of External Affairs"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                },
+                {
+                    "id": 4,
+                    "category": "State Government and Employment",
+                    "title": "Punjab Announces 40% DA Hike for 6,507 Computer Teachers | पंजाब ने 6,507 कंप्यूटर शिक्षकों के लिए 40% महंगाई भत्ता बढ़ाने की घोषणा की",
+                    "summary": "The Punjab government announced a 40 per cent increase in Dearness Allowance for 6,507 computer teachers. The reported DA rate was increased from 181 per cent to 221 per cent. The state also announced the regularisation of 1,007 non-teaching employees working under the Samagra Shiksha programme. | पंजाब सरकार ने 6,507 कंप्यूटर शिक्षकों के लिए महंगाई भत्ते (DA) में 40 प्रतिशत वृद्धि की घोषणा की। रिपोर्ट के अनुसार DA की दर 181 प्रतिशत से बढ़ाकर 221 प्रतिशत की गई। राज्य ने समग्र शिक्षा कार्यक्रम के अंतर्गत कार्यरत 1,007 गैर-शिक्षण कर्मचारियों को नियमित करने की भी घोषणा की।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "Dearness Allowance is intended to help employees manage the impact of inflation. | महंगाई भत्ता कर्मचारियों को मुद्रास्फीति के प्रभाव से निपटने में सहायता देने के लिए दिया जाता है।",
+                        "Punjab is a state in northern India. | पंजाब भारत के उत्तरी भाग में स्थित एक राज्य है।",
+                        "Samagra Shiksha is an integrated school education programme. | समग्र शिक्षा एक एकीकृत स्कूली शिक्षा कार्यक्रम है।",
+                        "The Department of School Education functions under the Ministry of Education at the Union level. | केंद्रीय स्तर पर स्कूली शिक्षा विभाग शिक्षा मंत्रालय के अंतर्गत कार्य करता है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Which state announced the DA hike for computer teachers? | कंप्यूटर शिक्षकों के लिए DA वृद्धि की घोषणा किस राज्य ने की?",
+                            "options": [
+                                "Haryana",
+                                "Punjab",
+                                "Himachal Pradesh",
+                                "Rajasthan"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "How many computer teachers were covered by the announcement? | इस घोषणा के अंतर्गत कितने कंप्यूटर शिक्षक शामिल थे?",
+                            "options": [
+                                "5,607",
+                                "6,507",
+                                "7,507",
+                                "8,507"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "What was the reported new DA rate? | रिपोर्ट के अनुसार नई DA दर कितनी हुई?",
+                            "options": [
+                                "181%",
+                                "200%",
+                                "221%",
+                                "240%"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "How many non-teaching employees were announced to be regularised? | कितने गैर-शिक्षण कर्मचारियों को नियमित करने की घोषणा की गई?",
+                            "options": [
+                                "1,007",
+                                "2,007",
+                                "3,007",
+                                "4,007"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Samagra Shiksha is related to which sector? | समग्र शिक्षा किस क्षेत्र से संबंधित है?",
+                            "options": [
+                                "Agriculture",
+                                "School education",
+                                "Defence",
+                                "Banking"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                },
+                {
+                    "id": 5,
+                    "category": "Environment and Urban Governance",
+                    "title": "Gurugram Enforces 50% Work-from-Home Rule in Private Offices | गुरुग्राम में निजी कार्यालयों के लिए 50% वर्क-फ्रॉम-होम नियम लागू",
+                    "summary": "Gurugram authorities enforced a rule requiring private offices to operate with 50 per cent staff working from home amid worsening air pollution. Notices were issued to two law firms for non-compliance. The measure was part of the restrictions associated with GRAP Stage III in the National Capital Region. | बढ़ते वायु प्रदूषण के बीच गुरुग्राम प्रशासन ने निजी कार्यालयों में 50 प्रतिशत कर्मचारियों के वर्क-फ्रॉम-होम का नियम लागू किया। नियम का पालन न करने पर दो लॉ फर्मों को नोटिस जारी किए गए। यह कदम राष्ट्रीय राजधानी क्षेत्र में GRAP के तीसरे चरण से जुड़े प्रतिबंधों का हिस्सा था।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "Gurugram is located in the state of Haryana. | गुरुग्राम हरियाणा राज्य में स्थित है।",
+                        "Work-from-home arrangements allow employees to perform their duties remotely. | वर्क-फ्रॉम-होम व्यवस्था में कर्मचारी दूरस्थ स्थान से अपना काम करते हैं।",
+                        "GRAP is implemented in response to worsening air pollution in the NCR. | NCR में वायु प्रदूषण बिगड़ने पर GRAP लागू किया जाता है।",
+                        "Haryana is part of the National Capital Region. | हरियाणा राष्ट्रीय राजधानी क्षेत्र का हिस्सा है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "In which city was the 50% work-from-home rule enforced? | 50% वर्क-फ्रॉम-होम नियम किस शहर में लागू किया गया?",
+                            "options": [
+                                "Noida",
+                                "Gurugram",
+                                "Jaipur",
+                                "Chandigarh"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "What percentage of private-office staff was required to work from home? | निजी कार्यालयों के कितने प्रतिशत कर्मचारियों को घर से काम करना था?",
+                            "options": [
+                                "25%",
+                                "40%",
+                                "50%",
+                                "75%"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "Gurugram is in which state? | गुरुग्राम किस राज्य में है?",
+                            "options": [
+                                "Punjab",
+                                "Haryana",
+                                "Uttar Pradesh",
+                                "Rajasthan"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "The measure was linked to which pollution-control plan? | यह कदम किस प्रदूषण नियंत्रण योजना से जुड़ा था?",
+                            "options": [
+                                "AMRUT",
+                                "GRAP",
+                                "PMAY",
+                                "Jal Jeevan Mission"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "How many law firms received notices for non-compliance, according to the report? | रिपोर्ट के अनुसार नियमों का पालन न करने पर कितनी लॉ फर्मों को नोटिस मिला?",
+                            "options": [
+                                "One",
+                                "Two",
+                                "Three",
+                                "Four"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                },
+                {
+                    "id": 6,
+                    "category": "International Relations",
+                    "title": "Indian Diplomat Shivani Gupta Elected to UN Budgetary Committee | भारतीय राजनयिक शिवानी गुप्ता संयुक्त राष्ट्र की बजटीय समिति में निर्वाचित",
+                    "summary": "Indian diplomat Shivani Gupta was elected to the United Nations Advisory Committee on Administrative and Budgetary Questions for the 2027–2029 term. The committee has 21 members appointed by the UN General Assembly in their individual capacities. Gupta's three-year term is scheduled to begin in January 2027. | भारतीय राजनयिक शिवानी गुप्ता को 2027–2029 के कार्यकाल के लिए संयुक्त राष्ट्र की प्रशासनिक एवं बजटीय प्रश्नों संबंधी सलाहकार समिति में चुना गया। इस समिति में 21 सदस्य होते हैं, जिन्हें संयुक्त राष्ट्र महासभा व्यक्तिगत क्षमता में नियुक्त करती है। गुप्ता का तीन वर्षीय कार्यकाल जनवरी 2027 से शुरू होगा।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "The United Nations was established on 24 October 1945. | संयुक्त राष्ट्र की स्थापना 24 अक्टूबर 1945 को हुई थी।",
+                        "The UN General Assembly is one of the principal organs of the United Nations. | संयुक्त राष्ट्र महासभा संयुक्त राष्ट्र के प्रमुख अंगों में से एक है।",
+                        "The UN headquarters is located in New York City, United States. | संयुक्त राष्ट्र का मुख्यालय अमेरिका के न्यूयॉर्क शहर में स्थित है।",
+                        "The Advisory Committee on Administrative and Budgetary Questions has 21 members. | प्रशासनिक एवं बजटीय प्रश्नों संबंधी सलाहकार समिति में 21 सदस्य होते हैं।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Who was elected to the UN budgetary committee? | संयुक्त राष्ट्र की बजटीय समिति में किसे चुना गया?",
+                            "options": [
+                                "Shivani Gupta",
+                                "Nirmala Sitharaman",
+                                "Ruchira Kamboj",
+                                "Arundhati Roy"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "What is the full form of ACABQ? | ACABQ का पूरा नाम क्या है?",
+                            "options": [
+                                "Advisory Committee on Administrative and Budgetary Questions",
+                                "Asian Council for Agriculture and Banking Quality",
+                                "Administrative Council for Allied Budget Queries",
+                                "Association for Central Audit and Budget Quality"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "How many members are in the ACABQ? | ACABQ में कितने सदस्य होते हैं?",
+                            "options": [
+                                "15",
+                                "18",
+                                "21",
+                                "25"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "Which UN body appoints the members of ACABQ? | ACABQ के सदस्यों की नियुक्ति संयुक्त राष्ट्र की कौन-सी संस्था करती है?",
+                            "options": [
+                                "Security Council",
+                                "General Assembly",
+                                "International Court of Justice",
+                                "Secretariat"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "For which period was Shivani Gupta elected? | शिवानी गुप्ता किस अवधि के लिए निर्वाचित हुईं?",
+                            "options": [
+                                "2025–2027",
+                                "2026–2028",
+                                "2027–2029",
+                                "2028–2030"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                },
+                {
+                    "id": 7,
+                    "category": "Defence and Government Policy",
+                    "title": "Rajnath Singh Announces Second Tour of Duty for Remaining Agniveers | राजनाथ सिंह ने शेष अग्निवीरों के लिए दूसरे कार्यकाल की घोषणा की",
+                    "summary": "Defence Minister Rajnath Singh announced that the remaining 75 per cent of Agniveers would be offered an additional second tour of duty of two years, subject to their willingness. The announcement was made while addressing Army personnel at Bagdogra Airfield ahead of Diwali. The Agnipath scheme was introduced for recruitment into the armed forces for a four-year period. | रक्षा मंत्री राजनाथ सिंह ने घोषणा की कि शेष 75 प्रतिशत अग्निवीरों को उनकी इच्छा के आधार पर दो वर्ष का अतिरिक्त दूसरा कार्यकाल दिया जाएगा। यह घोषणा दिवाली से पहले बागडोगरा एयरफील्ड में सेना के जवानों को संबोधित करते हुए की गई। अग्निपथ योजना सशस्त्र बलों में चार वर्ष की अवधि के लिए भर्ती हेतु शुरू की गई थी।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "The Agnipath scheme was introduced in 2022. | अग्निपथ योजना 2022 में शुरू की गई थी।",
+                        "Agniveers are recruited into the armed forces under the Agnipath scheme. | अग्निपथ योजना के अंतर्गत अग्निवीरों की सशस्त्र बलों में भर्ती की जाती है।",
+                        "The Ministry of Defence is responsible for India's defence policy and administration. | रक्षा मंत्रालय भारत की रक्षा नीति और प्रशासन के लिए जिम्मेदार है।",
+                        "The Indian Army observes Army Day on 15 January. | भारतीय सेना दिवस 15 जनवरी को मनाया जाता है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Who announced the additional second tour of duty for Agniveers? | अग्निवीरों के लिए अतिरिक्त दूसरे कार्यकाल की घोषणा किसने की?",
+                            "options": [
+                                "Amit Shah",
+                                "Rajnath Singh",
+                                "Narendra Modi",
+                                "Piyush Goyal"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "How long would the additional second tour of duty be? | अतिरिक्त दूसरा कार्यकाल कितने वर्ष का होगा?",
+                            "options": [
+                                "One year",
+                                "Two years",
+                                "Three years",
+                                "Four years"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "The announcement was made at which location? | यह घोषणा किस स्थान पर की गई?",
+                            "options": [
+                                "Bagdogra Airfield",
+                                "Palam Airport",
+                                "Hindon Airbase",
+                                "Jaisalmer Airbase"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "The Agnipath scheme was introduced in which year? | अग्निपथ योजना किस वर्ष शुरू की गई थी?",
+                            "options": [
+                                "2019",
+                                "2020",
+                                "2022",
+                                "2024"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "What is the initial service period under the Agnipath scheme? | अग्निपथ योजना के अंतर्गत प्रारंभिक सेवा अवधि कितनी है?",
+                            "options": [
+                                "Two years",
+                                "Three years",
+                                "Four years",
+                                "Five years"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                },
+                {
+                    "id": 8,
+                    "category": "State and National Affairs",
+                    "title": "Sonam Wangchuk Alleges Smear Campaign by Ladakh Lieutenant Governor | सोनम वांगचुक ने लद्दाख के उपराज्यपाल पर छवि खराब करने का आरोप लगाया",
+                    "summary": "Climate activist Sonam Wangchuk alleged that a smear campaign was being carried out against him by the Lieutenant Governor of Ladakh. He described himself as being witch-hunted and defamed. The development brought attention to continuing public and political differences surrounding issues in the Union Territory of Ladakh. | जलवायु कार्यकर्ता सोनम वांगचुक ने आरोप लगाया कि लद्दाख के उपराज्यपाल द्वारा उनके खिलाफ छवि खराब करने का अभियान चलाया जा रहा है। उन्होंने कहा कि उन्हें निशाना बनाया जा रहा है और बदनाम किया जा रहा है। इस घटनाक्रम ने केंद्र शासित प्रदेश लद्दाख से जुड़े सार्वजनिक और राजनीतिक मतभेदों की ओर ध्यान आकर्षित किया।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "Ladakh became a Union Territory on 31 October 2019. | लद्दाख 31 अक्टूबर 2019 को केंद्र शासित प्रदेश बना।",
+                        "Leh and Kargil are two important districts of Ladakh. | लेह और कारगिल लद्दाख के दो महत्वपूर्ण जिले हैं।",
+                        "A Lieutenant Governor is the constitutional head of certain Union Territories. | उपराज्यपाल कुछ केंद्र शासित प्रदेशों के संवैधानिक प्रमुख होते हैं।",
+                        "Sonam Wangchuk is known for his work in education and environmental innovation. | सोनम वांगचुक शिक्षा और पर्यावरणीय नवाचार के क्षेत्र में अपने कार्यों के लिए जाने जाते हैं।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Who alleged a smear campaign against himself? | अपने खिलाफ छवि खराब करने के अभियान का आरोप किसने लगाया?",
+                            "options": [
+                                "Sonam Wangchuk",
+                                "Rajnath Singh",
+                                "Shivani Gupta",
+                                "Balendra Shah"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "The issue is related to which Union Territory? | यह मामला किस केंद्र शासित प्रदेश से संबंधित है?",
+                            "options": [
+                                "Jammu and Kashmir",
+                                "Ladakh",
+                                "Puducherry",
+                                "Chandigarh"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "When did Ladakh become a Union Territory? | लद्दाख केंद्र शासित प्रदेश कब बना?",
+                            "options": [
+                                "15 August 2018",
+                                "31 October 2019",
+                                "26 January 2020",
+                                "1 November 2021"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "Which two districts are important parts of Ladakh? | लद्दाख के दो महत्वपूर्ण जिले कौन-से हैं?",
+                            "options": [
+                                "Leh and Kargil",
+                                "Srinagar and Jammu",
+                                "Doda and Kathua",
+                                "Shimla and Kullu"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Sonam Wangchuk is known for work in which fields? | सोनम वांगचुक किन क्षेत्रों में अपने कार्यों के लिए जाने जाते हैं?",
+                            "options": [
+                                "Banking and finance",
+                                "Education and environmental innovation",
+                                "Cinema and music",
+                                "Space research only"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                },
+                {
+                    "id": 9,
+                    "category": "Election and Governance",
+                    "title": "Election Commission Reopens Window for Electors Left Out of Draft Rolls | चुनाव आयोग ने मसौदा मतदाता सूची से छूटे मतदाताओं के लिए अवसर फिर खोला",
+                    "summary": "The Election Commission reopened a window for electors who were left out of draft electoral rolls in seven States and Union Territories. The reported regions included Delhi, Maharashtra, Haryana, Andhra Pradesh, Jharkhand, Telangana and Nagaland. The step is connected with the process of checking and updating electoral rolls. | चुनाव आयोग ने सात राज्यों और केंद्र शासित प्रदेशों में मसौदा मतदाता सूची से छूटे मतदाताओं के लिए आवेदन का अवसर फिर से खोला। रिपोर्ट में दिल्ली, महाराष्ट्र, हरियाणा, आंध्र प्रदेश, झारखंड, तेलंगाना और नागालैंड शामिल थे। यह कदम मतदाता सूचियों की जांच और अद्यतन करने की प्रक्रिया से संबंधित है।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "The Election Commission of India is a constitutional body. | भारत निर्वाचन आयोग एक संवैधानिक निकाय है।",
+                        "Article 324 of the Constitution provides for the Election Commission of India. | संविधान का अनुच्छेद 324 भारत निर्वाचन आयोग का प्रावधान करता है।",
+                        "The voting age in India is 18 years. | भारत में मतदान की आयु 18 वर्ष है।",
+                        "Electoral rolls contain the names of eligible registered voters. | मतदाता सूची में पात्र पंजीकृत मतदाताओं के नाम होते हैं।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Which institution reopened the window for electors left out of draft rolls? | मसौदा मतदाता सूची से छूटे मतदाताओं के लिए अवसर किस संस्था ने फिर खोला?",
+                            "options": [
+                                "Supreme Court",
+                                "Election Commission of India",
+                                "Parliament",
+                                "NITI Aayog"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "How many States and Union Territories were mentioned in the report? | रिपोर्ट में कितने राज्यों और केंद्र शासित प्रदेशों का उल्लेख किया गया?",
+                            "options": [
+                                "Five",
+                                "Six",
+                                "Seven",
+                                "Eight"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "Which Article provides for the Election Commission of India? | भारत निर्वाचन आयोग का प्रावधान किस अनुच्छेद में है?",
+                            "options": [
+                                "Article 280",
+                                "Article 324",
+                                "Article 356",
+                                "Article 370"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "What is the minimum voting age in India? | भारत में मतदान की न्यूनतम आयु कितनी है?",
+                            "options": [
+                                "16 years",
+                                "18 years",
+                                "21 years",
+                                "25 years"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "An electoral roll primarily contains the names of whom? | मतदाता सूची में मुख्य रूप से किनके नाम होते हैं?",
+                            "options": [
+                                "Government employees",
+                                "Eligible registered voters",
+                                "All residents regardless of age",
+                                "Only elected representatives"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                },
+                {
+                    "id": 10,
+                    "category": "Science, Energy and Economy",
+                    "title": "Oil India Facility Explosion in Assam Claims Two Lives | असम में ऑयल इंडिया के संयंत्र में विस्फोट से दो लोगों की मौत",
+                    "summary": "An explosion at an Oil India Limited facility in Dibrugarh district of Assam claimed two lives. The incident occurred during maintenance work at the company's Intermediate Tank Farm in Tengakhat. Several workers were injured and an investigation was initiated into the incident. | असम के डिब्रूगढ़ जिले में ऑयल इंडिया लिमिटेड की एक सुविधा में हुए विस्फोट में दो लोगों की मौत हो गई। यह घटना तेंगाखाट स्थित कंपनी के इंटरमीडिएट टैंक फार्म में रखरखाव कार्य के दौरान हुई। कई कर्मचारी घायल हुए और घटना की जांच शुरू की गई।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "Oil India Limited is a public sector undertaking in the oil and gas sector. | ऑयल इंडिया लिमिटेड तेल और गैस क्षेत्र का एक सार्वजनिक क्षेत्र का उपक्रम है।",
+                        "Oil India Limited was incorporated in 1959. | ऑयल इंडिया लिमिटेड का गठन 1959 में हुआ था।",
+                        "Dibrugarh is a district in Assam. | डिब्रूगढ़ असम का एक जिला है।",
+                        "Assam is an important state in India's petroleum and natural gas sector. | असम भारत के पेट्रोलियम और प्राकृतिक गैस क्षेत्र का एक महत्वपूर्ण राज्य है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Which company facility was involved in the explosion? | विस्फोट किस कंपनी की सुविधा में हुआ?",
+                            "options": [
+                                "ONGC",
+                                "Oil India Limited",
+                                "Indian Oil Corporation",
+                                "GAIL"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "In which state did the incident occur? | यह घटना किस राज्य में हुई?",
+                            "options": [
+                                "Meghalaya",
+                                "Assam",
+                                "Tripura",
+                                "Manipur"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "In which district was the facility located? | यह सुविधा किस जिले में स्थित थी?",
+                            "options": [
+                                "Guwahati",
+                                "Dibrugarh",
+                                "Jorhat",
+                                "Silchar"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "How many deaths were reported in the incident? | इस घटना में कितनी मौतों की खबर दी गई?",
+                            "options": [
+                                "One",
+                                "Two",
+                                "Three",
+                                "Four"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "Oil India Limited operates mainly in which sector? | ऑयल इंडिया लिमिटेड मुख्य रूप से किस क्षेत्र में कार्य करती है?",
+                            "options": [
+                                "Telecommunications",
+                                "Oil and gas",
+                                "Banking",
+                                "Textiles"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                }
+            ]
         }
     ]
 }
