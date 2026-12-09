@@ -5344,6 +5344,674 @@
                     ]
                 }
             ]
+        },
+            {
+            "id": "2026-12-09",
+            "date": "9 December 2026",
+            "totalNews": 10,
+            "description": "Daily Current Affairs for 9 December 2026 from The Indian Express for UPSC, SSC, Banking, Railway, Defence and other competitive examinations.",
+            "news": [
+                {
+                    "id": 1,
+                    "category": "International Relations and Economy",
+                    "title": "India and US Negotiating Round the Clock on Trade Deal, Says Foreign Secretary | भारत और अमेरिका के बीच व्यापार समझौते पर लगातार बातचीत जारी: विदेश सचिव",
+                    "summary": "Foreign Secretary Vikram Misri stated that India and the United States were negotiating intensively to finalise a bilateral trade agreement, with only a few issues remaining. The development comes amid efforts to strengthen economic ties between the two countries. Prime Minister Narendra Modi's upcoming four-nation tour also includes participation in the G20 Leaders' Summit in the United States. | विदेश सचिव विक्रम मिस्री ने बताया कि भारत और अमेरिका द्विपक्षीय व्यापार समझौते को अंतिम रूप देने के लिए लगातार बातचीत कर रहे हैं और कुछ ही मुद्दे शेष हैं। यह घटनाक्रम दोनों देशों के आर्थिक संबंधों को मजबूत करने के प्रयासों के बीच आया है। प्रधानमंत्री नरेंद्र मोदी की आगामी चार देशों की यात्रा में अमेरिका में G20 नेताओं के शिखर सम्मेलन में भाग लेना भी शामिल है।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "India and the United States established diplomatic relations in 1947. | भारत और अमेरिका ने 1947 में राजनयिक संबंध स्थापित किए थे।",
+                        "The World Trade Organization (WTO) was established in 1995. | विश्व व्यापार संगठन (WTO) की स्थापना 1995 में हुई थी।",
+                        "The G20 is a forum for international economic cooperation. | G20 अंतरराष्ट्रीय आर्थिक सहयोग का एक मंच है।",
+                        "A bilateral trade agreement is an agreement between two countries to regulate trade relations. | द्विपक्षीय व्यापार समझौता दो देशों के बीच व्यापारिक संबंधों को नियंत्रित करने वाला समझौता है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Who is India's Foreign Secretary mentioned in the report? | रिपोर्ट में भारत के विदेश सचिव के रूप में किसका उल्लेख किया गया है?",
+                            "options": [
+                                "Vikram Misri | विक्रम मिस्री",
+                                "S. Jaishankar | एस. जयशंकर",
+                                "Ajit Doval | अजीत डोभाल",
+                                "Piyush Goyal | पीयूष गोयल"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "India is negotiating a trade deal with which country? | भारत किस देश के साथ व्यापार समझौते पर बातचीत कर रहा है?",
+                            "options": [
+                                "United States | संयुक्त राज्य अमेरिका",
+                                "Russia | रूस",
+                                "France | फ्रांस",
+                                "Japan | जापान"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "In which year was the WTO established? | WTO की स्थापना किस वर्ष हुई थी?",
+                            "options": [
+                                "1995",
+                                "1945",
+                                "1950",
+                                "2000"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "What is the primary purpose of a bilateral trade agreement? | द्विपक्षीय व्यापार समझौते का मुख्य उद्देश्य क्या है?",
+                            "options": [
+                                "Regulating trade between two countries | दो देशों के बीच व्यापार को नियंत्रित करना",
+                                "Conducting elections | चुनाव कराना",
+                                "Managing international sports | अंतरराष्ट्रीय खेलों का प्रबंधन करना",
+                                "Establishing military courts | सैन्य न्यायालय स्थापित करना"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "What is the main focus of the G20? | G20 का मुख्य उद्देश्य क्या है?",
+                            "options": [
+                                "International economic cooperation | अंतरराष्ट्रीय आर्थिक सहयोग",
+                                "International cricket | अंतरराष्ट्रीय क्रिकेट",
+                                "Space exploration only | केवल अंतरिक्ष अन्वेषण",
+                                "Military training only | केवल सैन्य प्रशिक्षण"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "id": 2,
+                    "category": "International Relations and Maritime Security",
+                    "title": "Iran Envoy Rejects US Charge, Says Safety of Indian Seafarers Is Iran's Duty | ईरान के दूत ने अमेरिकी आरोप खारिज किए, कहा भारतीय नाविकों की सुरक्षा ईरान की जिम्मेदारी",
+                    "summary": "Iran's Ambassador to India, Mohammad Fathali, rejected US allegations regarding the safety of Indian seafarers in the Strait of Hormuz. He stated that Iran considers the safety of Indian sailors its responsibility and questioned the portrayal of Iran as a threat to maritime security. The issue highlights the strategic importance of the Strait of Hormuz for international shipping and global energy supplies. | भारत में ईरान के राजदूत मोहम्मद फथाली ने होर्मुज जलडमरूमध्य में भारतीय नाविकों की सुरक्षा को लेकर अमेरिकी आरोपों को खारिज किया। उन्होंने कहा कि भारतीय नाविकों की सुरक्षा ईरान की जिम्मेदारी है और समुद्री सुरक्षा के लिए ईरान को खतरे के रूप में प्रस्तुत करने पर सवाल उठाया। यह मुद्दा अंतरराष्ट्रीय समुद्री व्यापार और वैश्विक ऊर्जा आपूर्ति के लिए होर्मुज जलडमरूमध्य के रणनीतिक महत्व को दर्शाता है।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "The Strait of Hormuz connects the Persian Gulf with the Gulf of Oman. | होर्मुज जलडमरूमध्य फारस की खाड़ी को ओमान की खाड़ी से जोड़ता है।",
+                        "The Strait of Hormuz lies between Iran and Oman. | होर्मुज जलडमरूमध्य ईरान और ओमान के बीच स्थित है।",
+                        "The International Maritime Organization (IMO) is a specialised agency of the United Nations. | अंतरराष्ट्रीय समुद्री संगठन (IMO), संयुक्त राष्ट्र की एक विशेष एजेंसी है।",
+                        "The United Nations Convention on the Law of the Sea (UNCLOS) was adopted in 1982. | समुद्र के कानून पर संयुक्त राष्ट्र अभिसमय (UNCLOS) 1982 में अपनाया गया था।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Who is Iran's Ambassador to India mentioned in the report? | रिपोर्ट में भारत में ईरान के राजदूत के रूप में किसका उल्लेख है?",
+                            "options": [
+                                "Mohammad Fathali | मोहम्मद फथाली",
+                                "Ali Bagheri | अली बाघेरी",
+                                "Abbas Araghchi | अब्बास अराघची",
+                                "Hossein Amir-Abdollahian | हुसैन अमीर-अब्दुल्लाहियन"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Which waterway was discussed in the report? | रिपोर्ट में किस जलमार्ग की चर्चा की गई?",
+                            "options": [
+                                "Strait of Hormuz | होर्मुज जलडमरूमध्य",
+                                "Strait of Malacca | मलक्का जलडमरूमध्य",
+                                "Bering Strait | बेरिंग जलडमरूमध्य",
+                                "Strait of Gibraltar | जिब्राल्टर जलडमरूमध्य"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "The Strait of Hormuz connects the Persian Gulf with which water body? | होर्मुज जलडमरूमध्य फारस की खाड़ी को किस जल निकाय से जोड़ता है?",
+                            "options": [
+                                "Gulf of Oman | ओमान की खाड़ी",
+                                "Red Sea | लाल सागर",
+                                "Black Sea | काला सागर",
+                                "Bay of Bengal | बंगाल की खाड़ी"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "What is the full form of IMO? | IMO का पूरा नाम क्या है?",
+                            "options": [
+                                "International Maritime Organization | अंतरराष्ट्रीय समुद्री संगठन",
+                                "Indian Marine Organisation | भारतीय समुद्री संगठन",
+                                "International Military Office | अंतरराष्ट्रीय सैन्य कार्यालय",
+                                "Indian Maritime Office | भारतीय समुद्री कार्यालय"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "In which year was UNCLOS adopted? | UNCLOS किस वर्ष अपनाया गया था?",
+                            "options": [
+                                "1982",
+                                "1945",
+                                "1995",
+                                "2001"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "id": 3,
+                    "category": "International Relations and Border Security",
+                    "title": "Bangladesh Claims Indian Drones Entered Its Airspace, India Says They May Be Migratory Birds | बांग्लादेश ने भारतीय ड्रोन के हवाई क्षेत्र में प्रवेश का दावा किया, भारत ने कहा ये प्रवासी पक्षी हो सकते हैं",
+                    "summary": "Bangladesh raised concerns over alleged Indian drones entering its airspace. India responded that radar detections in the region could correspond to the movement of migratory birds. The Ministry of External Affairs advised Bangladesh to consult India before making such statements. The development highlights the importance of communication, border management and diplomatic coordination between neighbouring countries. | बांग्लादेश ने भारतीय ड्रोन के अपने हवाई क्षेत्र में प्रवेश करने को लेकर चिंता जताई। भारत ने जवाब दिया कि क्षेत्र में रडार पर दर्ज गतिविधियाँ प्रवासी पक्षियों की आवाजाही से संबंधित हो सकती हैं। विदेश मंत्रालय ने बांग्लादेश को ऐसे बयान देने से पहले भारत से परामर्श करने की सलाह दी। यह घटनाक्रम पड़ोसी देशों के बीच संचार, सीमा प्रबंधन और राजनयिक समन्वय के महत्व को दर्शाता है।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "India and Bangladesh share an international border of approximately 4,096.7 kilometres. | भारत और बांग्लादेश लगभग 4,096.7 किलोमीटर लंबी अंतरराष्ट्रीय सीमा साझा करते हैं।",
+                        "The Ministry of External Affairs (MEA) manages India's foreign relations. | विदेश मंत्रालय (MEA) भारत के विदेश संबंधों का प्रबंधन करता है।",
+                        "Radar stands for Radio Detection and Ranging. | RADAR का पूरा नाम Radio Detection and Ranging है।",
+                        "Migratory birds move from one geographical region to another, often due to seasonal changes. | प्रवासी पक्षी अक्सर मौसमी बदलावों के कारण एक भौगोलिक क्षेत्र से दूसरे क्षेत्र में जाते हैं।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Which country raised concerns over alleged Indian drones entering its airspace? | किस देश ने भारतीय ड्रोन के अपने हवाई क्षेत्र में प्रवेश को लेकर चिंता जताई?",
+                            "options": [
+                                "Bangladesh | बांग्लादेश",
+                                "Nepal | नेपाल",
+                                "Bhutan | भूटान",
+                                "Myanmar | म्यांमार"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Which Indian ministry responded to the issue? | इस मुद्दे पर भारत के किस मंत्रालय ने जवाब दिया?",
+                            "options": [
+                                "Ministry of External Affairs | विदेश मंत्रालय",
+                                "Ministry of Finance | वित्त मंत्रालय",
+                                "Ministry of Education | शिक्षा मंत्रालय",
+                                "Ministry of Agriculture | कृषि मंत्रालय"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "What is the full form of RADAR? | RADAR का पूरा नाम क्या है?",
+                            "options": [
+                                "Radio Detection and Ranging",
+                                "Radio Direction and Recording",
+                                "Range Detection and Radio",
+                                "Radar Data Recording"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Approximately how long is the India-Bangladesh international border? | भारत-बांग्लादेश अंतरराष्ट्रीय सीमा की लंबाई लगभग कितनी है?",
+                            "options": [
+                                "4,096.7 km",
+                                "2,500 km",
+                                "5,500 km",
+                                "1,500 km"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "What is the primary function of the Ministry of External Affairs? | विदेश मंत्रालय का मुख्य कार्य क्या है?",
+                            "options": [
+                                "Managing foreign relations | विदेश संबंधों का प्रबंधन करना",
+                                "Managing domestic taxation | घरेलू कर व्यवस्था का प्रबंधन करना",
+                                "Conducting school examinations | स्कूली परीक्षाएँ आयोजित करना",
+                                "Regulating stock exchanges | शेयर बाजारों का नियमन करना"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "id": 4,
+                    "category": "Environment and Urban Governance",
+                    "title": "Delhi to Offer Incentives up to Rs 10,000 for Scrapping Old Vehicles | दिल्ली में पुराने वाहनों को स्क्रैप करने पर 10,000 रुपये तक प्रोत्साहन मिलेगा",
+                    "summary": "The Delhi government is preparing to offer financial incentives of up to Rs 10,000 to encourage owners to scrap old vehicles. The proposed measure aims to reduce vehicular pollution and promote environmentally responsible vehicle disposal. The initiative is part of broader efforts to improve air quality in the national capital and encourage the adoption of cleaner vehicles. | दिल्ली सरकार पुराने वाहनों के मालिकों को उन्हें स्क्रैप कराने के लिए 10,000 रुपये तक का वित्तीय प्रोत्साहन देने की तैयारी कर रही है। इस प्रस्तावित कदम का उद्देश्य वाहनों से होने वाले प्रदूषण को कम करना और पर्यावरण के अनुकूल वाहन निपटान को बढ़ावा देना है। यह पहल राष्ट्रीय राजधानी में वायु गुणवत्ता सुधारने और स्वच्छ वाहनों को प्रोत्साहित करने के व्यापक प्रयासों का हिस्सा है।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "The Commission for Air Quality Management (CAQM) was established in 2020. | वायु गुणवत्ता प्रबंधन आयोग (CAQM) की स्थापना 2020 में हुई थी।",
+                        "The Central Pollution Control Board (CPCB) was constituted in 1974. | केंद्रीय प्रदूषण नियंत्रण बोर्ड (CPCB) का गठन 1974 में हुआ था।",
+                        "The Vehicle Scrappage Policy was introduced by the Government of India in 2021. | भारत सरकार ने वाहन स्क्रैपिंग नीति 2021 में शुरू की थी।",
+                        "The Ministry of Road Transport and Highways is responsible for road transport policy in India. | सड़क परिवहन और राजमार्ग मंत्रालय भारत में सड़क परिवहन नीति के लिए जिम्मेदार है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "What is the maximum proposed incentive for scrapping old vehicles in Delhi? | दिल्ली में पुराने वाहनों को स्क्रैप करने पर प्रस्तावित अधिकतम प्रोत्साहन कितना है?",
+                            "options": [
+                                "Rs 10,000",
+                                "Rs 5,000",
+                                "Rs 15,000",
+                                "Rs 20,000"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "What is the primary objective of the vehicle scrapping initiative? | वाहन स्क्रैपिंग पहल का मुख्य उद्देश्य क्या है?",
+                            "options": [
+                                "Reducing vehicular pollution | वाहनों से होने वाले प्रदूषण को कम करना",
+                                "Increasing fuel consumption | ईंधन की खपत बढ़ाना",
+                                "Promoting older vehicles | पुराने वाहनों को बढ़ावा देना",
+                                "Increasing traffic congestion | यातायात जाम बढ़ाना"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "In which year was the Vehicle Scrappage Policy introduced in India? | भारत में वाहन स्क्रैपिंग नीति किस वर्ष शुरू की गई थी?",
+                            "options": [
+                                "2021",
+                                "2015",
+                                "2018",
+                                "2024"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "In which year was CAQM established? | CAQM की स्थापना किस वर्ष हुई थी?",
+                            "options": [
+                                "2020",
+                                "2010",
+                                "2015",
+                                "2023"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Which ministry is responsible for road transport policy in India? | भारत में सड़क परिवहन नीति के लिए कौन-सा मंत्रालय जिम्मेदार है?",
+                            "options": [
+                                "Ministry of Road Transport and Highways | सड़क परिवहन और राजमार्ग मंत्रालय",
+                                "Ministry of Home Affairs | गृह मंत्रालय",
+                                "Ministry of Commerce | वाणिज्य मंत्रालय",
+                                "Ministry of Tourism | पर्यटन मंत्रालय"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "id": 5,
+                    "category": "Agriculture and Environment",
+                    "title": "Farmers in Maharashtra Use Drip Irrigation to Grow High-Yielding Arhar in Drought-Prone Region | महाराष्ट्र के सूखा प्रभावित क्षेत्र में किसान ड्रिप सिंचाई से उगा रहे हैं अधिक उपज वाली अरहर",
+                    "summary": "Farmers in a drought-prone region of Maharashtra are adopting drip irrigation to cultivate high-yielding arhar (pigeon pea). Experts stated that drip irrigation can save approximately 60–70 per cent of water compared with other irrigation methods. The approach highlights the importance of efficient water management, modern agricultural practices and climate-resilient farming. | महाराष्ट्र के सूखा प्रभावित क्षेत्र में किसान अधिक उपज वाली अरहर की खेती के लिए ड्रिप सिंचाई अपना रहे हैं। विशेषज्ञों के अनुसार ड्रिप सिंचाई अन्य सिंचाई विधियों की तुलना में लगभग 60–70 प्रतिशत पानी बचा सकती है। यह तरीका कुशल जल प्रबंधन, आधुनिक कृषि पद्धतियों और जलवायु-अनुकूल खेती के महत्व को दर्शाता है।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "Arhar is also known as pigeon pea or tur dal. | अरहर को पिजन पी या तुअर दाल के नाम से भी जाना जाता है।",
+                        "Drip irrigation delivers water directly to the root zone of plants. | ड्रिप सिंचाई पौधों की जड़ों तक सीधे पानी पहुँचाती है।",
+                        "The Indian Council of Agricultural Research (ICAR) was established in 1929. | भारतीय कृषि अनुसंधान परिषद (ICAR) की स्थापना 1929 में हुई थी।",
+                        "The Pradhan Mantri Krishi Sinchayee Yojana was launched in 2015. | प्रधानमंत्री कृषि सिंचाई योजना 2015 में शुरू की गई थी।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Which crop is being cultivated using drip irrigation in the report? | रिपोर्ट में किस फसल की खेती ड्रिप सिंचाई से की जा रही है?",
+                            "options": [
+                                "Arhar | अरहर",
+                                "Wheat | गेहूँ",
+                                "Tea | चाय",
+                                "Jute | जूट"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "What is the reported water-saving potential of drip irrigation? | ड्रिप सिंचाई से रिपोर्ट के अनुसार कितने प्रतिशत पानी बचाया जा सकता है?",
+                            "options": [
+                                "60–70%",
+                                "10–20%",
+                                "25–30%",
+                                "80–90%"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "What is another name for arhar? | अरहर का दूसरा नाम क्या है?",
+                            "options": [
+                                "Pigeon pea | पिजन पी",
+                                "Mustard | सरसों",
+                                "Barley | जौ",
+                                "Cotton | कपास"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "In which year was ICAR established? | ICAR की स्थापना किस वर्ष हुई थी?",
+                            "options": [
+                                "1929",
+                                "1947",
+                                "1956",
+                                "1965"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "When was the Pradhan Mantri Krishi Sinchayee Yojana launched? | प्रधानमंत्री कृषि सिंचाई योजना कब शुरू की गई थी?",
+                            "options": [
+                                "2015",
+                                "2010",
+                                "2018",
+                                "2020"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "id": 6,
+                    "category": "Environment and Water Resources",
+                    "title": "Gujarat Gets Approval to Draw Additional 2 MAF of Narmada Water Amid Deficit Concerns | जल की कमी की आशंका के बीच गुजरात को नर्मदा का अतिरिक्त 2 MAF पानी लेने की मंजूरी",
+                    "summary": "The Gujarat government has received approval to draw an additional 2 million acre-feet (MAF) of Narmada water to address concerns over a possible water deficit. In return, Gujarat will compensate the partner states of Madhya Pradesh and Maharashtra with 322.35 million units of electricity. The development highlights interstate water-sharing arrangements and the relationship between water resources and power generation. | संभावित जल संकट की आशंका को देखते हुए गुजरात सरकार को नर्मदा नदी से अतिरिक्त 2 मिलियन एकड़-फीट (MAF) पानी लेने की मंजूरी मिली है। इसके बदले गुजरात मध्य प्रदेश और महाराष्ट्र को 322.35 मिलियन यूनिट बिजली देगा। यह घटनाक्रम अंतरराज्यीय जल बँटवारे और जल संसाधनों तथा बिजली उत्पादन के बीच संबंध को दर्शाता है।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "The Narmada River originates from the Amarkantak Plateau in Madhya Pradesh. | नर्मदा नदी का उद्गम मध्य प्रदेश के अमरकंटक पठार से होता है।",
+                        "The Narmada River flows westward into the Arabian Sea. | नर्मदा नदी पश्चिम दिशा में बहते हुए अरब सागर में गिरती है।",
+                        "The Sardar Sarovar Dam is built on the Narmada River in Gujarat. | सरदार सरोवर बाँध गुजरात में नर्मदा नदी पर बनाया गया है।",
+                        "The Narmada Water Disputes Tribunal was constituted in 1969. | नर्मदा जल विवाद न्यायाधिकरण का गठन 1969 में किया गया था।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Which state received approval to draw additional Narmada water? | किस राज्य को नर्मदा का अतिरिक्त पानी लेने की मंजूरी मिली?",
+                            "options": [
+                                "Gujarat | गुजरात",
+                                "Rajasthan | राजस्थान",
+                                "Maharashtra | महाराष्ट्र",
+                                "Madhya Pradesh | मध्य प्रदेश"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "How much additional Narmada water was approved for Gujarat? | गुजरात को नर्मदा का कितना अतिरिक्त पानी लेने की मंजूरी मिली?",
+                            "options": [
+                                "2 MAF",
+                                "1 MAF",
+                                "3 MAF",
+                                "5 MAF"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Where does the Narmada River originate? | नर्मदा नदी का उद्गम कहाँ से होता है?",
+                            "options": [
+                                "Amarkantak Plateau | अमरकंटक पठार",
+                                "Aravalli Range | अरावली पर्वतमाला",
+                                "Western Ghats | पश्चिमी घाट",
+                                "Himalayas | हिमालय"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Into which water body does the Narmada River drain? | नर्मदा नदी किस जल निकाय में गिरती है?",
+                            "options": [
+                                "Arabian Sea | अरब सागर",
+                                "Bay of Bengal | बंगाल की खाड़ी",
+                                "Indian Ocean directly | सीधे हिंद महासागर",
+                                "Gulf of Mannar | मन्नार की खाड़ी"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "In which year was the Narmada Water Disputes Tribunal constituted? | नर्मदा जल विवाद न्यायाधिकरण का गठन किस वर्ष हुआ था?",
+                            "options": [
+                                "1969",
+                                "1956",
+                                "1975",
+                                "1985"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "id": 7,
+                    "category": "Science and Technology",
+                    "title": "Bharat Biotech to Conduct India's Largest-Ever TB Vaccine Trial Next Year | भारत बायोटेक अगले वर्ष टीबी वैक्सीन का देश का सबसे बड़ा परीक्षण करेगा",
+                    "summary": "Bharat Biotech is planning to conduct a large-scale clinical trial of its tuberculosis vaccine candidate MTBVac next year. The trial is expected to enrol more than 26,000 adults and adolescents across 30 trial sites in India. The development is significant for India's efforts to strengthen tuberculosis prevention, vaccine research and public health programmes. | भारत बायोटेक अगले वर्ष अपनी तपेदिक वैक्सीन उम्मीदवार MTBVac का बड़े स्तर पर क्लिनिकल परीक्षण करने की योजना बना रही है। इस परीक्षण में भारत के 30 केंद्रों पर 26,000 से अधिक वयस्कों और किशोरों को शामिल किए जाने की उम्मीद है। यह विकास तपेदिक की रोकथाम, वैक्सीन अनुसंधान और सार्वजनिक स्वास्थ्य कार्यक्रमों को मजबूत करने के भारत के प्रयासों के लिए महत्वपूर्ण है।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "Tuberculosis is caused by bacteria called Mycobacterium tuberculosis. | तपेदिक Mycobacterium tuberculosis नामक जीवाणु के कारण होता है।",
+                        "The Bacillus Calmette–Guérin (BCG) vaccine is used to protect against severe forms of childhood tuberculosis. | बैसिलस कैलमेट-गुएरिन (BCG) वैक्सीन बच्चों में तपेदिक के गंभीर रूपों से बचाव के लिए दी जाती है।",
+                        "The World Health Organization (WHO) declared tuberculosis a global health emergency in 1993. | विश्व स्वास्थ्य संगठन (WHO) ने 1993 में तपेदिक को वैश्विक स्वास्थ्य आपातकाल घोषित किया था।",
+                        "India launched the National TB Elimination Programme in 2020. | भारत ने राष्ट्रीय टीबी उन्मूलन कार्यक्रम 2020 में शुरू किया था।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Which company is planning to conduct the large-scale TB vaccine trial? | बड़े स्तर पर टीबी वैक्सीन परीक्षण करने की योजना किस कंपनी की है?",
+                            "options": [
+                                "Bharat Biotech | भारत बायोटेक",
+                                "Serum Institute of India | सीरम इंस्टीट्यूट ऑफ इंडिया",
+                                "Dr. Reddy's Laboratories | डॉ. रेड्डीज लैबोरेटरीज",
+                                "Cipla | सिप्ला"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "What is the name of the tuberculosis vaccine candidate mentioned in the report? | रिपोर्ट में उल्लिखित तपेदिक वैक्सीन उम्मीदवार का नाम क्या है?",
+                            "options": [
+                                "MTBVac",
+                                "Covaxin",
+                                "Covishield",
+                                "Rotavac"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "How many participants is the proposed trial expected to enrol? | प्रस्तावित परीक्षण में कितने प्रतिभागियों को शामिल करने की उम्मीद है?",
+                            "options": [
+                                "More than 26,000",
+                                "5,000",
+                                "10,000",
+                                "15,000"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Which bacterium causes tuberculosis? | तपेदिक किस जीवाणु के कारण होता है?",
+                            "options": [
+                                "Mycobacterium tuberculosis",
+                                "Escherichia coli",
+                                "Salmonella typhi",
+                                "Vibrio cholerae"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "In which year did WHO declare tuberculosis a global health emergency? | WHO ने तपेदिक को वैश्विक स्वास्थ्य आपातकाल किस वर्ष घोषित किया?",
+                            "options": [
+                                "1993",
+                                "2000",
+                                "1985",
+                                "2010"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "id": 8,
+                    "category": "Environment and Forest Conservation",
+                    "title": "Supreme Court Panel Flags Forest Loss in Himachal Pradesh, Recommends Mining Restrictions | सुप्रीम कोर्ट की समिति ने हिमाचल प्रदेश में वन क्षेत्र के नुकसान पर चिंता जताई, खनन प्रतिबंधों की सिफारिश",
+                    "summary": "A committee report submitted to the Supreme Court has raised concerns over forest loss in Himachal Pradesh. The report recommends assessing changes in forest cover over two decades and restricting fresh mining permissions or excavation beyond one metre in vulnerable river stretches. The recommendations highlight the importance of forest conservation, sustainable mining and environmental protection in ecologically sensitive regions. | सुप्रीम कोर्ट को सौंपी गई एक समिति की रिपोर्ट में हिमाचल प्रदेश में वन क्षेत्र के नुकसान पर चिंता जताई गई है। रिपोर्ट में दो दशकों के दौरान वन क्षेत्र में हुए बदलावों का आकलन करने और संवेदनशील नदी क्षेत्रों में नई खनन अनुमति या एक मीटर से अधिक खुदाई पर प्रतिबंध लगाने की सिफारिश की गई है। ये सिफारिशें पारिस्थितिक रूप से संवेदनशील क्षेत्रों में वन संरक्षण, टिकाऊ खनन और पर्यावरण सुरक्षा के महत्व को दर्शाती हैं।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "The Forest Conservation Act was enacted in India in 1980 and renamed the Van (Sanrakshan Evam Samvardhan) Adhiniyam in 2023. | भारत में वन संरक्षण अधिनियम 1980 में लागू हुआ और 2023 में इसका नाम वन (संरक्षण एवं संवर्धन) अधिनियम रखा गया।",
+                        "The Forest Survey of India (FSI) was established in 1981. | भारतीय वन सर्वेक्षण (FSI) की स्थापना 1981 में हुई थी।",
+                        "The Environment Protection Act was enacted in India in 1986. | भारत में पर्यावरण संरक्षण अधिनियम 1986 में लागू किया गया था।",
+                        "The National Green Tribunal was established in 2010. | राष्ट्रीय हरित अधिकरण की स्थापना 2010 में हुई थी।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Which state was mentioned in the Supreme Court panel report on forest loss? | वन क्षेत्र के नुकसान पर सुप्रीम कोर्ट की समिति की रिपोर्ट में किस राज्य का उल्लेख किया गया?",
+                            "options": [
+                                "Himachal Pradesh | हिमाचल प्रदेश",
+                                "Uttarakhand | उत्तराखंड",
+                                "Sikkim | सिक्किम",
+                                "Arunachal Pradesh | अरुणाचल प्रदेश"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "For how many years did the committee recommend assessing changes in forest cover? | समिति ने कितने वर्षों के वन क्षेत्र में बदलाव का आकलन करने की सिफारिश की?",
+                            "options": [
+                                "Two decades | दो दशक",
+                                "Five years | पाँच वर्ष",
+                                "Ten years | दस वर्ष",
+                                "Three decades | तीन दशक"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "What excavation depth limit was recommended for vulnerable river stretches? | संवेदनशील नदी क्षेत्रों के लिए कितनी खुदाई की सीमा की सिफारिश की गई?",
+                            "options": [
+                                "One metre | एक मीटर",
+                                "Three metres | तीन मीटर",
+                                "Five metres | पाँच मीटर",
+                                "Ten metres | दस मीटर"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "In which year was the Forest Survey of India established? | भारतीय वन सर्वेक्षण की स्थापना किस वर्ष हुई थी?",
+                            "options": [
+                                "1981",
+                                "1972",
+                                "1992",
+                                "2001"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "When was the National Green Tribunal established? | राष्ट्रीय हरित अधिकरण की स्थापना कब हुई थी?",
+                            "options": [
+                                "2010",
+                                "1986",
+                                "2000",
+                                "2015"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "id": 9,
+                    "category": "Urban Development and Infrastructure",
+                    "title": "DDA Clears Nine Projects Near Metro and RRTS Stations, 1,850 Homes Planned | DDA ने मेट्रो और RRTS स्टेशनों के पास नौ परियोजनाओं को मंजूरी दी, 1,850 घर बनाने की योजना",
+                    "summary": "The Delhi Development Authority (DDA) has cleared nine projects near Metro and Regional Rapid Transit System (RRTS) stations. The projects are spread across 11.55 hectares and are expected to provide around 1,850 homes in locations including Jahangirpuri, Okhla, Rohini, Dwarka, Janakpuri, Sukhdev Vihar, Sarai Kale Khan and Anand Vihar. The initiative highlights the role of transit-oriented development in integrating housing and public transport. | दिल्ली विकास प्राधिकरण (DDA) ने मेट्रो और क्षेत्रीय रैपिड ट्रांजिट सिस्टम (RRTS) स्टेशनों के पास नौ परियोजनाओं को मंजूरी दी है। ये परियोजनाएँ 11.55 हेक्टेयर क्षेत्र में फैली हैं और जहांगीरपुरी, ओखला, रोहिणी, द्वारका, जनकपुरी, सुखदेव विहार, सराय काले खाँ और आनंद विहार सहित विभिन्न स्थानों पर लगभग 1,850 घर उपलब्ध कराने की योजना है। यह पहल आवास और सार्वजनिक परिवहन को जोड़ने वाले ट्रांजिट-आधारित विकास के महत्व को दर्शाती है।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "The Delhi Development Authority (DDA) was established in 1957. | दिल्ली विकास प्राधिकरण (DDA) की स्थापना 1957 में हुई थी।",
+                        "The National Capital Region Planning Board Act was enacted in 1985. | राष्ट्रीय राजधानी क्षेत्र योजना बोर्ड अधिनियम 1985 में लागू किया गया था।",
+                        "Transit-oriented development promotes compact urban development around public transport stations. | ट्रांजिट-आधारित विकास सार्वजनिक परिवहन स्टेशनों के आसपास सघन शहरी विकास को बढ़ावा देता है।",
+                        "The Delhi Metro began its operations in December 2002. | दिल्ली मेट्रो ने दिसंबर 2002 में अपना संचालन शुरू किया था।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Which authority cleared the nine development projects in Delhi? | दिल्ली में नौ विकास परियोजनाओं को किस प्राधिकरण ने मंजूरी दी?",
+                            "options": [
+                                "Delhi Development Authority | दिल्ली विकास प्राधिकरण",
+                                "NITI Aayog | नीति आयोग",
+                                "CPCB | केंद्रीय प्रदूषण नियंत्रण बोर्ड",
+                                "SEBI | भारतीय प्रतिभूति और विनिमय बोर्ड"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "How many homes are planned under the nine projects? | नौ परियोजनाओं के तहत कितने घर बनाने की योजना है?",
+                            "options": [
+                                "1,850",
+                                "850",
+                                "2,500",
+                                "5,000"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Across how much land are the projects spread? | ये परियोजनाएँ कितने क्षेत्र में फैली हैं?",
+                            "options": [
+                                "11.55 hectares",
+                                "5.5 hectares",
+                                "20 hectares",
+                                "25 hectares"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "In which year was DDA established? | DDA की स्थापना किस वर्ष हुई थी?",
+                            "options": [
+                                "1957",
+                                "1947",
+                                "1965",
+                                "1975"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "What is the main idea behind transit-oriented development? | ट्रांजिट-आधारित विकास का मुख्य विचार क्या है?",
+                            "options": [
+                                "Developing housing and facilities around public transport | सार्वजनिक परिवहन के आसपास आवास और सुविधाओं का विकास",
+                                "Promoting private vehicles only | केवल निजी वाहनों को बढ़ावा देना",
+                                "Reducing public transport services | सार्वजनिक परिवहन सेवाएँ कम करना",
+                                "Building only industrial areas | केवल औद्योगिक क्षेत्र बनाना"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "id": 10,
+                    "category": "Climate and Meteorology",
+                    "title": "Pune Records Its Hottest December Day in 130 Years as Temperature Touches 34.5°C | पुणे में 130 वर्षों का सबसे गर्म दिसंबर दिन, तापमान 34.5 डिग्री सेल्सियस पहुँचा",
+                    "summary": "Pune recorded a maximum temperature of 34.5°C at Shivajinagar, marking its hottest December day in approximately 130 years. According to India Meteorological Department data, the previous comparable record was recorded in December 1896, when the temperature reached 35°C. The unusual temperature highlights the importance of weather monitoring and understanding changing climate patterns. | पुणे के शिवाजीनगर में अधिकतम तापमान 34.5 डिग्री सेल्सियस दर्ज किया गया, जो लगभग 130 वर्षों में दिसंबर का सबसे गर्म दिन रहा। भारत मौसम विज्ञान विभाग के आँकड़ों के अनुसार, इससे पहले दिसंबर 1896 में तापमान 35 डिग्री सेल्सियस तक पहुँचा था। असामान्य तापमान मौसम की निगरानी और बदलते जलवायु पैटर्न को समझने के महत्व को दर्शाता है।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "The India Meteorological Department (IMD) was established on 15 January 1875. | भारत मौसम विज्ञान विभाग (IMD) की स्थापना 15 जनवरी 1875 को हुई थी।",
+                        "The headquarters of IMD is located in New Delhi. | IMD का मुख्यालय नई दिल्ली में स्थित है।",
+                        "A heatwave is a period of abnormally high temperatures compared with the normal climatic conditions of a region. | लू या हीटवेव किसी क्षेत्र की सामान्य जलवायु परिस्थितियों की तुलना में असामान्य रूप से अधिक तापमान की अवधि होती है।",
+                        "The World Meteorological Organization (WMO) was established in 1950. | विश्व मौसम विज्ञान संगठन (WMO) की स्थापना 1950 में हुई थी।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "What maximum temperature was recorded at Shivajinagar in Pune? | पुणे के शिवाजीनगर में अधिकतम कितना तापमान दर्ज किया गया?",
+                            "options": [
+                                "34.5°C",
+                                "30.5°C",
+                                "32°C",
+                                "36°C"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Approximately how many years of December temperature records were highlighted in the report? | रिपोर्ट में लगभग कितने वर्षों के दिसंबर तापमान रिकॉर्ड का उल्लेख किया गया?",
+                            "options": [
+                                "130 years | 130 वर्ष",
+                                "50 years | 50 वर्ष",
+                                "75 years | 75 वर्ष",
+                                "100 years | 100 वर्ष"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Which organisation provided the temperature data? | तापमान के आँकड़े किस संगठन ने उपलब्ध कराए?",
+                            "options": [
+                                "India Meteorological Department | भारत मौसम विज्ञान विभाग",
+                                "Central Pollution Control Board | केंद्रीय प्रदूषण नियंत्रण बोर्ड",
+                                "ISRO | भारतीय अंतरिक्ष अनुसंधान संगठन",
+                                "NITI Aayog | नीति आयोग"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "When was the IMD established? | IMD की स्थापना कब हुई थी?",
+                            "options": [
+                                "15 January 1875",
+                                "15 August 1947",
+                                "26 January 1950",
+                                "1 April 1901"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "In which year was the World Meteorological Organization established? | विश्व मौसम विज्ञान संगठन की स्थापना किस वर्ष हुई थी?",
+                            "options": [
+                                "1950",
+                                "1945",
+                                "1960",
+                                "1972"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                }
+            ]
         }
     ]
 }
