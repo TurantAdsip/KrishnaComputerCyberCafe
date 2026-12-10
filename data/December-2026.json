@@ -6012,6 +6012,674 @@
                     ]
                 }
             ]
+        },
+         {
+            "id": "2026-12-10",
+            "date": "10 December 2026",
+            "totalNews": 10,
+            "description": "Daily Current Affairs for 10 December 2026 from The Indian Express for UPSC, SSC, Banking, Railway, Defence and other competitive examinations.",
+            "news": [
+                {
+                    "id": 1,
+                    "category": "Environment and Marine Biodiversity",
+                    "title": "Scientists Discover New Violet-Blue Coral Species in Lakshadweep | वैज्ञानिकों ने लक्षद्वीप में नई बैंगनी-नीली मूंगा प्रजाति की खोज की",
+                    "summary": "Scientists from the Zoological Survey of India (ZSI) have discovered a new coral species named Blastomussa angularis near Bangaram Island in Lakshadweep. The coral was found at a depth of approximately 35 metres and is the first recorded species of its genus in Lakshadweep. It is the sixth known living species of its group worldwide. The discovery highlights India's rich marine biodiversity and the importance of coral reef conservation amid climate change and marine heatwaves. | भारतीय प्राणी सर्वेक्षण (ZSI) के वैज्ञानिकों ने लक्षद्वीप के बंगाराम द्वीप के पास Blastomussa angularis नामक नई मूंगा प्रजाति की खोज की है। यह मूंगा लगभग 35 मीटर की गहराई पर पाया गया और लक्षद्वीप में इस समूह की पहली दर्ज प्रजाति है। यह दुनिया में इस समूह की छठी ज्ञात जीवित प्रजाति है। यह खोज भारत की समुद्री जैव विविधता और जलवायु परिवर्तन तथा समुद्री हीटवेव के बीच मूंगा चट्टानों के संरक्षण के महत्व को दर्शाती है।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "The Zoological Survey of India (ZSI) was established in 1916. | भारतीय प्राणी सर्वेक्षण (ZSI) की स्थापना 1916 में हुई थी।",
+                        "Lakshadweep is India's smallest Union Territory by area. | लक्षद्वीप क्षेत्रफल के आधार पर भारत का सबसे छोटा केंद्र शासित प्रदेश है।",
+                        "Coral reefs are often called the rainforests of the sea. | मूंगा चट्टानों को अक्सर समुद्र का वर्षावन कहा जाता है।",
+                        "Bangaram Island is part of the Lakshadweep archipelago. | बंगाराम द्वीप लक्षद्वीप द्वीपसमूह का हिस्सा है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "What is the scientific name of the newly discovered coral species? | नई खोजी गई मूंगा प्रजाति का वैज्ञानिक नाम क्या है?",
+                            "options": [
+                                "Blastomussa angularis",
+                                "Acropora cervicornis",
+                                "Montipora digitata",
+                                "Porites lutea"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Where was the new coral species discovered? | नई मूंगा प्रजाति की खोज कहाँ हुई?",
+                            "options": [
+                                "Lakshadweep | लक्षद्वीप",
+                                "Andaman and Nicobar Islands | अंडमान और निकोबार द्वीपसमूह",
+                                "Gulf of Kutch | कच्छ की खाड़ी",
+                                "Chilika Lake | चिलिका झील"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Which organisation's scientists discovered the coral? | किस संगठन के वैज्ञानिकों ने मूंगे की खोज की?",
+                            "options": [
+                                "ZSI",
+                                "ISRO",
+                                "ICAR",
+                                "DRDO"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "At approximately what depth was the coral discovered? | मूंगे की खोज लगभग कितनी गहराई पर हुई?",
+                            "options": [
+                                "35 metres | 35 मीटर",
+                                "10 metres | 10 मीटर",
+                                "50 metres | 50 मीटर",
+                                "100 metres | 100 मीटर"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "In which year was the Zoological Survey of India established? | भारतीय प्राणी सर्वेक्षण की स्थापना किस वर्ष हुई थी?",
+                            "options": [
+                                "1916",
+                                "1920",
+                                "1947",
+                                "1952"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "id": 2,
+                    "category": "Railways and Public Transport",
+                    "title": "Railways Restores Meal Opt-Out Option in Vande Bharat Trains | रेलवे ने वंदे भारत ट्रेनों में भोजन न लेने का विकल्प फिर से शुरू किया",
+                    "summary": "Indian Railways has restored the option for passengers to opt out of meals on Vande Bharat Chair Car trains following criticism of its revised catering policy. The earlier policy introduced default meal selection, automatically adding catering charges to ticket prices. The revised decision allows passengers to choose whether they want food services. The Railway Board also plans to engage reputed hotel, airline and institutional caterers to improve food quality and hygiene. | भारतीय रेलवे ने नई कैटरिंग नीति की आलोचना के बाद वंदे भारत चेयर कार ट्रेनों में यात्रियों के लिए भोजन न लेने का विकल्प फिर से शुरू कर दिया है। पहले की नीति में भोजन को डिफॉल्ट रूप से शामिल किया गया था, जिससे टिकट की कीमत में भोजन शुल्क अपने आप जुड़ जाता था। संशोधित निर्णय के तहत यात्री भोजन लेने या न लेने का विकल्प चुन सकेंगे। रेलवे बोर्ड भोजन की गुणवत्ता और स्वच्छता सुधारने के लिए प्रतिष्ठित होटल, एयरलाइन और संस्थागत कैटरर्स को भी शामिल करने की योजना बना रहा है।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "The first Vande Bharat Express was introduced in February 2019 between New Delhi and Varanasi. | पहली वंदे भारत एक्सप्रेस फरवरी 2019 में नई दिल्ली और वाराणसी के बीच शुरू हुई थी।",
+                        "Indian Railways operates under the Ministry of Railways. | भारतीय रेलवे रेल मंत्रालय के अंतर्गत कार्य करता है।",
+                        "IRCTC stands for Indian Railway Catering and Tourism Corporation. | IRCTC का पूरा नाम इंडियन रेलवे कैटरिंग एंड टूरिज्म कॉर्पोरेशन है।",
+                        "The Railway Board is the apex administrative body of Indian Railways. | रेलवे बोर्ड भारतीय रेलवे का सर्वोच्च प्रशासनिक निकाय है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Which train service is associated with the restored meal opt-out facility? | भोजन न लेने की बहाल सुविधा किस ट्रेन सेवा से संबंधित है?",
+                            "options": [
+                                "Vande Bharat Express",
+                                "Rajdhani Express",
+                                "Shatabdi Express",
+                                "Duronto Express"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Which organisation handles railway catering and tourism services? | रेलवे की कैटरिंग और पर्यटन सेवाओं का संचालन कौन करता है?",
+                            "options": [
+                                "IRCTC",
+                                "NHAI",
+                                "RBI",
+                                "SEBI"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "What does the restored opt-out option allow passengers to do? | बहाल किया गया ऑप्ट-आउट विकल्प यात्रियों को क्या सुविधा देता है?",
+                            "options": [
+                                "Travel without selecting a meal | भोजन चुने बिना यात्रा करना",
+                                "Travel without a ticket | बिना टिकट यात्रा करना",
+                                "Change the train route | ट्रेन का मार्ग बदलना",
+                                "Avoid paying railway taxes | रेलवे करों से बचना"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "In which year was the first Vande Bharat Express introduced? | पहली वंदे भारत एक्सप्रेस किस वर्ष शुरू हुई थी?",
+                            "options": [
+                                "2019",
+                                "2016",
+                                "2021",
+                                "2023"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Which ministry administers Indian Railways? | भारतीय रेलवे का प्रशासन कौन-सा मंत्रालय करता है?",
+                            "options": [
+                                "Ministry of Railways | रेल मंत्रालय",
+                                "Ministry of Road Transport | सड़क परिवहन मंत्रालय",
+                                "Ministry of Commerce | वाणिज्य मंत्रालय",
+                                "Ministry of Civil Aviation | नागरिक उड्डयन मंत्रालय"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "id": 3,
+                    "category": "International Relations and Diplomacy",
+                    "title": "PM Narendra Modi Begins Visit to Czech Republic, Defence and Trade on Agenda | प्रधानमंत्री नरेंद्र मोदी की चेक गणराज्य यात्रा शुरू, रक्षा और व्यापार एजेंडे में शामिल",
+                    "summary": "Prime Minister Narendra Modi is visiting the Czech Republic, becoming the first Indian Prime Minister to visit the Central European country since its formation in 1993. During the two-day visit to Prague, he is scheduled to meet Czech Prime Minister Andrej Babiš and President Petr Pavel. Discussions are expected to focus on trade, investment, defence, aerospace, innovation, higher education and research. The visit aims to strengthen India-Czech bilateral relations. | प्रधानमंत्री नरेंद्र मोदी चेक गणराज्य की यात्रा पर हैं। 1993 में इस देश के गठन के बाद वे वहाँ जाने वाले पहले भारतीय प्रधानमंत्री हैं। प्राग की दो दिवसीय यात्रा के दौरान उनकी मुलाकात चेक प्रधानमंत्री आंद्रेज बाबिश और राष्ट्रपति पेट्र पावेल से निर्धारित है। वार्ता में व्यापार, निवेश, रक्षा, एयरोस्पेस, नवाचार, उच्च शिक्षा और अनुसंधान पर ध्यान दिया जाएगा। इस यात्रा का उद्देश्य भारत और चेक गणराज्य के द्विपक्षीय संबंधों को मजबूत करना है।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "Prague is the capital of the Czech Republic. | प्राग चेक गणराज्य की राजधानी है।",
+                        "The Czech Republic is located in Central Europe. | चेक गणराज्य मध्य यूरोप में स्थित है।",
+                        "The Czech Republic became an independent country in 1993 after the peaceful dissolution of Czechoslovakia. | चेक गणराज्य 1993 में चेकोस्लोवाकिया के शांतिपूर्ण विभाजन के बाद स्वतंत्र देश बना।",
+                        "India and the Czech Republic maintain diplomatic relations. | भारत और चेक गणराज्य के बीच राजनयिक संबंध हैं।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Which country is Prime Minister Narendra Modi visiting? | प्रधानमंत्री नरेंद्र मोदी किस देश की यात्रा पर हैं?",
+                            "options": [
+                                "Czech Republic | चेक गणराज्य",
+                                "Poland | पोलैंड",
+                                "Hungary | हंगरी",
+                                "Austria | ऑस्ट्रिया"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "What is the capital of the Czech Republic? | चेक गणराज्य की राजधानी क्या है?",
+                            "options": [
+                                "Prague | प्राग",
+                                "Vienna | वियना",
+                                "Warsaw | वारसॉ",
+                                "Budapest | बुडापेस्ट"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "In which year was the Czech Republic formed as an independent country? | चेक गणराज्य एक स्वतंत्र देश के रूप में किस वर्ष बना?",
+                            "options": [
+                                "1993",
+                                "1989",
+                                "1991",
+                                "2000"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Who is the President of the Czech Republic mentioned in the report? | रिपोर्ट में चेक गणराज्य के राष्ट्रपति के रूप में किसका उल्लेख है?",
+                            "options": [
+                                "Petr Pavel",
+                                "Andrej Babiš",
+                                "Miloš Zeman",
+                                "Václav Havel"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "In which region of Europe is the Czech Republic located? | चेक गणराज्य यूरोप के किस क्षेत्र में स्थित है?",
+                            "options": [
+                                "Central Europe | मध्य यूरोप",
+                                "Northern Europe | उत्तरी यूरोप",
+                                "Southern Europe | दक्षिणी यूरोप",
+                                "Western Europe | पश्चिमी यूरोप"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "id": 4,
+                    "category": "Science and Technology",
+                    "title": "Air India Becomes First Indian Airline to Operate Airbus A350-1000 | एयर इंडिया एयरबस A350-1000 संचालित करने वाली पहली भारतीय एयरलाइन बनी",
+                    "summary": "Air India has inducted its first Airbus A350-1000 aircraft, becoming the first Indian airline to receive the European aircraft manufacturer's flagship wide-body aircraft. The aircraft represents an important development in India's long-haul aviation sector and is expected to strengthen the airline's international operations. The induction also reflects the modernisation of India's aviation industry and its growing global connectivity. | एयर इंडिया ने अपना पहला एयरबस A350-1000 विमान बेड़े में शामिल किया है और इस यूरोपीय विमान निर्माता के प्रमुख वाइड-बॉडी विमान को प्राप्त करने वाली पहली भारतीय एयरलाइन बन गई है। यह विमान भारत के लंबी दूरी के विमानन क्षेत्र में एक महत्वपूर्ण विकास है और इससे एयरलाइन के अंतरराष्ट्रीय संचालन को मजबूती मिलने की उम्मीद है। यह भारत के विमानन उद्योग के आधुनिकीकरण और वैश्विक संपर्क में वृद्धि को भी दर्शाता है।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "Airbus is a European multinational aerospace company. | एयरबस एक यूरोपीय बहुराष्ट्रीय एयरोस्पेस कंपनी है।",
+                        "The Airbus A350 is a wide-body, long-range passenger aircraft family. | एयरबस A350 लंबी दूरी का वाइड-बॉडी यात्री विमान परिवार है।",
+                        "Air India was founded in 1932 by J. R. D. Tata as Tata Airlines. | एयर इंडिया की स्थापना 1932 में जे. आर. डी. टाटा ने टाटा एयरलाइंस के रूप में की थी।",
+                        "The Directorate General of Civil Aviation (DGCA) regulates civil aviation safety in India. | नागरिक उड्डयन महानिदेशालय (DGCA) भारत में नागरिक विमानन सुरक्षा का नियमन करता है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Which Indian airline inducted the Airbus A350-1000? | किस भारतीय एयरलाइन ने एयरबस A350-1000 को अपने बेड़े में शामिल किया?",
+                            "options": [
+                                "Air India",
+                                "IndiGo",
+                                "SpiceJet",
+                                "Akasa Air"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Airbus is headquartered in which country? | एयरबस का मुख्यालय किस देश में है?",
+                            "options": [
+                                "Netherlands | नीदरलैंड",
+                                "India | भारत",
+                                "Japan | जापान",
+                                "Canada | कनाडा"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "What type of aircraft is the Airbus A350? | एयरबस A350 किस प्रकार का विमान है?",
+                            "options": [
+                                "Wide-body long-range aircraft | वाइड-बॉडी लंबी दूरी का विमान",
+                                "Fighter aircraft | लड़ाकू विमान",
+                                "Helicopter | हेलीकॉप्टर",
+                                "Cargo drone | कार्गो ड्रोन"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "In which year was Air India founded? | एयर इंडिया की स्थापना किस वर्ष हुई थी?",
+                            "options": [
+                                "1932",
+                                "1947",
+                                "1950",
+                                "1962"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Which organisation regulates civil aviation safety in India? | भारत में नागरिक विमानन सुरक्षा का नियमन कौन करता है?",
+                            "options": [
+                                "DGCA",
+                                "ISRO",
+                                "DRDO",
+                                "NITI Aayog"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "id": 5,
+                    "category": "International Relations and West Asia",
+                    "title": "Israel's Knesset Faces Government Formation Vote as Gadi Eisenkot Seeks Power | गादी आइज़ेनकोट की सरकार गठन की कोशिश के बीच इजराइल की संसद में मतदान",
+                    "summary": "Israel's Knesset is scheduled to consider the formation of a government led by Yashar Party leader Gadi Eisenkot. Prime Minister Benjamin Netanyahu has called for a protest outside the parliament against the proposed government formation. The political development highlights the importance of coalition-building and parliamentary confidence in Israel's parliamentary system. | इजराइल की संसद नेसेट में याशर पार्टी के नेता गादी आइज़ेनकोट के नेतृत्व में सरकार गठन पर विचार किया जाना है। प्रधानमंत्री बेंजामिन नेतन्याहू ने प्रस्तावित सरकार गठन के विरोध में संसद के बाहर प्रदर्शन का आह्वान किया है। यह राजनीतिक घटनाक्रम इजराइल की संसदीय व्यवस्था में गठबंधन निर्माण और संसदीय विश्वास के महत्व को दर्शाता है।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "The Knesset is the unicameral parliament of Israel. | नेसेट इजराइल की एकसदनीय संसद है।",
+                        "Jerusalem is the seat of government of Israel. | यरुशलम इजराइल की सरकार का मुख्यालय है।",
+                        "Israel is located in the Middle East region of Western Asia. | इजराइल पश्चिमी एशिया के मध्य पूर्व क्षेत्र में स्थित है।",
+                        "A coalition government is formed when multiple political parties join together to govern. | गठबंधन सरकार तब बनती है जब कई राजनीतिक दल मिलकर शासन करते हैं।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "What is the name of Israel's parliament? | इजराइल की संसद का नाम क्या है?",
+                            "options": [
+                                "Knesset | नेसेट",
+                                "Duma | ड्यूमा",
+                                "Diet | डायट",
+                                "Congress | कांग्रेस"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Which leader is associated with the proposed government formation? | प्रस्तावित सरकार गठन से किस नेता का नाम जुड़ा है?",
+                            "options": [
+                                "Gadi Eisenkot",
+                                "Benjamin Netanyahu",
+                                "Isaac Herzog",
+                                "Yair Lapid"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Which political system is associated with Israel's Knesset? | इजराइल की नेसेट किस संसदीय व्यवस्था से संबंधित है?",
+                            "options": [
+                                "Unicameral legislature | एकसदनीय विधायिका",
+                                "Bicameral legislature | द्विसदनीय विधायिका",
+                                "Military council | सैन्य परिषद",
+                                "Federal senate only | केवल संघीय सीनेट"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "In which region is Israel located? | इजराइल किस क्षेत्र में स्थित है?",
+                            "options": [
+                                "Western Asia | पश्चिमी एशिया",
+                                "South Asia | दक्षिण एशिया",
+                                "Central Asia | मध्य एशिया",
+                                "Eastern Europe | पूर्वी यूरोप"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "What is a coalition government? | गठबंधन सरकार क्या होती है?",
+                            "options": [
+                                "A government formed by multiple political parties | कई राजनीतिक दलों द्वारा बनाई गई सरकार",
+                                "A government formed only by the army | केवल सेना द्वारा बनाई गई सरकार",
+                                "A government without a parliament | संसद के बिना सरकार",
+                                "A government formed by foreign countries | विदेशी देशों द्वारा बनाई गई सरकार"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "id": 6,
+                    "category": "Disaster Management and Meteorology",
+                    "title": "Cyclone Kaani Intensifies, Sri Lanka Evacuates Residents and Maldives Issues White Alert | चक्रवात कानी तेज हुआ, श्रीलंका ने लोगों को सुरक्षित स्थानों पर पहुँचाया और मालदीव ने व्हाइट अलर्ट जारी किया",
+                    "summary": "Cyclone Kaani has intensified over the Indian Ocean region, prompting Sri Lanka to evacuate more than 2,400 people and move them to safer shelters. The storm is also approaching the Maldives, where authorities have issued a white alert. According to the India Meteorological Department, the cyclone is expected to move towards the Maldives with maximum sustained wind speeds of 110–120 kmph and gusts up to 130 kmph. The situation highlights the importance of regional disaster preparedness and early-warning systems. | हिंद महासागर क्षेत्र में चक्रवात कानी की तीव्रता बढ़ने के कारण श्रीलंका ने 2,400 से अधिक लोगों को सुरक्षित स्थानों पर पहुँचाया है। यह तूफान मालदीव की ओर भी बढ़ रहा है, जहाँ अधिकारियों ने व्हाइट अलर्ट जारी किया है। भारत मौसम विज्ञान विभाग के अनुसार, चक्रवात के मालदीव की ओर बढ़ने की संभावना है और इसकी अधिकतम निरंतर हवा की गति 110–120 किमी प्रति घंटा तथा झोंकों की गति 130 किमी प्रति घंटा तक हो सकती है। यह स्थिति क्षेत्रीय आपदा तैयारी और पूर्व चेतावनी प्रणालियों के महत्व को दर्शाती है।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "The India Meteorological Department (IMD) was established on 15 January 1875. | भारत मौसम विज्ञान विभाग (IMD) की स्थापना 15 जनवरी 1875 को हुई थी।",
+                        "The Indian Ocean is the third-largest ocean in the world. | हिंद महासागर दुनिया का तीसरा सबसे बड़ा महासागर है।",
+                        "A cyclone is a large rotating storm system around a low-pressure centre. | चक्रवात कम दबाव वाले केंद्र के चारों ओर घूमने वाली विशाल तूफानी प्रणाली है।",
+                        "The National Disaster Management Authority (NDMA) was established in 2005. | राष्ट्रीय आपदा प्रबंधन प्राधिकरण (NDMA) की स्थापना 2005 में हुई थी।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Which cyclone is approaching the Maldives? | मालदीव की ओर कौन-सा चक्रवात बढ़ रहा है?",
+                            "options": [
+                                "Cyclone Kaani | चक्रवात कानी",
+                                "Cyclone Mocha | चक्रवात मोचा",
+                                "Cyclone Biparjoy | चक्रवात बिपरजॉय",
+                                "Cyclone Tauktae | चक्रवात ताउते"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Which country evacuated more than 2,400 people due to Cyclone Kaani? | चक्रवात कानी के कारण किस देश ने 2,400 से अधिक लोगों को सुरक्षित स्थानों पर पहुँचाया?",
+                            "options": [
+                                "Sri Lanka | श्रीलंका",
+                                "India | भारत",
+                                "Bangladesh | बांग्लादेश",
+                                "Myanmar | म्यांमार"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Which country issued a white alert? | किस देश ने व्हाइट अलर्ट जारी किया?",
+                            "options": [
+                                "Maldives | मालदीव",
+                                "Nepal | नेपाल",
+                                "Bhutan | भूटान",
+                                "Thailand | थाईलैंड"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "What is the maximum sustained wind speed forecast for Cyclone Kaani? | चक्रवात कानी के लिए अधिकतम निरंतर हवा की गति कितनी बताई गई है?",
+                            "options": [
+                                "110–120 kmph",
+                                "40–50 kmph",
+                                "60–70 kmph",
+                                "150–160 kmph"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "In which year was IMD established? | IMD की स्थापना किस वर्ष हुई थी?",
+                            "options": [
+                                "1875",
+                                "1885",
+                                "1901",
+                                "1947"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "id": 7,
+                    "category": "Urban Development and Renewable Energy",
+                    "title": "Mumbai's Deonar Waste-to-Energy Plant to Generate 8 MW Electricity | मुंबई का देवनार वेस्ट-टू-एनर्जी प्लांट 8 मेगावाट बिजली उत्पन्न करेगा",
+                    "summary": "The Brihanmumbai Municipal Corporation (BMC) is developing a waste-to-energy plant at the Deonar dumping ground in Mumbai. The Rs 648-crore project is expected to process 600–800 tonnes of garbage daily and generate approximately 8 MW of electricity. Its trial run is expected to begin on December 25, 2026, while full operations are planned for the first half of 2027. The surplus electricity may be sold to Adani Electricity after the Maharashtra Electricity Regulatory Commission determines the tariff. | बृहन्मुंबई नगर निगम (BMC) मुंबई के देवनार डंपिंग ग्राउंड में वेस्ट-टू-एनर्जी प्लांट विकसित कर रहा है। 648 करोड़ रुपये की इस परियोजना में प्रतिदिन 600–800 टन कचरे का प्रसंस्करण करके लगभग 8 मेगावाट बिजली उत्पन्न करने की योजना है। इसका परीक्षण 25 दिसंबर 2026 से शुरू होने की उम्मीद है, जबकि पूर्ण संचालन 2027 की पहली छमाही में प्रस्तावित है। महाराष्ट्र विद्युत नियामक आयोग द्वारा टैरिफ निर्धारित किए जाने के बाद अतिरिक्त बिजली अडानी इलेक्ट्रिसिटी को बेची जा सकती है।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "Waste-to-energy technology converts waste into usable energy such as electricity or heat. | वेस्ट-टू-एनर्जी तकनीक कचरे को बिजली या ऊष्मा जैसी उपयोगी ऊर्जा में बदलती है।",
+                        "The Brihanmumbai Municipal Corporation (BMC) is the civic body responsible for Mumbai. | बृहन्मुंबई नगर निगम (BMC) मुंबई का नगर निकाय है।",
+                        "The Maharashtra Electricity Regulatory Commission (MERC) regulates electricity-related matters in Maharashtra. | महाराष्ट्र विद्युत नियामक आयोग (MERC) महाराष्ट्र में बिजली से संबंधित मामलों का नियमन करता है।",
+                        "One megawatt (MW) is equal to one million watts. | एक मेगावाट (MW) दस लाख वाट के बराबर होता है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Where is Mumbai's proposed waste-to-energy plant located? | मुंबई का प्रस्तावित वेस्ट-टू-एनर्जी प्लांट कहाँ स्थित है?",
+                            "options": [
+                                "Deonar | देवनार",
+                                "Dharavi | धारावी",
+                                "Bandra | बांद्रा",
+                                "Colaba | कोलाबा"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "How much electricity is the plant expected to generate? | इस प्लांट से कितनी बिजली उत्पन्न होने की उम्मीद है?",
+                            "options": [
+                                "8 MW",
+                                "2 MW",
+                                "15 MW",
+                                "25 MW"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "How much garbage will the plant process daily? | यह प्लांट प्रतिदिन कितना कचरा संसाधित करेगा?",
+                            "options": [
+                                "600–800 tonnes",
+                                "100–200 tonnes",
+                                "200–300 tonnes",
+                                "1,500–2,000 tonnes"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Which organisation is developing the project? | इस परियोजना को कौन-सा संगठन विकसित कर रहा है?",
+                            "options": [
+                                "BMC",
+                                "NHAI",
+                                "DMRC",
+                                "ONGC"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Which commission will determine the electricity tariff? | बिजली का टैरिफ कौन-सा आयोग निर्धारित करेगा?",
+                            "options": [
+                                "MERC",
+                                "SEBI",
+                                "TRAI",
+                                "UPSC"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "id": 8,
+                    "category": "Health and Government Regulation",
+                    "title": "Government Directs Stem Cell Clinics Treating Autism Patients to Register | सरकार ने ऑटिज्म के मरीजों का स्टेम सेल उपचार करने वाले क्लीनिकों को पंजीकरण का निर्देश दिया",
+                    "summary": "The Union Health Ministry has directed healthcare facilities administering stem cell therapy for Autism Spectrum Disorder to register under the Ayushman Bharat Digital Mission. Clinics have also been asked to register patients who have received such treatment by January 30, 2027, and maintain their clinical records. The government has clarified that autism is not among the approved conditions for stem cell therapy. The move aims to improve medical monitoring, transparency and regulatory oversight. | केंद्रीय स्वास्थ्य मंत्रालय ने ऑटिज्म स्पेक्ट्रम डिसऑर्डर के लिए स्टेम सेल थेरेपी देने वाली स्वास्थ्य सुविधाओं को आयुष्मान भारत डिजिटल मिशन के अंतर्गत पंजीकरण कराने का निर्देश दिया है। क्लीनिकों को 30 जनवरी 2027 तक ऐसे उपचार प्राप्त कर चुके मरीजों का पंजीकरण करने और उनके चिकित्सा रिकॉर्ड सुरक्षित रखने को भी कहा गया है। सरकार ने स्पष्ट किया है कि ऑटिज्म उन स्वीकृत स्थितियों में शामिल नहीं है जिनके लिए स्टेम सेल थेरेपी दी जा सकती है। इस कदम का उद्देश्य चिकित्सा निगरानी, पारदर्शिता और नियामक व्यवस्था को बेहतर बनाना है।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "The Ministry of Health and Family Welfare is responsible for national health policy in India. | स्वास्थ्य और परिवार कल्याण मंत्रालय भारत में राष्ट्रीय स्वास्थ्य नीति के लिए जिम्मेदार है।",
+                        "The Ayushman Bharat Digital Mission aims to develop India's digital health ecosystem. | आयुष्मान भारत डिजिटल मिशन का उद्देश्य भारत के डिजिटल स्वास्थ्य तंत्र का विकास करना है।",
+                        "Stem cells have the ability to develop into different types of specialised cells. | स्टेम सेल में विभिन्न प्रकार की विशिष्ट कोशिकाओं में विकसित होने की क्षमता होती है।",
+                        "Autism Spectrum Disorder is a neurodevelopmental condition. | ऑटिज्म स्पेक्ट्रम डिसऑर्डर एक तंत्रिका-विकास संबंधी स्थिति है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Which government mission has been mentioned for clinic registration? | क्लीनिक पंजीकरण के लिए किस सरकारी मिशन का उल्लेख किया गया है?",
+                            "options": [
+                                "Ayushman Bharat Digital Mission",
+                                "National Health Mission",
+                                "PM-JAY only",
+                                "Digital India Mission"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "By which date have clinics been asked to register patients who received the therapy? | क्लीनिकों को उपचार प्राप्त कर चुके मरीजों का पंजीकरण किस तारीख तक करने को कहा गया है?",
+                            "options": [
+                                "30 January 2027",
+                                "15 August 2027",
+                                "31 December 2026",
+                                "1 April 2027"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Which condition was discussed in the report? | रिपोर्ट में किस स्थिति की चर्चा की गई?",
+                            "options": [
+                                "Autism Spectrum Disorder",
+                                "Malaria",
+                                "Tuberculosis",
+                                "Dengue"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "What is the main purpose of stem cells? | स्टेम सेल का मुख्य गुण क्या है?",
+                            "options": [
+                                "Ability to develop into specialised cells | विशिष्ट कोशिकाओं में विकसित होने की क्षमता",
+                                "Producing electricity | बिजली उत्पन्न करना",
+                                "Destroying all bacteria | सभी बैक्टीरिया नष्ट करना",
+                                "Transporting oxygen only | केवल ऑक्सीजन पहुँचाना"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Which ministry issued the registration direction? | पंजीकरण संबंधी निर्देश किस मंत्रालय ने जारी किया?",
+                            "options": [
+                                "Union Ministry of Health and Family Welfare | केंद्रीय स्वास्थ्य और परिवार कल्याण मंत्रालय",
+                                "Ministry of Education | शिक्षा मंत्रालय",
+                                "Ministry of Finance | वित्त मंत्रालय",
+                                "Ministry of Home Affairs | गृह मंत्रालय"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "id": 9,
+                    "category": "International Relations and India-Canada Relations",
+                    "title": "Canada PM Mark Carney to Skip Modi's Toronto Rally Amid Backlash Concerns | विरोध की आशंकाओं के बीच कनाडा के प्रधानमंत्री मार्क कार्नी मोदी की टोरंटो रैली में शामिल नहीं होंगे",
+                    "summary": "Canadian Prime Minister Mark Carney is expected to skip Prime Minister Narendra Modi's public rally in Toronto during the Indian leader's visit to Canada. The development comes amid efforts by both countries to reset their bilateral relationship. However, the scheduled meeting between the two leaders in Ottawa regarding trade and a proposed free trade agreement is expected to proceed. The visit highlights the importance of diplomatic engagement, economic cooperation and India-Canada relations. | कनाडा के प्रधानमंत्री मार्क कार्नी, प्रधानमंत्री नरेंद्र मोदी की कनाडा यात्रा के दौरान टोरंटो में होने वाली सार्वजनिक रैली में शामिल नहीं होंगे। यह घटनाक्रम दोनों देशों के बीच द्विपक्षीय संबंधों को फिर से बेहतर बनाने के प्रयासों के बीच आया है। हालांकि, व्यापार और प्रस्तावित मुक्त व्यापार समझौते को लेकर ओटावा में दोनों नेताओं की निर्धारित बैठक जारी रहने की उम्मीद है। यह यात्रा कूटनीतिक संवाद, आर्थिक सहयोग और भारत-कनाडा संबंधों के महत्व को दर्शाती है।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "Ottawa is the capital of Canada. | ओटावा कनाडा की राजधानी है।",
+                        "Toronto is the capital of the Canadian province of Ontario. | टोरंटो कनाडा के ओंटारियो प्रांत की राजधानी है।",
+                        "Canada is located in North America. | कनाडा उत्तरी अमेरिका में स्थित है।",
+                        "A Free Trade Agreement (FTA) aims to reduce or eliminate trade barriers between participating countries. | मुक्त व्यापार समझौते (FTA) का उद्देश्य भाग लेने वाले देशों के बीच व्यापारिक बाधाओं को कम या समाप्त करना है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Who is the Prime Minister of Canada mentioned in the report? | रिपोर्ट में कनाडा के प्रधानमंत्री के रूप में किसका उल्लेख है?",
+                            "options": [
+                                "Mark Carney",
+                                "Justin Trudeau",
+                                "Pierre Poilievre",
+                                "Stephen Harper"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Which city is the capital of Canada? | कनाडा की राजधानी कौन-सी है?",
+                            "options": [
+                                "Ottawa | ओटावा",
+                                "Toronto | टोरंटो",
+                                "Vancouver | वैंकूवर",
+                                "Montreal | मॉन्ट्रियल"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "In which city was the public rally planned? | सार्वजनिक रैली किस शहर में प्रस्तावित थी?",
+                            "options": [
+                                "Toronto | टोरंटो",
+                                "Ottawa | ओटावा",
+                                "Montreal | मॉन्ट्रियल",
+                                "Calgary | कैलगरी"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "What is the full form of FTA? | FTA का पूरा नाम क्या है?",
+                            "options": [
+                                "Free Trade Agreement",
+                                "Foreign Travel Association",
+                                "Federal Transport Authority",
+                                "Financial Tax Arrangement"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Canada is located on which continent? | कनाडा किस महाद्वीप में स्थित है?",
+                            "options": [
+                                "North America | उत्तरी अमेरिका",
+                                "Europe | यूरोप",
+                                "Asia | एशिया",
+                                "Africa | अफ्रीका"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "id": 10,
+                    "category": "Sports and International Badminton",
+                    "title": "Lakshya Sen to Compete at 2026 BWF World Tour Finals in China | लक्ष्य सेन चीन में 2026 BWF वर्ल्ड टूर फाइनल्स में प्रतिस्पर्धा करेंगे",
+                    "summary": "Indian badminton player Lakshya Sen is scheduled to compete against Thailand's Kunlavut Vitidsarn in the men's singles event at the 2026 BWF World Tour Finals. The tournament is being held from December 9 to 13 at the Hangzhou Olympic Sports Centre Gymnasium in Hangzhou, China. The event brings together leading badminton players and provides an important international platform for competition. | भारतीय बैडमिंटन खिलाड़ी लक्ष्य सेन 2026 BWF वर्ल्ड टूर फाइनल्स के पुरुष एकल मुकाबले में थाईलैंड के कुनलावुत वितिदसर्न के खिलाफ खेलने वाले हैं। यह टूर्नामेंट 9 से 13 दिसंबर तक चीन के हांगझोउ स्थित हांगझोउ ओलंपिक स्पोर्ट्स सेंटर जिम्नेजियम में आयोजित हो रहा है। इस प्रतियोगिता में प्रमुख बैडमिंटन खिलाड़ी हिस्सा लेते हैं और यह अंतरराष्ट्रीय स्तर पर प्रतिस्पर्धा का महत्वपूर्ण मंच है।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "The Badminton World Federation (BWF) is the international governing body for badminton. | बैडमिंटन वर्ल्ड फेडरेशन (BWF) बैडमिंटन की अंतरराष्ट्रीय शासी संस्था है।",
+                        "The headquarters of BWF is located in Kuala Lumpur, Malaysia. | BWF का मुख्यालय कुआलालंपुर, मलेशिया में स्थित है।",
+                        "Badminton became an official Olympic sport at the 1992 Barcelona Olympics. | बैडमिंटन 1992 के बार्सिलोना ओलंपिक में आधिकारिक ओलंपिक खेल बना।",
+                        "Hangzhou is a city in China's Zhejiang Province. | हांगझोउ चीन के झेजियांग प्रांत का एक शहर है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Which Indian player is participating in the BWF World Tour Finals? | BWF वर्ल्ड टूर फाइनल्स में कौन-सा भारतीय खिलाड़ी भाग ले रहा है?",
+                            "options": [
+                                "Lakshya Sen | लक्ष्य सेन",
+                                "Kidambi Srikanth | किदांबी श्रीकांत",
+                                "HS Prannoy | एच. एस. प्रणय",
+                                "Satwiksairaj Rankireddy | सात्विकसाईराज रंकीरेड्डी"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Against which player is Lakshya Sen scheduled to compete? | लक्ष्य सेन का मुकाबला किस खिलाड़ी से निर्धारित है?",
+                            "options": [
+                                "Kunlavut Vitidsarn",
+                                "Viktor Axelsen",
+                                "Lee Zii Jia",
+                                "Anthony Ginting"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "In which country is the 2026 BWF World Tour Finals being held? | 2026 BWF वर्ल्ड टूर फाइनल्स किस देश में आयोजित हो रहा है?",
+                            "options": [
+                                "China | चीन",
+                                "Japan | जापान",
+                                "Thailand | थाईलैंड",
+                                "Malaysia | मलेशिया"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "What is the international governing body of badminton? | बैडमिंटन की अंतरराष्ट्रीय शासी संस्था कौन-सी है?",
+                            "options": [
+                                "BWF",
+                                "FIFA",
+                                "ICC",
+                                "FIBA"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "In which year did badminton become an official Olympic sport? | बैडमिंटन किस वर्ष आधिकारिक ओलंपिक खेल बना?",
+                            "options": [
+                                "1992",
+                                "1988",
+                                "1996",
+                                "2000"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                }
+            ]
         }
     ]
 }
