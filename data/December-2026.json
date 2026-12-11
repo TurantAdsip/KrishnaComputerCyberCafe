@@ -1,5 +1,5 @@
 {
-    "month": "October 2026",
+    "month": "December 2026",
     "days": [
           {
             "id": "2026-12-01",
@@ -6674,6 +6674,674 @@
                                 "1988",
                                 "1996",
                                 "2000"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                }
+            ]
+        },
+          {
+            "id": "2026-12-11",
+            "date": "11 December 2026",
+            "totalNews": 10,
+            "description": "Daily Current Affairs for 11 December 2026 from The Indian Express for UPSC, SSC, Banking, Railway, Defence and other competitive examinations.",
+            "news": [
+                {
+                    "id": 1,
+                    "category": "Indian Polity and Governance",
+                    "title": "Kerala Assembly Becomes First State Legislature to Reject Delimitation Bill | केरल विधानसभा परिसीमन विधेयक को अस्वीकार करने वाली पहली राज्य विधानसभा बनी",
+                    "summary": "The Kerala Legislative Assembly has rejected the Centre's resolution seeking ratification of the Constitution (132nd Amendment) Bill, 2026. Kerala became the first state legislature in India to reject the proposed constitutional amendment. The Bill is linked to delimitation of electoral constituencies and 33% reservation for women in legislative bodies. Under Article 368(2) of the Constitution, the amendment requires ratification by at least half of the state legislatures before it can be presented to the President for assent. | केरल विधानसभा ने संविधान (132वाँ संशोधन) विधेयक, 2026 के अनुमोदन संबंधी केंद्र सरकार के प्रस्ताव को अस्वीकार कर दिया है। इसके साथ ही केरल इस प्रस्तावित संवैधानिक संशोधन को अस्वीकार करने वाली भारत की पहली राज्य विधानसभा बन गई है। यह विधेयक निर्वाचन क्षेत्रों के परिसीमन और विधायी संस्थाओं में महिलाओं के लिए 33% आरक्षण से संबंधित है। संविधान के अनुच्छेद 368(2) के तहत राष्ट्रपति की स्वीकृति के लिए भेजे जाने से पहले कम से कम आधे राज्यों की विधानसभाओं का अनुमोदन आवश्यक है।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "Article 368 of the Indian Constitution deals with the power and procedure for constitutional amendments. | भारतीय संविधान का अनुच्छेद 368 संवैधानिक संशोधन की शक्ति और प्रक्रिया से संबंधित है।",
+                        "The Constitution of India came into force on 26 January 1950. | भारत का संविधान 26 जनवरी 1950 को लागू हुआ था।",
+                        "The Kerala Legislative Assembly is the unicameral legislature of Kerala. | केरल विधानसभा केरल की एकसदनीय विधायिका है।",
+                        "The 73rd and 74th Constitutional Amendments are related to Panchayati Raj and urban local bodies respectively. | 73वाँ और 74वाँ संविधान संशोधन क्रमशः पंचायती राज और शहरी स्थानीय निकायों से संबंधित हैं।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Which state became the first to reject the Constitution (132nd Amendment) Bill, 2026? | संविधान (132वाँ संशोधन) विधेयक, 2026 को अस्वीकार करने वाला पहला राज्य कौन-सा बना?",
+                            "options": [
+                                "Kerala | केरल",
+                                "Rajasthan | राजस्थान",
+                                "Maharashtra | महाराष्ट्र",
+                                "Bihar | बिहार"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Which Article deals with the amendment of the Indian Constitution? | भारतीय संविधान में संशोधन किस अनुच्छेद के अंतर्गत किया जाता है?",
+                            "options": [
+                                "Article 368 | अनुच्छेद 368",
+                                "Article 356 | अनुच्छेद 356",
+                                "Article 370 | अनुच्छेद 370",
+                                "Article 324 | अनुच्छेद 324"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "What percentage of seats for women is associated with the proposed Bill? | प्रस्तावित विधेयक में महिलाओं के लिए कितने प्रतिशत आरक्षण का प्रावधान है?",
+                            "options": [
+                                "33%",
+                                "25%",
+                                "40%",
+                                "50%"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "How many state legislatures must ratify the amendment at minimum? | संशोधन के लिए कम से कम कितने राज्यों की विधानसभाओं का अनुमोदन आवश्यक है?",
+                            "options": [
+                                "At least half of the states | कम से कम आधे राज्य",
+                                "All states | सभी राज्य",
+                                "One-fourth of the states | एक-चौथाई राज्य",
+                                "Only five states | केवल पाँच राज्य"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "When did the Constitution of India come into force? | भारत का संविधान कब लागू हुआ?",
+                            "options": [
+                                "26 January 1950",
+                                "15 August 1947",
+                                "26 November 1949",
+                                "2 October 1950"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "id": 2,
+                    "category": "International Relations and West Asia",
+                    "title": "Gadi Eisenkot Becomes Israel's New Prime Minister, Ending Netanyahu's Tenure | गादी आइज़ेनकोट इजराइल के नए प्रधानमंत्री बने, नेतन्याहू का कार्यकाल समाप्त",
+                    "summary": "Gadi Eisenkot has become Israel's new Prime Minister after securing approval from the Knesset to form a government. His appointment brings an end to Benjamin Netanyahu's tenure as Prime Minister. Eisenkot, a former Chief of Staff of the Israel Defense Forces, has promised national unity and political change. His government is expected to address major national security and regional diplomatic challenges. | गादी आइज़ेनकोट ने नेसेट से सरकार गठन की मंजूरी प्राप्त करने के बाद इजराइल के नए प्रधानमंत्री का पद संभाल लिया है। उनके प्रधानमंत्री बनने के साथ बेंजामिन नेतन्याहू का कार्यकाल समाप्त हो गया है। आइज़ेनकोट इजराइल रक्षा बलों के पूर्व चीफ ऑफ स्टाफ रह चुके हैं। उन्होंने राष्ट्रीय एकता और राजनीतिक बदलाव का वादा किया है। उनकी सरकार के सामने राष्ट्रीय सुरक्षा और क्षेत्रीय कूटनीति से जुड़ी महत्वपूर्ण चुनौतियाँ होंगी।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "The Knesset is the unicameral parliament of Israel. | नेसेट इजराइल की एकसदनीय संसद है।",
+                        "Jerusalem is the seat of government of Israel. | यरुशलम इजराइल की सरकार का मुख्यालय है।",
+                        "Israel is located in Western Asia. | इजराइल पश्चिमी एशिया में स्थित है।",
+                        "The Israel Defense Forces are commonly abbreviated as IDF. | इजराइल की रक्षा सेनाओं को सामान्यतः IDF कहा जाता है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Who became the new Prime Minister of Israel? | इजराइल के नए प्रधानमंत्री कौन बने?",
+                            "options": [
+                                "Gadi Eisenkot | गादी आइज़ेनकोट",
+                                "Benjamin Netanyahu | बेंजामिन नेतन्याहू",
+                                "Isaac Herzog | इसाक हर्ज़ोग",
+                                "Yair Lapid | यायर लैपिड"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "What is the name of Israel's Parliament? | इजराइल की संसद का नाम क्या है?",
+                            "options": [
+                                "Knesset | नेसेट",
+                                "Duma | ड्यूमा",
+                                "Diet | डायट",
+                                "Congress | कांग्रेस"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Gadi Eisenkot previously served as the Chief of Staff of which organisation? | गादी आइज़ेनकोट पहले किस संगठन के चीफ ऑफ स्टाफ रह चुके हैं?",
+                            "options": [
+                                "Israel Defense Forces | इजराइल रक्षा बल",
+                                "United Nations | संयुक्त राष्ट्र",
+                                "NATO | नाटो",
+                                "European Union | यूरोपीय संघ"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "In which region is Israel located? | इजराइल किस क्षेत्र में स्थित है?",
+                            "options": [
+                                "Western Asia | पश्चिमी एशिया",
+                                "South Asia | दक्षिण एशिया",
+                                "Central Asia | मध्य एशिया",
+                                "Eastern Europe | पूर्वी यूरोप"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "What type of legislature is the Knesset? | नेसेट किस प्रकार की विधायिका है?",
+                            "options": [
+                                "Unicameral | एकसदनीय",
+                                "Bicameral | द्विसदनीय",
+                                "Federal council | संघीय परिषद",
+                                "Military council | सैन्य परिषद"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "id": 3,
+                    "category": "Sports and International Chess",
+                    "title": "Javokhir Sindarov Becomes 19th World Chess Champion, Defeats D. Gukesh | जावोखिर सिंदारोव 19वें विश्व शतरंज चैंपियन बने, डी. गुकेश को हराया",
+                    "summary": "Uzbekistan's Javokhir Sindarov has become the 19th undisputed World Chess Champion after defeating India's D. Gukesh in the World Chess Championship match held in Geneva, Switzerland. The 14-game match ended with a score of 7.5–5.5 in Sindarov's favour after the 13th game concluded in a draw. Sindarov became the first undisputed World Chess Champion from Uzbekistan. The result ended Gukesh's reign as world champion and marked a major achievement for Uzbek chess. | उज्बेकिस्तान के जावोखिर सिंदारोव ने स्विट्जरलैंड के जिनेवा में आयोजित विश्व शतरंज चैंपियनशिप मुकाबले में भारत के डी. गुकेश को हराकर 19वें निर्विवाद विश्व शतरंज चैंपियन बनने का गौरव प्राप्त किया। 14 मुकाबलों की श्रृंखला में 13वाँ गेम ड्रॉ होने के बाद सिंदारोव ने 7.5–5.5 के स्कोर से जीत हासिल की। वह उज्बेकिस्तान के पहले निर्विवाद विश्व शतरंज चैंपियन बने। इस परिणाम के साथ गुकेश का विश्व चैंपियन के रूप में कार्यकाल समाप्त हो गया।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "FIDE is the international governing body of chess. | FIDE शतरंज की अंतरराष्ट्रीय शासी संस्था है।",
+                        "FIDE stands for Fédération Internationale des Échecs. | FIDE का पूरा नाम Fédération Internationale des Échecs है।",
+                        "The headquarters of FIDE is located in Lausanne, Switzerland. | FIDE का मुख्यालय स्विट्जरलैंड के लॉज़ेन में स्थित है।",
+                        "Viswanathan Anand was India's first undisputed World Chess Champion. | विश्वनाथन आनंद भारत के पहले निर्विवाद विश्व शतरंज चैंपियन थे।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Who became the 19th World Chess Champion? | 19वें विश्व शतरंज चैंपियन कौन बने?",
+                            "options": [
+                                "Javokhir Sindarov | जावोखिर सिंदारोव",
+                                "D. Gukesh | डी. गुकेश",
+                                "Magnus Carlsen | मैग्नस कार्लसन",
+                                "Viswanathan Anand | विश्वनाथन आनंद"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Which Indian player lost the championship match? | चैंपियनशिप मुकाबले में कौन-से भारतीय खिलाड़ी हारे?",
+                            "options": [
+                                "D. Gukesh | डी. गुकेश",
+                                "R. Praggnanandhaa | आर. प्रज्ञानानंद",
+                                "Arjun Erigaisi | अर्जुन एरिगैसी",
+                                "Vidit Gujrathi | विदित गुजराती"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "In which country was the World Chess Championship match held? | विश्व शतरंज चैंपियनशिप मुकाबला किस देश में आयोजित हुआ?",
+                            "options": [
+                                "Switzerland | स्विट्जरलैंड",
+                                "Uzbekistan | उज्बेकिस्तान",
+                                "India | भारत",
+                                "Norway | नॉर्वे"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "What is the international governing body of chess? | शतरंज की अंतरराष्ट्रीय शासी संस्था कौन-सी है?",
+                            "options": [
+                                "FIDE",
+                                "FIFA",
+                                "ICC",
+                                "BWF"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "What was the final score of the match? | मुकाबले का अंतिम स्कोर क्या रहा?",
+                            "options": [
+                                "7.5–5.5",
+                                "8.5–4.5",
+                                "6.5–6.5",
+                                "9–5"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "id": 4,
+                    "category": "International Relations and Water Diplomacy",
+                    "title": "India-Bangladesh Ganga Water Treaty Reaches Expiry Date on December 11 | भारत-बांग्लादेश गंगा जल संधि 11 दिसंबर को समाप्ति की तारीख पर पहुँची",
+                    "summary": "The 30-year Ganga Water Sharing Treaty between India and Bangladesh is scheduled to expire at midnight on December 11, 2026. The treaty was signed on December 12, 1996, to regulate the sharing of Ganga waters at the Farakka Barrage during the dry season. India has highlighted its growing domestic requirements for irrigation, water supply, power generation and port operations, while Bangladesh has sought assurances for equitable water sharing. The issue has renewed discussions on bilateral water diplomacy and river management. | भारत और बांग्लादेश के बीच 30 वर्षीय गंगा जल बंटवारा संधि 11 दिसंबर 2026 की मध्यरात्रि को समाप्त होने वाली है। इस संधि पर 12 दिसंबर 1996 को हस्ताक्षर किए गए थे। इसका उद्देश्य शुष्क मौसम के दौरान फरक्का बैराज पर गंगा के जल का बंटवारा निर्धारित करना था। भारत ने सिंचाई, जल आपूर्ति, बिजली उत्पादन और बंदरगाह संचालन के लिए अपनी बढ़ती घरेलू आवश्यकताओं पर जोर दिया है, जबकि बांग्लादेश ने समान जल बंटवारे की गारंटी मांगी है। इस मुद्दे ने द्विपक्षीय जल कूटनीति और नदी प्रबंधन पर चर्चा को फिर से महत्वपूर्ण बना दिया है।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "The Ganga Water Sharing Treaty was signed on 12 December 1996. | गंगा जल बंटवारा संधि पर 12 दिसंबर 1996 को हस्ताक्षर किए गए थे।",
+                        "The Farakka Barrage is located in West Bengal. | फरक्का बैराज पश्चिम बंगाल में स्थित है।",
+                        "The Ganga originates from the Gangotri Glacier region in Uttarakhand. | गंगा नदी का उद्गम उत्तराखंड के गंगोत्री हिमनद क्षेत्र से होता है।",
+                        "The Ganga is a transboundary river flowing through India and Bangladesh. | गंगा भारत और बांग्लादेश से होकर बहने वाली एक अंतरराष्ट्रीय नदी है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Which treaty was scheduled to expire on December 11, 2026? | 11 दिसंबर 2026 को कौन-सी संधि समाप्त होने वाली थी?",
+                            "options": [
+                                "Ganga Water Sharing Treaty | गंगा जल बंटवारा संधि",
+                                "Indus Waters Treaty | सिंधु जल संधि",
+                                "Teesta Water Treaty | तीस्ता जल संधि",
+                                "Paris Agreement | पेरिस समझौता"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "In which year was the Ganga Water Sharing Treaty signed? | गंगा जल बंटवारा संधि किस वर्ष हुई थी?",
+                            "options": [
+                                "1996",
+                                "1991",
+                                "2001",
+                                "1985"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Where is the Farakka Barrage located? | फरक्का बैराज कहाँ स्थित है?",
+                            "options": [
+                                "West Bengal | पश्चिम बंगाल",
+                                "Bihar | बिहार",
+                                "Uttar Pradesh | उत्तर प्रदेश",
+                                "Assam | असम"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Which two countries are parties to the Ganga Water Sharing Treaty? | गंगा जल बंटवारा संधि किन दो देशों के बीच है?",
+                            "options": [
+                                "India and Bangladesh | भारत और बांग्लादेश",
+                                "India and Nepal | भारत और नेपाल",
+                                "India and Bhutan | भारत और भूटान",
+                                "Bangladesh and Myanmar | बांग्लादेश और म्यांमार"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "On which date was the treaty signed? | इस संधि पर किस तारीख को हस्ताक्षर हुए थे?",
+                            "options": [
+                                "12 December 1996",
+                                "15 August 1996",
+                                "26 January 1997",
+                                "2 October 1995"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "id": 5,
+                    "category": "Sports and Wrestling",
+                    "title": "Wrestler Vinesh Phogat Suspended for Six Months by Wrestling Federation of India | पहलवान विनेश फोगाट को भारतीय कुश्ती महासंघ ने छह महीने के लिए निलंबित किया",
+                    "summary": "The Wrestling Federation of India (WFI) has suspended two-time World Championships medallist Vinesh Phogat for six months over a series of disciplinary charges. The action is primarily linked to her becoming ineligible to compete in the gold medal bout at the Paris Olympics. Vinesh has questioned the decision and stated that she had not received an official suspension letter. The development has brought attention to disciplinary procedures and athlete governance in Indian wrestling. | भारतीय कुश्ती महासंघ (WFI) ने दो बार की विश्व चैंपियनशिप पदक विजेता विनेश फोगाट को कई अनुशासनात्मक आरोपों के कारण छह महीने के लिए निलंबित कर दिया है। यह कार्रवाई मुख्य रूप से पेरिस ओलंपिक में स्वर्ण पदक मुकाबले के लिए अयोग्य घोषित होने की घटना से जुड़ी है। विनेश ने इस निर्णय पर सवाल उठाया है और कहा है कि उन्हें निलंबन का आधिकारिक पत्र नहीं मिला है। इस घटनाक्रम ने भारतीय कुश्ती में अनुशासनात्मक प्रक्रियाओं और खिलाड़ियों के प्रशासन पर ध्यान आकर्षित किया है।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "The Wrestling Federation of India (WFI) is the national governing body for wrestling in India. | भारतीय कुश्ती महासंघ (WFI) भारत में कुश्ती की राष्ट्रीय शासी संस्था है।",
+                        "The International Wrestling Federation is known as United World Wrestling (UWW). | अंतरराष्ट्रीय कुश्ती महासंघ को यूनाइटेड वर्ल्ड रेसलिंग (UWW) के नाम से जाना जाता है।",
+                        "The first modern Olympic Games were held in Athens in 1896. | पहला आधुनिक ओलंपिक खेल 1896 में एथेंस में आयोजित हुआ था।",
+                        "Paris hosted the 2024 Summer Olympic Games. | पेरिस ने 2024 के ग्रीष्मकालीन ओलंपिक खेलों की मेजबानी की थी।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Which Indian wrestler was suspended for six months? | किस भारतीय पहलवान को छह महीने के लिए निलंबित किया गया?",
+                            "options": [
+                                "Vinesh Phogat | विनेश फोगाट",
+                                "Sakshi Malik | साक्षी मलिक",
+                                "Anshu Malik | अंशु मलिक",
+                                "Bajrang Punia | बजरंग पूनिया"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Which organisation suspended Vinesh Phogat? | विनेश फोगाट को किस संगठन ने निलंबित किया?",
+                            "options": [
+                                "Wrestling Federation of India | भारतीय कुश्ती महासंघ",
+                                "BCCI",
+                                "IOA",
+                                "FIFA"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "For how long was Vinesh Phogat suspended? | विनेश फोगाट को कितने समय के लिए निलंबित किया गया?",
+                            "options": [
+                                "Six months | छह महीने",
+                                "Three months | तीन महीने",
+                                "One year | एक वर्ष",
+                                "Two years | दो वर्ष"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Which organisation governs international wrestling? | अंतरराष्ट्रीय स्तर पर कुश्ती का संचालन कौन करता है?",
+                            "options": [
+                                "United World Wrestling | यूनाइटेड वर्ल्ड रेसलिंग",
+                                "FIDE",
+                                "BWF",
+                                "ICC"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Where were the 2024 Summer Olympic Games held? | 2024 के ग्रीष्मकालीन ओलंपिक खेल कहाँ आयोजित हुए थे?",
+                            "options": [
+                                "Paris | पेरिस",
+                                "Tokyo | टोक्यो",
+                                "London | लंदन",
+                                "Rome | रोम"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "id": 6,
+                    "category": "Science and Technology and Disaster Management",
+                    "title": "IITM Scientists Develop Method to Track Low-Pressure Systems Before Cyclone Formation | IITM के वैज्ञानिकों ने चक्रवात बनने से पहले निम्न दबाव प्रणालियों की पहचान करने का तरीका विकसित किया",
+                    "summary": "Scientists at the Indian Institute of Tropical Meteorology (IITM) have developed a method to track low-pressure systems over the Arabian Sea before they intensify into cyclones. The research could provide coastal authorities with additional preparation time by identifying developing weather systems at an early stage. Improved tracking of low-pressure areas can strengthen cyclone forecasting, disaster preparedness and early-warning systems. | भारतीय उष्णकटिबंधीय मौसम विज्ञान संस्थान (IITM) के वैज्ञानिकों ने अरब सागर में निम्न दबाव प्रणालियों की चक्रवात में बदलने से पहले निगरानी करने का तरीका विकसित किया है। यह शोध शुरुआती चरण में विकसित हो रही मौसम प्रणालियों की पहचान करके तटीय प्रशासन को तैयारी के लिए अतिरिक्त समय दे सकता है। निम्न दबाव वाले क्षेत्रों की बेहतर निगरानी से चक्रवात पूर्वानुमान, आपदा प्रबंधन और पूर्व चेतावनी प्रणालियों को मजबूत किया जा सकता है।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "The Indian Institute of Tropical Meteorology (IITM) is located in Pune, Maharashtra. | भारतीय उष्णकटिबंधीय मौसम विज्ञान संस्थान (IITM) महाराष्ट्र के पुणे में स्थित है।",
+                        "The India Meteorological Department (IMD) was established on 15 January 1875. | भारत मौसम विज्ञान विभाग (IMD) की स्थापना 15 जनवरी 1875 को हुई थी।",
+                        "A cyclone develops around a low-pressure centre. | चक्रवात का निर्माण निम्न दबाव वाले केंद्र के आसपास होता है।",
+                        "The Arabian Sea is part of the northern Indian Ocean. | अरब सागर उत्तरी हिंद महासागर का हिस्सा है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Which institute's scientists developed the cyclone-tracking method? | चक्रवात निगरानी की यह विधि किस संस्थान के वैज्ञानिकों ने विकसित की?",
+                            "options": [
+                                "IITM",
+                                "ISRO",
+                                "DRDO",
+                                "ICAR"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Over which sea is the research focused? | यह शोध किस समुद्र पर केंद्रित है?",
+                            "options": [
+                                "Arabian Sea | अरब सागर",
+                                "Red Sea | लाल सागर",
+                                "Black Sea | काला सागर",
+                                "Mediterranean Sea | भूमध्य सागर"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Where is IITM located? | IITM कहाँ स्थित है?",
+                            "options": [
+                                "Pune | पुणे",
+                                "Delhi | दिल्ली",
+                                "Chennai | चेन्नई",
+                                "Jaipur | जयपुर"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Which organisation is responsible for meteorological services in India? | भारत में मौसम संबंधी सेवाओं के लिए कौन-सा संगठन जिम्मेदार है?",
+                            "options": [
+                                "IMD",
+                                "NHAI",
+                                "SEBI",
+                                "FSSAI"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "What type of pressure system is associated with cyclone formation? | चक्रवात के निर्माण से किस प्रकार की दबाव प्रणाली जुड़ी होती है?",
+                            "options": [
+                                "Low-pressure system | निम्न दबाव प्रणाली",
+                                "High-pressure system | उच्च दबाव प्रणाली",
+                                "Constant-pressure system | स्थिर दबाव प्रणाली",
+                                "No-pressure system | दबाव रहित प्रणाली"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "id": 7,
+                    "category": "Environment and International Treaties",
+                    "title": "India Ratifies UN High Seas Treaty to Protect Marine Biodiversity | भारत ने समुद्री जैव विविधता की रक्षा के लिए संयुक्त राष्ट्र की हाई सीज संधि का अनुमोदन किया",
+                    "summary": "India has ratified the United Nations High Seas Treaty, formally known as the Agreement on the Conservation and Sustainable Use of Marine Biological Diversity of Areas Beyond National Jurisdiction (BBNJ Agreement). The treaty aims to conserve marine biodiversity in ocean areas beyond national jurisdiction, including waters outside countries' 200-nautical-mile Exclusive Economic Zones. It covers marine protected areas, environmental impact assessments, marine genetic resources and technology transfer. India's ratification strengthens its participation in international ocean governance and supports sustainable use of marine resources. | भारत ने संयुक्त राष्ट्र की हाई सीज संधि का अनुमोदन कर दिया है। इसका आधिकारिक नाम राष्ट्रीय अधिकार क्षेत्र से परे क्षेत्रों की समुद्री जैव विविधता के संरक्षण और सतत उपयोग संबंधी समझौता (BBNJ Agreement) है। इस संधि का उद्देश्य देशों के 200 समुद्री मील वाले विशेष आर्थिक क्षेत्रों से बाहर के समुद्री क्षेत्रों में जैव विविधता का संरक्षण करना है। इसमें समुद्री संरक्षित क्षेत्र, पर्यावरणीय प्रभाव आकलन, समुद्री आनुवंशिक संसाधन और प्रौद्योगिकी हस्तांतरण शामिल हैं। भारत का अनुमोदन अंतरराष्ट्रीय समुद्री शासन में उसकी भागीदारी को मजबूत करता है।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "BBNJ stands for Biodiversity Beyond National Jurisdiction. | BBNJ का पूरा नाम बायोडायवर्सिटी बियॉन्ड नेशनल ज्यूरिस्डिक्शन है।",
+                        "The United Nations Convention on the Law of the Sea (UNCLOS) was adopted in 1982. | समुद्र के कानून पर संयुक्त राष्ट्र अभिसमय (UNCLOS) 1982 में अपनाया गया था।",
+                        "An Exclusive Economic Zone (EEZ) generally extends up to 200 nautical miles from a country's baseline. | विशेष आर्थिक क्षेत्र (EEZ) सामान्यतः किसी देश की आधार रेखा से 200 समुद्री मील तक विस्तृत होता है।",
+                        "The United Nations was established on 24 October 1945. | संयुक्त राष्ट्र की स्थापना 24 अक्टूबर 1945 को हुई थी।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Which international treaty has India ratified? | भारत ने किस अंतरराष्ट्रीय संधि का अनुमोदन किया है?",
+                            "options": [
+                                "UN High Seas Treaty | संयुक्त राष्ट्र हाई सीज संधि",
+                                "Kyoto Protocol | क्योटो प्रोटोकॉल",
+                                "Montreal Protocol | मॉन्ट्रियल प्रोटोकॉल",
+                                "Antarctic Treaty | अंटार्कटिक संधि"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "What does BBNJ stand for? | BBNJ का पूरा नाम क्या है?",
+                            "options": [
+                                "Biodiversity Beyond National Jurisdiction",
+                                "Bilateral Biodiversity National Justice",
+                                "Basic Biological Network for Joint Jurisdiction",
+                                "Biodiversity Board of National Justice"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "What is the general limit of an Exclusive Economic Zone? | विशेष आर्थिक क्षेत्र की सामान्य सीमा कितनी होती है?",
+                            "options": [
+                                "200 nautical miles | 200 समुद्री मील",
+                                "100 nautical miles | 100 समुद्री मील",
+                                "50 nautical miles | 50 समुद्री मील",
+                                "500 nautical miles | 500 समुद्री मील"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "In which year was UNCLOS adopted? | UNCLOS किस वर्ष अपनाया गया था?",
+                            "options": [
+                                "1982",
+                                "1972",
+                                "1992",
+                                "2002"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Which organisation is associated with the High Seas Treaty? | हाई सीज संधि किस संगठन से संबंधित है?",
+                            "options": [
+                                "United Nations | संयुक्त राष्ट्र",
+                                "WTO",
+                                "NATO",
+                                "SAARC"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "id": 8,
+                    "category": "Education and Government Examinations",
+                    "title": "NTA Reopens UGC-NET Correction Window for Eligible Hatti Community Candidates | NTA ने हाटी समुदाय के पात्र उम्मीदवारों के लिए UGC-NET सुधार विंडो फिर खोली",
+                    "summary": "The National Testing Agency (NTA) has reopened the correction window for eligible members of the Hatti community of Himachal Pradesh who applied for the UGC-NET December 2026 examination. Eligible candidates can update their category from General to Scheduled Tribe (ST) following a Himachal Pradesh High Court judgment recognising the community's inclusion in the Scheduled Tribes list. The special correction facility is available until December 11, 2026, at 11:50 pm. Candidates have been warned against making false claims of ST eligibility. | राष्ट्रीय परीक्षण एजेंसी (NTA) ने हिमाचल प्रदेश के हाटी समुदाय के पात्र उम्मीदवारों के लिए UGC-NET दिसंबर 2026 परीक्षा की आवेदन सुधार विंडो फिर खोल दी है। पात्र उम्मीदवार हिमाचल प्रदेश उच्च न्यायालय के फैसले के बाद अपनी श्रेणी सामान्य से अनुसूचित जनजाति (ST) में बदल सकते हैं। न्यायालय के फैसले में समुदाय को अनुसूचित जनजाति सूची में शामिल किए जाने को मान्यता दी गई थी। यह विशेष सुधार सुविधा 11 दिसंबर 2026 को रात 11:50 बजे तक उपलब्ध है। उम्मीदवारों को गलत तरीके से ST पात्रता का दावा करने के प्रति चेतावनी दी गई है।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "The National Testing Agency (NTA) was established in 2017. | राष्ट्रीय परीक्षण एजेंसी (NTA) की स्थापना 2017 में हुई थी।",
+                        "UGC stands for University Grants Commission. | UGC का पूरा नाम विश्वविद्यालय अनुदान आयोग है।",
+                        "The University Grants Commission was established in 1956. | विश्वविद्यालय अनुदान आयोग की स्थापना 1956 में हुई थी।",
+                        "Article 342 of the Indian Constitution deals with the specification of Scheduled Tribes. | भारतीय संविधान का अनुच्छेद 342 अनुसूचित जनजातियों के निर्धारण से संबंधित है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Which agency reopened the correction window? | किस एजेंसी ने सुधार विंडो फिर से खोली?",
+                            "options": [
+                                "NTA",
+                                "UPSC",
+                                "SSC",
+                                "CBSE"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "For which examination was the correction facility reopened? | किस परीक्षा के लिए सुधार सुविधा फिर से खोली गई?",
+                            "options": [
+                                "UGC-NET December 2026",
+                                "JEE Main 2027",
+                                "NEET-UG 2027",
+                                "CUET-UG 2027"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Which community is associated with this correction facility? | यह सुधार सुविधा किस समुदाय से संबंधित है?",
+                            "options": [
+                                "Hatti community | हाटी समुदाय",
+                                "Toda community | टोडा समुदाय",
+                                "Bodo community | बोडो समुदाय",
+                                "Garo community | गारो समुदाय"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Which Article deals with the specification of Scheduled Tribes? | अनुसूचित जनजातियों के निर्धारण से संबंधित अनुच्छेद कौन-सा है?",
+                            "options": [
+                                "Article 342",
+                                "Article 14",
+                                "Article 21",
+                                "Article 370"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "In which year was NTA established? | NTA की स्थापना किस वर्ष हुई थी?",
+                            "options": [
+                                "2017",
+                                "2014",
+                                "2019",
+                                "2005"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "id": 9,
+                    "category": "International Relations and India-Canada Relations",
+                    "title": "PM Narendra Modi Begins Canada Visit, Trade and Bilateral Relations on Agenda | प्रधानमंत्री नरेंद्र मोदी की कनाडा यात्रा शुरू, व्यापार और द्विपक्षीय संबंध एजेंडे में शामिल",
+                    "summary": "Prime Minister Narendra Modi is visiting Canada on December 11 and 12, 2026, as part of his four-nation tour. The visit is aimed at improving India-Canada relations and advancing discussions on trade, energy, technology and investment. Canadian Prime Minister Mark Carney is expected to hold bilateral talks with Modi in Ottawa. The two countries are also working towards a proposed free trade agreement and a broader reset of their diplomatic and economic relationship. | प्रधानमंत्री नरेंद्र मोदी अपने चार देशों के दौरे के तहत 11 और 12 दिसंबर 2026 को कनाडा की यात्रा पर हैं। इस यात्रा का उद्देश्य भारत-कनाडा संबंधों को बेहतर बनाना और व्यापार, ऊर्जा, प्रौद्योगिकी तथा निवेश पर बातचीत को आगे बढ़ाना है। कनाडा के प्रधानमंत्री मार्क कार्नी की ओटावा में मोदी के साथ द्विपक्षीय वार्ता निर्धारित है। दोनों देश प्रस्तावित मुक्त व्यापार समझौते और अपने कूटनीतिक तथा आर्थिक संबंधों को फिर से मजबूत करने की दिशा में भी काम कर रहे हैं।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "Ottawa is the capital of Canada. | ओटावा कनाडा की राजधानी है।",
+                        "Canada is located in North America. | कनाडा उत्तरी अमेरिका में स्थित है।",
+                        "The India-Canada relationship includes cooperation in trade, education, energy and technology. | भारत-कनाडा संबंधों में व्यापार, शिक्षा, ऊर्जा और प्रौद्योगिकी के क्षेत्र में सहयोग शामिल है।",
+                        "A Free Trade Agreement (FTA) aims to reduce or eliminate trade barriers between participating countries. | मुक्त व्यापार समझौते (FTA) का उद्देश्य भाग लेने वाले देशों के बीच व्यापारिक बाधाओं को कम या समाप्त करना है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Which country is Prime Minister Narendra Modi visiting on December 11–12, 2026? | प्रधानमंत्री नरेंद्र मोदी 11–12 दिसंबर 2026 को किस देश की यात्रा पर हैं?",
+                            "options": [
+                                "Canada | कनाडा",
+                                "Australia | ऑस्ट्रेलिया",
+                                "Japan | जापान",
+                                "Germany | जर्मनी"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Who is the Prime Minister of Canada mentioned in the report? | रिपोर्ट में कनाडा के प्रधानमंत्री के रूप में किसका उल्लेख है?",
+                            "options": [
+                                "Mark Carney | मार्क कार्नी",
+                                "Justin Trudeau | जस्टिन ट्रूडो",
+                                "Pierre Poilievre | पियरे पोइलिवर",
+                                "Stephen Harper | स्टीफन हार्पर"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "What is the capital of Canada? | कनाडा की राजधानी क्या है?",
+                            "options": [
+                                "Ottawa | ओटावा",
+                                "Toronto | टोरंटो",
+                                "Vancouver | वैंकूवर",
+                                "Montreal | मॉन्ट्रियल"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "What is the full form of FTA? | FTA का पूरा नाम क्या है?",
+                            "options": [
+                                "Free Trade Agreement",
+                                "Foreign Travel Association",
+                                "Federal Transport Authority",
+                                "Financial Tax Arrangement"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Canada is located on which continent? | कनाडा किस महाद्वीप में स्थित है?",
+                            "options": [
+                                "North America | उत्तरी अमेरिका",
+                                "Europe | यूरोप",
+                                "Asia | एशिया",
+                                "Africa | अफ्रीका"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "id": 10,
+                    "category": "Science, Technology and Digital Security",
+                    "title": "Government Relaxes SIM-Binding Rules for Existing Messaging App Users | सरकार ने मौजूदा मैसेजिंग ऐप उपयोगकर्ताओं के लिए सिम-बाइंडिंग नियमों में ढील दी",
+                    "summary": "The Indian government has decided to provide a graded compliance approach to its SIM-binding directions for online messaging platforms such as WhatsApp, Telegram and Signal. Under the revised approach, existing users will be allowed to continue accessing their accounts even when the account is not continuously linked to the SIM card used during registration. The decision follows concerns raised by technology companies and users regarding the earlier requirement. The move seeks to balance cybersecurity objectives with practical accessibility for existing users. | भारत सरकार ने व्हाट्सऐप, टेलीग्राम और सिग्नल जैसे ऑनलाइन मैसेजिंग प्लेटफॉर्म के लिए सिम-बाइंडिंग निर्देशों के अनुपालन में चरणबद्ध व्यवस्था अपनाने का निर्णय लिया है। संशोधित व्यवस्था के तहत मौजूदा उपयोगकर्ता अपने खातों को पंजीकरण के समय इस्तेमाल किए गए सिम कार्ड से लगातार जोड़े बिना भी सेवाओं का उपयोग जारी रख सकेंगे। यह निर्णय पहले के अनिवार्य नियम को लेकर प्रौद्योगिकी कंपनियों और उपयोगकर्ताओं की चिंताओं के बाद लिया गया है। इस कदम का उद्देश्य साइबर सुरक्षा और उपयोगकर्ताओं की सुविधा के बीच संतुलन बनाना है।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "SIM stands for Subscriber Identity Module. | SIM का पूरा नाम सब्सक्राइबर आइडेंटिटी मॉड्यूल है।",
+                        "The Department of Telecommunications (DoT) functions under the Ministry of Communications. | दूरसंचार विभाग (DoT) संचार मंत्रालय के अंतर्गत कार्य करता है।",
+                        "Cybersecurity involves protecting computer systems, networks and digital information from attacks. | साइबर सुरक्षा में कंप्यूटर सिस्टम, नेटवर्क और डिजिटल जानकारी को हमलों से सुरक्षित रखना शामिल है।",
+                        "CERT-In is the Indian Computer Emergency Response Team. | CERT-In का पूरा नाम इंडियन कंप्यूटर इमरजेंसी रिस्पॉन्स टीम है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Which government policy was relaxed for existing messaging app users? | मौजूदा मैसेजिंग ऐप उपयोगकर्ताओं के लिए किस सरकारी नियम में ढील दी गई?",
+                            "options": [
+                                "SIM-binding rules | सिम-बाइंडिंग नियम",
+                                "GST registration rules | GST पंजीकरण नियम",
+                                "Passport rules | पासपोर्ट नियम",
+                                "Banking KYC rules | बैंकिंग KYC नियम"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Which of these is a messaging platform mentioned in the report? | रिपोर्ट में उल्लिखित कौन-सा मैसेजिंग प्लेटफॉर्म है?",
+                            "options": [
+                                "WhatsApp",
+                                "Google Maps",
+                                "Microsoft Excel",
+                                "Adobe Photoshop"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "What is the full form of SIM? | SIM का पूरा नाम क्या है?",
+                            "options": [
+                                "Subscriber Identity Module",
+                                "System Internet Management",
+                                "Secure Information Method",
+                                "Subscriber Internet Machine"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Which department functions under the Ministry of Communications? | संचार मंत्रालय के अंतर्गत कौन-सा विभाग कार्य करता है?",
+                            "options": [
+                                "Department of Telecommunications | दूरसंचार विभाग",
+                                "Department of Revenue | राजस्व विभाग",
+                                "Department of Agriculture | कृषि विभाग",
+                                "Department of Commerce | वाणिज्य विभाग"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "What does CERT-In stand for? | CERT-In का पूरा नाम क्या है?",
+                            "options": [
+                                "Indian Computer Emergency Response Team",
+                                "Central Electronic Research Team",
+                                "Cyber Examination and Research Institute",
+                                "Computer Education and Regulatory Team"
                             ],
                             "answer": 0
                         }
