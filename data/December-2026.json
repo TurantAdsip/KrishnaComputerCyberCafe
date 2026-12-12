@@ -7348,6 +7348,674 @@
                     ]
                 }
             ]
+        },
+               {
+            "id": "2026-12-12",
+            "date": "12 December 2026",
+            "totalNews": 10,
+            "description": "Daily Current Affairs for 12 December 2026 from The Indian Express for UPSC, SSC, Banking, Railway, Defence and other competitive examinations.",
+            "news": [
+                {
+                    "id": 1,
+                    "category": "International Relations and Water Diplomacy",
+                    "title": "India-Bangladesh Ganga Water Treaty Reaches 30-Year Expiry | भारत-बांग्लादेश गंगा जल संधि की 30 वर्ष की अवधि पूरी",
+                    "summary": "The 30-year Ganga Water Sharing Treaty between India and Bangladesh reaches the end of its original term on December 12, 2026. Signed on December 12, 1996, the treaty regulates the sharing of Ganga waters at the Farakka Barrage during the dry season. The agreement is important for irrigation, agriculture, water availability and bilateral relations. Both countries face the challenge of negotiating a renewal framework amid changing water requirements and climate conditions. | भारत और बांग्लादेश के बीच 30 वर्षीय गंगा जल बंटवारा संधि की मूल अवधि 12 दिसंबर 2026 को पूरी हो रही है। इस संधि पर 12 दिसंबर 1996 को हस्ताक्षर किए गए थे। इसका उद्देश्य शुष्क मौसम के दौरान फरक्का बैराज पर गंगा नदी के जल का बंटवारा निर्धारित करना है। यह समझौता सिंचाई, कृषि, जल उपलब्धता और द्विपक्षीय संबंधों के लिए महत्वपूर्ण है। बदलती जल आवश्यकताओं और जलवायु परिस्थितियों के बीच दोनों देशों के सामने इसके नवीनीकरण की चुनौती है।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "The Ganga Water Sharing Treaty was signed on 12 December 1996. | गंगा जल बंटवारा संधि पर 12 दिसंबर 1996 को हस्ताक्षर किए गए थे।",
+                        "The Farakka Barrage is located in Murshidabad district of West Bengal. | फरक्का बैराज पश्चिम बंगाल के मुर्शिदाबाद जिले में स्थित है।",
+                        "The Ganga is a transboundary river flowing through India and Bangladesh. | गंगा भारत और बांग्लादेश से होकर बहने वाली एक अंतरराष्ट्रीय नदी है।",
+                        "The Joint Rivers Commission is a bilateral mechanism between India and Bangladesh. | संयुक्त नदी आयोग भारत और बांग्लादेश के बीच एक द्विपक्षीय तंत्र है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "On which date was the Ganga Water Sharing Treaty signed? | गंगा जल बंटवारा संधि पर किस तारीख को हस्ताक्षर किए गए थे?",
+                            "options": [
+                                "12 December 1996",
+                                "15 August 1996",
+                                "26 January 1997",
+                                "2 October 1995"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Which barrage is associated with the Ganga Water Sharing Treaty? | गंगा जल बंटवारा संधि किस बैराज से संबंधित है?",
+                            "options": [
+                                "Farakka Barrage | फरक्का बैराज",
+                                "Tehri Dam | टिहरी बांध",
+                                "Bhakra Dam | भाखड़ा बांध",
+                                "Hirakud Dam | हीराकुंड बांध"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Which two countries signed the Ganga Water Sharing Treaty? | गंगा जल बंटवारा संधि किन दो देशों के बीच हुई थी?",
+                            "options": [
+                                "India and Bangladesh | भारत और बांग्लादेश",
+                                "India and Nepal | भारत और नेपाल",
+                                "India and Bhutan | भारत और भूटान",
+                                "Bangladesh and Myanmar | बांग्लादेश और म्यांमार"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "In which Indian state is the Farakka Barrage located? | फरक्का बैराज भारत के किस राज्य में स्थित है?",
+                            "options": [
+                                "West Bengal | पश्चिम बंगाल",
+                                "Bihar | बिहार",
+                                "Assam | असम",
+                                "Uttar Pradesh | उत्तर प्रदेश"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "What is the original duration of the Ganga Water Sharing Treaty? | गंगा जल बंटवारा संधि की मूल अवधि कितनी थी?",
+                            "options": [
+                                "30 years | 30 वर्ष",
+                                "10 years | 10 वर्ष",
+                                "20 years | 20 वर्ष",
+                                "50 years | 50 वर्ष"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "id": 2,
+                    "category": "Sports and International Chess",
+                    "title": "Javokhir Sindarov Becomes 19th World Chess Champion, Defeats D. Gukesh | जावोखिर सिंदारोव 19वें विश्व शतरंज चैंपियन बने, डी. गुकेश को हराया",
+                    "summary": "Uzbekistan's Javokhir Sindarov defeated India's D. Gukesh to win the 2026 World Chess Championship in Geneva, Switzerland. Sindarov secured the title with a score of 7.5–5.5 after Game 13 ended in a draw. At 21, he became the 19th undisputed World Chess Champion and the second-youngest in classical chess history. The result ended Gukesh's reign as world champion and marked a major achievement for Uzbek chess. | उज्बेकिस्तान के जावोखिर सिंदारोव ने स्विट्जरलैंड के जिनेवा में आयोजित 2026 विश्व शतरंज चैंपियनशिप में भारत के डी. गुकेश को हराया। 13वाँ गेम ड्रॉ होने के बाद सिंदारोव ने 7.5–5.5 के स्कोर से खिताब अपने नाम किया। 21 वर्ष की आयु में वह 19वें निर्विवाद विश्व शतरंज चैंपियन और शास्त्रीय शतरंज इतिहास के दूसरे सबसे कम उम्र के चैंपियन बने। इस परिणाम के साथ गुकेश का विश्व चैंपियन के रूप में कार्यकाल समाप्त हो गया।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "FIDE is the international governing body of chess. | FIDE शतरंज की अंतरराष्ट्रीय शासी संस्था है।",
+                        "FIDE stands for Fédération Internationale des Échecs. | FIDE का पूरा नाम Fédération Internationale des Échecs है।",
+                        "The headquarters of FIDE is located in Lausanne, Switzerland. | FIDE का मुख्यालय स्विट्जरलैंड के लॉज़ेन में स्थित है।",
+                        "Viswanathan Anand was India's first undisputed World Chess Champion. | विश्वनाथन आनंद भारत के पहले निर्विवाद विश्व शतरंज चैंपियन थे।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Who won the 2026 World Chess Championship? | 2026 विश्व शतरंज चैंपियनशिप किसने जीती?",
+                            "options": [
+                                "Javokhir Sindarov | जावोखिर सिंदारोव",
+                                "D. Gukesh | डी. गुकेश",
+                                "Magnus Carlsen | मैग्नस कार्लसन",
+                                "Viswanathan Anand | विश्वनाथन आनंद"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Which Indian player competed against Sindarov? | सिंदारोव के खिलाफ किस भारतीय खिलाड़ी ने मुकाबला किया?",
+                            "options": [
+                                "D. Gukesh | डी. गुकेश",
+                                "R. Praggnanandhaa | आर. प्रज्ञानानंद",
+                                "Arjun Erigaisi | अर्जुन एरिगैसी",
+                                "Vidit Gujrathi | विदित गुजराती"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "In which city was the 2026 World Chess Championship held? | 2026 विश्व शतरंज चैंपियनशिप किस शहर में आयोजित हुई?",
+                            "options": [
+                                "Geneva | जिनेवा",
+                                "Paris | पेरिस",
+                                "London | लंदन",
+                                "Dubai | दुबई"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "What was the final match score? | मुकाबले का अंतिम स्कोर क्या रहा?",
+                            "options": [
+                                "7.5–5.5",
+                                "8.5–4.5",
+                                "6.5–6.5",
+                                "9–5"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Which organisation governs international chess? | अंतरराष्ट्रीय शतरंज का संचालन कौन-सा संगठन करता है?",
+                            "options": [
+                                "FIDE",
+                                "FIFA",
+                                "ICC",
+                                "BWF"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "id": 3,
+                    "category": "Sports and Badminton",
+                    "title": "Lakshya Sen Defeats Anders Antonsen in Badminton | लक्ष्य सेन ने बैडमिंटन में एंडर्स एंटोनसेन को हराया",
+                    "summary": "Indian badminton player Lakshya Sen defeated Denmark's Anders Antonsen in a notable match. The Indian player maintained his competitive spirit despite losing his usual early advantage. The performance highlighted his ability to recover during difficult phases of a match. The result is significant for Indian badminton as players continue competing at the international level. | भारतीय बैडमिंटन खिलाड़ी लक्ष्य सेन ने डेनमार्क के एंडर्स एंटोनसेन को एक महत्वपूर्ण मुकाबले में हराया। लक्ष्य सेन ने शुरुआती बढ़त गंवाने के बावजूद शानदार प्रदर्शन करते हुए मुकाबले में वापसी की। यह प्रदर्शन कठिन परिस्थितियों में उनके धैर्य और खेल कौशल को दर्शाता है। अंतरराष्ट्रीय स्तर पर भारतीय बैडमिंटन के लिए यह एक महत्वपूर्ण उपलब्धि है।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "Badminton is played using a shuttlecock and a racket. | बैडमिंटन शटलकॉक और रैकेट से खेला जाता है।",
+                        "The Badminton World Federation (BWF) is the international governing body of badminton. | बैडमिंटन वर्ल्ड फेडरेशन (BWF) बैडमिंटन की अंतरराष्ट्रीय शासी संस्था है।",
+                        "The headquarters of BWF is located in Kuala Lumpur, Malaysia. | BWF का मुख्यालय कुआलालंपुर, मलेशिया में स्थित है।",
+                        "Lakshya Sen represents India in international badminton competitions. | लक्ष्य सेन अंतरराष्ट्रीय बैडमिंटन प्रतियोगिताओं में भारत का प्रतिनिधित्व करते हैं।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Which Indian badminton player defeated Anders Antonsen? | एंडर्स एंटोनसेन को किस भारतीय बैडमिंटन खिलाड़ी ने हराया?",
+                            "options": [
+                                "Lakshya Sen | लक्ष्य सेन",
+                                "Kidambi Srikanth | किदांबी श्रीकांत",
+                                "HS Prannoy | एच.एस. प्रणय",
+                                "Satwiksairaj Rankireddy | सात्विकसाईराज रंकीरेड्डी"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Anders Antonsen represents which country? | एंडर्स एंटोनसेन किस देश का प्रतिनिधित्व करते हैं?",
+                            "options": [
+                                "Denmark | डेनमार्क",
+                                "China | चीन",
+                                "Japan | जापान",
+                                "Malaysia | मलेशिया"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Which organisation governs international badminton? | अंतरराष्ट्रीय बैडमिंटन का संचालन कौन करता है?",
+                            "options": [
+                                "BWF",
+                                "FIDE",
+                                "FIFA",
+                                "ICC"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "What equipment is used to play badminton? | बैडमिंटन खेलने के लिए किस उपकरण का उपयोग किया जाता है?",
+                            "options": [
+                                "Racket and shuttlecock | रैकेट और शटलकॉक",
+                                "Bat and ball | बल्ला और गेंद",
+                                "Club and ball | क्लब और गेंद",
+                                "Stick and puck | स्टिक और पक"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Where is the headquarters of BWF located? | BWF का मुख्यालय कहाँ स्थित है?",
+                            "options": [
+                                "Kuala Lumpur | कुआलालंपुर",
+                                "New Delhi | नई दिल्ली",
+                                "London | लंदन",
+                                "Tokyo | टोक्यो"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "id": 4,
+                    "category": "Science, Environment and Climate Change",
+                    "title": "Ganga, Indus and Brahmaputra Basins Face Climate-Related Water Risks | गंगा, सिंधु और ब्रह्मपुत्र नदी बेसिन जलवायु परिवर्तन से जुड़े जल जोखिमों का सामना कर रहे हैं",
+                    "summary": "A study reported by The Indian Express highlights how rising temperatures are affecting snow and rainfall patterns in the Ganga, Indus and Brahmaputra river basins. Changes in snow accumulation, glacier conditions and precipitation can influence river flows and water availability. These developments have implications for agriculture, hydropower, drinking water and disaster management across the Himalayan region. The findings underline the importance of climate monitoring and sustainable river-basin management. | द इंडियन एक्सप्रेस में प्रकाशित एक अध्ययन के अनुसार बढ़ते तापमान का गंगा, सिंधु और ब्रह्मपुत्र नदी बेसिनों में बर्फबारी और वर्षा के पैटर्न पर प्रभाव पड़ रहा है। बर्फ के जमाव, हिमनदों की स्थिति और वर्षा में बदलाव नदियों के प्रवाह तथा जल उपलब्धता को प्रभावित कर सकते हैं। इसका प्रभाव कृषि, जलविद्युत, पेयजल और हिमालयी क्षेत्र में आपदा प्रबंधन पर पड़ सकता है। यह अध्ययन जलवायु निगरानी और सतत नदी बेसिन प्रबंधन के महत्व को रेखांकित करता है।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "The Ganga, Indus and Brahmaputra are major Himalayan river systems. | गंगा, सिंधु और ब्रह्मपुत्र प्रमुख हिमालयी नदी प्रणालियाँ हैं।",
+                        "Glaciers are important freshwater reserves. | हिमनद मीठे पानी के महत्वपूर्ण भंडार हैं।",
+                        "The Indus River originates in the Tibetan Plateau region. | सिंधु नदी का उद्गम तिब्बती पठार क्षेत्र में होता है।",
+                        "Climate change can affect precipitation, snowmelt and river discharge. | जलवायु परिवर्तन वर्षा, बर्फ पिघलने और नदी के जल प्रवाह को प्रभावित कर सकता है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Which three river basins were highlighted in the climate study? | जलवायु अध्ययन में किन तीन नदी बेसिनों का उल्लेख किया गया?",
+                            "options": [
+                                "Ganga, Indus and Brahmaputra | गंगा, सिंधु और ब्रह्मपुत्र",
+                                "Godavari, Krishna and Kaveri | गोदावरी, कृष्णा और कावेरी",
+                                "Narmada, Tapi and Mahi | नर्मदा, ताप्ती और माही",
+                                "Sutlej, Beas and Ravi | सतलुज, ब्यास और रावी"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Which factor is affecting snow and rainfall patterns? | बर्फबारी और वर्षा के पैटर्न को कौन-सा कारक प्रभावित कर रहा है?",
+                            "options": [
+                                "Rising temperatures | बढ़ता तापमान",
+                                "Declining population | घटती जनसंख्या",
+                                "Urban transport | शहरी परिवहन",
+                                "Industrial exports | औद्योगिक निर्यात"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "What are glaciers important reserves of? | हिमनद किसके महत्वपूर्ण भंडार हैं?",
+                            "options": [
+                                "Freshwater | मीठा पानी",
+                                "Petroleum | पेट्रोलियम",
+                                "Coal | कोयला",
+                                "Natural gas | प्राकृतिक गैस"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Which sector can be affected by changes in river flows? | नदी के प्रवाह में बदलाव से कौन-सा क्षेत्र प्रभावित हो सकता है?",
+                            "options": [
+                                "Agriculture | कृषि",
+                                "Space tourism | अंतरिक्ष पर्यटन",
+                                "Film production | फिल्म निर्माण",
+                                "Fashion design | फैशन डिजाइन"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Which region is particularly important in the context of these river systems? | इन नदी प्रणालियों के संदर्भ में कौन-सा क्षेत्र विशेष रूप से महत्वपूर्ण है?",
+                            "options": [
+                                "Himalayan region | हिमालयी क्षेत्र",
+                                "Thar Desert | थार मरुस्थल",
+                                "Deccan Plateau only | केवल दक्कन का पठार",
+                                "Coastal plains only | केवल तटीय मैदान"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "id": 5,
+                    "category": "Science and Technology and Cyber Security",
+                    "title": "26,268 Complaints and Rs 133 Crore Lost in Fake Government App Scams | फर्जी सरकारी ऐप घोटालों में 26,268 शिकायतें और 133 करोड़ रुपये का नुकसान",
+                    "summary": "A report by The Indian Express highlights the growing threat of fake government applications used in digital fraud. According to the reported figures, 26,268 complaints were associated with such frauds and losses amounted to approximately Rs 133 crore. Fraudsters use applications that imitate official government services to mislead users and gain access to sensitive information or financial accounts. The issue highlights the importance of cybersecurity awareness, verified applications and safe digital practices. | द इंडियन एक्सप्रेस की एक रिपोर्ट में फर्जी सरकारी एप्लिकेशन के माध्यम से होने वाली डिजिटल धोखाधड़ी के बढ़ते खतरे को उजागर किया गया है। रिपोर्ट के अनुसार इस प्रकार की धोखाधड़ी से संबंधित 26,268 शिकायतें दर्ज हुईं और लगभग 133 करोड़ रुपये का नुकसान हुआ। धोखाधड़ी करने वाले लोग सरकारी सेवाओं की नकल करने वाले ऐप के जरिए उपयोगकर्ताओं को भ्रमित कर उनकी निजी जानकारी और वित्तीय खातों तक पहुँचने का प्रयास करते हैं। यह घटना साइबर सुरक्षा जागरूकता और सुरक्षित डिजिटल व्यवहार के महत्व को दर्शाती है।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "Cybercrime involves illegal activities carried out using digital devices or networks. | साइबर अपराध में डिजिटल उपकरणों या नेटवर्क के माध्यम से की जाने वाली अवैध गतिविधियाँ शामिल हैं।",
+                        "CERT-In stands for Indian Computer Emergency Response Team. | CERT-In का पूरा नाम इंडियन कंप्यूटर इमरजेंसी रिस्पॉन्स टीम है।",
+                        "The Ministry of Home Affairs coordinates several national cybersecurity and cybercrime initiatives. | गृह मंत्रालय कई राष्ट्रीय साइबर सुरक्षा और साइबर अपराध संबंधी पहलों का समन्वय करता है।",
+                        "The National Cyber Crime Reporting Portal is used to report cybercrime in India. | भारत में साइबर अपराध की शिकायत दर्ज करने के लिए राष्ट्रीय साइबर अपराध रिपोर्टिंग पोर्टल का उपयोग किया जाता है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "How many complaints were associated with fake government app scams in the report? | रिपोर्ट में फर्जी सरकारी ऐप घोटालों से संबंधित कितनी शिकायतों का उल्लेख किया गया?",
+                            "options": [
+                                "26,268",
+                                "16,268",
+                                "36,268",
+                                "46,268"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "What was the reported financial loss? | रिपोर्ट में कितना वित्तीय नुकसान बताया गया?",
+                            "options": [
+                                "Rs 133 crore | 133 करोड़ रुपये",
+                                "Rs 33 crore | 33 करोड़ रुपये",
+                                "Rs 233 crore | 233 करोड़ रुपये",
+                                "Rs 533 crore | 533 करोड़ रुपये"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "What is CERT-In associated with? | CERT-In किससे संबंधित है?",
+                            "options": [
+                                "Cybersecurity | साइबर सुरक्षा",
+                                "Agriculture | कृषि",
+                                "Railway transport | रेलवे परिवहन",
+                                "Space research | अंतरिक्ष अनुसंधान"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Which portal is used to report cybercrime in India? | भारत में साइबर अपराध की शिकायत किस पोर्टल पर दर्ज की जाती है?",
+                            "options": [
+                                "National Cyber Crime Reporting Portal | राष्ट्रीय साइबर अपराध रिपोर्टिंग पोर्टल",
+                                "DigiYatra Portal | डिजीयात्रा पोर्टल",
+                                "PM-KISAN Portal | पीएम-किसान पोर्टल",
+                                "GeM Portal | जेम पोर्टल"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "What is a common objective of fake government applications? | फर्जी सरकारी ऐप का सामान्य उद्देश्य क्या होता है?",
+                            "options": [
+                                "Stealing sensitive information and money | निजी जानकारी और धन की चोरी",
+                                "Improving public transport | सार्वजनिक परिवहन में सुधार",
+                                "Providing free education | मुफ्त शिक्षा प्रदान करना",
+                                "Promoting sports | खेलों को बढ़ावा देना"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "id": 6,
+                    "category": "Indian Polity and Women Empowerment",
+                    "title": "Delhi Assembly Passes Resolution Supporting Women's Reservation | दिल्ली विधानसभा ने महिला आरक्षण के समर्थन में प्रस्ताव पारित किया",
+                    "summary": "The Delhi Assembly passed a resolution supporting the implementation of women's reservation in legislative bodies. The development was accompanied by political disagreement, with the Aam Aadmi Party questioning the government's position and the constitutional implications of the delimitation process. The issue is linked to the broader debate on women's political representation and the proposed constitutional changes associated with delimitation. | दिल्ली विधानसभा ने विधायी संस्थाओं में महिला आरक्षण लागू करने के समर्थन में प्रस्ताव पारित किया। इस घटनाक्रम के दौरान राजनीतिक मतभेद भी सामने आए और आम आदमी पार्टी ने सरकार के रुख तथा परिसीमन प्रक्रिया के संवैधानिक प्रभावों पर सवाल उठाए। यह मुद्दा महिलाओं के राजनीतिक प्रतिनिधित्व और परिसीमन से जुड़े प्रस्तावित संवैधानिक बदलावों की व्यापक चर्चा से संबंधित है।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "The 106th Constitutional Amendment Act, 2023 is associated with women's reservation in legislatures. | 106वाँ संविधान संशोधन अधिनियम, 2023 विधायिकाओं में महिला आरक्षण से संबंधित है।",
+                        "The Nari Shakti Vandan Adhiniyam provides for one-third reservation for women in the Lok Sabha and state legislative assemblies. | नारी शक्ति वंदन अधिनियम लोकसभा और राज्य विधानसभाओं में महिलाओं के लिए एक-तिहाई आरक्षण का प्रावधान करता है।",
+                        "The Delhi Legislative Assembly is a unicameral legislature. | दिल्ली विधानसभा एकसदनीय विधायिका है।",
+                        "The Constitution Amendment procedure is provided under Article 368. | संविधान संशोधन की प्रक्रिया अनुच्छेद 368 के अंतर्गत दी गई है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Which Assembly passed a resolution supporting women's reservation? | महिला आरक्षण के समर्थन में किस विधानसभा ने प्रस्ताव पारित किया?",
+                            "options": [
+                                "Delhi Legislative Assembly | दिल्ली विधानसभा",
+                                "Punjab Legislative Assembly | पंजाब विधानसभा",
+                                "Kerala Legislative Assembly | केरल विधानसभा",
+                                "Gujarat Legislative Assembly | गुजरात विधानसभा"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Which Constitutional Amendment Act is associated with women's reservation? | महिला आरक्षण किस संविधान संशोधन अधिनियम से संबंधित है?",
+                            "options": [
+                                "106th Amendment Act, 2023 | 106वाँ संशोधन अधिनियम, 2023",
+                                "101st Amendment Act, 2016 | 101वाँ संशोधन अधिनियम, 2016",
+                                "73rd Amendment Act, 1992 | 73वाँ संशोधन अधिनियम, 1992",
+                                "42nd Amendment Act, 1976 | 42वाँ संशोधन अधिनियम, 1976"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "What is the reservation percentage provided under the women's reservation law? | महिला आरक्षण कानून के तहत कितना आरक्षण निर्धारित है?",
+                            "options": [
+                                "One-third | एक-तिहाई",
+                                "One-fourth | एक-चौथाई",
+                                "One-half | आधा",
+                                "Two-thirds | दो-तिहाई"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Which Article deals with the amendment of the Constitution? | संविधान संशोधन किस अनुच्छेद के अंतर्गत होता है?",
+                            "options": [
+                                "Article 368 | अनुच्छेद 368",
+                                "Article 324 | अनुच्छेद 324",
+                                "Article 280 | अनुच्छेद 280",
+                                "Article 148 | अनुच्छेद 148"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "What is the nature of the Delhi Legislative Assembly? | दिल्ली विधानसभा किस प्रकार की विधायिका है?",
+                            "options": [
+                                "Unicameral | एकसदनीय",
+                                "Bicameral | द्विसदनीय",
+                                "Three-chambered | त्रिसदनीय",
+                                "Federal council | संघीय परिषद"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "id": 7,
+                    "category": "Education and Higher Education",
+                    "title": "Delhi University Changes CUET Admission Rules from 2027-28 | दिल्ली विश्वविद्यालय ने 2027-28 से CUET प्रवेश नियमों में बदलाव किया",
+                    "summary": "The University of Delhi has announced changes to its admission framework through the Common University Entrance Test (CUET) from the 2027-28 academic session. The revised framework is expected to affect the way candidates' CUET scores are considered for undergraduate admissions. The development is important for students preparing for university entrance examinations and highlights the changing role of standardised entrance testing in higher education. | दिल्ली विश्वविद्यालय ने 2027-28 शैक्षणिक सत्र से कॉमन यूनिवर्सिटी एंट्रेंस टेस्ट (CUET) के माध्यम से प्रवेश प्रक्रिया में बदलाव की घोषणा की है। संशोधित व्यवस्था से स्नातक प्रवेश के लिए उम्मीदवारों के CUET अंकों पर विचार करने के तरीके में बदलाव होने की संभावना है। यह निर्णय विश्वविद्यालय प्रवेश परीक्षाओं की तैयारी करने वाले विद्यार्थियों के लिए महत्वपूर्ण है और उच्च शिक्षा में मानकीकृत प्रवेश परीक्षाओं की बदलती भूमिका को दर्शाता है।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "CUET stands for Common University Entrance Test. | CUET का पूरा नाम कॉमन यूनिवर्सिटी एंट्रेंस टेस्ट है।",
+                        "The National Testing Agency conducts CUET. | राष्ट्रीय परीक्षण एजेंसी CUET आयोजित करती है।",
+                        "The University Grants Commission is a statutory body established under the UGC Act, 1956. | विश्वविद्यालय अनुदान आयोग UGC अधिनियम, 1956 के तहत स्थापित एक वैधानिक निकाय है।",
+                        "The University of Delhi was established in 1922. | दिल्ली विश्वविद्यालय की स्थापना 1922 में हुई थी।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Which university announced changes to CUET admission rules? | किस विश्वविद्यालय ने CUET प्रवेश नियमों में बदलाव की घोषणा की?",
+                            "options": [
+                                "University of Delhi | दिल्ली विश्वविद्यालय",
+                                "Banaras Hindu University | बनारस हिंदू विश्वविद्यालय",
+                                "Jawaharlal Nehru University | जवाहरलाल नेहरू विश्वविद्यालय",
+                                "University of Mumbai | मुंबई विश्वविद्यालय"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "From which academic session will the changes apply? | ये बदलाव किस शैक्षणिक सत्र से लागू होंगे?",
+                            "options": [
+                                "2027-28",
+                                "2026-27",
+                                "2028-29",
+                                "2025-26"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "What is the full form of CUET? | CUET का पूरा नाम क्या है?",
+                            "options": [
+                                "Common University Entrance Test",
+                                "Central University Education Test",
+                                "Common Undergraduate Eligibility Test",
+                                "Central Unified Examination Test"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Which agency conducts CUET? | CUET का आयोजन कौन-सी एजेंसी करती है?",
+                            "options": [
+                                "National Testing Agency | राष्ट्रीय परीक्षण एजेंसी",
+                                "UPSC",
+                                "SSC",
+                                "CBSE"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "In which year was the University of Delhi established? | दिल्ली विश्वविद्यालय की स्थापना किस वर्ष हुई थी?",
+                            "options": [
+                                "1922",
+                                "1911",
+                                "1947",
+                                "1956"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "id": 8,
+                    "category": "Economy and Indian Railways",
+                    "title": "Indian Railways Approves Piped Gas Connections for 3 Lakh Staff Quarters | भारतीय रेलवे ने 3 लाख कर्मचारी आवासों में पाइप्ड गैस कनेक्शन को मंजूरी दी",
+                    "summary": "Indian Railways has approved an initiative involving an investment of approximately Rs 200 crore to provide piped natural gas connections to around three lakh railway staff quarters. The project is expected to be completed by December 2027. The initiative follows concerns over energy supply and the impact of the West Asia crisis. Piped natural gas can provide a convenient and continuous fuel supply while reducing dependence on conventional cooking fuels. | भारतीय रेलवे ने लगभग 200 करोड़ रुपये के निवेश से करीब तीन लाख रेलवे कर्मचारी आवासों में पाइप्ड नेचुरल गैस कनेक्शन उपलब्ध कराने की पहल को मंजूरी दी है। इस परियोजना को दिसंबर 2027 तक पूरा करने का लक्ष्य है। यह पहल ऊर्जा आपूर्ति और पश्चिम एशिया संकट के प्रभावों से जुड़ी चिंताओं के बीच की गई है। पाइप्ड प्राकृतिक गैस सुविधाजनक और निरंतर ईंधन आपूर्ति उपलब्ध करा सकती है तथा पारंपरिक खाना पकाने वाले ईंधन पर निर्भरता कम कर सकती है।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "PNG stands for Piped Natural Gas. | PNG का पूरा नाम पाइप्ड नेचुरल गैस है।",
+                        "CNG stands for Compressed Natural Gas. | CNG का पूरा नाम कंप्रेस्ड नेचुरल गैस है।",
+                        "Natural gas is primarily composed of methane. | प्राकृतिक गैस मुख्य रूप से मीथेन से बनी होती है।",
+                        "Indian Railways functions under the Ministry of Railways. | भारतीय रेलवे रेल मंत्रालय के अंतर्गत कार्य करता है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "How many railway staff quarters are targeted under the piped gas initiative? | पाइप्ड गैस पहल के तहत कितने रेलवे कर्मचारी आवासों को लक्षित किया गया है?",
+                            "options": [
+                                "3 lakh | 3 लाख",
+                                "1 lakh | 1 लाख",
+                                "5 lakh | 5 लाख",
+                                "10 lakh | 10 लाख"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "What is the approximate approved investment? | स्वीकृत निवेश लगभग कितना है?",
+                            "options": [
+                                "Rs 200 crore | 200 करोड़ रुपये",
+                                "Rs 100 crore | 100 करोड़ रुपये",
+                                "Rs 500 crore | 500 करोड़ रुपये",
+                                "Rs 1,000 crore | 1,000 करोड़ रुपये"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "By when is the project expected to be completed? | परियोजना कब तक पूरी होने की उम्मीद है?",
+                            "options": [
+                                "December 2027 | दिसंबर 2027",
+                                "December 2026 | दिसंबर 2026",
+                                "March 2028 | मार्च 2028",
+                                "January 2030 | जनवरी 2030"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "What is the full form of PNG? | PNG का पूरा नाम क्या है?",
+                            "options": [
+                                "Piped Natural Gas",
+                                "Public Natural Grid",
+                                "Petroleum Network Gas",
+                                "Power Natural Generation"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Which ministry oversees Indian Railways? | भारतीय रेलवे किस मंत्रालय के अंतर्गत आता है?",
+                            "options": [
+                                "Ministry of Railways | रेल मंत्रालय",
+                                "Ministry of Road Transport | सड़क परिवहन मंत्रालय",
+                                "Ministry of Power | विद्युत मंत्रालय",
+                                "Ministry of Petroleum | पेट्रोलियम मंत्रालय"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "id": 9,
+                    "category": "International Relations and Cyber Security",
+                    "title": "Bill Gates Warns of Increasing Cyberattack Threats | बिल गेट्स ने बढ़ते साइबर हमलों के खतरे को लेकर चेतावनी दी",
+                    "summary": "Microsoft co-founder Bill Gates has warned about the growing frequency and seriousness of cyberattacks. He highlighted concerns about the increasing use of advanced technologies, including artificial intelligence, in the digital threat landscape. Cyberattacks can affect government systems, businesses, financial institutions and individuals. The warning underlines the need for stronger cybersecurity measures, responsible technology development and international cooperation. | माइक्रोसॉफ्ट के सह-संस्थापक बिल गेट्स ने साइबर हमलों की बढ़ती आवृत्ति और गंभीरता को लेकर चेतावनी दी है। उन्होंने डिजिटल खतरों के क्षेत्र में कृत्रिम बुद्धिमत्ता सहित उन्नत तकनीकों के बढ़ते उपयोग पर चिंता व्यक्त की। साइबर हमले सरकारी प्रणालियों, व्यवसायों, वित्तीय संस्थानों और आम नागरिकों को प्रभावित कर सकते हैं। यह चेतावनी मजबूत साइबर सुरक्षा उपायों, जिम्मेदार तकनीकी विकास और अंतरराष्ट्रीय सहयोग की आवश्यकता को रेखांकित करती है।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "Bill Gates co-founded Microsoft with Paul Allen in 1975. | बिल गेट्स ने पॉल एलन के साथ 1975 में माइक्रोसॉफ्ट की सह-स्थापना की थी।",
+                        "Artificial Intelligence enables machines to perform tasks associated with human intelligence. | कृत्रिम बुद्धिमत्ता मशीनों को मानव बुद्धिमत्ता से जुड़े कार्य करने में सक्षम बनाती है।",
+                        "Cybersecurity protects networks, systems and data from digital attacks. | साइबर सुरक्षा नेटवर्क, सिस्टम और डेटा को डिजिटल हमलों से सुरक्षित रखती है।",
+                        "CERT-In is India's national agency for responding to computer security incidents. | CERT-In कंप्यूटर सुरक्षा घटनाओं पर प्रतिक्रिया देने वाली भारत की राष्ट्रीय एजेंसी है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Who warned about the increasing frequency of cyberattacks? | साइबर हमलों की बढ़ती आवृत्ति को लेकर किसने चेतावनी दी?",
+                            "options": [
+                                "Bill Gates | बिल गेट्स",
+                                "Elon Musk | एलन मस्क",
+                                "Tim Cook | टिम कुक",
+                                "Sundar Pichai | सुंदर पिचाई"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Which company was co-founded by Bill Gates? | बिल गेट्स ने किस कंपनी की सह-स्थापना की थी?",
+                            "options": [
+                                "Microsoft | माइक्रोसॉफ्ट",
+                                "Apple | एप्पल",
+                                "Google | गूगल",
+                                "Amazon | अमेजन"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "In which year was Microsoft founded? | माइक्रोसॉफ्ट की स्थापना किस वर्ष हुई थी?",
+                            "options": [
+                                "1975",
+                                "1985",
+                                "1995",
+                                "2001"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "What does AI stand for? | AI का पूरा नाम क्या है?",
+                            "options": [
+                                "Artificial Intelligence | कृत्रिम बुद्धिमत्ता",
+                                "Automated Internet",
+                                "Advanced Integration",
+                                "Artificial Information"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Which Indian organisation responds to computer security incidents? | भारत में कंप्यूटर सुरक्षा घटनाओं पर कौन-सी संस्था प्रतिक्रिया देती है?",
+                            "options": [
+                                "CERT-In",
+                                "SEBI",
+                                "NABARD",
+                                "NITI Aayog"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "id": 10,
+                    "category": "Sports and Women's Cricket",
+                    "title": "India Women Face Strong South African Fightback in One-Off Test | एकमात्र टेस्ट में दक्षिण अफ्रीका की मजबूत वापसी से भारतीय महिला टीम पर दबाव",
+                    "summary": "In the one-off women's Test between India and South Africa, the South African team fought back strongly after India secured a substantial first-innings advantage. At the end of the third day, South Africa had reached 159 for 2, trailing India by 22 runs. Laura Wolvaardt scored 70, while Alexandra Candler contributed 54. Deepti Sharma and Sneh Rana took one wicket each, leaving the match evenly poised ahead of the final day. | भारत और दक्षिण अफ्रीका की महिला टीमों के बीच एकमात्र टेस्ट मुकाबले में दक्षिण अफ्रीका ने पहली पारी में भारत की बड़ी बढ़त के बाद शानदार वापसी की। तीसरे दिन के खेल के अंत में दक्षिण अफ्रीका ने 2 विकेट पर 159 रन बना लिए थे और वह भारत से 22 रन पीछे थी। लॉरा वोल्वार्ड्ट ने 70 रन और एलेक्जेंड्रा कैंडलर ने 54 रन बनाए। दीप्ति शर्मा और स्नेह राणा ने एक-एक विकेट लिया। इसके साथ ही मुकाबला अंतिम दिन के लिए रोमांचक स्थिति में पहुँच गया।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "The Board of Control for Cricket in India (BCCI) governs cricket in India. | भारतीय क्रिकेट कंट्रोल बोर्ड (BCCI) भारत में क्रिकेट का संचालन करता है।",
+                        "The International Cricket Council (ICC) is the global governing body of cricket. | अंतरराष्ट्रीय क्रिकेट परिषद (ICC) क्रिकेट की वैश्विक शासी संस्था है।",
+                        "A Test match in women's international cricket is played over a maximum of five days. | महिला अंतरराष्ट्रीय क्रिकेट में टेस्ट मैच अधिकतम पाँच दिनों तक खेला जाता है।",
+                        "Deepti Sharma is an Indian international women's cricketer. | दीप्ति शर्मा भारतीय अंतरराष्ट्रीय महिला क्रिकेटर हैं।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Which two teams were playing the one-off women's Test? | एकमात्र महिला टेस्ट मुकाबला किन दो टीमों के बीच खेला जा रहा था?",
+                            "options": [
+                                "India and South Africa | भारत और दक्षिण अफ्रीका",
+                                "India and Australia | भारत और ऑस्ट्रेलिया",
+                                "India and England | भारत और इंग्लैंड",
+                                "India and New Zealand | भारत और न्यूजीलैंड"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "How many runs had South Africa scored at the end of Day 3? | तीसरे दिन के अंत में दक्षिण अफ्रीका ने कितने रन बनाए थे?",
+                            "options": [
+                                "159/2",
+                                "276/5",
+                                "181/4",
+                                "200/3"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "How many runs did Laura Wolvaardt score? | लॉरा वोल्वार्ड्ट ने कितने रन बनाए?",
+                            "options": [
+                                "70",
+                                "54",
+                                "100",
+                                "45"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Which Indian bowler took one wicket for 30 runs? | किस भारतीय गेंदबाज ने 30 रन देकर एक विकेट लिया?",
+                            "options": [
+                                "Deepti Sharma | दीप्ति शर्मा",
+                                "Sneh Rana | स्नेह राणा",
+                                "Kranti Gaud | क्रांति गौड़",
+                                "Sayali Satghare | सयाली सतघरे"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Which organisation governs international cricket? | अंतरराष्ट्रीय क्रिकेट का संचालन कौन-सा संगठन करता है?",
+                            "options": [
+                                "ICC",
+                                "FIFA",
+                                "FIDE",
+                                "BWF"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                }
+            ]
         }
     ]
 }
