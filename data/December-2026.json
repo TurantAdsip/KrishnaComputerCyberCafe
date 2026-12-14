@@ -8016,6 +8016,1342 @@
                     ]
                 }
             ]
+        },
+          {
+            "id": "2026-12-13",
+            "date": "13 December 2026",
+            "totalNews": 10,
+            "description": "Daily Current Affairs for 13 December 2026 from The Indian Express for UPSC, SSC, Banking, Railway, Defence and other competitive examinations.",
+            "news": [
+                {
+                    "id": 1,
+                    "category": "International Relations and Economic Cooperation",
+                    "title": "India and Canada Conclude Landmark $48 Billion Trade Deal | भारत और कनाडा के बीच 48 अरब डॉलर के ऐतिहासिक व्यापार समझौते पर बातचीत पूरी",
+                    "summary": "India and Canada concluded negotiations for a Comprehensive Economic Partnership Agreement (CEPA) during Prime Minister Narendra Modi's meeting with Canadian Prime Minister Mark Carney in Ottawa. The agreement aims to increase bilateral trade to CAD 70 billion (approximately USD 48 billion) by 2030. The discussions covered trade, defence, energy, technology, migration and security cooperation. The agreement is expected to improve market access and strengthen economic relations between the two countries, with formal signing targeted for 2027. | प्रधानमंत्री नरेंद्र मोदी और कनाडा के प्रधानमंत्री मार्क कार्नी की ओटावा में हुई बैठक के दौरान भारत और कनाडा ने व्यापक आर्थिक साझेदारी समझौते (CEPA) पर बातचीत पूरी की। इस समझौते का उद्देश्य वर्ष 2030 तक द्विपक्षीय व्यापार को 70 अरब कनाडाई डॉलर (लगभग 48 अरब अमेरिकी डॉलर) तक बढ़ाना है। बातचीत में व्यापार, रक्षा, ऊर्जा, प्रौद्योगिकी, प्रवासन और सुरक्षा सहयोग जैसे विषय शामिल रहे। इस समझौते से दोनों देशों के बीच बाजार पहुंच और आर्थिक संबंध मजबूत होने की उम्मीद है। इस पर औपचारिक हस्ताक्षर 2027 में होने का लक्ष्य है।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "CEPA stands for Comprehensive Economic Partnership Agreement. | CEPA का पूरा नाम Comprehensive Economic Partnership Agreement है।",
+                        "Ottawa is the capital of Canada. | ओटावा कनाडा की राजधानी है।",
+                        "Mark Carney is the Prime Minister of Canada. | मार्क कार्नी कनाडा के प्रधानमंत्री हैं।",
+                        "The Canadian dollar is the official currency of Canada. | कनाडाई डॉलर कनाडा की आधिकारिक मुद्रा है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "What is the full form of CEPA? | CEPA का पूरा नाम क्या है?",
+                            "options": [
+                                "Comprehensive Economic Partnership Agreement",
+                                "Central Economic Planning Association",
+                                "Common European Partnership Agreement",
+                                "Comprehensive Energy Production Agreement"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Who is the Prime Minister of Canada? | कनाडा के प्रधानमंत्री कौन हैं?",
+                            "options": [
+                                "Mark Carney | मार्क कार्नी",
+                                "Justin Trudeau | जस्टिन ट्रूडो",
+                                "Joe Biden | जो बाइडेन",
+                                "Emmanuel Macron | इमैनुएल मैक्रों"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Where was the India-Canada meeting held? | भारत-कनाडा की बैठक कहाँ हुई?",
+                            "options": [
+                                "Ottawa | ओटावा",
+                                "Toronto | टोरंटो",
+                                "Vancouver | वैंकूवर",
+                                "Montreal | मॉन्ट्रियल"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "What is the bilateral trade target under the proposed agreement by 2030? | प्रस्तावित समझौते के तहत 2030 तक द्विपक्षीय व्यापार का लक्ष्य कितना है?",
+                            "options": [
+                                "USD 48 billion | 48 अरब अमेरिकी डॉलर",
+                                "USD 20 billion | 20 अरब अमेरिकी डॉलर",
+                                "USD 30 billion | 30 अरब अमेरिकी डॉलर",
+                                "USD 60 billion | 60 अरब अमेरिकी डॉलर"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Which Indian Prime Minister participated in the meeting? | इस बैठक में भारत के किस प्रधानमंत्री ने भाग लिया?",
+                            "options": [
+                                "Narendra Modi | नरेंद्र मोदी",
+                                "Amit Shah | अमित शाह",
+                                "Rajnath Singh | राजनाथ सिंह",
+                                "Piyush Goyal | पीयूष गोयल"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "id": 2,
+                    "category": "Indian Polity and Constitutional Amendments",
+                    "title": "President Murmu Gives Assent to Three Bills Related to Delimitation and Women's Reservation | राष्ट्रपति मुर्मू ने परिसीमन और महिला आरक्षण से जुड़े तीन विधेयकों को मंजूरी दी",
+                    "summary": "President Droupadi Murmu gave her assent to three important legislations passed by Parliament concerning delimitation and women's reservation. These include the Constitution (One Hundred and Seventh Amendment) Act, 2026, the Delimitation Act, 2026 and the Union Territories Laws (Amendment) Act, 2026. The laws provide a framework for increasing Lok Sabha and Assembly seats by 50 per cent and implementing 33 per cent reservation for women in legislatures. The next major step is the formation of a Delimitation Commission to redraw electoral constituencies. | राष्ट्रपति द्रौपदी मुर्मू ने परिसीमन और महिला आरक्षण से संबंधित संसद द्वारा पारित तीन महत्वपूर्ण कानूनों को मंजूरी दी। इनमें संविधान (107वाँ संशोधन) अधिनियम, 2026, परिसीमन अधिनियम, 2026 और केंद्रशासित प्रदेश कानून (संशोधन) अधिनियम, 2026 शामिल हैं। इन कानूनों में लोकसभा और विधानसभा सीटों में 50 प्रतिशत वृद्धि तथा विधायिकाओं में महिलाओं के लिए 33 प्रतिशत आरक्षण लागू करने का ढाँचा दिया गया है। अगला महत्वपूर्ण कदम परिसीमन आयोग का गठन करना है, जो निर्वाचन क्षेत्रों की सीमाओं का पुनर्निर्धारण करेगा।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "Droupadi Murmu is the President of India. | द्रौपदी मुर्मू भारत की राष्ट्रपति हैं।",
+                        "Article 368 of the Indian Constitution deals with constitutional amendments. | भारतीय संविधान का अनुच्छेद 368 संविधान संशोधन से संबंधित है।",
+                        "The Delimitation Commission redraws the boundaries of electoral constituencies. | परिसीमन आयोग निर्वाचन क्षेत्रों की सीमाओं का पुनर्निर्धारण करता है।",
+                        "The Nari Shakti Vandan Adhiniyam is associated with women's reservation in legislatures. | नारी शक्ति वंदन अधिनियम विधायिकाओं में महिला आरक्षण से संबंधित है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Who gave assent to the three delimitation-related laws? | परिसीमन से संबंधित तीन कानूनों को किसने मंजूरी दी?",
+                            "options": [
+                                "President Droupadi Murmu | राष्ट्रपति द्रौपदी मुर्मू",
+                                "Prime Minister Narendra Modi | प्रधानमंत्री नरेंद्र मोदी",
+                                "Vice President | उपराष्ट्रपति",
+                                "Chief Justice of India | भारत के मुख्य न्यायाधीश"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Which Constitutional Amendment Act is mentioned in the report? | रिपोर्ट में किस संविधान संशोधन अधिनियम का उल्लेख है?",
+                            "options": [
+                                "107th Amendment Act, 2026 | 107वाँ संशोधन अधिनियम, 2026",
+                                "106th Amendment Act, 2023 | 106वाँ संशोधन अधिनियम, 2023",
+                                "105th Amendment Act, 2021 | 105वाँ संशोधन अधिनियम, 2021",
+                                "104th Amendment Act, 2020 | 104वाँ संशोधन अधिनियम, 2020"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "What percentage of reservation for women is provided under the legislation? | कानून के तहत महिलाओं के लिए कितना आरक्षण निर्धारित है?",
+                            "options": [
+                                "33 per cent | 33 प्रतिशत",
+                                "25 per cent | 25 प्रतिशत",
+                                "40 per cent | 40 प्रतिशत",
+                                "50 per cent | 50 प्रतिशत"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Which body is responsible for redrawing electoral constituencies? | निर्वाचन क्षेत्रों की सीमाओं का पुनर्निर्धारण कौन करता है?",
+                            "options": [
+                                "Delimitation Commission | परिसीमन आयोग",
+                                "Finance Commission | वित्त आयोग",
+                                "Election Commission Secretariat | निर्वाचन आयोग सचिवालय",
+                                "NITI Aayog | नीति आयोग"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Which Article deals with the amendment of the Indian Constitution? | भारतीय संविधान में संशोधन किस अनुच्छेद के अंतर्गत होता है?",
+                            "options": [
+                                "Article 368 | अनुच्छेद 368",
+                                "Article 324 | अनुच्छेद 324",
+                                "Article 356 | अनुच्छेद 356",
+                                "Article 280 | अनुच्छेद 280"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "id": 3,
+                    "category": "Economy and International Trade",
+                    "title": "European Union Approves Two Ship Recycling Yards in Gujarat's Alang | यूरोपीय संघ ने गुजरात के अलंग में दो जहाज पुनर्चक्रण यार्ड को मंजूरी दी",
+                    "summary": "The European Union member states approved the addition of two Indian ship recycling yards, comprising three facilities at Alang-Sosiya in Gujarat, to the EU's approved ship recycling facilities list. This is a significant development for India's ship recycling industry because it marks the first time that ship recycling facilities located outside Organisation for Economic Co-operation and Development (OECD) countries have received such approval. The decision came ahead of the proposed India-EU Free Trade Agreement and could strengthen India's position in the international ship recycling market. | यूरोपीय संघ के सदस्य देशों ने गुजरात के अलंग-सोसिया स्थित दो भारतीय जहाज पुनर्चक्रण यार्डों, जिनमें तीन सुविधाएँ शामिल हैं, को यूरोपीय संघ की स्वीकृत जहाज पुनर्चक्रण सुविधाओं की सूची में शामिल करने का समर्थन किया। यह भारत के जहाज पुनर्चक्रण उद्योग के लिए महत्वपूर्ण उपलब्धि है, क्योंकि पहली बार OECD देशों के बाहर स्थित जहाज पुनर्चक्रण सुविधाओं को ऐसी मंजूरी मिली है। यह निर्णय भारत-यूरोपीय संघ मुक्त व्यापार समझौते से पहले आया है और अंतरराष्ट्रीय जहाज पुनर्चक्रण बाजार में भारत की स्थिति मजबूत कर सकता है।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "Alang is a major ship recycling hub in Gujarat. | अलंग गुजरात का एक प्रमुख जहाज पुनर्चक्रण केंद्र है।",
+                        "Alang is located in Bhavnagar district of Gujarat. | अलंग गुजरात के भावनगर जिले में स्थित है।",
+                        "OECD stands for Organisation for Economic Co-operation and Development. | OECD का पूरा नाम Organisation for Economic Co-operation and Development है।",
+                        "The European Union is a political and economic union of European countries. | यूरोपीय संघ यूरोपीय देशों का एक राजनीतिक और आर्थिक संघ है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Which Indian state is home to the Alang ship recycling hub? | अलंग जहाज पुनर्चक्रण केंद्र किस भारतीय राज्य में स्थित है?",
+                            "options": [
+                                "Gujarat | गुजरात",
+                                "Maharashtra | महाराष्ट्र",
+                                "Goa | गोवा",
+                                "Tamil Nadu | तमिलनाडु"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Which organisation approved the ship recycling facilities? | जहाज पुनर्चक्रण सुविधाओं को किस संगठन ने मंजूरी दी?",
+                            "options": [
+                                "European Union | यूरोपीय संघ",
+                                "United Nations | संयुक्त राष्ट्र",
+                                "World Bank | विश्व बैंक",
+                                "ASEAN | आसियान"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "What is the full form of OECD? | OECD का पूरा नाम क्या है?",
+                            "options": [
+                                "Organisation for Economic Co-operation and Development",
+                                "Organisation for European Cooperation and Development",
+                                "Organisation for Economic and Commercial Development",
+                                "Office for Economic Cooperation and Development"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Alang is primarily associated with which industry? | अलंग मुख्य रूप से किस उद्योग से संबंधित है?",
+                            "options": [
+                                "Ship recycling | जहाज पुनर्चक्रण",
+                                "Automobile manufacturing | ऑटोमोबाइल निर्माण",
+                                "Textile production | कपड़ा उत्पादन",
+                                "Software development | सॉफ्टवेयर विकास"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Alang is located in which district of Gujarat? | अलंग गुजरात के किस जिले में स्थित है?",
+                            "options": [
+                                "Bhavnagar | भावनगर",
+                                "Ahmedabad | अहमदाबाद",
+                                "Surat | सूरत",
+                                "Rajkot | राजकोट"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "id": 4,
+                    "category": "Science, Technology and Aviation Safety",
+                    "title": "Uttarakhand Plans Stronger Helicopter Surveillance After Accidents | दुर्घटनाओं के बाद उत्तराखंड में हेलीकॉप्टर निगरानी मजबूत करने की योजना",
+                    "summary": "The Uttarakhand Civil Aviation Development Authority (UCADA) is planning to strengthen helicopter safety through CCTV cameras, improved Air Traffic Control (ATC) facilities and satellite-based tracking systems. The authority has proposed installing at least four to five CCTV cameras along the Badrinath helicopter route to monitor aircraft movements and local weather conditions. It is also working on new ATC facilities at Kedarnath and Badrinath. Satellite-based tracking is being discussed with the Directorate General of Civil Aviation (DGCA) to improve monitoring in mountainous areas where mobile network coverage is limited. | उत्तराखंड नागरिक उड्डयन विकास प्राधिकरण (UCADA) हेलीकॉप्टर सुरक्षा मजबूत करने के लिए CCTV कैमरे, बेहतर हवाई यातायात नियंत्रण (ATC) सुविधाएँ और उपग्रह आधारित ट्रैकिंग सिस्टम लगाने की योजना बना रहा है। प्राधिकरण ने बद्रीनाथ हेलीकॉप्टर मार्ग पर विमान की गतिविधियों और स्थानीय मौसम की निगरानी के लिए कम से कम चार से पाँच CCTV कैमरे लगाने का प्रस्ताव दिया है। केदारनाथ और बद्रीनाथ में नई ATC सुविधाओं पर भी काम किया जा रहा है। पहाड़ी क्षेत्रों में मोबाइल नेटवर्क की सीमित उपलब्धता को देखते हुए बेहतर निगरानी के लिए DGCA के साथ उपग्रह आधारित ट्रैकिंग पर चर्चा की जा रही है।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "UCADA stands for Uttarakhand Civil Aviation Development Authority. | UCADA का पूरा नाम उत्तराखंड नागरिक उड्डयन विकास प्राधिकरण है।",
+                        "DGCA stands for Directorate General of Civil Aviation. | DGCA का पूरा नाम नागरिक उड्डयन महानिदेशालय है।",
+                        "ATC stands for Air Traffic Control. | ATC का पूरा नाम एयर ट्रैफिक कंट्रोल है।",
+                        "Kedarnath and Badrinath are important pilgrimage destinations in Uttarakhand. | केदारनाथ और बद्रीनाथ उत्तराखंड के महत्वपूर्ण तीर्थस्थल हैं।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Which authority is planning to improve helicopter surveillance in Uttarakhand? | उत्तराखंड में हेलीकॉप्टर निगरानी सुधारने की योजना कौन-सा प्राधिकरण बना रहा है?",
+                            "options": [
+                                "UCADA",
+                                "ISRO",
+                                "NHAI",
+                                "DRDO"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "What is the full form of DGCA? | DGCA का पूरा नाम क्या है?",
+                            "options": [
+                                "Directorate General of Civil Aviation",
+                                "Department of General Civil Administration",
+                                "Directorate of Global Civil Affairs",
+                                "Department of Ground Control Aviation"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Which helicopter route is proposed to receive additional CCTV cameras? | किस हेलीकॉप्टर मार्ग पर अतिरिक्त CCTV कैमरे लगाने का प्रस्ताव है?",
+                            "options": [
+                                "Badrinath route | बद्रीनाथ मार्ग",
+                                "Delhi route | दिल्ली मार्ग",
+                                "Jaipur route | जयपुर मार्ग",
+                                "Mumbai route | मुंबई मार्ग"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "What does ATC stand for? | ATC का पूरा नाम क्या है?",
+                            "options": [
+                                "Air Traffic Control",
+                                "Automatic Transport Centre",
+                                "Air Technology Council",
+                                "Aviation Training Committee"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Which technology is being discussed for improved helicopter tracking? | हेलीकॉप्टर की बेहतर ट्रैकिंग के लिए किस तकनीक पर चर्चा हो रही है?",
+                            "options": [
+                                "Satellite-based tracking | उपग्रह आधारित ट्रैकिंग",
+                                "Bluetooth tracking | ब्लूटूथ ट्रैकिंग",
+                                "Radio broadcasting | रेडियो प्रसारण",
+                                "Optical fibre tracking | ऑप्टिकल फाइबर ट्रैकिंग"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "id": 5,
+                    "category": "Defence and Indigenous Manufacturing",
+                    "title": "India Receives First Fully Indigenous AK-203 Rifle Named SHER | भारत को SHER नाम की पहली पूर्ण स्वदेशी AK-203 राइफल मिली",
+                    "summary": "Defence Minister Rajnath Singh received India's first fully indigenous AK-203 assault rifle, named SHER, at HAL Korwa in Amethi, Uttar Pradesh. The rifle has been manufactured by Indo-Russian Rifles Private Limited (IRRPL) under the India-Russia defence cooperation programme. According to the report, the weapon has completed technical and life-cycle tests but must still clear Indian Army trials before large-scale production begins. The project represents India's efforts to increase domestic defence manufacturing and reduce dependence on imported military equipment. | रक्षा मंत्री राजनाथ सिंह ने उत्तर प्रदेश के अमेठी स्थित HAL कोरवा में भारत की पहली पूर्ण स्वदेशी AK-203 असॉल्ट राइफल प्राप्त की, जिसका नाम SHER रखा गया है। इस राइफल का निर्माण भारत-रूस रक्षा सहयोग कार्यक्रम के अंतर्गत Indo-Russian Rifles Private Limited (IRRPL) ने किया है। रिपोर्ट के अनुसार, राइफल तकनीकी और लाइफ-साइकिल परीक्षण पूरे कर चुकी है, लेकिन बड़े पैमाने पर उत्पादन शुरू होने से पहले इसे भारतीय सेना के परीक्षणों में सफल होना होगा। यह परियोजना घरेलू रक्षा निर्माण बढ़ाने और आयातित सैन्य उपकरणों पर निर्भरता कम करने के भारत के प्रयासों को दर्शाती है।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "Rajnath Singh is the Union Defence Minister of India. | राजनाथ सिंह भारत के केंद्रीय रक्षा मंत्री हैं।",
+                        "HAL stands for Hindustan Aeronautics Limited. | HAL का पूरा नाम हिंदुस्तान एयरोनॉटिक्स लिमिटेड है।",
+                        "Amethi is a district in Uttar Pradesh. | अमेठी उत्तर प्रदेश का एक जिला है।",
+                        "Indo-Russian Rifles Private Limited is associated with the AK-203 manufacturing project. | Indo-Russian Rifles Private Limited AK-203 निर्माण परियोजना से संबंधित है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "What is the name given to India's first fully indigenous AK-203 rifle? | भारत की पहली पूर्ण स्वदेशी AK-203 राइफल का नाम क्या रखा गया है?",
+                            "options": [
+                                "SHER",
+                                "ARJUN",
+                                "TEJAS",
+                                "GARUDA"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Who received the indigenous AK-203 rifle? | स्वदेशी AK-203 राइफल किसने प्राप्त की?",
+                            "options": [
+                                "Rajnath Singh | राजनाथ सिंह",
+                                "Amit Shah | अमित शाह",
+                                "Narendra Modi | नरेंद्र मोदी",
+                                "Piyush Goyal | पीयूष गोयल"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Where is HAL Korwa located? | HAL कोरवा कहाँ स्थित है?",
+                            "options": [
+                                "Amethi, Uttar Pradesh | अमेठी, उत्तर प्रदेश",
+                                "Pune, Maharashtra | पुणे, महाराष्ट्र",
+                                "Chennai, Tamil Nadu | चेन्नई, तमिलनाडु",
+                                "Jaipur, Rajasthan | जयपुर, राजस्थान"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Which company is associated with manufacturing the AK-203 rifle in India? | भारत में AK-203 राइफल के निर्माण से कौन-सी कंपनी जुड़ी है?",
+                            "options": [
+                                "Indo-Russian Rifles Private Limited",
+                                "Bharat Electronics Limited",
+                                "Hindustan Shipyard Limited",
+                                "Mazagon Dock Shipbuilders"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Which country's defence cooperation is associated with the AK-203 project? | AK-203 परियोजना किस देश के साथ रक्षा सहयोग से संबंधित है?",
+                            "options": [
+                                "Russia | रूस",
+                                "France | फ्रांस",
+                                "Germany | जर्मनी",
+                                "Japan | जापान"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "id": 6,
+                    "category": "Education, Culture and National Integration",
+                    "title": "Fifth Kashi Tamil Sangamam Concludes in Varanasi | वाराणसी में पाँचवें काशी तमिल संगमम् का समापन",
+                    "summary": "The fifth edition of Kashi Tamil Sangamam concluded at Namo Ghat in Varanasi on December 12, 2026. Union Education Minister Pralhad Joshi and Defence Minister Rajnath Singh attended the closing ceremony. More than 46,080 applicants expressed interest in participating in the programme held from November 28 to December 12, while 1,400 participants were selected through a process overseen by IIT Madras. The initiative aims to strengthen cultural, educational and historical connections between Tamil Nadu and Kashi. | पाँचवें काशी तमिल संगमम् का समापन 12 दिसंबर 2026 को वाराणसी के नमो घाट पर हुआ। समापन समारोह में केंद्रीय शिक्षा मंत्री प्रह्लाद जोशी और रक्षा मंत्री राजनाथ सिंह शामिल हुए। 28 नवंबर से 12 दिसंबर तक आयोजित इस कार्यक्रम में भाग लेने के लिए 46,080 से अधिक लोगों ने आवेदन किया, जिनमें से IIT मद्रास की देखरेख में 1,400 प्रतिभागियों का चयन किया गया। इस पहल का उद्देश्य तमिलनाडु और काशी के बीच सांस्कृतिक, शैक्षिक और ऐतिहासिक संबंधों को मजबूत करना है।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "Kashi is the traditional name associated with Varanasi. | काशी वाराणसी का पारंपरिक नाम है।",
+                        "IIT Madras is located in Chennai, Tamil Nadu. | IIT मद्रास चेन्नई, तमिलनाडु में स्थित है।",
+                        "Namo Ghat is located in Varanasi, Uttar Pradesh. | नमो घाट उत्तर प्रदेश के वाराणसी में स्थित है।",
+                        "Tamil is a classical language of India. | तमिल भारत की एक शास्त्रीय भाषा है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Where was the fifth Kashi Tamil Sangamam held? | पाँचवाँ काशी तमिल संगमम् कहाँ आयोजित हुआ?",
+                            "options": [
+                                "Varanasi | वाराणसी",
+                                "Chennai | चेन्नई",
+                                "Madurai | मदुरै",
+                                "New Delhi | नई दिल्ली"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Which edition of Kashi Tamil Sangamam concluded in December 2026? | दिसंबर 2026 में काशी तमिल संगमम् का कौन-सा संस्करण संपन्न हुआ?",
+                            "options": [
+                                "Fifth | पाँचवाँ",
+                                "Third | तीसरा",
+                                "Fourth | चौथा",
+                                "Sixth | छठा"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Which institution oversaw the participant selection process? | प्रतिभागियों के चयन की प्रक्रिया की देखरेख किस संस्थान ने की?",
+                            "options": [
+                                "IIT Madras | IIT मद्रास",
+                                "IIT Delhi | IIT दिल्ली",
+                                "BHU | बीएचयू",
+                                "JNU | जेएनयू"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "How many participants were selected for the programme? | कार्यक्रम के लिए कितने प्रतिभागियों का चयन किया गया?",
+                            "options": [
+                                "1,400",
+                                "1,000",
+                                "2,000",
+                                "4,000"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Which two regions does Kashi Tamil Sangamam seek to connect culturally? | काशी तमिल संगमम् किन दो क्षेत्रों को सांस्कृतिक रूप से जोड़ने का प्रयास करता है?",
+                            "options": [
+                                "Tamil Nadu and Kashi | तमिलनाडु और काशी",
+                                "Punjab and Gujarat | पंजाब और गुजरात",
+                                "Kerala and Assam | केरल और असम",
+                                "Bihar and Odisha | बिहार और ओडिशा"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "id": 7,
+                    "category": "Sports and International Cricket",
+                    "title": "Sri Lanka Defeats India by Six Wickets in First ODI | श्रीलंका ने पहले वनडे में भारत को छह विकेट से हराया",
+                    "summary": "Sri Lanka defeated India by six wickets in the first One-Day International (ODI) at Visakhapatnam. India scored 340 runs, supported by centuries from Rohit Sharma and Virat Kohli, who shared a 230-run partnership. However, Sri Lanka successfully chased the target with centuries from Kusal Mendis and Pavan Rathnayake. The result highlighted Sri Lanka's strong batting performance and India's difficulties in defending a large total. | विशाखापत्तनम में खेले गए पहले एकदिवसीय अंतरराष्ट्रीय (ODI) मुकाबले में श्रीलंका ने भारत को छह विकेट से हराया। भारत ने रोहित शर्मा और विराट कोहली के शतकों तथा दोनों के बीच 230 रनों की साझेदारी की मदद से 340 रन बनाए। हालांकि, श्रीलंका ने कुसल मेंडिस और पवन रत्नायके के शतकों की बदौलत लक्ष्य हासिल कर लिया। इस परिणाम ने श्रीलंका की मजबूत बल्लेबाजी और बड़े स्कोर का बचाव करने में भारत की चुनौतियों को उजागर किया।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "The Board of Control for Cricket in India (BCCI) governs cricket in India. | भारतीय क्रिकेट कंट्रोल बोर्ड (BCCI) भारत में क्रिकेट का संचालन करता है।",
+                        "The International Cricket Council (ICC) is the global governing body of cricket. | अंतरराष्ट्रीय क्रिकेट परिषद (ICC) क्रिकेट की वैश्विक शासी संस्था है।",
+                        "An ODI is a limited-overs format of international cricket. | ODI अंतरराष्ट्रीय क्रिकेट का सीमित ओवरों वाला प्रारूप है।",
+                        "Visakhapatnam is located in Andhra Pradesh. | विशाखापत्तनम आंध्र प्रदेश में स्थित है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Which team won the first ODI against India? | भारत के खिलाफ पहला वनडे किस टीम ने जीता?",
+                            "options": [
+                                "Sri Lanka | श्रीलंका",
+                                "India | भारत",
+                                "Australia | ऑस्ट्रेलिया",
+                                "England | इंग्लैंड"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "By how many wickets did Sri Lanka win? | श्रीलंका ने कितने विकेट से जीत दर्ज की?",
+                            "options": [
+                                "Six wickets | छह विकेट",
+                                "Two wickets | दो विकेट",
+                                "Four wickets | चार विकेट",
+                                "Eight wickets | आठ विकेट"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "How many runs did India score? | भारत ने कितने रन बनाए?",
+                            "options": [
+                                "340",
+                                "300",
+                                "320",
+                                "360"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Which two Indian players scored centuries? | भारत के किन दो खिलाड़ियों ने शतक बनाए?",
+                            "options": [
+                                "Rohit Sharma and Virat Kohli | रोहित शर्मा और विराट कोहली",
+                                "Shubman Gill and KL Rahul | शुभमन गिल और केएल राहुल",
+                                "Ravindra Jadeja and Ishan Kishan | रवींद्र जडेजा और ईशान किशन",
+                                "Hardik Pandya and Rishabh Pant | हार्दिक पांड्या और ऋषभ पंत"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Where was the first ODI played? | पहला वनडे कहाँ खेला गया?",
+                            "options": [
+                                "Visakhapatnam | विशाखापत्तनम",
+                                "Mumbai | मुंबई",
+                                "Delhi | दिल्ली",
+                                "Kolkata | कोलकाता"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "id": 8,
+                    "category": "Environment and Climate Change",
+                    "title": "November 2026 Breaks Global Temperature Records | नवंबर 2026 में वैश्विक तापमान के रिकॉर्ड टूटे",
+                    "summary": "November 2026 recorded exceptionally high global temperatures, according to climate monitoring agencies. Data from the European Centre for Medium-Range Weather Forecasts (ECMWF) estimated global temperatures at approximately 2.05 degrees Celsius above the 1850–1900 pre-industrial average, while NOAA reported a different estimate based on its monitoring methodology. India also experienced its second-warmest November since 1901. The report highlighted the influence of global warming, changing atmospheric conditions and El Niño on temperature patterns. | जलवायु निगरानी एजेंसियों के अनुसार नवंबर 2026 में वैश्विक तापमान असाधारण रूप से अधिक दर्ज किया गया। यूरोपीय मध्यम अवधि मौसम पूर्वानुमान केंद्र (ECMWF) के आँकड़ों के अनुसार वैश्विक तापमान 1850–1900 के पूर्व-औद्योगिक औसत से लगभग 2.05 डिग्री सेल्सियस अधिक रहा, जबकि NOAA ने अपनी निगरानी पद्धति के आधार पर अलग अनुमान दिया। भारत में भी 1901 के बाद दूसरा सबसे गर्म नवंबर दर्ज किया गया। रिपोर्ट में ग्लोबल वार्मिंग, वायुमंडलीय परिस्थितियों में बदलाव और अल नीनो के तापमान पर प्रभाव को उजागर किया गया।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "ECMWF stands for European Centre for Medium-Range Weather Forecasts. | ECMWF का पूरा नाम European Centre for Medium-Range Weather Forecasts है।",
+                        "NOAA stands for National Oceanic and Atmospheric Administration. | NOAA का पूरा नाम National Oceanic and Atmospheric Administration है।",
+                        "El Niño is associated with the warming of sea surface temperatures in the central and eastern equatorial Pacific Ocean. | अल नीनो मध्य और पूर्वी भूमध्यरेखीय प्रशांत महासागर के सतही जल के गर्म होने से संबंधित है।",
+                        "The pre-industrial baseline commonly refers to the period 1850–1900. | पूर्व-औद्योगिक आधार अवधि सामान्यतः 1850–1900 मानी जाती है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Which month recorded exceptionally high global temperatures in the report? | रिपोर्ट में किस महीने असाधारण रूप से अधिक वैश्विक तापमान दर्ज किया गया?",
+                            "options": [
+                                "November 2026 | नवंबर 2026",
+                                "January 2026 | जनवरी 2026",
+                                "March 2026 | मार्च 2026",
+                                "July 2026 | जुलाई 2026"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Which organisation is abbreviated as ECMWF? | ECMWF किस संगठन का संक्षिप्त नाम है?",
+                            "options": [
+                                "European Centre for Medium-Range Weather Forecasts",
+                                "European Climate Monitoring World Federation",
+                                "Environmental Centre for Marine Weather Forecasts",
+                                "European Council for Meteorological Water Forecasts"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Which agency is abbreviated as NOAA? | NOAA किस एजेंसी का संक्षिप्त नाम है?",
+                            "options": [
+                                "National Oceanic and Atmospheric Administration",
+                                "National Organisation for Air and Agriculture",
+                                "Northern Oceanic Aviation Authority",
+                                "National Office of Atmospheric Analysis"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "El Niño is associated with warming in which ocean? | अल नीनो किस महासागर के गर्म होने से संबंधित है?",
+                            "options": [
+                                "Pacific Ocean | प्रशांत महासागर",
+                                "Atlantic Ocean | अटलांटिक महासागर",
+                                "Indian Ocean | हिंद महासागर",
+                                "Arctic Ocean | आर्कटिक महासागर"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Which period is commonly used as the pre-industrial temperature baseline? | पूर्व-औद्योगिक तापमान आधार के रूप में सामान्यतः किस अवधि का उपयोग किया जाता है?",
+                            "options": [
+                                "1850–1900",
+                                "1901–1950",
+                                "1950–2000",
+                                "2000–2020"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "id": 9,
+                    "category": "Defence and Women Empowerment",
+                    "title": "Women Account for 21% of Latest Indian Air Force Cadets | भारतीय वायुसेना के नए कैडेटों में महिलाओं की हिस्सेदारी 21 प्रतिशत",
+                    "summary": "Women accounted for 21 per cent of the latest batch of 252 cadets commissioned into the Indian Air Force. The development also saw three women officers, Shanan Goyal, Anshika Yadav and Kesia Ajith, commissioned as fighter pilots. Their induction represents the continuing expansion of opportunities for women in India's military aviation sector. The Indian Air Force has been gradually increasing women's participation in operational and leadership roles since the commissioning of its first women fighter pilots in 2016. | भारतीय वायुसेना में कमीशन किए गए 252 नए कैडेटों के बैच में महिलाओं की हिस्सेदारी 21 प्रतिशत रही। इस अवसर पर तीन महिला अधिकारियों शानन गोयल, अंशिका यादव और केशिया अजित को फाइटर पायलट के रूप में कमीशन किया गया। यह उपलब्धि भारत के सैन्य विमानन क्षेत्र में महिलाओं के लिए बढ़ते अवसरों को दर्शाती है। भारतीय वायुसेना 2016 में अपनी पहली महिला फाइटर पायलटों की नियुक्ति के बाद से परिचालन और नेतृत्व संबंधी भूमिकाओं में महिलाओं की भागीदारी बढ़ा रही है।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "IAF stands for Indian Air Force. | IAF का पूरा नाम भारतीय वायुसेना है।",
+                        "The Indian Air Force was established on 8 October 1932. | भारतीय वायुसेना की स्थापना 8 अक्टूबर 1932 को हुई थी।",
+                        "Air Force Day is celebrated in India on 8 October. | भारत में वायुसेना दिवस 8 अक्टूबर को मनाया जाता है।",
+                        "The headquarters of the Indian Air Force is located in New Delhi. | भारतीय वायुसेना का मुख्यालय नई दिल्ली में स्थित है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "What percentage of the latest IAF cadet batch consisted of women? | वायुसेना के नए कैडेट बैच में महिलाओं की हिस्सेदारी कितनी थी?",
+                            "options": [
+                                "21 per cent | 21 प्रतिशत",
+                                "10 per cent | 10 प्रतिशत",
+                                "15 per cent | 15 प्रतिशत",
+                                "30 per cent | 30 प्रतिशत"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "How many cadets were included in the latest batch? | नए बैच में कुल कितने कैडेट शामिल थे?",
+                            "options": [
+                                "252",
+                                "150",
+                                "200",
+                                "300"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "How many women officers were commissioned as fighter pilots in the report? | रिपोर्ट के अनुसार कितनी महिला अधिकारियों को फाइटर पायलट के रूप में कमीशन किया गया?",
+                            "options": [
+                                "Three | तीन",
+                                "Two | दो",
+                                "Four | चार",
+                                "Five | पाँच"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "When was the Indian Air Force established? | भारतीय वायुसेना की स्थापना कब हुई थी?",
+                            "options": [
+                                "8 October 1932 | 8 अक्टूबर 1932",
+                                "15 August 1947 | 15 अगस्त 1947",
+                                "26 January 1950 | 26 जनवरी 1950",
+                                "1 April 1935 | 1 अप्रैल 1935"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "When is Indian Air Force Day celebrated? | भारतीय वायुसेना दिवस कब मनाया जाता है?",
+                            "options": [
+                                "8 October | 8 अक्टूबर",
+                                "15 January | 15 जनवरी",
+                                "4 December | 4 दिसंबर",
+                                "7 December | 7 दिसंबर"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "id": 10,
+                    "category": "Indian Polity and Electoral Reforms",
+                    "title": "BJP Workers Asked to Prepare for One Nation, One Election in May 2029 | भाजपा कार्यकर्ताओं से मई 2029 में एक राष्ट्र, एक चुनाव के लिए तैयार रहने को कहा गया",
+                    "summary": "Maharashtra BJP leader and Minister Chandrakant Patil urged party workers to prepare for the possibility of simultaneous Lok Sabha and State Assembly elections in May 2029 under the One Nation, One Election framework. His remarks came during the groundbreaking ceremony of the BJP's new Pune city central office. Maharashtra Chief Minister Devendra Fadnavis also attended the event. The proposal of simultaneous elections is part of a broader national debate on electoral reforms, governance efficiency and reducing the frequency of elections. | महाराष्ट्र के भाजपा नेता और मंत्री चंद्रकांत पाटिल ने पार्टी कार्यकर्ताओं से एक राष्ट्र, एक चुनाव व्यवस्था के तहत मई 2029 में लोकसभा और राज्य विधानसभा चुनाव एक साथ होने की संभावना के लिए तैयार रहने का आग्रह किया। उन्होंने यह बात भाजपा के नए पुणे शहर केंद्रीय कार्यालय के भूमि पूजन समारोह के दौरान कही। महाराष्ट्र के मुख्यमंत्री देवेंद्र फडणवीस भी इस कार्यक्रम में शामिल हुए। एक साथ चुनाव कराने का प्रस्ताव चुनाव सुधार, प्रशासनिक दक्षता और बार-बार होने वाले चुनावों को कम करने से जुड़ी व्यापक राष्ट्रीय बहस का हिस्सा है।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "One Nation, One Election refers to the proposal for simultaneous elections to the Lok Sabha and State Legislative Assemblies. | एक राष्ट्र, एक चुनाव लोकसभा और राज्य विधानसभाओं के एक साथ चुनाव कराने के प्रस्ताव को कहा जाता है।",
+                        "The Lok Sabha is the lower house of the Indian Parliament. | लोकसभा भारतीय संसद का निचला सदन है।",
+                        "The Election Commission of India conducts elections to Parliament and State Legislatures. | भारत निर्वाचन आयोग संसद और राज्य विधानसभाओं के चुनाव आयोजित करता है।",
+                        "Pune is located in Maharashtra. | पुणे महाराष्ट्र में स्थित है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Which electoral reform proposal was discussed by Chandrakant Patil? | चंद्रकांत पाटिल ने किस चुनाव सुधार प्रस्ताव पर बात की?",
+                            "options": [
+                                "One Nation, One Election | एक राष्ट्र, एक चुनाव",
+                                "One State, One Vote | एक राज्य, एक वोट",
+                                "One District, One Election | एक जिला, एक चुनाव",
+                                "One Country, One Party | एक देश, एक पार्टी"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Which year was mentioned for the possible simultaneous elections? | संभावित एक साथ चुनावों के लिए किस वर्ष का उल्लेख किया गया?",
+                            "options": [
+                                "2029",
+                                "2027",
+                                "2030",
+                                "2032"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Who made the statement about preparing BJP workers? | भाजपा कार्यकर्ताओं को तैयार रहने की बात किसने कही?",
+                            "options": [
+                                "Chandrakant Patil | चंद्रकांत पाटिल",
+                                "Devendra Fadnavis | देवेंद्र फडणवीस",
+                                "Narendra Modi | नरेंद्र मोदी",
+                                "Amit Shah | अमित शाह"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "In which city was the BJP office groundbreaking ceremony held? | भाजपा कार्यालय का भूमि पूजन किस शहर में हुआ?",
+                            "options": [
+                                "Pune | पुणे",
+                                "Mumbai | मुंबई",
+                                "Nagpur | नागपुर",
+                                "Nashik | नासिक"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Which institution conducts elections to the Lok Sabha? | लोकसभा के चुनाव कौन-सी संस्था आयोजित करती है?",
+                            "options": [
+                                "Election Commission of India | भारत निर्वाचन आयोग",
+                                "Supreme Court of India | भारत का सर्वोच्च न्यायालय",
+                                "Finance Commission | वित्त आयोग",
+                                "NITI Aayog | नीति आयोग"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "2026-12-14",
+            "date": "14 December 2026",
+            "totalNews": 10,
+            "description": "Daily Current Affairs for 14 December 2026 from The Indian Express for UPSC, SSC, Banking, Railway, Defence and other competitive examinations.",
+            "news": [
+                {
+                    "id": 1,
+                    "category": "International Relations and Economic Cooperation",
+                    "title": "India and Canada Finalise $48 Billion Trade Agreement | भारत और कनाडा ने 48 अरब डॉलर के व्यापार समझौते को अंतिम रूप दिया",
+                    "summary": "India and Canada concluded negotiations for a Comprehensive Economic Partnership Agreement (CEPA) following discussions between Prime Minister Narendra Modi and Canadian Prime Minister Mark Carney in Ottawa. The agreement aims to increase bilateral trade to CAD 70 billion (approximately USD 48 billion) by 2030. The negotiations were completed in seven rounds over nine months, beginning on March 2, 2026. The agreement is expected to improve market access, investment opportunities and economic cooperation between the two countries. The formal signing is expected in 2027. | प्रधानमंत्री नरेंद्र मोदी और कनाडा के प्रधानमंत्री मार्क कार्नी के बीच ओटावा में हुई बातचीत के बाद भारत और कनाडा ने व्यापक आर्थिक साझेदारी समझौते (CEPA) की वार्ता पूरी कर ली। इस समझौते का उद्देश्य वर्ष 2030 तक द्विपक्षीय व्यापार को 70 अरब कनाडाई डॉलर (लगभग 48 अरब अमेरिकी डॉलर) तक पहुँचाना है। यह वार्ता 2 मार्च 2026 को शुरू हुई थी और नौ महीनों में सात दौर की बातचीत के बाद पूरी हुई। इस समझौते से दोनों देशों के बीच बाजार पहुंच, निवेश के अवसर और आर्थिक सहयोग बढ़ने की उम्मीद है। इस पर औपचारिक हस्ताक्षर 2027 में होने की संभावना है।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "CEPA stands for Comprehensive Economic Partnership Agreement. | CEPA का पूरा नाम Comprehensive Economic Partnership Agreement है।",
+                        "Ottawa is the capital of Canada. | ओटावा कनाडा की राजधानी है।",
+                        "The Canadian dollar is the official currency of Canada. | कनाडाई डॉलर कनाडा की आधिकारिक मुद्रा है।",
+                        "Mark Carney is the Prime Minister of Canada. | मार्क कार्नी कनाडा के प्रधानमंत्री हैं।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "What is the full form of CEPA? | CEPA का पूरा नाम क्या है?",
+                            "options": [
+                                "Comprehensive Economic Partnership Agreement",
+                                "Central Economic Planning Association",
+                                "Common European Partnership Agreement",
+                                "Comprehensive Energy Production Agreement"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "What is the bilateral trade target between India and Canada by 2030? | वर्ष 2030 तक भारत और कनाडा के बीच द्विपक्षीय व्यापार का लक्ष्य कितना है?",
+                            "options": [
+                                "USD 48 billion | 48 अरब अमेरिकी डॉलर",
+                                "USD 20 billion | 20 अरब अमेरिकी डॉलर",
+                                "USD 30 billion | 30 अरब अमेरिकी डॉलर",
+                                "USD 60 billion | 60 अरब अमेरिकी डॉलर"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Where were the India-Canada trade negotiations concluded? | भारत-कनाडा व्यापार वार्ता कहाँ पूरी हुई?",
+                            "options": [
+                                "Ottawa | ओटावा",
+                                "Toronto | टोरंटो",
+                                "Vancouver | वैंकूवर",
+                                "Montreal | मॉन्ट्रियल"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "How many rounds of negotiations were conducted for the CEPA? | CEPA के लिए कितने दौर की वार्ता हुई?",
+                            "options": [
+                                "Seven | सात",
+                                "Three | तीन",
+                                "Five | पाँच",
+                                "Ten | दस"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Who is the Prime Minister of Canada? | कनाडा के प्रधानमंत्री कौन हैं?",
+                            "options": [
+                                "Mark Carney | मार्क कार्नी",
+                                "Justin Trudeau | जस्टिन ट्रूडो",
+                                "Emmanuel Macron | इमैनुएल मैक्रों",
+                                "Keir Starmer | कीर स्टार्मर"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "id": 2,
+                    "category": "International Relations and Security Cooperation",
+                    "title": "India and Canada Establish Joint Security Task Force | भारत और कनाडा ने संयुक्त सुरक्षा कार्यबल स्थापित किया",
+                    "summary": "India and Canada agreed to establish a time-bound, multi-agency Joint Security Task Force to strengthen cooperation against terrorism, violent extremism, transnational organised crime, narcotics trafficking and cyber threats. The two countries also decided to revive and upgrade their Nuclear Cooperation Working Group, which will be led by National Security Advisers. Cooperation will include civilian nuclear energy and Small Modular Reactors (SMRs). The development represents an important step towards improving bilateral security and strategic relations after a period of diplomatic tensions. | भारत और कनाडा ने आतंकवाद, हिंसक उग्रवाद, अंतरराष्ट्रीय संगठित अपराध, मादक पदार्थों की तस्करी और साइबर खतरों से निपटने के लिए समयबद्ध बहु-एजेंसी संयुक्त सुरक्षा कार्यबल स्थापित करने पर सहमति जताई। दोनों देशों ने राष्ट्रीय सुरक्षा सलाहकारों के नेतृत्व में परमाणु सहयोग कार्य समूह को फिर से सक्रिय और मजबूत करने का निर्णय भी लिया। सहयोग में नागरिक परमाणु ऊर्जा और छोटे मॉड्यूलर रिएक्टर (SMRs) शामिल होंगे। यह घटनाक्रम राजनयिक तनाव के बाद दोनों देशों के सुरक्षा और रणनीतिक संबंधों को बेहतर बनाने की दिशा में महत्वपूर्ण कदम है।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "The National Security Adviser advises the government on national security matters. | राष्ट्रीय सुरक्षा सलाहकार सरकार को राष्ट्रीय सुरक्षा से संबंधित मामलों में सलाह देते हैं।",
+                        "Small Modular Reactors are a type of nuclear reactor designed with smaller capacity and modular construction. | छोटे मॉड्यूलर रिएक्टर कम क्षमता और मॉड्यूलर निर्माण वाले परमाणु रिएक्टर होते हैं।",
+                        "Cybersecurity protects computer systems, networks and data from digital threats. | साइबर सुरक्षा कंप्यूटर सिस्टम, नेटवर्क और डेटा को डिजिटल खतरों से सुरक्षित रखती है।",
+                        "Transnational crime involves criminal activities that cross national borders. | अंतरराष्ट्रीय संगठित अपराध में राष्ट्रीय सीमाओं के पार होने वाली आपराधिक गतिविधियाँ शामिल होती हैं।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Which two countries agreed to establish a Joint Security Task Force? | किन दो देशों ने संयुक्त सुरक्षा कार्यबल स्थापित करने पर सहमति जताई?",
+                            "options": [
+                                "India and Canada | भारत और कनाडा",
+                                "India and France | भारत और फ्रांस",
+                                "India and Japan | भारत और जापान",
+                                "India and Australia | भारत और ऑस्ट्रेलिया"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "The Joint Security Task Force will primarily address which issue? | संयुक्त सुरक्षा कार्यबल मुख्य रूप से किस समस्या से निपटेगा?",
+                            "options": [
+                                "Terrorism and transnational crime | आतंकवाद और अंतरराष्ट्रीय अपराध",
+                                "Agricultural production | कृषि उत्पादन",
+                                "Tourism development | पर्यटन विकास",
+                                "Sports cooperation | खेल सहयोग"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Who will lead the revived Nuclear Cooperation Working Group? | पुनः सक्रिय परमाणु सहयोग कार्य समूह का नेतृत्व कौन करेगा?",
+                            "options": [
+                                "National Security Advisers | राष्ट्रीय सुरक्षा सलाहकार",
+                                "Finance Ministers | वित्त मंत्री",
+                                "Chief Ministers | मुख्यमंत्री",
+                                "Foreign Trade Ministers | विदेश व्यापार मंत्री"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "What does SMR stand for? | SMR का पूरा नाम क्या है?",
+                            "options": [
+                                "Small Modular Reactor",
+                                "Special Military Radar",
+                                "Scientific Management Research",
+                                "Standard Mining Reactor"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Which sector is associated with Small Modular Reactors? | छोटे मॉड्यूलर रिएक्टर किस क्षेत्र से संबंधित हैं?",
+                            "options": [
+                                "Nuclear energy | परमाणु ऊर्जा",
+                                "Agriculture | कृषि",
+                                "Textiles | कपड़ा उद्योग",
+                                "Banking | बैंकिंग"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "id": 3,
+                    "category": "International Relations and Neighbourhood Policy",
+                    "title": "India Invites Sri Lankan President as Republic Day 2027 Chief Guest | भारत ने श्रीलंका के राष्ट्रपति को गणतंत्र दिवस 2027 का मुख्य अतिथि बनने के लिए आमंत्रित किया",
+                    "summary": "India has invited Sri Lankan President Anura Kumara Dissanayake to attend the Republic Day celebrations as the chief guest on January 26, 2027. The invitation reflects the importance of India-Sri Lanka relations and India's continued engagement with its neighbouring countries. Sri Lanka is an important partner for India in the Indian Ocean region, particularly in maritime security, regional connectivity, trade and economic cooperation. The Republic Day chief guest invitation is also an important diplomatic tradition of India. | भारत ने श्रीलंका के राष्ट्रपति अनुरा कुमारा दिसानायके को 26 जनवरी 2027 को आयोजित होने वाले गणतंत्र दिवस समारोह में मुख्य अतिथि के रूप में शामिल होने का निमंत्रण दिया है। यह निमंत्रण भारत और श्रीलंका के संबंधों के महत्व तथा पड़ोसी देशों के साथ भारत की निरंतर भागीदारी को दर्शाता है। हिंद महासागर क्षेत्र में श्रीलंका भारत का महत्वपूर्ण साझेदार है, विशेष रूप से समुद्री सुरक्षा, क्षेत्रीय संपर्क, व्यापार और आर्थिक सहयोग के मामले में। गणतंत्र दिवस पर मुख्य अतिथि को आमंत्रित करना भारत की एक महत्वपूर्ण कूटनीतिक परंपरा है।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "Sri Lanka is an island country in the Indian Ocean. | श्रीलंका हिंद महासागर में स्थित एक द्वीपीय देश है।",
+                        "Colombo is the commercial capital of Sri Lanka. | कोलंबो श्रीलंका की वाणिज्यिक राजधानी है।",
+                        "Sri Jayawardenepura Kotte is the legislative capital of Sri Lanka. | श्री जयवर्धनेपुरा कोट्टे श्रीलंका की विधायी राजधानी है।",
+                        "India celebrates Republic Day on 26 January every year. | भारत में प्रत्येक वर्ष 26 जनवरी को गणतंत्र दिवस मनाया जाता है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Who has been invited as the chief guest for India's Republic Day 2027? | भारत के गणतंत्र दिवस 2027 के मुख्य अतिथि के रूप में किसे आमंत्रित किया गया है?",
+                            "options": [
+                                "Anura Kumara Dissanayake | अनुरा कुमारा दिसानायके",
+                                "Mark Carney | मार्क कार्नी",
+                                "Ranil Wickremesinghe | रानिल विक्रमसिंघे",
+                                "Narendra Modi | नरेंद्र मोदी"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "When will Republic Day 2027 be celebrated? | गणतंत्र दिवस 2027 कब मनाया जाएगा?",
+                            "options": [
+                                "26 January 2027 | 26 जनवरी 2027",
+                                "15 August 2027 | 15 अगस्त 2027",
+                                "2 October 2027 | 2 अक्टूबर 2027",
+                                "14 November 2027 | 14 नवंबर 2027"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Sri Lanka is located in which ocean? | श्रीलंका किस महासागर में स्थित है?",
+                            "options": [
+                                "Indian Ocean | हिंद महासागर",
+                                "Atlantic Ocean | अटलांटिक महासागर",
+                                "Pacific Ocean | प्रशांत महासागर",
+                                "Arctic Ocean | आर्कटिक महासागर"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "What is the commercial capital of Sri Lanka? | श्रीलंका की वाणिज्यिक राजधानी कौन-सी है?",
+                            "options": [
+                                "Colombo | कोलंबो",
+                                "Kandy | कैंडी",
+                                "Galle | गाले",
+                                "Jaffna | जाफना"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "When does India celebrate Republic Day? | भारत में गणतंत्र दिवस कब मनाया जाता है?",
+                            "options": [
+                                "26 January | 26 जनवरी",
+                                "15 August | 15 अगस्त",
+                                "2 October | 2 अक्टूबर",
+                                "14 November | 14 नवंबर"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "id": 4,
+                    "category": "Defence and Science and Technology",
+                    "title": "National Military Drone Technology Hub Inaugurated at IIT Kanpur | IIT कानपुर में राष्ट्रीय सैन्य ड्रोन प्रौद्योगिकी केंद्र का उद्घाटन",
+                    "summary": "Defence Minister Rajnath Singh and Uttar Pradesh Chief Minister Yogi Adityanath inaugurated the National Military Drone Technology Hub at IIT Kanpur. The facility aims to bring together the Armed Forces, DRDO, defence agencies, industries, start-ups and academic institutions to develop indigenous military drone and counter-drone technologies. The Ministry of Defence has sanctioned an initial funding of Rs 500 crore for the hub. The initiative is expected to strengthen India's defence manufacturing capabilities, technological self-reliance and preparedness against emerging drone-related threats. | रक्षा मंत्री राजनाथ सिंह और उत्तर प्रदेश के मुख्यमंत्री योगी आदित्यनाथ ने IIT कानपुर में राष्ट्रीय सैन्य ड्रोन प्रौद्योगिकी केंद्र का उद्घाटन किया। इस केंद्र का उद्देश्य सशस्त्र बलों, DRDO, रक्षा एजेंसियों, उद्योगों, स्टार्टअप और शैक्षणिक संस्थानों को एक साथ लाकर स्वदेशी सैन्य ड्रोन तथा एंटी-ड्रोन तकनीक विकसित करना है। रक्षा मंत्रालय ने इस केंद्र के लिए शुरुआती 500 करोड़ रुपये की राशि स्वीकृत की है। इस पहल से भारत की रक्षा निर्माण क्षमता, तकनीकी आत्मनिर्भरता और ड्रोन से जुड़े नए खतरों से निपटने की तैयारी मजबूत होने की उम्मीद है।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "IIT Kanpur is located in Uttar Pradesh. | IIT कानपुर उत्तर प्रदेश में स्थित है।",
+                        "DRDO stands for Defence Research and Development Organisation. | DRDO का पूरा नाम Defence Research and Development Organisation है।",
+                        "Rajnath Singh is the Union Defence Minister of India. | राजनाथ सिंह भारत के केंद्रीय रक्षा मंत्री हैं।",
+                        "Counter-drone technology is designed to detect, track and neutralise hostile drones. | एंटी-ड्रोन तकनीक का उपयोग दुश्मन ड्रोन का पता लगाने, उनकी निगरानी करने और उन्हें निष्क्रिय करने के लिए किया जाता है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Where was the National Military Drone Technology Hub inaugurated? | राष्ट्रीय सैन्य ड्रोन प्रौद्योगिकी केंद्र का उद्घाटन कहाँ हुआ?",
+                            "options": [
+                                "IIT Kanpur | IIT कानपुर",
+                                "IIT Delhi | IIT दिल्ली",
+                                "IIT Bombay | IIT बॉम्बे",
+                                "IIT Madras | IIT मद्रास"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "What initial funding has been sanctioned for the hub? | इस केंद्र के लिए कितनी शुरुआती राशि स्वीकृत की गई है?",
+                            "options": [
+                                "Rs 500 crore | 500 करोड़ रुपये",
+                                "Rs 100 crore | 100 करोड़ रुपये",
+                                "Rs 250 crore | 250 करोड़ रुपये",
+                                "Rs 1,000 crore | 1,000 करोड़ रुपये"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Who inaugurated the National Military Drone Technology Hub? | राष्ट्रीय सैन्य ड्रोन प्रौद्योगिकी केंद्र का उद्घाटन किसने किया?",
+                            "options": [
+                                "Rajnath Singh and Yogi Adityanath | राजनाथ सिंह और योगी आदित्यनाथ",
+                                "Narendra Modi and Amit Shah | नरेंद्र मोदी और अमित शाह",
+                                "Piyush Goyal and Rajnath Singh | पीयूष गोयल और राजनाथ सिंह",
+                                "Amit Shah and Yogi Adityanath | अमित शाह और योगी आदित्यनाथ"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "What is the full form of DRDO? | DRDO का पूरा नाम क्या है?",
+                            "options": [
+                                "Defence Research and Development Organisation",
+                                "Department of Research and Defence Operations",
+                                "Defence Resources Development Office",
+                                "Department of Regional Defence Organisation"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Which technologies will the hub primarily develop? | यह केंद्र मुख्य रूप से कौन-सी तकनीक विकसित करेगा?",
+                            "options": [
+                                "Military drone and counter-drone technologies | सैन्य ड्रोन और एंटी-ड्रोन तकनीक",
+                                "Agricultural irrigation technology | कृषि सिंचाई तकनीक",
+                                "Railway signalling technology | रेलवे सिग्नलिंग तकनीक",
+                                "Medical imaging technology | मेडिकल इमेजिंग तकनीक"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "id": 5,
+                    "category": "Internal Security and Border Management",
+                    "title": "BSF Uncovers Cross-Border Tunnel in Jammu and Kashmir's Samba District | BSF ने जम्मू-कश्मीर के सांबा जिले में सीमा पार सुरंग का पता लगाया",
+                    "summary": "The Border Security Force (BSF) uncovered a suspected cross-border underground tunnel in Jammu and Kashmir's Samba district after an infiltration attempt was foiled near the international border. Officials reported that the tunnel extended approximately 150 metres inside Indian territory. The discovery highlighted continuing security challenges along the India-Pakistan international border. The BSF has been strengthening border surveillance through improved monitoring systems and indigenous technological solutions to detect underground activities and prevent infiltration. | सीमा सुरक्षा बल (BSF) ने जम्मू-कश्मीर के सांबा जिले में अंतरराष्ट्रीय सीमा के पास घुसपैठ की कोशिश नाकाम होने के बाद एक संदिग्ध सीमा पार भूमिगत सुरंग का पता लगाया। अधिकारियों के अनुसार यह सुरंग भारतीय क्षेत्र के अंदर लगभग 150 मीटर तक आई हुई थी। इस खोज ने भारत-पाकिस्तान अंतरराष्ट्रीय सीमा पर जारी सुरक्षा चुनौतियों को उजागर किया। BSF सीमा पर निगरानी मजबूत करने के लिए बेहतर निगरानी प्रणालियों और स्वदेशी तकनीकी समाधानों का उपयोग कर रहा है, ताकि भूमिगत गतिविधियों का पता लगाया जा सके और घुसपैठ रोकी जा सके।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "BSF stands for Border Security Force. | BSF का पूरा नाम सीमा सुरक्षा बल है।",
+                        "The BSF was established on 1 December 1965. | BSF की स्थापना 1 दिसंबर 1965 को हुई थी।",
+                        "The BSF functions under the Ministry of Home Affairs. | BSF गृह मंत्रालय के अंतर्गत कार्य करता है।",
+                        "Samba is a district in the Union Territory of Jammu and Kashmir. | सांबा जम्मू-कश्मीर केंद्रशासित प्रदेश का एक जिला है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Which force uncovered the suspected cross-border tunnel? | संदिग्ध सीमा पार सुरंग का पता किस बल ने लगाया?",
+                            "options": [
+                                "Border Security Force | सीमा सुरक्षा बल",
+                                "Central Reserve Police Force | केंद्रीय रिजर्व पुलिस बल",
+                                "Central Industrial Security Force | केंद्रीय औद्योगिक सुरक्षा बल",
+                                "Indo-Tibetan Border Police | भारत-तिब्बत सीमा पुलिस"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "In which district was the tunnel discovered? | सुरंग किस जिले में मिली?",
+                            "options": [
+                                "Samba | सांबा",
+                                "Jammu | जम्मू",
+                                "Kathua | कठुआ",
+                                "Rajouri | राजौरी"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Approximately how far did the tunnel extend inside Indian territory? | सुरंग भारतीय क्षेत्र के अंदर लगभग कितनी दूरी तक थी?",
+                            "options": [
+                                "150 metres | 150 मीटर",
+                                "50 metres | 50 मीटर",
+                                "100 metres | 100 मीटर",
+                                "500 metres | 500 मीटर"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "When was the BSF established? | BSF की स्थापना कब हुई थी?",
+                            "options": [
+                                "1 December 1965 | 1 दिसंबर 1965",
+                                "15 August 1947 | 15 अगस्त 1947",
+                                "26 January 1950 | 26 जनवरी 1950",
+                                "7 December 1962 | 7 दिसंबर 1962"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Under which ministry does the BSF function? | BSF किस मंत्रालय के अंतर्गत कार्य करता है?",
+                            "options": [
+                                "Ministry of Home Affairs | गृह मंत्रालय",
+                                "Ministry of Defence | रक्षा मंत्रालय",
+                                "Ministry of External Affairs | विदेश मंत्रालय",
+                                "Ministry of Finance | वित्त मंत्रालय"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "id": 6,
+                    "category": "Science and Technology and Astronomy",
+                    "title": "Geminid Meteor Shower Peaks on December 14 | 14 दिसंबर को जेमिनिड उल्का वर्षा अपने चरम पर पहुँची",
+                    "summary": "The Geminid meteor shower, one of the strongest annual meteor showers, reached its peak on December 14, 2026. The shower has been active since December 4, with December 13, 14 and 15 providing favourable viewing opportunities. The peak was expected around 7:30 pm IST, while later night hours, particularly around 2 am to 3 am, offered better viewing conditions in India. Under favourable dark-sky conditions, observers could potentially see around 100 to 150 meteors per hour. No telescope or binoculars are required to observe this meteor shower. | जेमिनिड उल्का वर्षा, जो प्रत्येक वर्ष होने वाली सबसे शक्तिशाली उल्का वर्षाओं में से एक है, 14 दिसंबर 2026 को अपने चरम पर पहुँची। यह उल्का वर्षा 4 दिसंबर से सक्रिय थी और 13, 14 तथा 15 दिसंबर को इसे देखने के अच्छे अवसर उपलब्ध थे। इसका चरम भारतीय समयानुसार शाम लगभग 7:30 बजे अपेक्षित था, जबकि भारत में रात के बाद के समय, विशेष रूप से सुबह 2 से 3 बजे के बीच, इसे देखने की बेहतर संभावना थी। अनुकूल और अंधेरे आसमान में प्रति घंटे लगभग 100 से 150 उल्काएँ दिखाई दे सकती थीं। इस उल्का वर्षा को देखने के लिए दूरबीन या टेलीस्कोप की आवश्यकता नहीं होती।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "The Geminid meteor shower is associated with asteroid 3200 Phaethon. | जेमिनिड उल्का वर्षा का संबंध 3200 फेथॉन नामक क्षुद्रग्रह से है।",
+                        "Geminids appear to originate from the constellation Gemini. | जेमिनिड उल्काएँ मिथुन तारामंडल से निकलती हुई दिखाई देती हैं।",
+                        "A meteor is commonly called a shooting star. | उल्का को सामान्यतः टूटता हुआ तारा कहा जाता है।",
+                        "NASA stands for National Aeronautics and Space Administration. | NASA का पूरा नाम National Aeronautics and Space Administration है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "On which date did the Geminid meteor shower reach its peak in 2026? | वर्ष 2026 में जेमिनिड उल्का वर्षा किस तारीख को चरम पर पहुँची?",
+                            "options": [
+                                "14 December | 14 दिसंबर",
+                                "10 December | 10 दिसंबर",
+                                "20 December | 20 दिसंबर",
+                                "25 December | 25 दिसंबर"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "The Geminid meteor shower is associated with which asteroid? | जेमिनिड उल्का वर्षा किस क्षुद्रग्रह से संबंधित है?",
+                            "options": [
+                                "3200 Phaethon | 3200 फेथॉन",
+                                "Apophis | एपोफिस",
+                                "Vesta | वेस्टा",
+                                "Ceres | सीरीस"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "From which constellation do Geminid meteors appear to originate? | जेमिनिड उल्काएँ किस तारामंडल से निकलती हुई दिखाई देती हैं?",
+                            "options": [
+                                "Gemini | मिथुन",
+                                "Orion | ओरायन",
+                                "Leo | सिंह",
+                                "Scorpius | वृश्चिक"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "What is another common name for a meteor? | उल्का का दूसरा सामान्य नाम क्या है?",
+                            "options": [
+                                "Shooting star | टूटता हुआ तारा",
+                                "Morning star | सुबह का तारा",
+                                "North star | ध्रुव तारा",
+                                "Dwarf planet | बौना ग्रह"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Which organisation is known as NASA? | किस संगठन को NASA के नाम से जाना जाता है?",
+                            "options": [
+                                "National Aeronautics and Space Administration",
+                                "National Astronomy and Satellite Association",
+                                "National Air and Space Authority",
+                                "National Aeronautical Science Agency"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "id": 7,
+                    "category": "Environment and Climate Change",
+                    "title": "November 2026 Breaks Global Temperature Records | नवंबर 2026 में वैश्विक तापमान के रिकॉर्ड टूटे",
+                    "summary": "November 2026 recorded exceptionally high global temperatures, with different international climate agencies reporting temperatures close to 2 degrees Celsius above the 1850-1900 pre-industrial average. According to the European Centre for Medium-Range Weather Forecasts (ECMWF), global temperatures were approximately 2.05 degrees Celsius above the November pre-industrial average, while NOAA reported an increase of around 1.8 degrees Celsius. India also recorded its second-warmest November since 1901, with an average maximum temperature of 29.49 degrees Celsius. The report highlighted the influence of El Niño and changing atmospheric conditions on global temperatures. | नवंबर 2026 में वैश्विक तापमान असाधारण रूप से अधिक दर्ज किया गया। विभिन्न अंतरराष्ट्रीय जलवायु एजेंसियों के अनुसार तापमान 1850-1900 के पूर्व-औद्योगिक औसत से लगभग 2 डिग्री सेल्सियस अधिक रहा। यूरोपीय मध्यम अवधि मौसम पूर्वानुमान केंद्र (ECMWF) के अनुसार वैश्विक तापमान नवंबर के पूर्व-औद्योगिक औसत से लगभग 2.05 डिग्री सेल्सियस अधिक था, जबकि NOAA ने लगभग 1.8 डिग्री सेल्सियस की वृद्धि दर्ज की। भारत में भी 1901 के बाद दूसरा सबसे गर्म नवंबर दर्ज किया गया और औसत अधिकतम तापमान 29.49 डिग्री सेल्सियस रहा। रिपोर्ट में अल नीनो और वायुमंडलीय परिस्थितियों में बदलाव के वैश्विक तापमान पर प्रभाव को उजागर किया गया।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "ECMWF stands for European Centre for Medium-Range Weather Forecasts. | ECMWF का पूरा नाम European Centre for Medium-Range Weather Forecasts है।",
+                        "NOAA stands for National Oceanic and Atmospheric Administration. | NOAA का पूरा नाम National Oceanic and Atmospheric Administration है।",
+                        "El Niño is associated with warming of sea surface temperatures in the central and eastern equatorial Pacific Ocean. | अल नीनो मध्य और पूर्वी भूमध्यरेखीय प्रशांत महासागर के सतही जल के गर्म होने से संबंधित है।",
+                        "The pre-industrial temperature reference period commonly used is 1850-1900. | पूर्व-औद्योगिक तापमान के लिए सामान्यतः 1850-1900 की अवधि को आधार माना जाता है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Which month recorded exceptionally high global temperatures in the report? | रिपोर्ट के अनुसार किस महीने में असाधारण रूप से अधिक वैश्विक तापमान दर्ज किया गया?",
+                            "options": [
+                                "November 2026 | नवंबर 2026",
+                                "January 2026 | जनवरी 2026",
+                                "March 2026 | मार्च 2026",
+                                "July 2026 | जुलाई 2026"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "What temperature increase did ECMWF report above the pre-industrial average? | ECMWF ने पूर्व-औद्योगिक औसत से कितनी तापमान वृद्धि दर्ज की?",
+                            "options": [
+                                "2.05°C",
+                                "1.0°C",
+                                "1.5°C",
+                                "3.5°C"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Which country recorded its second-warmest November since 1901? | किस देश में 1901 के बाद दूसरा सबसे गर्म नवंबर दर्ज किया गया?",
+                            "options": [
+                                "India | भारत",
+                                "Japan | जापान",
+                                "Australia | ऑस्ट्रेलिया",
+                                "Canada | कनाडा"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "What is the full form of NOAA? | NOAA का पूरा नाम क्या है?",
+                            "options": [
+                                "National Oceanic and Atmospheric Administration",
+                                "National Organisation for Atmospheric Analysis",
+                                "North Oceanic and Aviation Authority",
+                                "National Office of Air Administration"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "El Niño is associated with warming in which ocean? | अल नीनो किस महासागर के गर्म होने से संबंधित है?",
+                            "options": [
+                                "Pacific Ocean | प्रशांत महासागर",
+                                "Atlantic Ocean | अटलांटिक महासागर",
+                                "Indian Ocean | हिंद महासागर",
+                                "Arctic Ocean | आर्कटिक महासागर"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "id": 8,
+                    "category": "Education and Competitive Examinations",
+                    "title": "UGC NET December 2026 Examination Begins on December 14 | UGC NET दिसंबर 2026 परीक्षा 14 दिसंबर से शुरू",
+                    "summary": "The National Testing Agency (NTA) commenced the UGC NET December 2026 examination on December 14. The examination is being conducted in Computer-Based Test (CBT) mode at centres across India. The examination schedule runs until December 18, with December 21 designated as an additional examination date. Admit cards for the examination dates were released on December 8 through the official UGC NET website. Candidates are required to carry a printed admit card and valid government-issued identification. NTA has also issued dress-code and security-check instructions for candidates appearing at examination centres. | राष्ट्रीय परीक्षण एजेंसी (NTA) ने 14 दिसंबर से UGC NET दिसंबर 2026 परीक्षा शुरू की। यह परीक्षा देशभर के परीक्षा केंद्रों पर कंप्यूटर आधारित टेस्ट (CBT) मोड में आयोजित की जा रही है। परीक्षा का कार्यक्रम 18 दिसंबर तक चलेगा और 21 दिसंबर को अतिरिक्त परीक्षा दिवस के रूप में निर्धारित किया गया है। परीक्षा के प्रवेश पत्र 8 दिसंबर को आधिकारिक UGC NET वेबसाइट पर जारी किए गए थे। उम्मीदवारों को परीक्षा केंद्र पर प्रिंटेड एडमिट कार्ड और वैध सरकारी पहचान पत्र ले जाना अनिवार्य है। NTA ने परीक्षा केंद्रों पर ड्रेस कोड और सुरक्षा जाँच से संबंधित निर्देश भी जारी किए हैं।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "UGC NET stands for University Grants Commission National Eligibility Test. | UGC NET का पूरा नाम University Grants Commission National Eligibility Test है।",
+                        "The National Testing Agency conducts the UGC NET examination. | राष्ट्रीय परीक्षण एजेंसी UGC NET परीक्षा आयोजित करती है।",
+                        "The University Grants Commission was established under the UGC Act, 1956. | विश्वविद्यालय अनुदान आयोग की स्थापना UGC अधिनियम, 1956 के तहत हुई थी।",
+                        "CBT stands for Computer-Based Test. | CBT का पूरा नाम कंप्यूटर आधारित परीक्षा है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "On which date did the UGC NET December 2026 examination begin? | UGC NET दिसंबर 2026 परीक्षा किस तारीख को शुरू हुई?",
+                            "options": [
+                                "14 December 2026 | 14 दिसंबर 2026",
+                                "10 December 2026 | 10 दिसंबर 2026",
+                                "18 December 2026 | 18 दिसंबर 2026",
+                                "21 December 2026 | 21 दिसंबर 2026"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Which agency conducts the UGC NET examination? | UGC NET परीक्षा कौन-सी एजेंसी आयोजित करती है?",
+                            "options": [
+                                "National Testing Agency | राष्ट्रीय परीक्षण एजेंसी",
+                                "Union Public Service Commission | संघ लोक सेवा आयोग",
+                                "Staff Selection Commission | कर्मचारी चयन आयोग",
+                                "Central Board of Secondary Education | केंद्रीय माध्यमिक शिक्षा बोर्ड"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "In which mode is the UGC NET December 2026 examination being conducted? | UGC NET दिसंबर 2026 परीक्षा किस माध्यम से आयोजित हो रही है?",
+                            "options": [
+                                "Computer-Based Test | कंप्यूटर आधारित परीक्षा",
+                                "Offline written examination | ऑफलाइन लिखित परीक्षा",
+                                "Oral examination | मौखिक परीक्षा",
+                                "Interview only | केवल साक्षात्कार"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "On which date were the admit cards released? | प्रवेश पत्र किस तारीख को जारी किए गए?",
+                            "options": [
+                                "8 December 2026 | 8 दिसंबर 2026",
+                                "10 December 2026 | 10 दिसंबर 2026",
+                                "12 December 2026 | 12 दिसंबर 2026",
+                                "14 December 2026 | 14 दिसंबर 2026"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "What is the full form of CBT? | CBT का पूरा नाम क्या है?",
+                            "options": [
+                                "Computer-Based Test",
+                                "Central Board Test",
+                                "Common Basic Training",
+                                "Computer Board Technique"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "id": 9,
+                    "category": "Sports and International Cricket",
+                    "title": "Virat Kohli Scores 56th ODI Century Against Sri Lanka | विराट कोहली ने श्रीलंका के खिलाफ 56वाँ वनडे शतक लगाया",
+                    "summary": "Indian cricketer Virat Kohli scored his 56th One-Day International (ODI) century against Sri Lanka at the ACA-VDCA Stadium in Visakhapatnam. It was also his 86th international century. With this achievement, Kohli moved seven centuries ahead of Sachin Tendulkar in the ODI century tally and surpassed Tendulkar's record of 60 List A centuries by reaching 61. His performance was a major highlight of the India-Sri Lanka ODI encounter. | भारतीय क्रिकेटर विराट कोहली ने विशाखापत्तनम के ACA-VDCA स्टेडियम में श्रीलंका के खिलाफ अपना 56वाँ एकदिवसीय अंतरराष्ट्रीय (ODI) शतक लगाया। यह उनका 86वाँ अंतरराष्ट्रीय शतक भी था। इस उपलब्धि के साथ कोहली वनडे शतकों के मामले में सचिन तेंदुलकर से सात शतक आगे निकल गए और 61 लिस्ट ए शतकों के साथ तेंदुलकर के 60 शतकों के रिकॉर्ड को भी पीछे छोड़ दिया। उनका प्रदर्शन भारत-श्रीलंका वनडे मुकाबले का प्रमुख आकर्षण रहा।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "The Board of Control for Cricket in India governs cricket in India. | भारतीय क्रिकेट कंट्रोल बोर्ड भारत में क्रिकेट का संचालन करता है।",
+                        "The International Cricket Council is the global governing body of cricket. | अंतरराष्ट्रीय क्रिकेट परिषद क्रिकेट की वैश्विक शासी संस्था है।",
+                        "An ODI match consists of a maximum of 50 overs per side. | एक वनडे मैच में प्रत्येक टीम अधिकतम 50 ओवर खेलती है।",
+                        "Visakhapatnam is located in Andhra Pradesh. | विशाखापत्तनम आंध्र प्रदेश में स्थित है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Which player scored his 56th ODI century against Sri Lanka? | श्रीलंका के खिलाफ अपना 56वाँ वनडे शतक किस खिलाड़ी ने लगाया?",
+                            "options": [
+                                "Virat Kohli | विराट कोहली",
+                                "Rohit Sharma | रोहित शर्मा",
+                                "Shubman Gill | शुभमन गिल",
+                                "KL Rahul | केएल राहुल"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "How many international centuries has Virat Kohli scored according to the report? | रिपोर्ट के अनुसार विराट कोहली ने कितने अंतरराष्ट्रीय शतक बनाए हैं?",
+                            "options": [
+                                "86",
+                                "76",
+                                "80",
+                                "90"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Against which country did Kohli score his 56th ODI century? | कोहली ने अपना 56वाँ वनडे शतक किस देश के खिलाफ लगाया?",
+                            "options": [
+                                "Sri Lanka | श्रीलंका",
+                                "Australia | ऑस्ट्रेलिया",
+                                "England | इंग्लैंड",
+                                "South Africa | दक्षिण अफ्रीका"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Where was the India-Sri Lanka ODI match played? | भारत-श्रीलंका वनडे मुकाबला कहाँ खेला गया?",
+                            "options": [
+                                "Visakhapatnam | विशाखापत्तनम",
+                                "Mumbai | मुंबई",
+                                "Delhi | दिल्ली",
+                                "Chennai | चेन्नई"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Which organisation governs international cricket? | अंतरराष्ट्रीय क्रिकेट का संचालन कौन-सा संगठन करता है?",
+                            "options": [
+                                "ICC",
+                                "FIFA",
+                                "FIDE",
+                                "BWF"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "id": 10,
+                    "category": "Science and Technology and Aviation",
+                    "title": "269 IndiGo Flights Cancelled Amid Microsoft Azure Outage | Microsoft Azure आउटेज के बीच IndiGo की 269 उड़ानें रद्द",
+                    "summary": "IndiGo cancelled 269 flights and reported several delays amid a Microsoft Azure outage that affected operations. The disruption caused inconvenience to passengers and affected flight schedules. IndiGo stated that passengers impacted by cancellations on Sunday could choose either a full refund or a free change of flight on the same sector. The airline also said it was taking proactive measures to reduce inconvenience and would regularly update the list of cancelled flights. The incident highlighted the importance of reliable cloud computing infrastructure and digital systems in the aviation sector. | Microsoft Azure में आई तकनीकी बाधा के बीच IndiGo ने 269 उड़ानें रद्द कर दीं और कई उड़ानों में देरी की सूचना दी। इस व्यवधान के कारण यात्रियों को असुविधा हुई और उड़ानों के कार्यक्रम प्रभावित हुए। IndiGo ने बताया कि रविवार को रद्द हुई उड़ानों से प्रभावित यात्री पूरा रिफंड या उसी मार्ग पर बिना अतिरिक्त शुल्क के दूसरी उड़ान चुन सकते हैं। एयरलाइन ने यह भी कहा कि यात्रियों की परेशानी कम करने के लिए आवश्यक कदम उठाए जा रहे हैं और रद्द उड़ानों की सूची नियमित रूप से अपडेट की जाएगी। इस घटना ने विमानन क्षेत्र में विश्वसनीय क्लाउड कंप्यूटिंग और डिजिटल प्रणालियों के महत्व को उजागर किया।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "IndiGo is an Indian airline headquartered in Gurugram, Haryana. | IndiGo गुरुग्राम, हरियाणा स्थित मुख्यालय वाली भारतीय एयरलाइन है।",
+                        "Microsoft Azure is a cloud computing platform operated by Microsoft. | Microsoft Azure माइक्रोसॉफ्ट द्वारा संचालित क्लाउड कंप्यूटिंग प्लेटफॉर्म है।",
+                        "Cloud computing provides computing services such as storage, servers and software over the internet. | क्लाउड कंप्यूटिंग इंटरनेट के माध्यम से स्टोरेज, सर्वर और सॉफ्टवेयर जैसी सेवाएँ प्रदान करती है।",
+                        "The Directorate General of Civil Aviation regulates civil aviation safety in India. | नागरिक उड्डयन महानिदेशालय भारत में नागरिक विमानन सुरक्षा का नियमन करता है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "How many IndiGo flights were cancelled amid the Microsoft Azure outage? | Microsoft Azure आउटेज के दौरान IndiGo की कितनी उड़ानें रद्द हुईं?",
+                            "options": [
+                                "269",
+                                "169",
+                                "369",
+                                "469"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Which technology platform was associated with the reported outage? | रिपोर्ट में किस तकनीकी प्लेटफॉर्म से आउटेज को जोड़ा गया?",
+                            "options": [
+                                "Microsoft Azure",
+                                "Google Maps",
+                                "Amazon Kindle",
+                                "Apple Music"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "What type of service does Microsoft Azure provide? | Microsoft Azure किस प्रकार की सेवा प्रदान करता है?",
+                            "options": [
+                                "Cloud computing | क्लाउड कंप्यूटिंग",
+                                "Railway transport | रेलवे परिवहन",
+                                "Postal services | डाक सेवाएँ",
+                                "Agricultural production | कृषि उत्पादन"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Where is IndiGo headquartered? | IndiGo का मुख्यालय कहाँ स्थित है?",
+                            "options": [
+                                "Gurugram, Haryana | गुरुग्राम, हरियाणा",
+                                "Mumbai, Maharashtra | मुंबई, महाराष्ट्र",
+                                "New Delhi | नई दिल्ली",
+                                "Bengaluru, Karnataka | बेंगलुरु, कर्नाटक"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Which organisation regulates civil aviation in India? | भारत में नागरिक विमानन का नियमन कौन-सी संस्था करती है?",
+                            "options": [
+                                "Directorate General of Civil Aviation | नागरिक उड्डयन महानिदेशालय",
+                                "Reserve Bank of India | भारतीय रिजर्व बैंक",
+                                "Election Commission of India | भारत निर्वाचन आयोग",
+                                "University Grants Commission | विश्वविद्यालय अनुदान आयोग"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                }
+            ]
         }
     ]
 }
