@@ -9352,6 +9352,674 @@
                     ]
                 }
             ]
+        },
+           {
+            "id": "2026-12-15",
+            "date": "15 December 2026",
+            "totalNews": 10,
+            "description": "Daily Current Affairs for 15 December 2026 from The Indian Express for UPSC, SSC, Banking, Railway, Defence and other competitive examinations.",
+            "news": [
+                {
+                    "id": 1,
+                    "category": "International Relations and Economic Cooperation",
+                    "title": "India and United States Sign Interim Trade Agreement | भारत और अमेरिका ने अंतरिम व्यापार समझौते पर हस्ताक्षर किए",
+                    "summary": "India and the United States signed an interim trade agreement on the sidelines of the G20 Leaders' Summit in Miami. Prime Minister Narendra Modi met US President Donald Trump during the summit. The agreement aims to strengthen bilateral trade, improve market access and create new opportunities for Indian farmers, fishermen, MSMEs and start-ups. It is also expected to enhance energy and technology partnerships, increase exports and create employment opportunities. The agreement represents an important development in India-US economic relations. | भारत और अमेरिका ने मियामी में आयोजित G20 शिखर सम्मेलन के दौरान एक अंतरिम व्यापार समझौते पर हस्ताक्षर किए। प्रधानमंत्री नरेंद्र मोदी ने सम्मेलन के दौरान अमेरिकी राष्ट्रपति डोनाल्ड ट्रंप से मुलाकात की। इस समझौते का उद्देश्य द्विपक्षीय व्यापार को मजबूत करना, बाजार तक पहुंच बढ़ाना और भारतीय किसानों, मछुआरों, MSMEs तथा स्टार्टअप के लिए नए अवसर पैदा करना है। इससे ऊर्जा और प्रौद्योगिकी साझेदारी मजबूत होने, निर्यात बढ़ने तथा रोजगार के अवसर पैदा होने की उम्मीद है।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "G20 stands for Group of Twenty. | G20 का पूरा नाम ग्रुप ऑफ ट्वेंटी है।",
+                        "The G20 is a major international forum for economic cooperation. | G20 आर्थिक सहयोग के लिए एक प्रमुख अंतरराष्ट्रीय मंच है।",
+                        "MSME stands for Micro, Small and Medium Enterprises. | MSME का पूरा नाम सूक्ष्म, लघु और मध्यम उद्यम है।",
+                        "Miami is located in the state of Florida, USA. | मियामी अमेरिका के फ्लोरिडा राज्य में स्थित है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Where was the India-US interim trade agreement signed? | भारत-अमेरिका अंतरिम व्यापार समझौते पर कहाँ हस्ताक्षर किए गए?",
+                            "options": [
+                                "Miami | मियामी",
+                                "New Delhi | नई दिल्ली",
+                                "Washington DC | वाशिंगटन डीसी",
+                                "New York | न्यूयॉर्क"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Who represented India at the G20 Summit? | G20 शिखर सम्मेलन में भारत का प्रतिनिधित्व किसने किया?",
+                            "options": [
+                                "Narendra Modi | नरेंद्र मोदी",
+                                "Amit Shah | अमित शाह",
+                                "Rajnath Singh | राजनाथ सिंह",
+                                "S. Jaishankar | एस. जयशंकर"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Who is the President of the United States mentioned in the report? | रिपोर्ट में अमेरिका के राष्ट्रपति के रूप में किसका उल्लेख है?",
+                            "options": [
+                                "Donald Trump | डोनाल्ड ट्रंप",
+                                "Joe Biden | जो बाइडेन",
+                                "Barack Obama | बराक ओबामा",
+                                "George Bush | जॉर्ज बुश"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "What is the full form of MSME? | MSME का पूरा नाम क्या है?",
+                            "options": [
+                                "Micro, Small and Medium Enterprises",
+                                "Medium Scale Manufacturing Enterprises",
+                                "Micro Service Management Economy",
+                                "Modern Small Market Enterprises"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Which sectors are expected to benefit from the trade agreement? | व्यापार समझौते से किन क्षेत्रों को लाभ होने की उम्मीद है?",
+                            "options": [
+                                "Farmers, fishermen and MSMEs | किसान, मछुआरे और MSMEs",
+                                "Only the defence sector | केवल रक्षा क्षेत्र",
+                                "Only the tourism sector | केवल पर्यटन क्षेत्र",
+                                "Only the mining sector | केवल खनन क्षेत्र"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "id": 2,
+                    "category": "International Relations and Global Governance",
+                    "title": "PM Modi Proposes G20 Deep, G20 Fair and G20 Fast Initiatives | PM मोदी ने G20 Deep, G20 Fair और G20 Fast पहल का प्रस्ताव रखा",
+                    "summary": "Prime Minister Narendra Modi proposed three initiatives at the G20 Leaders' Summit in Miami to promote inclusive global economic growth. The initiatives are named G20 Deep, G20 Fair and G20 Fast. G20 Deep proposes a voluntary digital platform for sharing experiences and best practices. G20 Fair focuses on making international credit ratings more transparent and accountable. G20 Fast aims to make cross-border remittances faster, more affordable and secure. These proposals are intended to create better opportunities for developing economies and the Global South. | प्रधानमंत्री नरेंद्र मोदी ने मियामी में आयोजित G20 शिखर सम्मेलन में समावेशी वैश्विक आर्थिक विकास को बढ़ावा देने के लिए तीन पहल प्रस्तावित कीं। इन पहलों के नाम G20 Deep, G20 Fair और G20 Fast हैं। G20 Deep का उद्देश्य अनुभव और सर्वोत्तम कार्यप्रणालियाँ साझा करने के लिए एक स्वैच्छिक डिजिटल प्लेटफॉर्म बनाना है। G20 Fair अंतरराष्ट्रीय क्रेडिट रेटिंग को अधिक पारदर्शी और जवाबदेह बनाने पर केंद्रित है। G20 Fast का उद्देश्य सीमा पार धन हस्तांतरण को तेज, सस्ता और सुरक्षित बनाना है।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "The G20 is a forum for international economic cooperation. | G20 अंतरराष्ट्रीय आर्थिक सहयोग का एक मंच है।",
+                        "The African Union became a permanent member of the G20 in 2023. | अफ्रीकी संघ 2023 में G20 का स्थायी सदस्य बना।",
+                        "Cross-border remittance means transferring money from one country to another. | सीमा पार रेमिटेंस का अर्थ एक देश से दूसरे देश में धन भेजना है।",
+                        "Credit ratings assess the creditworthiness of borrowers and financial instruments. | क्रेडिट रेटिंग उधारकर्ताओं और वित्तीय साधनों की ऋण चुकाने की क्षमता का आकलन करती है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "How many initiatives did PM Modi propose at the G20 Summit? | PM मोदी ने G20 शिखर सम्मेलन में कितनी पहल प्रस्तावित कीं?",
+                            "options": [
+                                "Three | तीन",
+                                "Two | दो",
+                                "Four | चार",
+                                "Five | पाँच"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Which initiative focuses on a voluntary digital platform? | कौन-सी पहल स्वैच्छिक डिजिटल प्लेटफॉर्म पर केंद्रित है?",
+                            "options": [
+                                "G20 Deep",
+                                "G20 Fair",
+                                "G20 Fast",
+                                "G20 Green"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Which initiative aims to improve transparency in international credit ratings? | अंतरराष्ट्रीय क्रेडिट रेटिंग में पारदर्शिता बढ़ाने का उद्देश्य किस पहल का है?",
+                            "options": [
+                                "G20 Fair",
+                                "G20 Deep",
+                                "G20 Fast",
+                                "G20 Digital"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Which initiative focuses on faster cross-border remittances? | तेज सीमा पार धन हस्तांतरण पर कौन-सी पहल केंद्रित है?",
+                            "options": [
+                                "G20 Fast",
+                                "G20 Deep",
+                                "G20 Fair",
+                                "G20 Global"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "When did the African Union become a permanent member of the G20? | अफ्रीकी संघ G20 का स्थायी सदस्य कब बना?",
+                            "options": [
+                                "2023",
+                                "2020",
+                                "2022",
+                                "2025"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "id": 3,
+                    "category": "Polity and Governance",
+                    "title": "Rajasthan Assembly Passes Uniform Civil Code Bill | राजस्थान विधानसभा ने समान नागरिक संहिता विधेयक पारित किया",
+                    "summary": "The Rajasthan Assembly passed the Uniform Civil Code (UCC) Bill, making it an important development in the state's legal and governance framework. The legislation provides for uniform rules relating to marriage, divorce, succession and live-in relationships. It also makes the registration of marriages, divorce decrees and live-in relationships compulsory. The Bill was passed amid a boycott by the Opposition Congress. The development has brought renewed attention to the constitutional debate surrounding the implementation of a Uniform Civil Code in India. | राजस्थान विधानसभा ने समान नागरिक संहिता (UCC) विधेयक पारित किया, जो राज्य की कानूनी और प्रशासनिक व्यवस्था में एक महत्वपूर्ण घटनाक्रम है। इस कानून में विवाह, तलाक, उत्तराधिकार और लिव-इन संबंधों से जुड़े समान नियमों का प्रावधान किया गया है। इसमें विवाह, तलाक के आदेश और लिव-इन संबंधों का पंजीकरण अनिवार्य किया गया है। यह विधेयक विपक्षी कांग्रेस के बहिष्कार के बीच पारित हुआ। इस घटनाक्रम ने भारत में समान नागरिक संहिता लागू करने से जुड़ी संवैधानिक बहस को फिर से चर्चा में ला दिया है।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "UCC stands for Uniform Civil Code. | UCC का पूरा नाम समान नागरिक संहिता है।",
+                        "Article 44 of the Indian Constitution deals with the Uniform Civil Code. | भारतीय संविधान का अनुच्छेद 44 समान नागरिक संहिता से संबंधित है।",
+                        "Article 44 is part of the Directive Principles of State Policy. | अनुच्छेद 44 राज्य के नीति निदेशक तत्वों का हिस्सा है।",
+                        "Rajasthan is the largest Indian state by area. | राजस्थान क्षेत्रफल की दृष्टि से भारत का सबसे बड़ा राज्य है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Which state Assembly passed the Uniform Civil Code Bill? | किस राज्य की विधानसभा ने समान नागरिक संहिता विधेयक पारित किया?",
+                            "options": [
+                                "Rajasthan | राजस्थान",
+                                "Uttar Pradesh | उत्तर प्रदेश",
+                                "Madhya Pradesh | मध्य प्रदेश",
+                                "Haryana | हरियाणा"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "What is the full form of UCC? | UCC का पूरा नाम क्या है?",
+                            "options": [
+                                "Uniform Civil Code",
+                                "United Constitutional Council",
+                                "Universal Criminal Code",
+                                "Unified Central Constitution"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Which Article of the Indian Constitution refers to the Uniform Civil Code? | भारतीय संविधान का कौन-सा अनुच्छेद समान नागरिक संहिता से संबंधित है?",
+                            "options": [
+                                "Article 44",
+                                "Article 32",
+                                "Article 21",
+                                "Article 370"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Article 44 belongs to which part of the Constitution? | अनुच्छेद 44 संविधान के किस भाग में आता है?",
+                            "options": [
+                                "Directive Principles of State Policy | राज्य के नीति निदेशक तत्व",
+                                "Fundamental Rights | मौलिक अधिकार",
+                                "Fundamental Duties | मौलिक कर्तव्य",
+                                "Emergency Provisions | आपातकालीन प्रावधान"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Which of the following subjects is covered under the Rajasthan UCC Bill? | राजस्थान UCC विधेयक में निम्नलिखित में से कौन-सा विषय शामिल है?",
+                            "options": [
+                                "Marriage and succession | विवाह और उत्तराधिकार",
+                                "Railway administration | रेलवे प्रशासन",
+                                "Foreign trade | विदेशी व्यापार",
+                                "Banking regulation | बैंकिंग विनियमन"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "id": 4,
+                    "category": "Education and Employment",
+                    "title": "IITs Seek Evidence from Accenture Over Revoked Placement Offers | प्लेसमेंट ऑफर रद्द करने पर IITs ने Accenture से सबूत मांगे",
+                    "summary": "Several Indian Institutes of Technology (IITs) have sought clarification and evidence from Accenture after the company revoked some campus placement offers over alleged malpractice. The institutes questioned why they were not informed about the allegations before the selection decisions were announced. Following an urgent meeting of the All IIT Placement Committee, affected students were allowed to participate in the remaining placement processes. The IITs are awaiting the company's response and may take disciplinary action if allegations are supported by evidence. The matter has raised concerns about transparency and fairness in campus recruitment. | कई भारतीय प्रौद्योगिकी संस्थानों (IITs) ने कथित अनियमितताओं के आधार पर कुछ कैंपस प्लेसमेंट ऑफर रद्द करने के बाद Accenture से स्पष्टीकरण और सबूत मांगे हैं। संस्थानों ने सवाल उठाया कि चयन सूची जारी होने से पहले उन्हें इन आरोपों की जानकारी क्यों नहीं दी गई। ऑल IIT प्लेसमेंट कमेटी की आपात बैठक के बाद प्रभावित छात्रों को अन्य प्लेसमेंट प्रक्रियाओं में भाग लेने की अनुमति दी गई। IITs कंपनी के जवाब का इंतजार कर रहे हैं और आरोप साबित होने पर अनुशासनात्मक कार्रवाई कर सकते हैं। इस मामले ने कैंपस भर्ती में पारदर्शिता और निष्पक्षता को लेकर चिंताएँ बढ़ाई हैं।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "IIT stands for Indian Institute of Technology. | IIT का पूरा नाम भारतीय प्रौद्योगिकी संस्थान है।",
+                        "The IIT system comes under the Ministry of Education. | IIT प्रणाली शिक्षा मंत्रालय के अंतर्गत आती है।",
+                        "IIT Kharagpur was the first IIT established in India in 1951. | IIT खड़गपुर भारत में 1951 में स्थापित पहला IIT था।",
+                        "Campus placement connects students with employers for recruitment. | कैंपस प्लेसमेंट छात्रों को नौकरी के लिए नियोक्ताओं से जोड़ता है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Which company was asked to provide evidence regarding revoked placement offers? | रद्द किए गए प्लेसमेंट ऑफर के संबंध में किस कंपनी से सबूत मांगे गए?",
+                            "options": [
+                                "Accenture",
+                                "TCS",
+                                "Infosys",
+                                "Wipro"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Which institutions sought clarification from Accenture? | किन संस्थानों ने Accenture से स्पष्टीकरण मांगा?",
+                            "options": [
+                                "IITs",
+                                "IIMs",
+                                "AIIMS",
+                                "NITs only"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "What is the full form of IIT? | IIT का पूरा नाम क्या है?",
+                            "options": [
+                                "Indian Institute of Technology",
+                                "International Institute of Training",
+                                "Indian Information Technology",
+                                "Institute of Industrial Trade"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Which committee held an urgent meeting regarding the placement issue? | प्लेसमेंट विवाद के संबंध में किस समिति ने आपात बैठक की?",
+                            "options": [
+                                "All IIT Placement Committee",
+                                "University Grants Commission",
+                                "National Testing Agency",
+                                "AICTE"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "In which year was IIT Kharagpur established? | IIT खड़गपुर की स्थापना किस वर्ष हुई थी?",
+                            "options": [
+                                "1951",
+                                "1947",
+                                "1961",
+                                "1970"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "id": 5,
+                    "category": "International Relations and Bilateral Cooperation",
+                    "title": "India and Canada Sign Five Agreements on Education and Mobility | भारत और कनाडा ने शिक्षा और आवागमन पर पाँच समझौते किए",
+                    "summary": "India and Canada signed five agreements and initiatives during Prime Minister Narendra Modi's visit to Ottawa. The agreements cover education, skill development and professional mobility. The initiatives aim to strengthen people-to-people connections, improve educational cooperation and create opportunities for students and skilled professionals. The developments form part of renewed bilateral engagement between the two countries and are expected to support cooperation in education, training and employment-related mobility. | प्रधानमंत्री नरेंद्र मोदी की ओटावा यात्रा के दौरान भारत और कनाडा ने पाँच समझौतों और पहलों पर हस्ताक्षर किए। इन समझौतों में शिक्षा, कौशल विकास और पेशेवर आवागमन शामिल हैं। इन पहलों का उद्देश्य दोनों देशों के लोगों के बीच संबंध मजबूत करना, शैक्षणिक सहयोग बढ़ाना तथा छात्रों और कुशल पेशेवरों के लिए अवसर पैदा करना है। यह घटनाक्रम दोनों देशों के बीच नए सिरे से बढ़ते द्विपक्षीय सहयोग का हिस्सा है और शिक्षा, प्रशिक्षण तथा रोजगार संबंधी आवागमन को बढ़ावा देने की उम्मीद है।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "Ottawa is the capital of Canada. | ओटावा कनाडा की राजधानी है।",
+                        "The Canadian dollar is the official currency of Canada. | कनाडाई डॉलर कनाडा की आधिकारिक मुद्रा है।",
+                        "India and Canada are members of the Commonwealth. | भारत और कनाडा राष्ट्रमंडल के सदस्य हैं।",
+                        "Skill development improves the employability and professional abilities of individuals. | कौशल विकास व्यक्तियों की रोजगार क्षमता और व्यावसायिक योग्यताओं को बेहतर बनाता है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "How many agreements and initiatives did India and Canada sign? | भारत और कनाडा ने कितने समझौतों और पहलों पर हस्ताक्षर किए?",
+                            "options": [
+                                "Five | पाँच",
+                                "Three | तीन",
+                                "Seven | सात",
+                                "Ten | दस"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Where did Prime Minister Narendra Modi visit in Canada? | प्रधानमंत्री नरेंद्र मोदी ने कनाडा में किस शहर का दौरा किया?",
+                            "options": [
+                                "Ottawa | ओटावा",
+                                "Toronto | टोरंटो",
+                                "Vancouver | वैंकूवर",
+                                "Montreal | मॉन्ट्रियल"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Which sectors were covered by the agreements? | समझौतों में कौन-से क्षेत्र शामिल थे?",
+                            "options": [
+                                "Education and skill development | शिक्षा और कौशल विकास",
+                                "Only defence production | केवल रक्षा उत्पादन",
+                                "Only agriculture | केवल कृषि",
+                                "Only tourism | केवल पर्यटन"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "What is the capital of Canada? | कनाडा की राजधानी क्या है?",
+                            "options": [
+                                "Ottawa | ओटावा",
+                                "Toronto | टोरंटो",
+                                "Vancouver | वैंकूवर",
+                                "Calgary | कैलगरी"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "What is the currency of Canada? | कनाडा की मुद्रा क्या है?",
+                            "options": [
+                                "Canadian Dollar | कनाडाई डॉलर",
+                                "Euro | यूरो",
+                                "Pound Sterling | पाउंड स्टर्लिंग",
+                                "Yen | येन"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "id": 6,
+                    "category": "Health and Disease Prevention",
+                    "title": "Seven Nipah Virus Cases Confirmed in Telangana | तेलंगाना में निपाह वायरस के सात मामलों की पुष्टि",
+                    "summary": "Telangana reported seven confirmed cases of Nipah virus infection, while investigators continued efforts to identify the source of the outbreak and the possible patient zero. Health authorities initiated contact tracing, testing and containment measures to prevent further transmission. Investigators examined possible exposure routes, including a reported toddy-drinking gathering. The outbreak highlighted the importance of disease surveillance, early diagnosis, public awareness and rapid public health responses to emerging infectious diseases. | तेलंगाना में निपाह वायरस संक्रमण के सात मामलों की पुष्टि हुई, जबकि अधिकारी संक्रमण के स्रोत और संभावित पहले मरीज की पहचान करने का प्रयास कर रहे हैं। स्वास्थ्य अधिकारियों ने संक्रमण को फैलने से रोकने के लिए संपर्कों की पहचान, परीक्षण और नियंत्रण संबंधी कदम शुरू किए। जांचकर्ताओं ने ताड़ी पीने से संबंधित एक संभावित घटना सहित संक्रमण के विभिन्न स्रोतों की जांच की। इस प्रकोप ने उभरती संक्रामक बीमारियों से निपटने में रोग निगरानी, शीघ्र निदान, जन-जागरूकता और त्वरित सार्वजनिक स्वास्थ्य प्रतिक्रिया के महत्व को उजागर किया।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "Nipah is a zoonotic virus that can spread from animals to humans. | निपाह एक जूनोटिक वायरस है, जो जानवरों से मनुष्यों में फैल सकता है।",
+                        "The Nipah virus belongs to the Henipavirus genus. | निपाह वायरस हेनिपावायरस वंश से संबंधित है।",
+                        "The World Health Organization is headquartered in Geneva, Switzerland. | विश्व स्वास्थ्य संगठन का मुख्यालय जिनेवा, स्विट्जरलैंड में है।",
+                        "Contact tracing helps identify people who may have been exposed to an infectious disease. | संपर्क अनुरेखण से संक्रामक बीमारी के संपर्क में आए संभावित लोगों की पहचान की जाती है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "How many confirmed Nipah virus cases were reported in Telangana? | तेलंगाना में निपाह वायरस के कितने मामलों की पुष्टि हुई?",
+                            "options": [
+                                "Seven | सात",
+                                "Three | तीन",
+                                "Five | पाँच",
+                                "Ten | दस"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Nipah virus belongs to which genus? | निपाह वायरस किस वंश से संबंधित है?",
+                            "options": [
+                                "Henipavirus",
+                                "Coronavirus",
+                                "Flavivirus",
+                                "Retrovirus"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "What type of disease is associated with Nipah virus? | निपाह वायरस किस प्रकार की बीमारी से संबंधित है?",
+                            "options": [
+                                "Zoonotic disease | जूनोटिक बीमारी",
+                                "Nutritional deficiency | पोषण की कमी",
+                                "Genetic disorder | आनुवंशिक विकार",
+                                "Lifestyle disease | जीवनशैली संबंधी बीमारी"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Which organisation is responsible for international public health coordination? | अंतरराष्ट्रीय सार्वजनिक स्वास्थ्य समन्वय के लिए कौन-सा संगठन जिम्मेदार है?",
+                            "options": [
+                                "World Health Organization | विश्व स्वास्थ्य संगठन",
+                                "World Trade Organization | विश्व व्यापार संगठन",
+                                "International Monetary Fund | अंतरराष्ट्रीय मुद्रा कोष",
+                                "UNESCO"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "What is the main purpose of contact tracing? | संपर्क अनुरेखण का मुख्य उद्देश्य क्या है?",
+                            "options": [
+                                "Identify potentially exposed people | संभावित रूप से संक्रमित लोगों की पहचान करना",
+                                "Increase international trade | अंतरराष्ट्रीय व्यापार बढ़ाना",
+                                "Conduct elections | चुनाव कराना",
+                                "Measure economic growth | आर्थिक विकास मापना"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "id": 7,
+                    "category": "Economy and Banking",
+                    "title": "India's Retail Inflation Rises to 6.17 Percent in November 2026 | नवंबर 2026 में भारत की खुदरा महंगाई बढ़कर 6.17 प्रतिशत हुई",
+                    "summary": "India's retail inflation increased to 6.17 percent in November 2026, compared with 6.09 percent in October, according to government data reported by The Indian Express. Food inflation also remained elevated at 9.04 percent. Rising household and food prices have increased concerns about inflationary pressure and monetary policy decisions. The Reserve Bank of India monitors the Consumer Price Index to assess inflation trends and make decisions regarding monetary policy, including interest rates. | द इंडियन एक्सप्रेस द्वारा रिपोर्ट किए गए सरकारी आंकड़ों के अनुसार नवंबर 2026 में भारत की खुदरा महंगाई बढ़कर 6.17 प्रतिशत हो गई, जबकि अक्टूबर में यह 6.09 प्रतिशत थी। खाद्य महंगाई भी बढ़कर 9.04 प्रतिशत रही। घरेलू और खाद्य वस्तुओं की बढ़ती कीमतों ने महंगाई के दबाव तथा मौद्रिक नीति से जुड़े निर्णयों को लेकर चिंताएँ बढ़ा दी हैं। भारतीय रिजर्व बैंक महंगाई के रुझानों का आकलन करने और ब्याज दरों सहित मौद्रिक नीति संबंधी निर्णय लेने के लिए उपभोक्ता मूल्य सूचकांक की निगरानी करता है।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "CPI stands for Consumer Price Index. | CPI का पूरा नाम उपभोक्ता मूल्य सूचकांक है।",
+                        "The Reserve Bank of India was established on 1 April 1935. | भारतीय रिजर्व बैंक की स्थापना 1 अप्रैल 1935 को हुई थी।",
+                        "The RBI headquarters is located in Mumbai, Maharashtra. | RBI का मुख्यालय मुंबई, महाराष्ट्र में स्थित है।",
+                        "Retail inflation measures changes in the prices paid by consumers for goods and services. | खुदरा महंगाई वस्तुओं और सेवाओं के लिए उपभोक्ताओं द्वारा चुकाई जाने वाली कीमतों में बदलाव को मापती है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "What was India's retail inflation rate in November 2026? | नवंबर 2026 में भारत की खुदरा महंगाई दर कितनी थी?",
+                            "options": [
+                                "6.17%",
+                                "5.17%",
+                                "4.17%",
+                                "7.17%"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "What was the food inflation rate reported for November 2026? | नवंबर 2026 के लिए खाद्य महंगाई दर कितनी बताई गई?",
+                            "options": [
+                                "9.04%",
+                                "6.17%",
+                                "5.50%",
+                                "7.00%"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "What is the full form of CPI? | CPI का पूरा नाम क्या है?",
+                            "options": [
+                                "Consumer Price Index",
+                                "Central Price Indicator",
+                                "Consumer Production Index",
+                                "Common Price Information"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "When was the Reserve Bank of India established? | भारतीय रिजर्व बैंक की स्थापना कब हुई थी?",
+                            "options": [
+                                "1 April 1935",
+                                "15 August 1947",
+                                "26 January 1950",
+                                "1 January 1949"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Where is the headquarters of RBI located? | RBI का मुख्यालय कहाँ स्थित है?",
+                            "options": [
+                                "Mumbai | मुंबई",
+                                "New Delhi | नई दिल्ली",
+                                "Kolkata | कोलकाता",
+                                "Chennai | चेन्नई"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "id": 8,
+                    "category": "Science and Technology and Disaster Management",
+                    "title": "Magnitude 5.8 Earthquake Hits China's Gansu Province | चीन के गांसू प्रांत में 5.8 तीव्रता का भूकंप आया",
+                    "summary": "A magnitude 5.8 earthquake struck China's northwestern Gansu province, causing significant damage and casualties, according to reports published by The Indian Express. The earthquake drew attention to the importance of disaster preparedness, earthquake-resistant infrastructure and emergency response systems. Gansu is located in northwestern China and is part of a region where seismic activity can pose risks to communities and infrastructure. The incident highlighted the need for effective rescue operations, early warning systems and public safety awareness in earthquake-prone areas. | द इंडियन एक्सप्रेस की रिपोर्ट के अनुसार चीन के उत्तर-पश्चिमी गांसू प्रांत में 5.8 तीव्रता का भूकंप आया, जिससे काफी नुकसान और जनहानि हुई। इस घटना ने आपदा तैयारी, भूकंपरोधी बुनियादी ढाँचे और आपातकालीन प्रतिक्रिया प्रणालियों के महत्व की ओर ध्यान आकर्षित किया। गांसू चीन के उत्तर-पश्चिमी भाग में स्थित है और यह ऐसा क्षेत्र है जहाँ भूकंपीय गतिविधियाँ लोगों तथा बुनियादी ढाँचे के लिए जोखिम पैदा कर सकती हैं। इस घटना ने भूकंप संभावित क्षेत्रों में प्रभावी बचाव अभियान, पूर्व चेतावनी प्रणाली और जन सुरक्षा जागरूकता की आवश्यकता को उजागर किया।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "The Richter scale is traditionally used to express earthquake magnitude. | रिक्टर पैमाने का पारंपरिक रूप से भूकंप की तीव्रता बताने के लिए उपयोग किया जाता है।",
+                        "The National Centre for Seismology functions under the Ministry of Earth Sciences in India. | भारत में राष्ट्रीय भूकंप विज्ञान केंद्र पृथ्वी विज्ञान मंत्रालय के अंतर्गत कार्य करता है।",
+                        "The epicentre is the point on Earth's surface directly above the earthquake's focus. | भूकंप का अधिकेंद्र पृथ्वी की सतह पर वह स्थान है जो भूकंप के उद्गम केंद्र के ठीक ऊपर होता है।",
+                        "Gansu is a province in northwestern China. | गांसू चीन के उत्तर-पश्चिमी भाग में स्थित एक प्रांत है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "What was the magnitude of the earthquake reported in China's Gansu province? | चीन के गांसू प्रांत में आए भूकंप की तीव्रता कितनी थी?",
+                            "options": [
+                                "5.8",
+                                "4.2",
+                                "6.5",
+                                "7.2"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "In which country is Gansu province located? | गांसू प्रांत किस देश में स्थित है?",
+                            "options": [
+                                "China | चीन",
+                                "Japan | जापान",
+                                "Nepal | नेपाल",
+                                "South Korea | दक्षिण कोरिया"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "What does an earthquake's epicentre refer to? | भूकंप का अधिकेंद्र किसे कहते हैं?",
+                            "options": [
+                                "Point on the surface above the focus | उद्गम केंद्र के ठीक ऊपर सतह का स्थान",
+                                "Deepest point in the ocean | महासागर का सबसे गहरा स्थान",
+                                "Highest mountain peak | सबसे ऊँची पर्वत चोटी",
+                                "Centre of a cyclone | चक्रवात का केंद्र"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Which Indian organisation monitors seismic activity? | भारत में भूकंपीय गतिविधियों की निगरानी कौन-सा संगठन करता है?",
+                            "options": [
+                                "National Centre for Seismology",
+                                "ISRO",
+                                "DRDO",
+                                "NITI Aayog"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Which ministry oversees the National Centre for Seismology? | राष्ट्रीय भूकंप विज्ञान केंद्र किस मंत्रालय के अंतर्गत कार्य करता है?",
+                            "options": [
+                                "Ministry of Earth Sciences | पृथ्वी विज्ञान मंत्रालय",
+                                "Ministry of Home Affairs | गृह मंत्रालय",
+                                "Ministry of Defence | रक्षा मंत्रालय",
+                                "Ministry of Finance | वित्त मंत्रालय"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "id": 9,
+                    "category": "Sports and Indian Premier League",
+                    "title": "KL Rahul Named Delhi Capitals Captain for IPL 2027 | IPL 2027 के लिए केएल राहुल दिल्ली कैपिटल्स के कप्तान नियुक्त",
+                    "summary": "Delhi Capitals announced Indian cricketer KL Rahul as their captain for the 2027 season of the Indian Premier League. Rahul will replace all-rounder Axar Patel as the team's skipper. He has previously led Punjab Kings and Lucknow Super Giants in the IPL. His appointment is expected to bring leadership experience and batting strength to the Delhi Capitals squad. The announcement is an important development ahead of the IPL 2027 season and the team's preparations for the tournament. | दिल्ली कैपिटल्स ने भारतीय क्रिकेटर केएल राहुल को इंडियन प्रीमियर लीग के 2027 सीजन के लिए अपना कप्तान घोषित किया। राहुल टीम के कप्तान के रूप में ऑलराउंडर अक्षर पटेल की जगह लेंगे। इससे पहले राहुल IPL में पंजाब किंग्स और लखनऊ सुपर जायंट्स की कप्तानी कर चुके हैं। उनकी नियुक्ति से दिल्ली कैपिटल्स की टीम को नेतृत्व का अनुभव और बल्लेबाजी में मजबूती मिलने की उम्मीद है। यह घोषणा IPL 2027 सीजन से पहले टीम की तैयारियों के लिए एक महत्वपूर्ण घटनाक्रम है।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "IPL stands for Indian Premier League. | IPL का पूरा नाम इंडियन प्रीमियर लीग है।",
+                        "The Board of Control for Cricket in India governs cricket in India. | भारतीय क्रिकेट कंट्रोल बोर्ड भारत में क्रिकेट का संचालन करता है।",
+                        "The first IPL season was held in 2008. | IPL का पहला सीजन 2008 में आयोजित हुआ था।",
+                        "KL Rahul is an Indian international cricketer. | केएल राहुल एक भारतीय अंतरराष्ट्रीय क्रिकेटर हैं।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Who was named captain of Delhi Capitals for IPL 2027? | IPL 2027 के लिए दिल्ली कैपिटल्स का कप्तान किसे नियुक्त किया गया?",
+                            "options": [
+                                "KL Rahul | केएल राहुल",
+                                "Axar Patel | अक्षर पटेल",
+                                "Rishabh Pant | ऋषभ पंत",
+                                "Shubman Gill | शुभमन गिल"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Which player did KL Rahul replace as Delhi Capitals captain? | दिल्ली कैपिटल्स के कप्तान के रूप में केएल राहुल ने किसकी जगह ली?",
+                            "options": [
+                                "Axar Patel | अक्षर पटेल",
+                                "Rohit Sharma | रोहित शर्मा",
+                                "Hardik Pandya | हार्दिक पांड्या",
+                                "Virat Kohli | विराट कोहली"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "What is the full form of IPL? | IPL का पूरा नाम क्या है?",
+                            "options": [
+                                "Indian Premier League",
+                                "International Players League",
+                                "Indian Professional League",
+                                "International Premier League"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Which organisation governs cricket in India? | भारत में क्रिकेट का संचालन कौन-सा संगठन करता है?",
+                            "options": [
+                                "BCCI",
+                                "ICC",
+                                "FIFA",
+                                "IOA"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "In which year was the first IPL season held? | IPL का पहला सीजन किस वर्ष आयोजित हुआ था?",
+                            "options": [
+                                "2008",
+                                "2005",
+                                "2010",
+                                "2012"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "id": 10,
+                    "category": "Education and Higher Education",
+                    "title": "IIT Roorkee Receives Rs 20.01 Crore Contribution from Alumni | IIT रुड़की को पूर्व छात्रों से 20.01 करोड़ रुपये का योगदान मिला",
+                    "summary": "The Indian Institute of Technology Roorkee received a contribution of Rs 20.01 crore from its 2001 batch and 2002 Bachelor of Architecture batch. The contribution is intended to support infrastructure development and institutional initiatives at the institute. Alumni contributions play an important role in strengthening higher education institutions by supporting research, infrastructure, student facilities and academic development. The development highlights the continued role of alumni networks in supporting educational institutions in India. | भारतीय प्रौद्योगिकी संस्थान रुड़की को वर्ष 2001 बैच और 2002 बैचलर ऑफ आर्किटेक्चर बैच के पूर्व छात्रों से 20.01 करोड़ रुपये का योगदान प्राप्त हुआ। इस राशि का उपयोग संस्थान के बुनियादी ढाँचे के विकास और शैक्षणिक पहलों को समर्थन देने के लिए किया जाएगा। पूर्व छात्रों का योगदान अनुसंधान, बुनियादी ढाँचे, छात्र सुविधाओं और शैक्षणिक विकास को बढ़ावा देकर उच्च शिक्षा संस्थानों को मजबूत बनाने में महत्वपूर्ण भूमिका निभाता है। यह घटनाक्रम भारत के शैक्षणिक संस्थानों के विकास में पूर्व छात्र नेटवर्क के योगदान को दर्शाता है।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "IIT Roorkee is located in Uttarakhand. | IIT रुड़की उत्तराखंड में स्थित है।",
+                        "IIT Roorkee was established in 1847 as the Thomason College of Civil Engineering. | IIT रुड़की की स्थापना 1847 में थॉमसन कॉलेज ऑफ सिविल इंजीनियरिंग के रूप में हुई थी।",
+                        "IIT Roorkee was converted into an Indian Institute of Technology in 2001. | IIT रुड़की को 2001 में भारतीय प्रौद्योगिकी संस्थान का दर्जा दिया गया।",
+                        "B.Arch stands for Bachelor of Architecture. | B.Arch का पूरा नाम बैचलर ऑफ आर्किटेक्चर है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "How much contribution did IIT Roorkee receive from its alumni? | IIT रुड़की को पूर्व छात्रों से कितना योगदान मिला?",
+                            "options": [
+                                "Rs 20.01 crore | 20.01 करोड़ रुपये",
+                                "Rs 10 crore | 10 करोड़ रुपये",
+                                "Rs 25 crore | 25 करोड़ रुपये",
+                                "Rs 15.50 crore | 15.50 करोड़ रुपये"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Which institution received the contribution? | किस संस्थान को यह योगदान प्राप्त हुआ?",
+                            "options": [
+                                "IIT Roorkee | IIT रुड़की",
+                                "IIT Delhi | IIT दिल्ली",
+                                "IIT Bombay | IIT बॉम्बे",
+                                "IIT Kanpur | IIT कानपुर"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Which batches contributed to the institution? | किन बैचों ने संस्थान को योगदान दिया?",
+                            "options": [
+                                "2001 and 2002 B.Arch batches",
+                                "1998 and 1999 batches",
+                                "2005 and 2006 batches",
+                                "2010 and 2011 batches"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "In which year was IIT Roorkee established as Thomason College of Civil Engineering? | IIT रुड़की की स्थापना थॉमसन कॉलेज ऑफ सिविल इंजीनियरिंग के रूप में किस वर्ष हुई थी?",
+                            "options": [
+                                "1847",
+                                "1857",
+                                "1901",
+                                "1951"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "What is the full form of B.Arch? | B.Arch का पूरा नाम क्या है?",
+                            "options": [
+                                "Bachelor of Architecture",
+                                "Bachelor of Arts",
+                                "Bachelor of Agriculture",
+                                "Bachelor of Applied Chemistry"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                }
+            ]
         }
     ]
 }
