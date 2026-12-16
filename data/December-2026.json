@@ -10020,6 +10020,674 @@
                     ]
                 }
             ]
+        },
+           {
+            "id": "2026-12-16",
+            "date": "16 December 2026",
+            "totalNews": 10,
+            "description": "Daily Current Affairs for 16 December 2026 from The Indian Express for UPSC, SSC, Banking, Railway, Defence and other competitive examinations.",
+            "news": [
+                {
+                    "id": 1,
+                    "category": "Environment, Energy and Infrastructure",
+                    "title": "Government to Send Teams to Arunachal Pradesh for Siang Dam Project Consultation | सियांग बांध परियोजना पर चर्चा के लिए सरकार अरुणाचल प्रदेश में टीमें भेजेगी",
+                    "summary": "The Union Government decided to send two inter-ministerial teams to Siang and Upper Siang districts of Arunachal Pradesh to consult local stakeholders regarding the proposed Siang Upper Multipurpose Project. The project aims to address strategic and energy security concerns and utilise the electricity generation potential of the Siang River. The proposed project is expected to generate approximately 11,200 MW of electricity. However, members of the indigenous Adi community have raised concerns about possible displacement. | केंद्र सरकार ने प्रस्तावित सियांग अपर मल्टीपर्पज परियोजना के संबंध में स्थानीय लोगों से चर्चा करने के लिए अरुणाचल प्रदेश के सियांग और अपर सियांग जिलों में दो अंतर-मंत्रालयी टीमें भेजने का निर्णय लिया। इस परियोजना का उद्देश्य ऊर्जा सुरक्षा को मजबूत करना और सियांग नदी की विद्युत उत्पादन क्षमता का उपयोग करना है। इस परियोजना से लगभग 11,200 मेगावाट बिजली उत्पादन होने की उम्मीद है। हालांकि, आदि जनजातीय समुदाय ने संभावित विस्थापन को लेकर चिंता जताई है।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "Siang River is located in Arunachal Pradesh. | सियांग नदी अरुणाचल प्रदेश में स्थित है।",
+                        "Arunachal Pradesh is known as the Land of the Rising Sun in India. | अरुणाचल प्रदेश को भारत में उगते सूरज की भूमि कहा जाता है।",
+                        "Hydroelectricity is generated using the energy of flowing water. | बहते पानी की ऊर्जा से जलविद्युत उत्पन्न की जाती है।",
+                        "NHPC stands for National Hydroelectric Power Corporation. | NHPC का पूरा नाम नेशनल हाइड्रोइलेक्ट्रिक पावर कॉर्पोरेशन है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "In which state is the Siang Upper Multipurpose Project proposed? | सियांग अपर मल्टीपर्पज परियोजना किस राज्य में प्रस्तावित है?",
+                            "options": [
+                                "Arunachal Pradesh | अरुणाचल प्रदेश",
+                                "Assam | असम",
+                                "Sikkim | सिक्किम",
+                                "Meghalaya | मेघालय"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "How many inter-ministerial teams will be sent for consultation? | चर्चा के लिए कितनी अंतर-मंत्रालयी टीमें भेजी जाएंगी?",
+                            "options": [
+                                "Two | दो",
+                                "Three | तीन",
+                                "Four | चार",
+                                "Five | पाँच"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "What is the expected electricity generation capacity of the proposed project? | प्रस्तावित परियोजना की अनुमानित बिजली उत्पादन क्षमता कितनी है?",
+                            "options": [
+                                "11,200 MW",
+                                "5,000 MW",
+                                "8,500 MW",
+                                "15,000 MW"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Which indigenous community has raised concerns about displacement? | किस मूल निवासी समुदाय ने विस्थापन को लेकर चिंता जताई है?",
+                            "options": [
+                                "Adi community | आदि समुदाय",
+                                "Bodo community | बोडो समुदाय",
+                                "Toda community | टोडा समुदाय",
+                                "Santhal community | संथाल समुदाय"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "What is the main source of hydroelectric power? | जलविद्युत का मुख्य स्रोत क्या है?",
+                            "options": [
+                                "Flowing water | बहता हुआ पानी",
+                                "Coal | कोयला",
+                                "Petroleum | पेट्रोलियम",
+                                "Natural gas | प्राकृतिक गैस"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "id": 2,
+                    "category": "Indian Polity and Constitution",
+                    "title": "Supreme Court Questions Sena UBT Plea Against Six MPs' Merger | सुप्रीम कोर्ट ने छह सांसदों के विलय के खिलाफ शिवसेना UBT की याचिका पर सवाल उठाए",
+                    "summary": "The Supreme Court questioned a plea filed by Shiv Sena (UBT) challenging the recognition of the merger of six MPs with the Eknath Shinde-led Shiv Sena. The court asked how the petitioner could invoke the anti-defection law when disqualification petitions had not been filed before the Lok Sabha Speaker. The case involves the interpretation of the Tenth Schedule of the Indian Constitution, which deals with disqualification of legislators on grounds of defection. | सुप्रीम कोर्ट ने एकनाथ शिंदे के नेतृत्व वाली शिवसेना के साथ छह सांसदों के विलय को मान्यता देने के खिलाफ शिवसेना (UBT) की याचिका पर सवाल उठाए। अदालत ने पूछा कि जब लोकसभा अध्यक्ष के समक्ष अयोग्यता संबंधी याचिका दायर नहीं की गई थी, तो याचिकाकर्ता दल-बदल विरोधी कानून का आधार कैसे ले सकता है। यह मामला भारतीय संविधान की दसवीं अनुसूची की व्याख्या से संबंधित है, जिसमें दल-बदल के आधार पर विधायकों की अयोग्यता के प्रावधान दिए गए हैं।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "The Supreme Court of India was established on 28 January 1950. | भारत के सर्वोच्च न्यायालय की स्थापना 28 जनवरी 1950 को हुई थी।",
+                        "The Tenth Schedule deals with the Anti-Defection Law. | दसवीं अनुसूची दल-बदल विरोधी कानून से संबंधित है।",
+                        "The Anti-Defection Law was added through the 52nd Constitutional Amendment Act, 1985. | दल-बदल विरोधी कानून 52वें संविधान संशोधन अधिनियम, 1985 द्वारा जोड़ा गया था।",
+                        "The Speaker presides over the Lok Sabha. | लोकसभा की अध्यक्षता लोकसभा अध्यक्ष करते हैं।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Which court questioned the Shiv Sena UBT petition? | शिवसेना UBT की याचिका पर किस न्यायालय ने सवाल उठाए?",
+                            "options": [
+                                "Supreme Court | सर्वोच्च न्यायालय",
+                                "Delhi High Court | दिल्ली उच्च न्यायालय",
+                                "Bombay High Court | बॉम्बे उच्च न्यायालय",
+                                "Allahabad High Court | इलाहाबाद उच्च न्यायालय"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "How many MPs were involved in the merger issue? | विलय के मामले में कितने सांसद शामिल थे?",
+                            "options": [
+                                "Six | छह",
+                                "Four | चार",
+                                "Eight | आठ",
+                                "Ten | दस"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Which Schedule of the Constitution deals with the Anti-Defection Law? | संविधान की कौन-सी अनुसूची दल-बदल विरोधी कानून से संबंधित है?",
+                            "options": [
+                                "Tenth Schedule | दसवीं अनुसूची",
+                                "Eighth Schedule | आठवीं अनुसूची",
+                                "Seventh Schedule | सातवीं अनुसूची",
+                                "Ninth Schedule | नौवीं अनुसूची"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "In which year was the Anti-Defection Law introduced? | दल-बदल विरोधी कानून किस वर्ष लागू किया गया था?",
+                            "options": [
+                                "1985",
+                                "1976",
+                                "1991",
+                                "2002"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Who presides over the Lok Sabha? | लोकसभा की अध्यक्षता कौन करता है?",
+                            "options": [
+                                "Speaker | अध्यक्ष",
+                                "President | राष्ट्रपति",
+                                "Governor | राज्यपाल",
+                                "Chief Justice | मुख्य न्यायाधीश"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "id": 3,
+                    "category": "International Relations and Science & Technology",
+                    "title": "India, Canada and Australia to Deepen Cooperation in AI and Chip Design | भारत, कनाडा और ऑस्ट्रेलिया AI तथा चिप डिजाइन में सहयोग बढ़ाएंगे",
+                    "summary": "India, Canada and Australia agreed to strengthen cooperation in Artificial Intelligence, semiconductor design and technological innovation during a meeting on the sidelines of the G20 Leaders' Summit in Miami. The initiative operates under the Australia-Canada-India Technology and Innovation Partnership, known as ACITI. The three countries discussed trusted AI adoption, student exchanges, semiconductor design hackathons and technology cooperation. The partnership aims to strengthen innovation ecosystems and develop resilient technology supply chains. | भारत, कनाडा और ऑस्ट्रेलिया ने मियामी में G20 शिखर सम्मेलन के दौरान कृत्रिम बुद्धिमत्ता, सेमीकंडक्टर डिजाइन और तकनीकी नवाचार में सहयोग बढ़ाने पर सहमति जताई। यह पहल ऑस्ट्रेलिया-कनाडा-भारत प्रौद्योगिकी एवं नवाचार साझेदारी यानी ACITI के अंतर्गत संचालित है। तीनों देशों ने विश्वसनीय AI, छात्र आदान-प्रदान, सेमीकंडक्टर डिजाइन हैकाथॉन और तकनीकी सहयोग पर चर्चा की। इस साझेदारी का उद्देश्य नवाचार को बढ़ावा देना और मजबूत तकनीकी आपूर्ति श्रृंखला विकसित करना है।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "AI stands for Artificial Intelligence. | AI का पूरा नाम आर्टिफिशियल इंटेलिजेंस है।",
+                        "A semiconductor is a material used in electronic devices and computer chips. | सेमीकंडक्टर एक ऐसा पदार्थ है जिसका उपयोग इलेक्ट्रॉनिक उपकरणों और कंप्यूटर चिप में होता है।",
+                        "India, Canada and Australia are the three countries involved in ACITI. | भारत, कनाडा और ऑस्ट्रेलिया ACITI में शामिल तीन देश हैं।",
+                        "Semiconductors are essential components of modern electronics. | सेमीकंडक्टर आधुनिक इलेक्ट्रॉनिक्स के महत्वपूर्ण घटक हैं।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Which three countries are part of the ACITI partnership? | ACITI साझेदारी में कौन-से तीन देश शामिल हैं?",
+                            "options": [
+                                "India, Canada and Australia | भारत, कनाडा और ऑस्ट्रेलिया",
+                                "India, Japan and China | भारत, जापान और चीन",
+                                "India, France and Germany | भारत, फ्रांस और जर्मनी",
+                                "India, Brazil and Russia | भारत, ब्राजील और रूस"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "What is the full form of AI? | AI का पूरा नाम क्या है?",
+                            "options": [
+                                "Artificial Intelligence",
+                                "Automated Information",
+                                "Advanced Internet",
+                                "Applied Innovation"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Which technology is a major focus of the ACITI partnership? | ACITI साझेदारी का प्रमुख तकनीकी क्षेत्र कौन-सा है?",
+                            "options": [
+                                "Semiconductor design | सेमीकंडक्टर डिजाइन",
+                                "Traditional farming | पारंपरिक खेती",
+                                "Railway construction | रेलवे निर्माण",
+                                "Textile manufacturing | कपड़ा निर्माण"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Where did the three leaders meet? | तीनों देशों के नेताओं की मुलाकात कहाँ हुई?",
+                            "options": [
+                                "Miami | मियामी",
+                                "New Delhi | नई दिल्ली",
+                                "Ottawa | ओटावा",
+                                "Canberra | कैनबरा"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "What is a semiconductor mainly used in? | सेमीकंडक्टर का मुख्य उपयोग किसमें होता है?",
+                            "options": [
+                                "Electronic devices | इलेक्ट्रॉनिक उपकरण",
+                                "Agricultural soil | कृषि मिट्टी",
+                                "Paper production | कागज उत्पादन",
+                                "Road construction | सड़क निर्माण"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "id": 4,
+                    "category": "Economy, Energy and International Cooperation",
+                    "title": "PM Modi Proposes Clean Cooking and Energy Security Initiatives at G20 | PM मोदी ने G20 में स्वच्छ खाना पकाने और ऊर्जा सुरक्षा की पहल प्रस्तावित की",
+                    "summary": "Prime Minister Narendra Modi presented several proposals at the G20 Leaders' Summit to strengthen global energy security. These included a G20 Clean Cooking Partnership, grid equipment supply chains and joint critical-mineral recycling centres in the Global South. He also proposed AI computing access for researchers, AI training for young people and a G20 startup innovation fund. He highlighted the importance of affordable and reliable energy, environmental protection and responsible AI development. | प्रधानमंत्री नरेंद्र मोदी ने G20 शिखर सम्मेलन में वैश्विक ऊर्जा सुरक्षा मजबूत करने के लिए कई प्रस्ताव रखे। इनमें G20 स्वच्छ खाना पकाने की साझेदारी, बिजली ग्रिड उपकरणों की आपूर्ति श्रृंखला और ग्लोबल साउथ में महत्वपूर्ण खनिजों के संयुक्त पुनर्चक्रण केंद्र शामिल हैं। उन्होंने शोधकर्ताओं के लिए AI कंप्यूटिंग सुविधा, युवाओं के लिए AI प्रशिक्षण और G20 स्टार्टअप नवाचार कोष का भी प्रस्ताव दिया। उन्होंने सस्ती और विश्वसनीय ऊर्जा, पर्यावरण संरक्षण तथा जिम्मेदार AI विकास के महत्व पर जोर दिया।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "G20 is an international forum for economic cooperation. | G20 आर्थिक सहयोग का अंतरराष्ट्रीय मंच है।",
+                        "Renewable energy comes from naturally replenished sources. | नवीकरणीय ऊर्जा प्राकृतिक रूप से दोबारा उपलब्ध होने वाले स्रोतों से प्राप्त होती है।",
+                        "Critical minerals are important for modern technologies and clean energy systems. | महत्वपूर्ण खनिज आधुनिक तकनीक और स्वच्छ ऊर्जा प्रणालियों के लिए आवश्यक हैं।",
+                        "The Global South generally refers to developing countries across Asia, Africa and Latin America. | ग्लोबल साउथ सामान्यतः एशिया, अफ्रीका और लैटिन अमेरिका के विकासशील देशों को संदर्भित करता है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Who proposed the clean cooking partnership at the G20 Summit? | G20 शिखर सम्मेलन में स्वच्छ खाना पकाने की साझेदारी का प्रस्ताव किसने दिया?",
+                            "options": [
+                                "Narendra Modi | नरेंद्र मोदी",
+                                "Donald Trump | डोनाल्ड ट्रंप",
+                                "Mark Carney | मार्क कार्नी",
+                                "Anthony Albanese | एंथनी अल्बनीज"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Which partnership was proposed for clean cooking? | स्वच्छ खाना पकाने के लिए कौन-सी साझेदारी प्रस्तावित की गई?",
+                            "options": [
+                                "G20 Clean Cooking Partnership",
+                                "G20 Digital Banking Partnership",
+                                "G20 Railway Partnership",
+                                "G20 Tourism Partnership"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "What type of centres were proposed for the Global South? | ग्लोबल साउथ के लिए किस प्रकार के केंद्र प्रस्तावित किए गए?",
+                            "options": [
+                                "Critical-mineral recycling centres | महत्वपूर्ण खनिज पुनर्चक्रण केंद्र",
+                                "Sports training centres | खेल प्रशिक्षण केंद्र",
+                                "Tourism centres | पर्यटन केंद्र",
+                                "Film production centres | फिल्म निर्माण केंद्र"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Which technology did PM Modi propose training for young people in? | PM मोदी ने युवाओं को किस तकनीक का प्रशिक्षण देने का प्रस्ताव दिया?",
+                            "options": [
+                                "Artificial Intelligence | कृत्रिम बुद्धिमत्ता",
+                                "Traditional printing | पारंपरिक मुद्रण",
+                                "Hand weaving | हाथ से बुनाई",
+                                "Manual accounting | मैनुअल लेखांकन"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "What is the main objective of energy security? | ऊर्जा सुरक्षा का मुख्य उद्देश्य क्या है?",
+                            "options": [
+                                "Reliable and affordable energy supply | विश्वसनीय और सस्ती ऊर्जा आपूर्ति",
+                                "Reducing electricity access | बिजली की उपलब्धता कम करना",
+                                "Stopping all industries | सभी उद्योग बंद करना",
+                                "Increasing fuel shortages | ईंधन की कमी बढ़ाना"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "id": 5,
+                    "category": "International Trade and Indian Economy",
+                    "title": "India and US Reach Substantial Conclusion on Interim Trade Agreement Negotiations | भारत और अमेरिका के बीच अंतरिम व्यापार समझौते की वार्ता में महत्वपूर्ण सहमति",
+                    "summary": "India and the United States announced substantial conclusion of negotiations for an interim Bilateral Trade Agreement on the sidelines of the G20 Summit in Miami. Prime Minister Narendra Modi and US President Donald Trump welcomed the development. Commerce Minister Piyush Goyal and US Trade Representative Jamieson Greer signed a joint statement. The agreement aims to improve market access, support exports and strengthen bilateral economic relations. The final tariff arrangements remain subject to further processes. | भारत और अमेरिका ने मियामी में G20 शिखर सम्मेलन के दौरान अंतरिम द्विपक्षीय व्यापार समझौते की वार्ता में महत्वपूर्ण सहमति की घोषणा की। प्रधानमंत्री नरेंद्र मोदी और अमेरिकी राष्ट्रपति डोनाल्ड ट्रंप ने इस घटनाक्रम का स्वागत किया। वाणिज्य मंत्री पीयूष गोयल और अमेरिकी व्यापार प्रतिनिधि जैमीसन ग्रीर ने संयुक्त वक्तव्य पर हस्ताक्षर किए। इस समझौते का उद्देश्य बाजार तक पहुंच बढ़ाना, निर्यात को समर्थन देना और दोनों देशों के आर्थिक संबंध मजबूत करना है। अंतिम टैरिफ व्यवस्था आगे की प्रक्रियाओं पर निर्भर है।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "Bilateral trade means trade between two countries. | द्विपक्षीय व्यापार का अर्थ दो देशों के बीच व्यापार है।",
+                        "The Ministry of Commerce and Industry handles India's trade-related policies. | वाणिज्य एवं उद्योग मंत्रालय भारत की व्यापार संबंधी नीतियों को संभालता है।",
+                        "Tariffs are taxes imposed on imported or exported goods. | टैरिफ आयात या निर्यात की जाने वाली वस्तुओं पर लगाया जाने वाला कर है।",
+                        "Miami is located in Florida, United States. | मियामी अमेरिका के फ्लोरिडा राज्य में स्थित है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Which two countries reached substantial conclusion on interim trade agreement negotiations? | किन दो देशों ने अंतरिम व्यापार समझौते की वार्ता में महत्वपूर्ण सहमति की घोषणा की?",
+                            "options": [
+                                "India and the United States | भारत और अमेरिका",
+                                "India and Japan | भारत और जापान",
+                                "India and Russia | भारत और रूस",
+                                "India and Brazil | भारत और ब्राजील"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Where was the joint statement signed? | संयुक्त वक्तव्य पर कहाँ हस्ताक्षर किए गए?",
+                            "options": [
+                                "Miami | मियामी",
+                                "New Delhi | नई दिल्ली",
+                                "Ottawa | ओटावा",
+                                "London | लंदन"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Who is India's Commerce Minister mentioned in the report? | रिपोर्ट में भारत के वाणिज्य मंत्री के रूप में किसका उल्लेख है?",
+                            "options": [
+                                "Piyush Goyal | पीयूष गोयल",
+                                "Amit Shah | अमित शाह",
+                                "Rajnath Singh | राजनाथ सिंह",
+                                "Nirmala Sitharaman | निर्मला सीतारमण"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "What does bilateral trade mean? | द्विपक्षीय व्यापार का क्या अर्थ है?",
+                            "options": [
+                                "Trade between two countries | दो देशों के बीच व्यापार",
+                                "Trade within one city | एक शहर के भीतर व्यापार",
+                                "Trade between companies only | केवल कंपनियों के बीच व्यापार",
+                                "Trade without money | बिना पैसे का व्यापार"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "What is a tariff? | टैरिफ क्या है?",
+                            "options": [
+                                "Tax on imported or exported goods | आयात या निर्यात वस्तुओं पर कर",
+                                "Bank deposit | बैंक जमा",
+                                "Government scholarship | सरकारी छात्रवृत्ति",
+                                "Agricultural subsidy only | केवल कृषि सब्सिडी"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "id": 6,
+                    "category": "Business, International Trade and Economic Development",
+                    "title": "Trade Deals Set Export-Led Growth Agenda for India | व्यापार समझौते भारत के निर्यात आधारित विकास को बढ़ावा देंगे",
+                    "summary": "India's upcoming and recently advanced trade agreements with the United States, Canada and the European Union indicate a shift towards export-led economic growth. These agreements are expected to expand manufacturing, encourage foreign investment, improve access to technology and raw materials, and create employment opportunities. The trade policy shift also places greater importance on domestic reforms and the ability of Indian industries to compete in global markets. | अमेरिका, कनाडा और यूरोपीय संघ के साथ भारत के प्रस्तावित और आगे बढ़े व्यापार समझौते निर्यात आधारित आर्थिक विकास की दिशा में बदलाव का संकेत देते हैं। इन समझौतों से विनिर्माण क्षेत्र का विस्तार, विदेशी निवेश को प्रोत्साहन, तकनीक और कच्चे माल तक बेहतर पहुंच तथा रोजगार के अवसर बढ़ने की उम्मीद है। इस व्यापार नीति में घरेलू सुधारों और वैश्विक बाजार में भारतीय उद्योगों की प्रतिस्पर्धा क्षमता पर भी अधिक जोर दिया गया है।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "Export means selling goods or services to another country. | निर्यात का अर्थ दूसरे देश को वस्तुएँ या सेवाएँ बेचना है।",
+                        "Import means purchasing goods or services from another country. | आयात का अर्थ दूसरे देश से वस्तुएँ या सेवाएँ खरीदना है।",
+                        "FDI stands for Foreign Direct Investment. | FDI का पूरा नाम विदेशी प्रत्यक्ष निवेश है।",
+                        "The European Union is a political and economic union of European countries. | यूरोपीय संघ यूरोपीय देशों का राजनीतिक और आर्थिक संघ है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Which growth model is highlighted in India's trade strategy? | भारत की व्यापार रणनीति में किस विकास मॉडल पर जोर दिया गया है?",
+                            "options": [
+                                "Export-led growth | निर्यात आधारित विकास",
+                                "Import-only growth | केवल आयात आधारित विकास",
+                                "Closed economy | बंद अर्थव्यवस्था",
+                                "Barter-only economy | केवल वस्तु विनिमय अर्थव्यवस्था"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Which of the following is a country involved in India's trade negotiations? | निम्नलिखित में से कौन-सा देश भारत की व्यापार वार्ताओं में शामिल है?",
+                            "options": [
+                                "Canada | कनाडा",
+                                "Nepal only | केवल नेपाल",
+                                "Bhutan only | केवल भूटान",
+                                "Maldives only | केवल मालदीव"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "What is the full form of FDI? | FDI का पूरा नाम क्या है?",
+                            "options": [
+                                "Foreign Direct Investment",
+                                "Federal Domestic Income",
+                                "Financial Development Index",
+                                "Foreign Deposit Institution"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "What does export mean? | निर्यात का क्या अर्थ है?",
+                            "options": [
+                                "Selling goods to another country | दूसरे देश को वस्तुएँ बेचना",
+                                "Buying goods from another country | दूसरे देश से वस्तुएँ खरीदना",
+                                "Producing goods only for home use | केवल घरेलू उपयोग के लिए वस्तुएँ बनाना",
+                                "Storing goods in warehouses | गोदामों में वस्तुएँ रखना"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Which of these is an expected benefit of trade agreements? | व्यापार समझौतों का अपेक्षित लाभ क्या है?",
+                            "options": [
+                                "More investment and employment | अधिक निवेश और रोजगार",
+                                "Complete end of manufacturing | विनिर्माण का पूर्ण अंत",
+                                "Reduction in all exports | सभी निर्यात में कमी",
+                                "Closure of international markets | अंतरराष्ट्रीय बाजार बंद होना"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "id": 7,
+                    "category": "Technology and International Business",
+                    "title": "Nvidia Halts China Shipments of Several AI Chips | Nvidia ने चीन को कई AI चिप की आपूर्ति रोक दी",
+                    "summary": "Technology company Nvidia halted shipments to China of several artificial intelligence chips that were designed to comply with United States export rules. The development highlights the impact of export regulations and geopolitical competition on the global semiconductor industry. AI chips are important for advanced computing, data centres and artificial intelligence development. The issue also underlines the strategic importance of semiconductor supply chains in the global technology economy. | प्रौद्योगिकी कंपनी Nvidia ने चीन को कई ऐसी आर्टिफिशियल इंटेलिजेंस चिप की आपूर्ति रोक दी, जिन्हें अमेरिका के निर्यात नियमों के अनुरूप तैयार किया गया था। यह घटनाक्रम वैश्विक सेमीकंडक्टर उद्योग पर निर्यात नियमों और भू-राजनीतिक प्रतिस्पर्धा के प्रभाव को दर्शाता है। AI चिप उन्नत कंप्यूटिंग, डेटा सेंटर और कृत्रिम बुद्धिमत्ता के विकास के लिए महत्वपूर्ण हैं। यह मामला वैश्विक तकनीकी अर्थव्यवस्था में सेमीकंडक्टर आपूर्ति श्रृंखला के रणनीतिक महत्व को भी उजागर करता है।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "Nvidia is a technology company known for graphics processing units and AI computing technology. | Nvidia ग्राफिक्स प्रोसेसिंग यूनिट और AI कंप्यूटिंग तकनीक के लिए प्रसिद्ध कंपनी है।",
+                        "GPU stands for Graphics Processing Unit. | GPU का पूरा नाम ग्राफिक्स प्रोसेसिंग यूनिट है।",
+                        "Semiconductor chips are essential for computers and smartphones. | सेमीकंडक्टर चिप कंप्यूटर और स्मार्टफोन के लिए आवश्यक हैं।",
+                        "Data centres store and process large amounts of digital information. | डेटा सेंटर बड़ी मात्रा में डिजिटल जानकारी को संग्रहित और संसाधित करते हैं।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Which company halted shipments of several AI chips to China? | किस कंपनी ने चीन को कई AI चिप की आपूर्ति रोक दी?",
+                            "options": [
+                                "Nvidia",
+                                "Intel",
+                                "Samsung",
+                                "Microsoft"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Which country was the destination of the halted chip shipments? | रोकी गई चिप आपूर्ति किस देश के लिए थी?",
+                            "options": [
+                                "China | चीन",
+                                "India | भारत",
+                                "Japan | जापान",
+                                "France | फ्रांस"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "What does AI stand for? | AI का पूरा नाम क्या है?",
+                            "options": [
+                                "Artificial Intelligence",
+                                "Automatic Internet",
+                                "Advanced Industry",
+                                "Applied Information"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "What is the full form of GPU? | GPU का पूरा नाम क्या है?",
+                            "options": [
+                                "Graphics Processing Unit",
+                                "General Power Utility",
+                                "Global Processing Union",
+                                "Graphic Personal Unit"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "AI chips are especially important for which activity? | AI चिप किस गतिविधि के लिए विशेष रूप से महत्वपूर्ण हैं?",
+                            "options": [
+                                "Advanced computing | उन्नत कंप्यूटिंग",
+                                "Traditional farming only | केवल पारंपरिक खेती",
+                                "Manual paperwork | मैनुअल कागजी काम",
+                                "Road painting | सड़क पर रंगाई"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "id": 8,
+                    "category": "Indian Economy and Property Market",
+                    "title": "Delhi Revises Circle Rates After 12 Years | दिल्ली में 12 साल बाद सर्किल रेट में संशोधन",
+                    "summary": "The Delhi Government revised property circle rates after a gap of 12 years. The revised rates affect the valuation of residential, commercial, industrial and agricultural properties. Circle rates are the minimum government-notified values used for property registration and calculation of stamp duty. The revision is expected to influence property transactions and government revenue. The changes also bring renewed attention to the relationship between official property values and market prices. | दिल्ली सरकार ने 12 वर्षों के अंतराल के बाद संपत्ति के सर्किल रेट में संशोधन किया। संशोधित दरें आवासीय, व्यावसायिक, औद्योगिक और कृषि संपत्तियों के मूल्यांकन को प्रभावित करती हैं। सर्किल रेट सरकार द्वारा निर्धारित न्यूनतम मूल्य होते हैं, जिनका उपयोग संपत्ति पंजीकरण और स्टाम्प शुल्क की गणना में किया जाता है। इस संशोधन से संपत्ति के लेन-देन और सरकारी राजस्व पर प्रभाव पड़ने की उम्मीद है।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "Circle rates are government-notified minimum property valuation rates. | सर्किल रेट सरकार द्वारा अधिसूचित संपत्ति के न्यूनतम मूल्यांकन की दरें हैं।",
+                        "Stamp duty is a tax paid on certain legal and property documents. | स्टाम्प शुल्क कुछ कानूनी और संपत्ति दस्तावेजों पर दिया जाने वाला कर है।",
+                        "Delhi is the National Capital Territory of India. | दिल्ली भारत का राष्ट्रीय राजधानी क्षेत्र है।",
+                        "Property registration records the legal transfer or ownership of property. | संपत्ति पंजीकरण संपत्ति के कानूनी हस्तांतरण या स्वामित्व का रिकॉर्ड होता है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "After how many years were Delhi's circle rates revised? | दिल्ली के सर्किल रेट कितने वर्षों बाद संशोधित किए गए?",
+                            "options": [
+                                "12 years | 12 वर्ष",
+                                "5 years | 5 वर्ष",
+                                "8 years | 8 वर्ष",
+                                "15 years | 15 वर्ष"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "What are circle rates related to? | सर्किल रेट किससे संबंधित हैं?",
+                            "options": [
+                                "Property valuation | संपत्ति मूल्यांकन",
+                                "Bank interest rates | बैंक ब्याज दरें",
+                                "Railway fares | रेलवे किराया",
+                                "School fees | स्कूल फीस"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Which tax is associated with property registration? | संपत्ति पंजीकरण से कौन-सा कर संबंधित है?",
+                            "options": [
+                                "Stamp duty | स्टाम्प शुल्क",
+                                "Income tax only | केवल आयकर",
+                                "Customs duty | सीमा शुल्क",
+                                "Entertainment tax | मनोरंजन कर"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Which government revised the circle rates? | सर्किल रेट में किस सरकार ने संशोधन किया?",
+                            "options": [
+                                "Delhi Government | दिल्ली सरकार",
+                                "Punjab Government | पंजाब सरकार",
+                                "Haryana Government | हरियाणा सरकार",
+                                "Uttar Pradesh Government | उत्तर प्रदेश सरकार"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Circle rates are used for which purpose? | सर्किल रेट का उपयोग किस उद्देश्य से होता है?",
+                            "options": [
+                                "Property registration and valuation | संपत्ति पंजीकरण और मूल्यांकन",
+                                "Conducting elections | चुनाव कराने",
+                                "Determining school admissions | स्कूल प्रवेश तय करने",
+                                "Fixing railway schedules | रेलवे समय-सारणी तय करने"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "id": 9,
+                    "category": "Health, Nutrition and Science",
+                    "title": "Lancet Study Highlights Changing Dietary Patterns in India | Lancet अध्ययन ने भारत में बदलती खानपान की आदतों पर प्रकाश डाला",
+                    "summary": "A study published in The Lancet highlighted concerns about changing dietary patterns in India, particularly inadequate fruit consumption and excessive salt intake. A balanced diet is important for maintaining good health and reducing the risk of nutrition-related diseases. The findings underline the importance of public awareness, healthy food choices and improved nutritional habits. The study also highlights the need to understand the relationship between dietary patterns and public health. | The Lancet में प्रकाशित एक अध्ययन ने भारत में बदलती खानपान की आदतों को लेकर चिंता जताई। इसमें विशेष रूप से फलों का कम सेवन और नमक का अधिक सेवन महत्वपूर्ण विषय रहे। संतुलित आहार अच्छे स्वास्थ्य को बनाए रखने और पोषण संबंधी बीमारियों के जोखिम को कम करने के लिए आवश्यक है। अध्ययन ने जन-जागरूकता, स्वस्थ भोजन के चुनाव और बेहतर पोषण संबंधी आदतों के महत्व को रेखांकित किया।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "The Lancet is an internationally recognised medical journal. | The Lancet एक अंतरराष्ट्रीय स्तर पर मान्यता प्राप्त चिकित्सा पत्रिका है।",
+                        "A balanced diet contains essential nutrients in appropriate proportions. | संतुलित आहार में आवश्यक पोषक तत्व उचित मात्रा में होते हैं।",
+                        "Fruits are important sources of vitamins, minerals and dietary fibre. | फल विटामिन, खनिज और आहार फाइबर के महत्वपूर्ण स्रोत हैं।",
+                        "Excessive salt consumption is associated with increased health risks. | नमक का अत्यधिक सेवन स्वास्थ्य जोखिम बढ़ने से जुड़ा है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Which journal published the dietary study? | खानपान संबंधी अध्ययन किस पत्रिका में प्रकाशित हुआ?",
+                            "options": [
+                                "The Lancet",
+                                "Nature",
+                                "Science",
+                                "The Economist"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Which dietary habit was highlighted as a concern? | किस खानपान की आदत को चिंता का विषय बताया गया?",
+                            "options": [
+                                "Low fruit consumption | फलों का कम सेवन",
+                                "High water consumption | अधिक पानी पीना",
+                                "Regular exercise | नियमित व्यायाम",
+                                "Balanced meals | संतुलित भोजन"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "What is an important feature of a balanced diet? | संतुलित आहार की महत्वपूर्ण विशेषता क्या है?",
+                            "options": [
+                                "Appropriate proportions of nutrients | पोषक तत्वों का उचित अनुपात",
+                                "Only carbohydrates | केवल कार्बोहाइड्रेट",
+                                "Only fats | केवल वसा",
+                                "No vitamins | विटामिन बिल्कुल नहीं"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Fruits are important sources of which nutrients? | फल किन पोषक तत्वों के महत्वपूर्ण स्रोत हैं?",
+                            "options": [
+                                "Vitamins and minerals | विटामिन और खनिज",
+                                "Only saturated fats | केवल संतृप्त वसा",
+                                "Only sodium | केवल सोडियम",
+                                "Only cholesterol | केवल कोलेस्ट्रॉल"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Excessive salt consumption is associated with which concern? | नमक का अत्यधिक सेवन किस स्वास्थ्य चिंता से जुड़ा है?",
+                            "options": [
+                                "Increased health risks | स्वास्थ्य जोखिमों में वृद्धि",
+                                "Improved eyesight | दृष्टि में सुधार",
+                                "Increased height | लंबाई में वृद्धि",
+                                "Better hearing | सुनने की क्षमता में सुधार"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "id": 10,
+                    "category": "Business, Law and Indian Judiciary",
+                    "title": "Bombay High Court Dismisses Skoda Volkswagen India's Customs Plea | बॉम्बे हाईकोर्ट ने स्कोडा फॉक्सवैगन इंडिया की सीमा शुल्क याचिका खारिज की",
+                    "summary": "The Bombay High Court dismissed a plea filed by Skoda Auto Volkswagen India challenging a customs notice worth Rs 11,526 crore. The case concerns a customs assessment dispute and the company's challenge to the notice. The court's decision highlights the importance of customs regulations, proper assessment procedures and compliance with India's import laws. The development is significant for businesses involved in international trade and automobile imports. | बॉम्बे हाईकोर्ट ने स्कोडा ऑटो फॉक्सवैगन इंडिया द्वारा 11,526 करोड़ रुपये के सीमा शुल्क नोटिस को चुनौती देने वाली याचिका खारिज कर दी। यह मामला सीमा शुल्क मूल्यांकन विवाद और कंपनी द्वारा नोटिस को चुनौती देने से संबंधित है। अदालत का निर्णय सीमा शुल्क नियमों, उचित मूल्यांकन प्रक्रिया और भारत के आयात कानूनों के पालन के महत्व को दर्शाता है। यह घटनाक्रम अंतरराष्ट्रीय व्यापार और ऑटोमोबाइल आयात से जुड़े व्यवसायों के लिए महत्वपूर्ण है।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "The Bombay High Court is located in Mumbai, Maharashtra. | बॉम्बे हाईकोर्ट मुंबई, महाराष्ट्र में स्थित है।",
+                        "Customs duty is a tax imposed on goods crossing international borders. | सीमा शुल्क अंतरराष्ट्रीय सीमाओं को पार करने वाली वस्तुओं पर लगाया जाने वाला कर है।",
+                        "The automobile industry is part of the manufacturing sector. | ऑटोमोबाइल उद्योग विनिर्माण क्षेत्र का हिस्सा है।",
+                        "A High Court is the highest judicial authority at the state or regional level. | उच्च न्यायालय राज्य या क्षेत्रीय स्तर पर सर्वोच्च न्यायिक प्राधिकरण होता है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Which court dismissed Skoda Volkswagen India's customs plea? | स्कोडा फॉक्सवैगन इंडिया की सीमा शुल्क याचिका किस अदालत ने खारिज की?",
+                            "options": [
+                                "Bombay High Court | बॉम्बे हाईकोर्ट",
+                                "Supreme Court | सुप्रीम कोर्ट",
+                                "Delhi High Court | दिल्ली हाईकोर्ट",
+                                "Madras High Court | मद्रास हाईकोर्ट"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "What was the value of the customs notice? | सीमा शुल्क नोटिस की राशि कितनी थी?",
+                            "options": [
+                                "Rs 11,526 crore | 11,526 करोड़ रुपये",
+                                "Rs 5,000 crore | 5,000 करोड़ रुपये",
+                                "Rs 8,500 crore | 8,500 करोड़ रुपये",
+                                "Rs 15,000 crore | 15,000 करोड़ रुपये"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Which company was involved in the case? | इस मामले में कौन-सी कंपनी शामिल थी?",
+                            "options": [
+                                "Skoda Auto Volkswagen India",
+                                "Tata Motors",
+                                "Maruti Suzuki",
+                                "Mahindra and Mahindra"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "What does customs duty apply to? | सीमा शुल्क किस पर लागू होता है?",
+                            "options": [
+                                "Goods crossing international borders | अंतरराष्ट्रीय सीमाएँ पार करने वाली वस्तुएँ",
+                                "School examinations | स्कूल परीक्षाएँ",
+                                "Domestic electricity consumption only | केवल घरेलू बिजली खपत",
+                                "Personal exercise activities | व्यक्तिगत व्यायाम गतिविधियाँ"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Where is the Bombay High Court located? | बॉम्बे हाईकोर्ट कहाँ स्थित है?",
+                            "options": [
+                                "Mumbai | मुंबई",
+                                "New Delhi | नई दिल्ली",
+                                "Chennai | चेन्नई",
+                                "Kolkata | कोलकाता"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                }
+            ]
         }
     ]
 }
