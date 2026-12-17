@@ -10688,6 +10688,674 @@
                     ]
                 }
             ]
+        },
+         {
+            "id": "2026-12-17",
+            "date": "17 December 2026",
+            "totalNews": 10,
+            "description": "Daily Current Affairs for 17 December 2026 from The Indian Express for UPSC, SSC, Banking, Railway, Defence and other competitive examinations.",
+            "news": [
+                {
+                    "id": 1,
+                    "category": "International Relations and Global Governance",
+                    "title": "India's Voice for Global South at G20 Highlighted by Foreign Secretary Vikram Misri | G20 में ग्लोबल साउथ की आवाज के रूप में भारत की भूमिका की सराहना",
+                    "summary": "Foreign Secretary Vikram Misri described Prime Minister Narendra Modi as one of the clearest voices representing the Global South at the G20 Leaders' Summit in Miami. Former G20 Sherpa Amitabh Kant highlighted the absence of full consensus on the Doral Declaration. Brazil declined to endorse the declaration, raising concerns about climate change, energy transition, unilateral tariffs and the exclusion of South Africa from the 2026 proceedings. The discussions highlighted the challenges of achieving international consensus on global economic and political issues. | विदेश सचिव विक्रम मिसरी ने मियामी में आयोजित G20 शिखर सम्मेलन में प्रधानमंत्री नरेंद्र मोदी को ग्लोबल साउथ की प्रमुख आवाजों में से एक बताया। भारत के पूर्व G20 शेरपा अमिताभ कांत ने डोरल घोषणा पर पूर्ण सहमति नहीं बनने को महत्वपूर्ण बताया। ब्राजील ने जलवायु परिवर्तन, ऊर्जा परिवर्तन, एकतरफा टैरिफ और 2026 की कार्यवाही में दक्षिण अफ्रीका को शामिल नहीं किए जाने पर आपत्ति जताते हुए घोषणा का समर्थन नहीं किया।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "G20 is an international forum for global economic cooperation. | G20 वैश्विक आर्थिक सहयोग का एक अंतरराष्ट्रीय मंच है।",
+                        "The Global South generally refers to developing countries across Asia, Africa and Latin America. | ग्लोबल साउथ सामान्यतः एशिया, अफ्रीका और लैटिन अमेरिका के विकासशील देशों को संदर्भित करता है।",
+                        "South Africa became a member of G20 in 1999. | दक्षिण अफ्रीका 1999 में G20 का सदस्य बना था।",
+                        "The African Union became a permanent member of G20 during India's presidency in 2023. | भारत की 2023 की अध्यक्षता के दौरान अफ्रीकी संघ G20 का स्थायी सदस्य बना।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Who described Narendra Modi as a prominent voice of the Global South at the G20 Summit? | G20 शिखर सम्मेलन में नरेंद्र मोदी को ग्लोबल साउथ की प्रमुख आवाज किसने बताया?",
+                            "options": [
+                                "Vikram Misri | विक्रम मिसरी",
+                                "Amitabh Kant | अमिताभ कांत",
+                                "Piyush Goyal | पीयूष गोयल",
+                                "S Jaishankar | एस. जयशंकर"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Where was the 2026 G20 Leaders' Summit held? | 2026 का G20 शिखर सम्मेलन कहाँ आयोजित हुआ?",
+                            "options": [
+                                "Miami | मियामी",
+                                "New Delhi | नई दिल्ली",
+                                "Tokyo | टोक्यो",
+                                "Paris | पेरिस"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Which country declined to endorse the Doral Declaration? | किस देश ने डोरल घोषणा का समर्थन नहीं किया?",
+                            "options": [
+                                "Brazil | ब्राजील",
+                                "India | भारत",
+                                "Japan | जापान",
+                                "Canada | कनाडा"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Who was India's G20 Sherpa during its 2023 presidency? | भारत की 2023 की G20 अध्यक्षता के दौरान शेरपा कौन थे?",
+                            "options": [
+                                "Amitabh Kant | अमिताभ कांत",
+                                "Vikram Misri | विक्रम मिसरी",
+                                "Raghuram Rajan | रघुराम राजन",
+                                "Nandan Nilekani | नंदन नीलेकणि"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "During which country's G20 presidency did the African Union become a permanent member? | किस देश की G20 अध्यक्षता के दौरान अफ्रीकी संघ स्थायी सदस्य बना?",
+                            "options": [
+                                "India | भारत",
+                                "Brazil | ब्राजील",
+                                "Indonesia | इंडोनेशिया",
+                                "Japan | जापान"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "id": 2,
+                    "category": "North East India and Economic Development",
+                    "title": "Northeast to Become an Important Driver of Viksit Bharat: Jyotiraditya Scindia | विकसित भारत के निर्माण में पूर्वोत्तर भारत की अहम भूमिका होगी: ज्योतिरादित्य सिंधिया",
+                    "summary": "Union Minister Jyotiraditya Scindia highlighted the importance of the Northeastern region in India's journey towards Viksit Bharat. Speaking at an event in New Delhi, he described the region as an important engine of national development. Around 150 beneficiaries of various schemes administered by the Ministry of Development of North Eastern Region participated in the programme. He highlighted the region's population, literacy and economic growth potential. | केंद्रीय मंत्री ज्योतिरादित्य सिंधिया ने विकसित भारत के लक्ष्य को प्राप्त करने में पूर्वोत्तर भारत की महत्वपूर्ण भूमिका पर जोर दिया। नई दिल्ली में आयोजित एक कार्यक्रम में उन्होंने पूर्वोत्तर क्षेत्र को देश के विकास का महत्वपूर्ण इंजन बताया। पूर्वोत्तर क्षेत्र विकास मंत्रालय की विभिन्न योजनाओं के लगभग 150 लाभार्थियों ने कार्यक्रम में भाग लिया। उन्होंने क्षेत्र की जनसंख्या, साक्षरता और आर्थिक विकास की संभावनाओं को भी रेखांकित किया।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "MDoNER stands for Ministry of Development of North Eastern Region. | MDoNER का पूरा नाम पूर्वोत्तर क्षेत्र विकास मंत्रालय है।",
+                        "The North Eastern Council was established in 1971. | पूर्वोत्तर परिषद की स्थापना 1971 में हुई थी।",
+                        "The North Eastern Council is a regional planning body for the Northeastern states. | पूर्वोत्तर परिषद पूर्वोत्तर राज्यों के लिए एक क्षेत्रीय योजना निकाय है।",
+                        "The Northeast region of India consists of eight states. | भारत के पूर्वोत्तर क्षेत्र में आठ राज्य शामिल हैं।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Who highlighted the role of Northeast India in achieving Viksit Bharat? | विकसित भारत के लक्ष्य में पूर्वोत्तर भारत की भूमिका किसने बताई?",
+                            "options": [
+                                "Jyotiraditya Scindia | ज्योतिरादित्य सिंधिया",
+                                "Amit Shah | अमित शाह",
+                                "Rajnath Singh | राजनाथ सिंह",
+                                "Nitin Gadkari | नितिन गडकरी"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "What is the full form of MDoNER? | MDoNER का पूरा नाम क्या है?",
+                            "options": [
+                                "Ministry of Development of North Eastern Region",
+                                "Ministry of Digital and National Economic Resources",
+                                "Ministry of Domestic Energy and Natural Resources",
+                                "Ministry of Development of National Education Reform"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "How many beneficiaries participated in the programme? | कार्यक्रम में लगभग कितने लाभार्थियों ने भाग लिया?",
+                            "options": [
+                                "150",
+                                "100",
+                                "250",
+                                "500"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "How many states are included in Northeast India? | पूर्वोत्तर भारत में कितने राज्य शामिल हैं?",
+                            "options": [
+                                "Eight | आठ",
+                                "Six | छह",
+                                "Seven | सात",
+                                "Nine | नौ"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "In which year was the North Eastern Council established? | पूर्वोत्तर परिषद की स्थापना किस वर्ष हुई थी?",
+                            "options": [
+                                "1971",
+                                "1950",
+                                "1985",
+                                "2000"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "id": 3,
+                    "category": "Medical Education and Indian Regulation",
+                    "title": "National Medical Commission Introduces Registration System for Foreign Medical Colleges | राष्ट्रीय चिकित्सा आयोग ने विदेशी मेडिकल कॉलेजों के पंजीकरण की व्यवस्था शुरू की",
+                    "summary": "The National Medical Commission introduced a dedicated online portal for registering foreign medical colleges where Indian students pursue medical education. The initiative has been introduced under the National Medical Commission (Recognition of Medical Qualifications) Regulations, 2023. From the academic session 2028-29, students and parents will be able to check whether foreign medical institutions are registered and eligible to provide recognised medical qualifications. Each college must fulfil prescribed recognition, accreditation and operational requirements. | राष्ट्रीय चिकित्सा आयोग ने उन विदेशी मेडिकल कॉलेजों के पंजीकरण के लिए एक विशेष ऑनलाइन पोर्टल शुरू किया है, जहाँ भारतीय विद्यार्थी चिकित्सा शिक्षा प्राप्त करते हैं। यह व्यवस्था राष्ट्रीय चिकित्सा आयोग (चिकित्सा योग्यताओं की मान्यता) विनियम, 2023 के अंतर्गत शुरू की गई है। शैक्षणिक सत्र 2028-29 से विद्यार्थी और अभिभावक जाँच सकेंगे कि संबंधित विदेशी मेडिकल कॉलेज पंजीकृत है या नहीं। संस्थानों को निर्धारित मान्यता, प्रत्यायन और संचालन संबंधी शर्तें पूरी करनी होंगी।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "NMC stands for National Medical Commission. | NMC का पूरा नाम राष्ट्रीय चिकित्सा आयोग है।",
+                        "The National Medical Commission replaced the Medical Council of India in 2020. | राष्ट्रीय चिकित्सा आयोग ने 2020 में मेडिकल काउंसिल ऑफ इंडिया का स्थान लिया।",
+                        "NMC regulates medical education and medical professional standards in India. | NMC भारत में चिकित्सा शिक्षा और चिकित्सा पेशे के मानकों को नियंत्रित करता है।",
+                        "WDoMS stands for World Directory of Medical Schools. | WDoMS का पूरा नाम वर्ल्ड डायरेक्टरी ऑफ मेडिकल स्कूल्स है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Which organisation introduced the foreign medical college registration portal? | विदेशी मेडिकल कॉलेज पंजीकरण पोर्टल किस संस्था ने शुरू किया?",
+                            "options": [
+                                "National Medical Commission | राष्ट्रीय चिकित्सा आयोग",
+                                "UGC | विश्वविद्यालय अनुदान आयोग",
+                                "AICTE | अखिल भारतीय तकनीकी शिक्षा परिषद",
+                                "NTA | राष्ट्रीय परीक्षा एजेंसी"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Under which regulations was the registration system introduced? | पंजीकरण व्यवस्था किस विनियम के अंतर्गत शुरू हुई?",
+                            "options": [
+                                "NMC Recognition of Medical Qualifications Regulations, 2023",
+                                "UGC Regulations, 2018",
+                                "NEP Regulations, 2020",
+                                "Medical Education Act, 2010"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "From which academic session will the new registration system be relevant for admissions? | नई पंजीकरण व्यवस्था किस शैक्षणिक सत्र से प्रवेश के लिए प्रासंगिक होगी?",
+                            "options": [
+                                "2028-29",
+                                "2026-27",
+                                "2027-28",
+                                "2030-31"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Which organisation replaced the Medical Council of India? | मेडिकल काउंसिल ऑफ इंडिया का स्थान किस संस्था ने लिया?",
+                            "options": [
+                                "National Medical Commission",
+                                "University Grants Commission",
+                                "National Testing Agency",
+                                "Indian Nursing Council"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "What does WDoMS stand for? | WDoMS का पूरा नाम क्या है?",
+                            "options": [
+                                "World Directory of Medical Schools",
+                                "World Department of Medical Services",
+                                "Western Directory of Medical Studies",
+                                "World Database of Medical Students"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "id": 4,
+                    "category": "Education and Competitive Examinations",
+                    "title": "Nandan Nilekani-Led Task Force Likely to Recommend Hybrid Mode for NEET 2027 | नंदन नीलेकणि की अध्यक्षता वाली समिति NEET 2027 के लिए हाइब्रिड मोड की सिफारिश कर सकती है",
+                    "summary": "A task force led by Infosys co-founder Nandan Nilekani is likely to recommend a hybrid examination model for NEET-UG 2027. Under the proposed system, candidates may get the option to choose between the Pen-and-Paper Test and Computer-Based Test. The task force was formed after concerns regarding the NEET-UG 2026 examination. It has consulted around 19 states and Union Territories and is expected to submit its recommendations by December 28, 2026. The final examination mode will be decided by the government after considering the recommendations. | इन्फोसिस के सह-संस्थापक नंदन नीलेकणि की अध्यक्षता वाली समिति NEET-UG 2027 के लिए हाइब्रिड परीक्षा प्रणाली की सिफारिश कर सकती है। प्रस्तावित व्यवस्था के अंतर्गत अभ्यर्थियों को पेन-एंड-पेपर टेस्ट और कंप्यूटर-बेस्ड टेस्ट में से विकल्प चुनने का अवसर मिल सकता है। NEET-UG 2026 परीक्षा से जुड़ी चिंताओं के बाद इस समिति का गठन किया गया था। समिति ने लगभग 19 राज्यों और केंद्रशासित प्रदेशों से परामर्श किया है और 28 दिसंबर 2026 तक अपनी रिपोर्ट देने की संभावना है। अंतिम परीक्षा प्रणाली का निर्णय सरकार करेगी।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "NEET stands for National Eligibility cum Entrance Test. | NEET का पूरा नाम नेशनल एलिजिबिलिटी कम एंट्रेंस टेस्ट है।",
+                        "NTA stands for National Testing Agency. | NTA का पूरा नाम राष्ट्रीय परीक्षा एजेंसी है।",
+                        "NEET-UG is the entrance examination for undergraduate medical courses in India. | NEET-UG भारत में स्नातक चिकित्सा पाठ्यक्रमों में प्रवेश की परीक्षा है।",
+                        "CBT stands for Computer-Based Test. | CBT का पूरा नाम कंप्यूटर-बेस्ड टेस्ट है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Who is leading the task force examining reforms for NEET? | NEET में सुधारों पर विचार करने वाली समिति का नेतृत्व कौन कर रहे हैं?",
+                            "options": [
+                                "Nandan Nilekani | नंदन नीलेकणि",
+                                "Ratan Tata | रतन टाटा",
+                                "N R Narayana Murthy | एन. आर. नारायण मूर्ति",
+                                "Mukesh Ambani | मुकेश अंबानी"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Which examination may adopt a hybrid mode in 2027? | 2027 में किस परीक्षा में हाइब्रिड मोड अपनाया जा सकता है?",
+                            "options": [
+                                "NEET-UG",
+                                "UPSC CSE",
+                                "SSC CGL",
+                                "GATE"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "What does CBT stand for? | CBT का पूरा नाम क्या है?",
+                            "options": [
+                                "Computer-Based Test",
+                                "Central Board Test",
+                                "Common Basic Training",
+                                "Computer Banking Test"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "How many states and Union Territories has the task force consulted approximately? | समिति ने लगभग कितने राज्यों और केंद्रशासित प्रदेशों से परामर्श किया?",
+                            "options": [
+                                "19",
+                                "10",
+                                "12",
+                                "25"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "By which date is the task force expected to submit its report? | समिति से किस तारीख तक रिपोर्ट देने की उम्मीद है?",
+                            "options": [
+                                "28 December 2026",
+                                "15 January 2027",
+                                "31 March 2027",
+                                "1 December 2026"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "id": 5,
+                    "category": "Art, Culture and International Recognition",
+                    "title": "Indian Artist Vivek Vilasini Wins UAE's Richard Mille Art Prize | भारतीय कलाकार विवेक विलासिनी ने UAE का रिचर्ड मिल आर्ट पुरस्कार जीता",
+                    "summary": "Indian artist Vivek Vilasini won the Richard Mille Art Prize 2026 for his installation titled 'Dreamings in Arabia'. He was selected from six shortlisted artists among more than 300 proposals. The winning artwork is displayed at the Art Here 2026: Confluences exhibition at Louvre Abu Dhabi. The installation explores language, cultural diversity, memory and the movement of people across different regions. The award recognises contemporary artists and promotes cultural exchange. | भारतीय कलाकार विवेक विलासिनी ने 'ड्रीमिंग्स इन अरेबिया' नामक कलाकृति के लिए रिचर्ड मिल आर्ट पुरस्कार 2026 जीता। 300 से अधिक प्रस्तावों में से चुने गए छह कलाकारों की सूची में वे शामिल थे। उनकी कलाकृति अबू धाबी के लूव्र संग्रहालय में आयोजित 'आर्ट हियर 2026: कॉन्फ्लुएंसेस' प्रदर्शनी में प्रदर्शित की गई है। यह कलाकृति भाषा, सांस्कृतिक विविधता, स्मृति और विभिन्न क्षेत्रों के लोगों के आवागमन को दर्शाती है।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "Louvre Abu Dhabi is located in the United Arab Emirates. | लूव्र अबू धाबी संयुक्त अरब अमीरात में स्थित है।",
+                        "Abu Dhabi is the capital of the United Arab Emirates. | अबू धाबी संयुक्त अरब अमीरात की राजधानी है।",
+                        "The United Arab Emirates is located in West Asia. | संयुक्त अरब अमीरात पश्चिम एशिया में स्थित है।",
+                        "Contemporary art refers broadly to art created in the present era. | समकालीन कला का अर्थ वर्तमान युग में बनाई जाने वाली कला से है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Who won the Richard Mille Art Prize 2026? | रिचर्ड मिल आर्ट पुरस्कार 2026 किसने जीता?",
+                            "options": [
+                                "Vivek Vilasini | विवेक विलासिनी",
+                                "M F Husain | एम. एफ. हुसैन",
+                                "Anish Kapoor | अनीश कपूर",
+                                "Subodh Gupta | सुबोध गुप्ता"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "What is the title of the winning installation? | पुरस्कार विजेता कलाकृति का नाम क्या है?",
+                            "options": [
+                                "Dreamings in Arabia",
+                                "The Indian Journey",
+                                "Colours of Asia",
+                                "Memories of India"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Where is the winning artwork displayed? | पुरस्कार विजेता कलाकृति कहाँ प्रदर्शित है?",
+                            "options": [
+                                "Louvre Abu Dhabi | लूव्र अबू धाबी",
+                                "National Museum, Delhi | राष्ट्रीय संग्रहालय, दिल्ली",
+                                "British Museum | ब्रिटिश संग्रहालय",
+                                "Louvre Paris | लूव्र पेरिस"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "How many artists were shortlisted for the award? | पुरस्कार के लिए कितने कलाकारों को अंतिम सूची में चुना गया?",
+                            "options": [
+                                "Six | छह",
+                                "Four | चार",
+                                "Eight | आठ",
+                                "Ten | दस"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "In which country is Abu Dhabi located? | अबू धाबी किस देश में स्थित है?",
+                            "options": [
+                                "United Arab Emirates | संयुक्त अरब अमीरात",
+                                "Saudi Arabia | सऊदी अरब",
+                                "Qatar | कतर",
+                                "Oman | ओमान"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "id": 6,
+                    "category": "International Trade and Indian Economy",
+                    "title": "India and European Union Sign Historic Free Trade Agreement in Brussels | भारत और यूरोपीय संघ ने ब्रुसेल्स में ऐतिहासिक मुक्त व्यापार समझौते पर हस्ताक्षर किए",
+                    "summary": "India and the European Union signed a major Free Trade Agreement in Brussels on December 16, 2026. Prime Minister Narendra Modi described it as a new golden chapter in India-Europe relations. The agreement aims to expand market access, promote exports, strengthen manufacturing and create employment opportunities. It is expected to provide preferential market access to 99.5 per cent of India's exports to the EU. The agreement also aims to deepen economic cooperation and strengthen supply chains between the two sides. | भारत और यूरोपीय संघ ने 16 दिसंबर 2026 को ब्रुसेल्स में एक महत्वपूर्ण मुक्त व्यापार समझौते पर हस्ताक्षर किए। प्रधानमंत्री नरेंद्र मोदी ने इसे भारत और यूरोप के संबंधों का नया स्वर्णिम अध्याय बताया। इस समझौते का उद्देश्य बाजार तक पहुंच बढ़ाना, निर्यात को प्रोत्साहन देना, विनिर्माण को मजबूत करना और रोजगार के अवसर पैदा करना है। इससे यूरोपीय संघ के बाजार में भारत के 99.5 प्रतिशत निर्यात को तरजीही बाजार पहुंच मिलने की उम्मीद है।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "FTA stands for Free Trade Agreement. | FTA का पूरा नाम मुक्त व्यापार समझौता है।",
+                        "The European Union is a political and economic union of European countries. | यूरोपीय संघ यूरोपीय देशों का राजनीतिक और आर्थिक संघ है।",
+                        "Brussels is the capital of Belgium. | ब्रुसेल्स बेल्जियम की राजधानी है।",
+                        "Preferential market access provides favourable trading conditions to partner countries. | तरजीही बाजार पहुंच साझेदार देशों को व्यापार की अनुकूल परिस्थितियाँ प्रदान करती है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Where was the India-EU Free Trade Agreement signed? | भारत-EU मुक्त व्यापार समझौते पर कहाँ हस्ताक्षर किए गए?",
+                            "options": [
+                                "Brussels | ब्रुसेल्स",
+                                "Paris | पेरिस",
+                                "Berlin | बर्लिन",
+                                "London | लंदन"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "On which date was the India-EU FTA signed? | भारत-EU FTA पर किस तारीख को हस्ताक्षर किए गए?",
+                            "options": [
+                                "16 December 2026",
+                                "15 December 2026",
+                                "17 November 2026",
+                                "26 January 2026"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "What does FTA stand for? | FTA का पूरा नाम क्या है?",
+                            "options": [
+                                "Free Trade Agreement",
+                                "Foreign Tax Arrangement",
+                                "Federal Trade Association",
+                                "Financial Transfer Agreement"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Which percentage of India's exports to the EU is expected to receive preferential market access? | भारत के कितने प्रतिशत निर्यात को EU में तरजीही बाजार पहुंच मिलने की उम्मीद है?",
+                            "options": [
+                                "99.5%",
+                                "50%",
+                                "75%",
+                                "80%"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Brussels is the capital of which country? | ब्रुसेल्स किस देश की राजधानी है?",
+                            "options": [
+                                "Belgium | बेल्जियम",
+                                "France | फ्रांस",
+                                "Germany | जर्मनी",
+                                "Italy | इटली"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "id": 7,
+                    "category": "Forest Rights and Tribal Development",
+                    "title": "Over One Million Forest Rights Act Claims Pending Across India | देशभर में वन अधिकार अधिनियम के दस लाख से अधिक दावे लंबित",
+                    "summary": "The Union Government has asked states and district authorities to speed up the disposal of pending claims under the Forest Rights Act. More than 1.045 million claims remain pending across 20 states and one Union Territory, according to the reported data. Telangana has the largest state-level backlog, with more than 329,000 claims awaiting disposal. The Centre has called for faster processing through a mission-mode approach under its Reform Utsav campaign. The issue highlights the importance of recognising the land and forest rights of tribal and other traditional forest-dwelling communities. | केंद्र सरकार ने राज्यों और जिला प्रशासन से वन अधिकार अधिनियम के अंतर्गत लंबित दावों का शीघ्र निपटारा करने को कहा है। रिपोर्ट किए गए आँकड़ों के अनुसार 20 राज्यों और एक केंद्रशासित प्रदेश में 10.45 लाख से अधिक दावे लंबित हैं। तेलंगाना में सबसे अधिक राज्य-स्तरीय लंबित मामले हैं, जहाँ 3.29 लाख से अधिक दावों का निपटारा होना बाकी है। केंद्र ने रिफॉर्म उत्सव अभियान के अंतर्गत मिशन मोड में इन दावों का निपटारा करने पर जोर दिया है।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "The Forest Rights Act was enacted in 2006. | वन अधिकार अधिनियम 2006 में बनाया गया था।",
+                        "The Forest Rights Act is also known as the Scheduled Tribes and Other Traditional Forest Dwellers (Recognition of Forest Rights) Act. | वन अधिकार अधिनियम को अनुसूचित जनजाति और अन्य परंपरागत वन निवासी (वन अधिकारों की मान्यता) अधिनियम भी कहा जाता है।",
+                        "The Ministry of Tribal Affairs is the nodal ministry for the Forest Rights Act. | जनजातीय कार्य मंत्रालय वन अधिकार अधिनियम का नोडल मंत्रालय है।",
+                        "Gram Sabha plays an important role in the recognition of forest rights. | वन अधिकारों की मान्यता में ग्राम सभा की महत्वपूर्ण भूमिका होती है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Which Act is associated with the pending forest rights claims? | लंबित वन अधिकार दावे किस अधिनियम से संबंधित हैं?",
+                            "options": [
+                                "Forest Rights Act, 2006 | वन अधिकार अधिनियम, 2006",
+                                "Environment Protection Act, 1986 | पर्यावरण संरक्षण अधिनियम, 1986",
+                                "Wildlife Protection Act, 1972 | वन्यजीव संरक्षण अधिनियम, 1972",
+                                "Forest Conservation Act, 1980 | वन संरक्षण अधिनियम, 1980"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Which state has the largest state-level backlog of forest rights claims? | वन अधिकार दावों का सबसे बड़ा राज्य-स्तरीय लंबित बैकलॉग किस राज्य में है?",
+                            "options": [
+                                "Telangana | तेलंगाना",
+                                "Kerala | केरल",
+                                "Punjab | पंजाब",
+                                "Himachal Pradesh | हिमाचल प्रदेश"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "In which year was the Forest Rights Act enacted? | वन अधिकार अधिनियम किस वर्ष बनाया गया था?",
+                            "options": [
+                                "2006",
+                                "1992",
+                                "2010",
+                                "1988"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Which ministry is the nodal ministry for the Forest Rights Act? | वन अधिकार अधिनियम के लिए नोडल मंत्रालय कौन-सा है?",
+                            "options": [
+                                "Ministry of Tribal Affairs | जनजातीय कार्य मंत्रालय",
+                                "Ministry of Finance | वित्त मंत्रालय",
+                                "Ministry of Defence | रक्षा मंत्रालय",
+                                "Ministry of Commerce | वाणिज्य मंत्रालय"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Which village-level institution plays an important role in recognising forest rights? | वन अधिकारों की मान्यता में कौन-सी ग्राम-स्तरीय संस्था महत्वपूर्ण भूमिका निभाती है?",
+                            "options": [
+                                "Gram Sabha | ग्राम सभा",
+                                "Municipal Corporation | नगर निगम",
+                                "Lok Sabha | लोकसभा",
+                                "Finance Commission | वित्त आयोग"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "id": 8,
+                    "category": "Indian Polity and Right to Information",
+                    "title": "Supreme Court Clarifies Limits of Right to Information in INX Media Case | सुप्रीम कोर्ट ने INX मीडिया मामले में सूचना के अधिकार की सीमाएँ स्पष्ट कीं",
+                    "summary": "The Supreme Court set aside a Delhi High Court order that had allowed a former Finance Ministry official facing trial in the INX Media case to obtain additional government records under the Right to Information Act. The Supreme Court observed that information must be relevant to the applicant and serve a meaningful public or democratic purpose. It also highlighted the exemptions under Section 8 of the RTI Act, 2005, which allow certain sensitive information to be withheld. The judgment underlines that the right to information is not unlimited. | सुप्रीम कोर्ट ने दिल्ली हाईकोर्ट के उस आदेश को रद्द कर दिया, जिसमें INX मीडिया मामले में मुकदमे का सामना कर रहे पूर्व वित्त मंत्रालय के अधिकारी को सूचना के अधिकार अधिनियम के अंतर्गत अतिरिक्त सरकारी रिकॉर्ड देने की अनुमति दी गई थी। सुप्रीम कोर्ट ने कहा कि मांगी गई जानकारी आवेदक के लिए प्रासंगिक होनी चाहिए और उसका कोई सार्थक सार्वजनिक या लोकतांत्रिक उद्देश्य होना चाहिए। अदालत ने RTI अधिनियम, 2005 की धारा 8 के अपवादों पर भी जोर दिया, जिनके अंतर्गत कुछ संवेदनशील सूचनाएँ रोकी जा सकती हैं।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "The Right to Information Act was enacted in 2005. | सूचना का अधिकार अधिनियम 2005 में बनाया गया था।",
+                        "Section 8 of the RTI Act deals with exemptions from disclosure of information. | RTI अधिनियम की धारा 8 सूचना के प्रकटीकरण से छूट से संबंधित है।",
+                        "The Central Information Commission was established under the RTI Act, 2005. | केंद्रीय सूचना आयोग की स्थापना RTI अधिनियम, 2005 के अंतर्गत हुई थी।",
+                        "The Supreme Court is the highest judicial institution in India. | सुप्रीम कोर्ट भारत का सर्वोच्च न्यायिक संस्थान है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Which court clarified the limits of the Right to Information in the INX Media case? | INX मीडिया मामले में सूचना के अधिकार की सीमाएँ किस न्यायालय ने स्पष्ट कीं?",
+                            "options": [
+                                "Supreme Court | सर्वोच्च न्यायालय",
+                                "Delhi High Court | दिल्ली हाईकोर्ट",
+                                "Bombay High Court | बॉम्बे हाईकोर्ट",
+                                "Madras High Court | मद्रास हाईकोर्ट"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "In which year was the Right to Information Act enacted? | सूचना का अधिकार अधिनियम किस वर्ष बनाया गया था?",
+                            "options": [
+                                "2005",
+                                "2000",
+                                "2010",
+                                "1995"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Which section of the RTI Act deals with exemptions from disclosure? | RTI अधिनियम की कौन-सी धारा सूचना के प्रकटीकरण से छूट से संबंधित है?",
+                            "options": [
+                                "Section 8 | धारा 8",
+                                "Section 2 | धारा 2",
+                                "Section 15 | धारा 15",
+                                "Section 20 | धारा 20"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Which case was involved in the Supreme Court's decision? | सुप्रीम कोर्ट के फैसले में कौन-सा मामला शामिल था?",
+                            "options": [
+                                "INX Media case | INX मीडिया मामला",
+                                "2G spectrum case | 2G स्पेक्ट्रम मामला",
+                                "Coal allocation case | कोयला आवंटन मामला",
+                                "Bofors case | बोफोर्स मामला"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "What is the full form of RTI? | RTI का पूरा नाम क्या है?",
+                            "options": [
+                                "Right to Information",
+                                "Right to Investigation",
+                                "Regulation of Trade Information",
+                                "Regional Transparency Institution"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "id": 9,
+                    "category": "India-EU Relations and Strategic Cooperation",
+                    "title": "India and European Union Deepen Defence, Technology and Research Cooperation | भारत और यूरोपीय संघ ने रक्षा, तकनीक और अनुसंधान सहयोग को मजबूत किया",
+                    "summary": "India and the European Union are expanding their strategic cooperation beyond the newly signed Free Trade Agreement. Their engagement includes defence, technology, research, innovation and broader economic cooperation. European Council President Antonio Costa highlighted the growing momentum in India-EU relations during Prime Minister Narendra Modi's visit to Brussels. The cooperation is expected to strengthen mutual prosperity, security, connectivity and multilateral engagement. | भारत और यूरोपीय संघ नए मुक्त व्यापार समझौते से आगे बढ़कर अपने रणनीतिक सहयोग का विस्तार कर रहे हैं। दोनों पक्षों के बीच रक्षा, प्रौद्योगिकी, अनुसंधान, नवाचार और व्यापक आर्थिक सहयोग पर ध्यान दिया जा रहा है। प्रधानमंत्री नरेंद्र मोदी की ब्रुसेल्स यात्रा के दौरान यूरोपीय परिषद के अध्यक्ष एंटोनियो कोस्टा ने भारत-EU संबंधों में बढ़ती गति पर जोर दिया। इस सहयोग से दोनों पक्षों की समृद्धि, सुरक्षा, संपर्क और बहुपक्षीय भागीदारी मजबूत होने की उम्मीद है।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "The European Union was formally established by the Maastricht Treaty, which came into force in 1993. | यूरोपीय संघ की औपचारिक स्थापना मास्ट्रिख्ट संधि के 1993 में लागू होने के बाद हुई।",
+                        "The European Council provides the EU with its general political direction and priorities. | यूरोपीय परिषद यूरोपीय संघ को सामान्य राजनीतिक दिशा और प्राथमिकताएँ प्रदान करती है।",
+                        "The European Commission is the executive arm of the European Union. | यूरोपीय आयोग यूरोपीय संघ की कार्यकारी संस्था है।",
+                        "India and the EU cooperate in trade, technology, climate and research. | भारत और यूरोपीय संघ व्यापार, तकनीक, जलवायु और अनुसंधान के क्षेत्रों में सहयोग करते हैं।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Which two partners are expanding cooperation in defence, technology and research? | रक्षा, तकनीक और अनुसंधान में कौन-से दो साझेदार सहयोग बढ़ा रहे हैं?",
+                            "options": [
+                                "India and European Union | भारत और यूरोपीय संघ",
+                                "India and ASEAN only | भारत और केवल आसियान",
+                                "India and African Union only | भारत और केवल अफ्रीकी संघ",
+                                "India and SAARC only | भारत और केवल सार्क"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Who is the President of the European Council mentioned in the report? | रिपोर्ट में यूरोपीय परिषद के अध्यक्ष के रूप में किसका उल्लेख है?",
+                            "options": [
+                                "Antonio Costa | एंटोनियो कोस्टा",
+                                "Ursula von der Leyen | उर्सुला वॉन डेर लेयेन",
+                                "Emmanuel Macron | इमैनुएल मैक्रों",
+                                "Olaf Scholz | ओलाफ शोल्ज"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Where did Prime Minister Narendra Modi visit during this engagement? | इस राजनयिक कार्यक्रम के दौरान प्रधानमंत्री नरेंद्र मोदी ने किस शहर का दौरा किया?",
+                            "options": [
+                                "Brussels | ब्रुसेल्स",
+                                "Rome | रोम",
+                                "Madrid | मैड्रिड",
+                                "Lisbon | लिस्बन"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "In which year did the Maastricht Treaty come into force? | मास्ट्रिख्ट संधि किस वर्ष लागू हुई थी?",
+                            "options": [
+                                "1993",
+                                "1985",
+                                "2000",
+                                "1975"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Which organisation is the executive arm of the European Union? | यूरोपीय संघ की कार्यकारी संस्था कौन-सी है?",
+                            "options": [
+                                "European Commission | यूरोपीय आयोग",
+                                "European Council | यूरोपीय परिषद",
+                                "European Court of Auditors | यूरोपीय लेखा परीक्षक न्यायालय",
+                                "European Central Bank | यूरोपीय केंद्रीय बैंक"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "id": 10,
+                    "category": "International Trade and Economic Policy",
+                    "title": "India Advances Trade Agreements with the US, European Union and Canada | भारत ने अमेरिका, यूरोपीय संघ और कनाडा के साथ व्यापार समझौतों को आगे बढ़ाया",
+                    "summary": "India's trade agreements with the United States, European Union and Canada indicate a significant shift in its international trade strategy. The agreements are expected to improve market access, attract investment, encourage technology cooperation and support export-oriented industries. The India-EU agreement is the most comprehensive of the three, while the Canada agreement is awaiting legal fine-tuning and the US arrangement is an interim trade agreement. The developments reflect India's growing emphasis on bilateral trade partnerships and integration with global markets. | अमेरिका, यूरोपीय संघ और कनाडा के साथ भारत के व्यापार समझौते उसकी अंतरराष्ट्रीय व्यापार रणनीति में महत्वपूर्ण बदलाव का संकेत देते हैं। इन समझौतों से बाजार तक पहुंच बेहतर होने, निवेश आकर्षित करने, तकनीकी सहयोग बढ़ने और निर्यात आधारित उद्योगों को समर्थन मिलने की उम्मीद है। भारत-EU समझौता इन तीनों में सबसे व्यापक है, जबकि कनाडा के साथ समझौता कानूनी प्रक्रियाओं के अंतिम समायोजन की प्रतीक्षा में है और अमेरिका के साथ व्यवस्था अंतरिम व्यापार समझौता है। ये घटनाक्रम वैश्विक बाजारों के साथ भारत के बढ़ते आर्थिक जुड़ाव को दर्शाते हैं।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "Bilateral trade refers to trade between two countries. | द्विपक्षीय व्यापार का अर्थ दो देशों के बीच व्यापार है।",
+                        "Export means selling goods and services to another country. | निर्यात का अर्थ दूसरे देश को वस्तुएँ और सेवाएँ बेचना है।",
+                        "Import means purchasing goods and services from another country. | आयात का अर्थ दूसरे देश से वस्तुएँ और सेवाएँ खरीदना है।",
+                        "WTO stands for World Trade Organization. | WTO का पूरा नाम विश्व व्यापार संगठन है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Which three major trade partners are highlighted in India's recent trade strategy? | भारत की हालिया व्यापार रणनीति में किन तीन प्रमुख साझेदारों का उल्लेख है?",
+                            "options": [
+                                "United States, European Union and Canada | अमेरिका, यूरोपीय संघ और कनाडा",
+                                "Japan, Nepal and Bhutan | जापान, नेपाल और भूटान",
+                                "Russia, China and Iran | रूस, चीन और ईरान",
+                                "Brazil, Argentina and Chile | ब्राजील, अर्जेंटीना और चिली"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Which of the three agreements is described as the most comprehensive? | इन तीन समझौतों में सबसे व्यापक किसे बताया गया है?",
+                            "options": [
+                                "India-EU agreement | भारत-EU समझौता",
+                                "India-Nepal agreement | भारत-नेपाल समझौता",
+                                "India-Bhutan agreement | भारत-भूटान समझौता",
+                                "India-Japan agreement | भारत-जापान समझौता"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "What is the main purpose of export-led growth? | निर्यात आधारित विकास का मुख्य उद्देश्य क्या है?",
+                            "options": [
+                                "Promoting exports and expanding international markets | निर्यात को बढ़ावा देना और अंतरराष्ट्रीय बाजारों का विस्तार करना",
+                                "Stopping all imports | सभी आयात बंद करना",
+                                "Ending international trade | अंतरराष्ट्रीय व्यापार समाप्त करना",
+                                "Reducing domestic production | घरेलू उत्पादन कम करना"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "What does WTO stand for? | WTO का पूरा नाम क्या है?",
+                            "options": [
+                                "World Trade Organization",
+                                "World Transport Organization",
+                                "Western Trade Office",
+                                "World Technology Organisation"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Which of the following is an expected benefit of trade agreements? | व्यापार समझौतों का अपेक्षित लाभ क्या है?",
+                            "options": [
+                                "Improved market access and investment | बेहतर बाजार पहुंच और निवेश",
+                                "Complete closure of markets | बाजारों को पूरी तरह बंद करना",
+                                "Reduction in all exports | सभी निर्यात में कमी",
+                                "Ending industrial development | औद्योगिक विकास समाप्त करना"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                }
+            ]
         }
     ]
 }
