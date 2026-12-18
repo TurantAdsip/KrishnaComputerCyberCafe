@@ -11356,6 +11356,674 @@
                     ]
                 }
             ]
+        },
+          {
+            "id": "2026-12-18",
+            "date": "18 December 2026",
+            "totalNews": 10,
+            "description": "Daily Current Affairs for 18 December 2026 from The Indian Express for UPSC, SSC, Banking, Railway, Defence and other competitive examinations.",
+            "news": [
+                {
+                    "id": 1,
+                    "category": "Indian Economy and Agriculture",
+                    "title": "Government Plans Sugar Imports to Address Domestic Supply Shortage | घरेलू आपूर्ति की कमी दूर करने के लिए सरकार चीनी आयात पर निर्भर",
+                    "summary": "The Central Government is considering sugar imports to improve domestic availability during the 2026-27 and 2027-28 sugar production seasons. Food and Public Distribution Secretary Sanjeev Chopra estimated India's sugar production at 270 lakh tonnes for 2026-27, while domestic consumption is expected to reach 290 lakh tonnes. The government has allowed duty-free imports of raw sugar through designated import arrangements. These measures aim to maintain adequate supply and control rising retail prices. | केंद्र सरकार 2026-27 और 2027-28 के चीनी उत्पादन सत्रों में घरेलू उपलब्धता बढ़ाने के लिए चीनी आयात पर निर्भर कर रही है। खाद्य एवं सार्वजनिक वितरण सचिव संजीव चोपड़ा के अनुसार 2026-27 में चीनी उत्पादन लगभग 270 लाख टन रहने का अनुमान है, जबकि घरेलू खपत 290 लाख टन हो सकती है। सरकार ने कच्ची चीनी के शुल्क-मुक्त आयात की अनुमति दी है। इसका उद्देश्य घरेलू आपूर्ति बनाए रखना और बढ़ती कीमतों को नियंत्रित करना है।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "ISMA stands for Indian Sugar and Bio-Energy Manufacturers Association. | ISMA का पूरा नाम इंडियन शुगर एंड बायो-एनर्जी मैन्युफैक्चरर्स एसोसिएशन है।",
+                        "The sugar production season in India generally runs from October to September. | भारत में चीनी उत्पादन का मौसम सामान्यतः अक्टूबर से सितंबर तक चलता है।",
+                        "DGFT stands for Directorate General of Foreign Trade. | DGFT का पूरा नाम विदेश व्यापार महानिदेशालय है।",
+                        "A tariff is a tax imposed on imported or exported goods. | टैरिफ आयात या निर्यात की जाने वाली वस्तुओं पर लगाया जाने वाला कर है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Who is the Food and Public Distribution Secretary mentioned in the report? | रिपोर्ट में खाद्य एवं सार्वजनिक वितरण सचिव के रूप में किसका उल्लेख है?",
+                            "options": [
+                                "Sanjeev Chopra | संजीव चोपड़ा",
+                                "Rajesh Kumar | राजेश कुमार",
+                                "Ajay Bhalla | अजय भल्ला",
+                                "Arun Kumar | अरुण कुमार"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "What is the estimated sugar production for 2026-27? | 2026-27 के लिए चीनी उत्पादन का अनुमान कितना है?",
+                            "options": [
+                                "270 lakh tonnes | 270 लाख टन",
+                                "290 lakh tonnes | 290 लाख टन",
+                                "310 lakh tonnes | 310 लाख टन",
+                                "250 lakh tonnes | 250 लाख टन"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "What is the expected domestic sugar consumption for 2026-27? | 2026-27 में घरेलू चीनी खपत कितनी रहने की उम्मीद है?",
+                            "options": [
+                                "290 lakh tonnes | 290 लाख टन",
+                                "270 lakh tonnes | 270 लाख टन",
+                                "250 lakh tonnes | 250 लाख टन",
+                                "310 lakh tonnes | 310 लाख टन"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "What does DGFT stand for? | DGFT का पूरा नाम क्या है?",
+                            "options": [
+                                "Directorate General of Foreign Trade",
+                                "Department of General Financial Trade",
+                                "Directorate of Global Finance and Tax",
+                                "Department of Government Foreign Tariff"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Which type of sugar is permitted for duty-free imports under the reported arrangements? | रिपोर्ट के अनुसार किस प्रकार की चीनी के शुल्क-मुक्त आयात की अनुमति दी गई है?",
+                            "options": [
+                                "Raw sugar | कच्ची चीनी",
+                                "Brown sugar | ब्राउन शुगर",
+                                "Organic sugar | जैविक चीनी",
+                                "Jaggery | गुड़"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "id": 2,
+                    "category": "Environment and Judicial Developments",
+                    "title": "Supreme Court Bans Construction Across Ganga Floodplains | सुप्रीम कोर्ट ने गंगा के बाढ़ क्षेत्र में निर्माण पर रोक लगाई",
+                    "summary": "The Supreme Court directed a complete prohibition on construction activities across the Ganga floodplains and ordered continuous satellite-based monitoring to identify unauthorised structures. The directions cover active floodplains and regulatory zones associated with 25-year and 100-year flood periods. The court asked 11 Ganga Basin states and Delhi to identify illegal constructions and take appropriate action. ISRO, the National Remote Sensing Centre and other technical agencies will assist in monitoring and mapping the floodplain areas. | सुप्रीम कोर्ट ने गंगा के बाढ़ क्षेत्रों में निर्माण गतिविधियों पर पूर्ण रोक लगाने का निर्देश दिया और अवैध निर्माण की पहचान के लिए लगातार सैटेलाइट निगरानी का आदेश दिया। यह निर्देश सक्रिय बाढ़ क्षेत्रों तथा 25 वर्ष और 100 वर्ष की बाढ़ अवधि से संबंधित नियामक क्षेत्रों पर लागू होते हैं। न्यायालय ने गंगा बेसिन के 11 राज्यों और दिल्ली को अवैध निर्माण की पहचान करने और कार्रवाई करने को कहा। ISRO तथा राष्ट्रीय रिमोट सेंसिंग केंद्र जैसी संस्थाएँ निगरानी और मानचित्रण में सहायता करेंगी।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "The Ganga is one of the major transboundary river systems of South Asia. | गंगा दक्षिण एशिया की प्रमुख अंतरराष्ट्रीय नदी प्रणालियों में से एक है।",
+                        "ISRO stands for Indian Space Research Organisation. | ISRO का पूरा नाम भारतीय अंतरिक्ष अनुसंधान संगठन है।",
+                        "GIS stands for Geographic Information System. | GIS का पूरा नाम भौगोलिक सूचना प्रणाली है।",
+                        "The Central Pollution Control Board was established in 1974. | केंद्रीय प्रदूषण नियंत्रण बोर्ड की स्थापना 1974 में हुई थी।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Which court prohibited construction across the Ganga floodplains? | गंगा के बाढ़ क्षेत्रों में निर्माण पर रोक किस न्यायालय ने लगाई?",
+                            "options": [
+                                "Supreme Court of India | भारत का सर्वोच्च न्यायालय",
+                                "Delhi High Court | दिल्ली उच्च न्यायालय",
+                                "National Green Tribunal | राष्ट्रीय हरित अधिकरण",
+                                "Allahabad High Court | इलाहाबाद उच्च न्यायालय"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Which technology has been directed to be used for monitoring illegal constructions? | अवैध निर्माण की निगरानी के लिए किस तकनीक का उपयोग करने का निर्देश दिया गया है?",
+                            "options": [
+                                "Satellite monitoring | सैटेलाइट निगरानी",
+                                "Underwater photography | पानी के अंदर फोटोग्राफी",
+                                "Radio broadcasting | रेडियो प्रसारण",
+                                "Manual surveying only | केवल मैनुअल सर्वेक्षण"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Which organisation stands for Indian Space Research Organisation? | भारतीय अंतरिक्ष अनुसंधान संगठन का संक्षिप्त नाम क्या है?",
+                            "options": [
+                                "ISRO",
+                                "DRDO",
+                                "CPCB",
+                                "NITI"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Which organisation is responsible for pollution control at the central level in India? | भारत में केंद्रीय स्तर पर प्रदूषण नियंत्रण के लिए कौन-सी संस्था जिम्मेदार है?",
+                            "options": [
+                                "Central Pollution Control Board | केंद्रीय प्रदूषण नियंत्रण बोर्ड",
+                                "Election Commission | निर्वाचन आयोग",
+                                "Finance Commission | वित्त आयोग",
+                                "University Grants Commission | विश्वविद्यालय अनुदान आयोग"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Which river is the subject of the Supreme Court's floodplain directions? | सुप्रीम कोर्ट के बाढ़ क्षेत्र संबंधी निर्देश किस नदी से संबंधित हैं?",
+                            "options": [
+                                "Ganga | गंगा",
+                                "Godavari | गोदावरी",
+                                "Narmada | नर्मदा",
+                                "Krishna | कृष्णा"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "id": 3,
+                    "category": "Human Rights and Indian Judiciary",
+                    "title": "Supreme Court Clarifies NHRC Powers in Cases Involving Private Persons | सुप्रीम कोर्ट ने निजी व्यक्तियों से जुड़े मामलों में NHRC की शक्तियाँ स्पष्ट कीं",
+                    "summary": "The Supreme Court clarified that the National Human Rights Commission and State Human Rights Commissions can examine allegations involving private individuals when there is an element of State inaction. This may include situations where public authorities knew about a human rights violation or had a duty to prevent it but failed to act. However, the commissions cannot adjudicate ordinary private disputes or directly order compensation against private individuals. Their recommendations must be directed towards the State. | सुप्रीम कोर्ट ने स्पष्ट किया कि राष्ट्रीय मानवाधिकार आयोग और राज्य मानवाधिकार आयोग निजी व्यक्तियों से जुड़े मानवाधिकार उल्लंघन के आरोपों की जाँच कर सकते हैं, यदि उसमें राज्य की निष्क्रियता शामिल हो। ऐसा तब हो सकता है जब सरकारी अधिकारियों को उल्लंघन की जानकारी हो या उसे रोकना उनका दायित्व हो, लेकिन उन्होंने कार्रवाई न की हो। हालाँकि, आयोग सामान्य निजी विवादों का फैसला नहीं कर सकते और न ही निजी व्यक्तियों के खिलाफ सीधे मुआवजे का आदेश दे सकते हैं।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "NHRC stands for National Human Rights Commission. | NHRC का पूरा नाम राष्ट्रीय मानवाधिकार आयोग है।",
+                        "The Protection of Human Rights Act was enacted in 1993. | मानवाधिकार संरक्षण अधिनियम 1993 में बनाया गया था।",
+                        "The NHRC is a statutory body. | NHRC एक वैधानिक निकाय है।",
+                        "Human rights include basic rights related to dignity, equality and freedom. | मानवाधिकारों में गरिमा, समानता और स्वतंत्रता से जुड़े मूल अधिकार शामिल हैं।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Which institution's powers were clarified by the Supreme Court? | सुप्रीम कोर्ट ने किस संस्था की शक्तियों को स्पष्ट किया?",
+                            "options": [
+                                "National Human Rights Commission | राष्ट्रीय मानवाधिकार आयोग",
+                                "Election Commission | निर्वाचन आयोग",
+                                "Finance Commission | वित्त आयोग",
+                                "Union Public Service Commission | संघ लोक सेवा आयोग"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "In which year was the Protection of Human Rights Act enacted? | मानवाधिकार संरक्षण अधिनियम किस वर्ष बनाया गया था?",
+                            "options": [
+                                "1993",
+                                "1986",
+                                "2005",
+                                "2010"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "What is the full form of NHRC? | NHRC का पूरा नाम क्या है?",
+                            "options": [
+                                "National Human Rights Commission",
+                                "National Human Resource Council",
+                                "National Health Regulation Commission",
+                                "National Human Rights Committee"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Under what condition can commissions examine violations involving private persons? | किस स्थिति में आयोग निजी व्यक्तियों से जुड़े उल्लंघनों की जाँच कर सकते हैं?",
+                            "options": [
+                                "When there is an element of State inaction | जब राज्य की निष्क्रियता शामिल हो",
+                                "In every private property dispute | प्रत्येक निजी संपत्ति विवाद में",
+                                "Only during elections | केवल चुनाव के दौरान",
+                                "Only in financial disputes | केवल वित्तीय विवादों में"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "The NHRC is what type of body? | NHRC किस प्रकार का निकाय है?",
+                            "options": [
+                                "Statutory body | वैधानिक निकाय",
+                                "Constitutional body | संवैधानिक निकाय",
+                                "Private company | निजी कंपनी",
+                                "Judicial tribunal | न्यायिक अधिकरण"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "id": 4,
+                    "category": "India-Bangladesh Relations and Diplomacy",
+                    "title": "Bangladesh Prime Minister Tarique Rahman's Proposed India Visit Back on Agenda | बांग्लादेश के प्रधानमंत्री तारिक रहमान की भारत यात्रा पर फिर चर्चा शुरू",
+                    "summary": "India and Bangladesh have resumed discussions about a possible visit by Bangladesh Prime Minister Tarique Rahman to India in early 2027. The proposed visit had earlier faced diplomatic difficulties due to political differences and concerns related to former Prime Minister Sheikh Hasina. The expiry of the Ganga Water Treaty has also added pressure to bilateral relations. Both countries are exploring ways to create a positive diplomatic atmosphere and strengthen cooperation. | भारत और बांग्लादेश ने बांग्लादेश के प्रधानमंत्री तारिक रहमान की 2027 की शुरुआत में संभावित भारत यात्रा को लेकर फिर से चर्चा शुरू की है। पूर्व प्रधानमंत्री शेख हसीना से जुड़े राजनीतिक मतभेदों के कारण पहले यह यात्रा आगे नहीं बढ़ पाई थी। गंगा जल संधि की अवधि समाप्त होने से दोनों देशों के संबंधों पर अतिरिक्त दबाव पड़ा है। दोनों देश सकारात्मक राजनयिक वातावरण बनाकर सहयोग मजबूत करने के प्रयास कर रहे हैं।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "India and Bangladesh share a land border of approximately 4,096.7 kilometres. | भारत और बांग्लादेश के बीच लगभग 4,096.7 किलोमीटर लंबी स्थलीय सीमा है।",
+                        "Dhaka is the capital of Bangladesh. | ढाका बांग्लादेश की राजधानी है।",
+                        "The Ministry of External Affairs handles India's foreign relations. | विदेश मंत्रालय भारत के विदेशी संबंधों का संचालन करता है।",
+                        "Bilateral relations refer to relations between two countries. | द्विपक्षीय संबंधों का अर्थ दो देशों के बीच संबंध है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Who is the Bangladesh Prime Minister mentioned in the report? | रिपोर्ट में बांग्लादेश के प्रधानमंत्री के रूप में किसका उल्लेख है?",
+                            "options": [
+                                "Tarique Rahman | तारिक रहमान",
+                                "Sheikh Hasina | शेख हसीना",
+                                "Muhammad Yunus | मुहम्मद यूनुस",
+                                "Khaleda Zia | खालिदा जिया"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "When is the proposed India visit being explored? | प्रस्तावित भारत यात्रा किस समय के लिए विचाराधीन है?",
+                            "options": [
+                                "Early 2027 | 2027 की शुरुआत",
+                                "Early 2028 | 2028 की शुरुआत",
+                                "Late 2029 | 2029 के अंत में",
+                                "Early 2026 | 2026 की शुरुआत"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "What is the capital of Bangladesh? | बांग्लादेश की राजधानी क्या है?",
+                            "options": [
+                                "Dhaka | ढाका",
+                                "Chittagong | चटगाँव",
+                                "Khulna | खुलना",
+                                "Rajshahi | राजशाही"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Which treaty's expiry has affected India-Bangladesh relations? | किस संधि की अवधि समाप्त होने से भारत-बांग्लादेश संबंध प्रभावित हुए हैं?",
+                            "options": [
+                                "Ganga Water Treaty | गंगा जल संधि",
+                                "Indus Water Treaty | सिंधु जल संधि",
+                                "Teesta Trade Treaty | तीस्ता व्यापार संधि",
+                                "Mekong Treaty | मेकांग संधि"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Which Indian ministry manages diplomatic relations with other countries? | अन्य देशों के साथ राजनयिक संबंधों का संचालन भारत का कौन-सा मंत्रालय करता है?",
+                            "options": [
+                                "Ministry of External Affairs | विदेश मंत्रालय",
+                                "Ministry of Home Affairs | गृह मंत्रालय",
+                                "Ministry of Finance | वित्त मंत्रालय",
+                                "Ministry of Commerce | वाणिज्य मंत्रालय"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "id": 5,
+                    "category": "International Water Cooperation",
+                    "title": "Ganga Water Treaty Between India and Bangladesh Expires After 30 Years | भारत और बांग्लादेश के बीच गंगा जल संधि 30 वर्ष बाद समाप्त",
+                    "summary": "The Ganga Water Sharing Treaty between India and Bangladesh expired on December 12, 2026, after completing its 30-year term. The treaty was signed on December 12, 1996, and established a framework for sharing dry-season water flows at the Farakka Barrage in West Bengal. India and Bangladesh share 54 transboundary rivers, but the Ganga is the only river governed by a comprehensive formal water-sharing treaty between the two countries. Its expiry has increased the importance of negotiations over water management, climate change and regional cooperation. | भारत और बांग्लादेश के बीच गंगा जल बंटवारा संधि 12 दिसंबर 2026 को 30 वर्ष की अवधि पूरी होने के बाद समाप्त हो गई। इस संधि पर 12 दिसंबर 1996 को हस्ताक्षर किए गए थे और इसके अंतर्गत पश्चिम बंगाल के फरक्का बैराज पर शुष्क मौसम में जल बंटवारे की व्यवस्था की गई थी। भारत और बांग्लादेश के बीच 54 साझा नदियाँ हैं, लेकिन गंगा एकमात्र नदी है जिसके लिए दोनों देशों के बीच व्यापक औपचारिक जल-बंटवारा संधि थी।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "The Ganga Water Sharing Treaty was signed on December 12, 1996. | गंगा जल बंटवारा संधि पर 12 दिसंबर 1996 को हस्ताक्षर हुए थे।",
+                        "Farakka Barrage is located in West Bengal. | फरक्का बैराज पश्चिम बंगाल में स्थित है।",
+                        "India and Bangladesh share 54 transboundary rivers. | भारत और बांग्लादेश के बीच 54 अंतरराष्ट्रीय साझा नदियाँ हैं।",
+                        "The Ganga originates from the Gangotri Glacier region in Uttarakhand. | गंगा का उद्गम उत्तराखंड के गंगोत्री हिमनद क्षेत्र से होता है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "In which year was the Ganga Water Sharing Treaty signed? | गंगा जल बंटवारा संधि किस वर्ष हस्ताक्षरित हुई थी?",
+                            "options": [
+                                "1996",
+                                "1985",
+                                "2000",
+                                "2010"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "On which date did the treaty expire in 2026? | 2026 में यह संधि किस तारीख को समाप्त हुई?",
+                            "options": [
+                                "12 December 2026",
+                                "15 August 2026",
+                                "26 January 2026",
+                                "1 November 2026"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Where is the Farakka Barrage located? | फरक्का बैराज कहाँ स्थित है?",
+                            "options": [
+                                "West Bengal | पश्चिम बंगाल",
+                                "Bihar | बिहार",
+                                "Uttar Pradesh | उत्तर प्रदेश",
+                                "Assam | असम"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "How many transboundary rivers do India and Bangladesh share? | भारत और बांग्लादेश के बीच कितनी साझा अंतरराष्ट्रीय नदियाँ हैं?",
+                            "options": [
+                                "54",
+                                "25",
+                                "40",
+                                "75"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "What was the duration of the Ganga Water Treaty? | गंगा जल संधि की अवधि कितनी थी?",
+                            "options": [
+                                "30 years | 30 वर्ष",
+                                "10 years | 10 वर्ष",
+                                "15 years | 15 वर्ष",
+                                "50 years | 50 वर्ष"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "id": 6,
+                    "category": "India-Ukraine Relations and International Peace",
+                    "title": "PM Narendra Modi Holds Talks with Ukrainian President Volodymyr Zelenskyy in Brussels | प्रधानमंत्री नरेंद्र मोदी ने ब्रुसेल्स में यूक्रेन के राष्ट्रपति वोलोदिमिर जेलेंस्की से बातचीत की",
+                    "summary": "Prime Minister Narendra Modi met Ukrainian President Volodymyr Zelenskyy in Brussels on December 17, 2026. The discussions focused on India-Ukraine relations and efforts to promote peace in the Russia-Ukraine conflict. India advocated a ceasefire in the Black Sea and supported dialogue and diplomacy as ways to achieve a lasting peaceful solution. The leaders reviewed cooperation across different sectors and discussed the importance of international stability. | प्रधानमंत्री नरेंद्र मोदी ने 17 दिसंबर 2026 को ब्रुसेल्स में यूक्रेन के राष्ट्रपति वोलोदिमिर जेलेंस्की से मुलाकात की। बातचीत में भारत-यूक्रेन संबंधों और रूस-यूक्रेन संघर्ष में शांति स्थापित करने के प्रयासों पर चर्चा हुई। भारत ने काला सागर में युद्धविराम और स्थायी शांति के लिए बातचीत तथा कूटनीति का समर्थन किया। दोनों नेताओं ने विभिन्न क्षेत्रों में सहयोग की समीक्षा की और अंतरराष्ट्रीय स्थिरता के महत्व पर चर्चा की।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "The capital of Ukraine is Kyiv. | यूक्रेन की राजधानी कीव है।",
+                        "The Black Sea is connected to the Mediterranean Sea through the Bosporus and Dardanelles straits. | काला सागर बोस्फोरस और डार्डानेल्स जलडमरूमध्यों के माध्यम से भूमध्य सागर से जुड़ा है।",
+                        "Brussels is the capital of Belgium. | ब्रुसेल्स बेल्जियम की राजधानी है।",
+                        "Diplomacy involves peaceful communication and negotiation between countries. | कूटनीति में देशों के बीच शांतिपूर्ण संवाद और बातचीत शामिल होती है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Whom did Prime Minister Narendra Modi meet in Brussels? | प्रधानमंत्री नरेंद्र मोदी ने ब्रुसेल्स में किससे मुलाकात की?",
+                            "options": [
+                                "Volodymyr Zelenskyy | वोलोदिमिर जेलेंस्की",
+                                "Vladimir Putin | व्लादिमीर पुतिन",
+                                "Emmanuel Macron | इमैनुएल मैक्रों",
+                                "Olaf Scholz | ओलाफ शोल्ज"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Which country's President is Volodymyr Zelenskyy? | वोलोदिमिर जेलेंस्की किस देश के राष्ट्रपति हैं?",
+                            "options": [
+                                "Ukraine | यूक्रेन",
+                                "Russia | रूस",
+                                "Poland | पोलैंड",
+                                "Germany | जर्मनी"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Where did the meeting take place? | यह बैठक कहाँ हुई?",
+                            "options": [
+                                "Brussels | ब्रुसेल्स",
+                                "Paris | पेरिस",
+                                "London | लंदन",
+                                "Berlin | बर्लिन"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Which sea was mentioned in India's ceasefire efforts? | भारत के युद्धविराम प्रयासों में किस सागर का उल्लेख किया गया?",
+                            "options": [
+                                "Black Sea | काला सागर",
+                                "Red Sea | लाल सागर",
+                                "Arabian Sea | अरब सागर",
+                                "Baltic Sea | बाल्टिक सागर"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "What approach did India support for a lasting peaceful solution? | स्थायी शांतिपूर्ण समाधान के लिए भारत ने किस दृष्टिकोण का समर्थन किया?",
+                            "options": [
+                                "Dialogue and diplomacy | संवाद और कूटनीति",
+                                "Trade restrictions only | केवल व्यापार प्रतिबंध",
+                                "Economic isolation | आर्थिक अलगाव",
+                                "Ending international cooperation | अंतरराष्ट्रीय सहयोग समाप्त करना"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "id": 7,
+                    "category": "India-Belgium Relations and International Cooperation",
+                    "title": "PM Modi Meets Belgian King After India-Belgium Strategic Partnership Agreement | भारत-बेल्जियम रणनीतिक साझेदारी समझौते के बाद प्रधानमंत्री मोदी ने बेल्जियम के राजा से मुलाकात की",
+                    "summary": "Prime Minister Narendra Modi met the King of Belgium on December 18, 2026, following the decision by India and Belgium to establish a Strategic Partnership. The engagement highlighted the importance of strengthening bilateral cooperation and creating new opportunities for both countries. The partnership represents an effort to deepen diplomatic and economic relations between India and Belgium. | प्रधानमंत्री नरेंद्र मोदी ने 18 दिसंबर 2026 को भारत और बेल्जियम के बीच रणनीतिक साझेदारी स्थापित करने के निर्णय के बाद बेल्जियम के राजा से मुलाकात की। इस बैठक में दोनों देशों के बीच द्विपक्षीय सहयोग मजबूत करने और नए अवसर विकसित करने के महत्व पर जोर दिया गया। यह साझेदारी भारत और बेल्जियम के राजनयिक तथा आर्थिक संबंधों को और गहरा करने का प्रयास है।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "Brussels is the capital of Belgium. | ब्रुसेल्स बेल्जियम की राजधानी है।",
+                        "Belgium is located in Western Europe. | बेल्जियम पश्चिमी यूरोप में स्थित है।",
+                        "India established diplomatic relations with Belgium in 1948. | भारत ने 1948 में बेल्जियम के साथ राजनयिक संबंध स्थापित किए थे।",
+                        "A strategic partnership involves long-term cooperation between countries in important areas. | रणनीतिक साझेदारी का अर्थ महत्वपूर्ण क्षेत्रों में देशों के बीच दीर्घकालिक सहयोग है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Which European country is strengthening its strategic partnership with India? | कौन-सा यूरोपीय देश भारत के साथ रणनीतिक साझेदारी मजबूत कर रहा है?",
+                            "options": [
+                                "Belgium | बेल्जियम",
+                                "Spain | स्पेन",
+                                "Portugal | पुर्तगाल",
+                                "Norway | नॉर्वे"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Whom did Prime Minister Narendra Modi meet on December 18, 2026? | प्रधानमंत्री नरेंद्र मोदी ने 18 दिसंबर 2026 को किससे मुलाकात की?",
+                            "options": [
+                                "King of Belgium | बेल्जियम के राजा",
+                                "President of France | फ्रांस के राष्ट्रपति",
+                                "Prime Minister of Germany | जर्मनी के प्रधानमंत्री",
+                                "President of Italy | इटली के राष्ट्रपति"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "What is the capital of Belgium? | बेल्जियम की राजधानी क्या है?",
+                            "options": [
+                                "Brussels | ब्रुसेल्स",
+                                "Amsterdam | एम्स्टर्डम",
+                                "Vienna | वियना",
+                                "Rome | रोम"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "In which part of Europe is Belgium located? | बेल्जियम यूरोप के किस भाग में स्थित है?",
+                            "options": [
+                                "Western Europe | पश्चिमी यूरोप",
+                                "Eastern Europe | पूर्वी यूरोप",
+                                "Northern Europe | उत्तरी यूरोप",
+                                "Southern Europe | दक्षिणी यूरोप"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "What is the main purpose of a strategic partnership? | रणनीतिक साझेदारी का मुख्य उद्देश्य क्या है?",
+                            "options": [
+                                "Long-term cooperation | दीर्घकालिक सहयोग",
+                                "Ending diplomatic relations | राजनयिक संबंध समाप्त करना",
+                                "Stopping international trade | अंतरराष्ट्रीय व्यापार रोकना",
+                                "Reducing cultural exchange | सांस्कृतिक आदान-प्रदान कम करना"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "id": 8,
+                    "category": "Indian Railways and Infrastructure",
+                    "title": "Third Vande Bharat Service Between Jammu and Srinagar Flagged Off | जम्मू और श्रीनगर के बीच तीसरी वंदे भारत सेवा को हरी झंडी दिखाई गई",
+                    "summary": "A third Vande Bharat Express service between Jammu and Srinagar was flagged off on December 17, 2026, to meet increasing passenger demand. Railway Minister Ashwini Vaishnaw and Minister of State Dr Jitendra Singh participated in the inauguration. The train will operate six days a week, except Wednesdays, and regular commercial services are scheduled to begin on December 19. The new service includes a halt at Martyr Captain Tushar Mahajan Railway Station in Udhampur and is expected to improve connectivity between Jammu and the Kashmir Valley. | यात्रियों की बढ़ती मांग को पूरा करने के लिए 17 दिसंबर 2026 को जम्मू और श्रीनगर के बीच तीसरी वंदे भारत एक्सप्रेस सेवा को हरी झंडी दिखाई गई। रेलवे मंत्री अश्विनी वैष्णव और केंद्रीय मंत्री डॉ. जितेंद्र सिंह इस कार्यक्रम में शामिल हुए। यह ट्रेन बुधवार को छोड़कर सप्ताह में छह दिन चलेगी और नियमित व्यावसायिक सेवा 19 दिसंबर से शुरू होगी। इसमें उधमपुर के शहीद कैप्टन तुषार महाजन रेलवे स्टेशन पर ठहराव भी दिया गया है।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "Vande Bharat Express is an indigenously developed semi-high-speed train in India. | वंदे भारत एक्सप्रेस भारत में विकसित स्वदेशी सेमी-हाई-स्पीड ट्रेन है।",
+                        "Indian Railways operates under the Ministry of Railways. | भारतीय रेलवे रेल मंत्रालय के अंतर्गत कार्य करता है।",
+                        "Udhampur is located in Jammu and Kashmir. | उधमपुर जम्मू और कश्मीर में स्थित है।",
+                        "The Udhampur-Srinagar-Baramulla Rail Link is an important railway connectivity project. | उधमपुर-श्रीनगर-बारामूला रेल लिंक एक महत्वपूर्ण रेलवे संपर्क परियोजना है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Between which two places was the third Vande Bharat service flagged off? | तीसरी वंदे भारत सेवा किन दो स्थानों के बीच शुरू की गई?",
+                            "options": [
+                                "Jammu and Srinagar | जम्मू और श्रीनगर",
+                                "Delhi and Jaipur | दिल्ली और जयपुर",
+                                "Mumbai and Pune | मुंबई और पुणे",
+                                "Lucknow and Kanpur | लखनऊ और कानपुर"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Who is the Union Railway Minister mentioned in the report? | रिपोर्ट में केंद्रीय रेल मंत्री के रूप में किसका उल्लेख है?",
+                            "options": [
+                                "Ashwini Vaishnaw | अश्विनी वैष्णव",
+                                "Nitin Gadkari | नितिन गडकरी",
+                                "Piyush Goyal | पीयूष गोयल",
+                                "Rajnath Singh | राजनाथ सिंह"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "On which day will the new train service not operate? | नई ट्रेन सेवा किस दिन नहीं चलेगी?",
+                            "options": [
+                                "Wednesday | बुधवार",
+                                "Monday | सोमवार",
+                                "Friday | शुक्रवार",
+                                "Sunday | रविवार"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "When will regular commercial operations begin? | नियमित व्यावसायिक संचालन कब शुरू होगा?",
+                            "options": [
+                                "19 December 2026",
+                                "25 December 2026",
+                                "1 January 2027",
+                                "17 December 2026"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "At which railway station in Udhampur will the new service halt? | उधमपुर में नई सेवा किस रेलवे स्टेशन पर रुकेगी?",
+                            "options": [
+                                "Martyr Captain Tushar Mahajan Station",
+                                "New Delhi Railway Station",
+                                "Jammu Tawi Station",
+                                "Banihal Railway Station"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "id": 9,
+                    "category": "Indian Polity and Panchayati Raj",
+                    "title": "Congress Wins Big in Remaining Rajasthan Rural Local Body Results | राजस्थान के शेष ग्रामीण स्थानीय निकाय चुनावों में कांग्रेस की बड़ी जीत",
+                    "summary": "The results of the remaining rural local body elections in Rajasthan showed a strong performance by the Congress, while the Bahujan Samaj Party also secured significant victories in some areas. In 38 Panchayat Samitis, Congress crossed the halfway mark in 21, while BSP did so in five. Out of 702 Panchayat Samiti seats, Congress won 349, BJP 124 and BSP 91. In four Zilla Parishads, Congress secured 83 of the 128 seats, while BSP won 18 and BJP 13. | राजस्थान के शेष ग्रामीण स्थानीय निकाय चुनावों के परिणामों में कांग्रेस ने अच्छा प्रदर्शन किया, जबकि बहुजन समाज पार्टी ने भी कुछ क्षेत्रों में महत्वपूर्ण जीत हासिल की। 38 पंचायत समितियों में कांग्रेस ने 21 में बहुमत का आंकड़ा पार किया और BSP ने पाँच में। कुल 702 पंचायत समिति सीटों में कांग्रेस को 349, भाजपा को 124 और BSP को 91 सीटें मिलीं। चार जिला परिषदों की कुल 128 सीटों में कांग्रेस ने 83 सीटें, BSP ने 18 और भाजपा ने 13 सीटें जीतीं।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "Panchayati Raj institutions are associated with rural local self-government in India. | पंचायती राज संस्थाएँ भारत में ग्रामीण स्थानीय स्वशासन से संबंधित हैं।",
+                        "The 73rd Constitutional Amendment Act, 1992 gave constitutional status to Panchayati Raj institutions. | 73वें संविधान संशोधन अधिनियम, 1992 ने पंचायती राज संस्थाओं को संवैधानिक दर्जा दिया।",
+                        "The Eleventh Schedule of the Constitution contains 29 subjects related to Panchayats. | संविधान की ग्यारहवीं अनुसूची में पंचायतों से संबंधित 29 विषय हैं।",
+                        "The Gram Sabha consists of persons registered in the electoral rolls of a village. | ग्राम सभा में गाँव की मतदाता सूची में पंजीकृत व्यक्ति शामिल होते हैं।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Which party won the highest number of Panchayat Samiti seats in the reported results? | रिपोर्ट किए गए परिणामों में किस पार्टी ने सबसे अधिक पंचायत समिति सीटें जीतीं?",
+                            "options": [
+                                "Congress | कांग्रेस",
+                                "BJP | भाजपा",
+                                "BSP | बसपा",
+                                "CPM | सीपीएम"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "How many Panchayat Samiti seats did Congress win? | कांग्रेस ने कितनी पंचायत समिति सीटें जीतीं?",
+                            "options": [
+                                "349",
+                                "124",
+                                "91",
+                                "106"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "How many Zilla Parishad seats did Congress win out of 128? | 128 जिला परिषद सीटों में कांग्रेस ने कितनी सीटें जीतीं?",
+                            "options": [
+                                "83",
+                                "18",
+                                "13",
+                                "91"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Which Constitutional Amendment gave constitutional status to Panchayati Raj institutions? | किस संविधान संशोधन ने पंचायती राज संस्थाओं को संवैधानिक दर्जा दिया?",
+                            "options": [
+                                "73rd Amendment | 73वाँ संशोधन",
+                                "42nd Amendment | 42वाँ संशोधन",
+                                "44th Amendment | 44वाँ संशोधन",
+                                "86th Amendment | 86वाँ संशोधन"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "How many subjects are included in the Eleventh Schedule? | ग्यारहवीं अनुसूची में कितने विषय शामिल हैं?",
+                            "options": [
+                                "29",
+                                "18",
+                                "22",
+                                "35"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "id": 10,
+                    "category": "Defence Technology and Indigenous Innovation",
+                    "title": "IIT Kanpur Pushes for Fully Indigenous Military Drone Technology | IIT कानपुर ने पूरी तरह स्वदेशी सैन्य ड्रोन तकनीक विकसित करने पर जोर दिया",
+                    "summary": "IIT Kanpur is working towards developing fully indigenous drone technologies for military applications. The initiative aims to reduce dependence on imported components and strengthen domestic manufacturing capabilities. The five-year roadmap focuses on nine technology pillars, including carbon fibre and camera systems. The National Military Drone Technology Hub at IIT Kanpur is intended to support research, innovation and the development of locally designed technologies for India's defence sector. | IIT कानपुर सैन्य उपयोग के लिए पूरी तरह स्वदेशी ड्रोन तकनीक विकसित करने की दिशा में काम कर रहा है। इस पहल का उद्देश्य आयातित उपकरणों पर निर्भरता कम करना और घरेलू विनिर्माण क्षमता को मजबूत करना है। पाँच वर्षीय योजना में कार्बन फाइबर और कैमरा सिस्टम सहित नौ तकनीकी स्तंभों पर ध्यान दिया गया है। IIT कानपुर स्थित राष्ट्रीय सैन्य ड्रोन प्रौद्योगिकी केंद्र का उद्देश्य रक्षा क्षेत्र में अनुसंधान, नवाचार और स्वदेशी तकनीक के विकास को बढ़ावा देना है।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "IIT Kanpur is located in Uttar Pradesh. | IIT कानपुर उत्तर प्रदेश में स्थित है।",
+                        "IIT stands for Indian Institute of Technology. | IIT का पूरा नाम भारतीय प्रौद्योगिकी संस्थान है।",
+                        "DRDO stands for Defence Research and Development Organisation. | DRDO का पूरा नाम रक्षा अनुसंधान एवं विकास संगठन है।",
+                        "Indigenous technology refers to technology developed within a country. | स्वदेशी तकनीक का अर्थ देश के भीतर विकसित तकनीक है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Which institution is leading the indigenous drone technology initiative mentioned in the report? | रिपोर्ट में स्वदेशी ड्रोन तकनीक पहल का नेतृत्व कौन-सा संस्थान कर रहा है?",
+                            "options": [
+                                "IIT Kanpur | IIT कानपुर",
+                                "IIT Delhi | IIT दिल्ली",
+                                "IIT Bombay | IIT बॉम्बे",
+                                "IIT Madras | IIT मद्रास"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "What is the main objective of developing indigenous military drone technology? | स्वदेशी सैन्य ड्रोन तकनीक विकसित करने का मुख्य उद्देश्य क्या है?",
+                            "options": [
+                                "Reducing dependence on imported components | आयातित उपकरणों पर निर्भरता कम करना",
+                                "Increasing dependence on imports | आयात पर निर्भरता बढ़ाना",
+                                "Stopping domestic research | घरेलू अनुसंधान रोकना",
+                                "Reducing technological innovation | तकनीकी नवाचार कम करना"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "How many technology pillars are included in the reported roadmap? | रिपोर्ट की गई योजना में कितने तकनीकी स्तंभ शामिल हैं?",
+                            "options": [
+                                "Nine | नौ",
+                                "Five | पाँच",
+                                "Seven | सात",
+                                "Twelve | बारह"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "What is the full form of DRDO? | DRDO का पूरा नाम क्या है?",
+                            "options": [
+                                "Defence Research and Development Organisation",
+                                "Department of Research and Defence Operations",
+                                "Defence Regulation and Development Office",
+                                "Directorate of Research and Digital Operations"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "In which state is IIT Kanpur located? | IIT कानपुर किस राज्य में स्थित है?",
+                            "options": [
+                                "Uttar Pradesh | उत्तर प्रदेश",
+                                "Madhya Pradesh | मध्य प्रदेश",
+                                "Rajasthan | राजस्थान",
+                                "Bihar | बिहार"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                }
+            ]
         }
     ]
 }
