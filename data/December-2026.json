@@ -12024,6 +12024,674 @@
                     ]
                 }
             ]
+        },
+            {
+            "id": "2026-12-19",
+            "date": "19 December 2026",
+            "totalNews": 10,
+            "description": "Daily Current Affairs for 19 December 2026 from The Indian Express for UPSC, SSC, Banking, Railway, Defence and other competitive examinations.",
+            "news": [
+                {
+                    "id": 1,
+                    "category": "Science, Research and India-EU Relations",
+                    "title": "India to Join EU's Horizon Europe Research Programme from January 2027 | भारत जनवरी 2027 से यूरोपीय संघ के होराइजन यूरोप अनुसंधान कार्यक्रम में शामिल होगा",
+                    "summary": "India is set to become one of the few non-European Union countries associated with Horizon Europe, the EU's flagship research and innovation programme. With a budget of approximately Rs 9.24 lakh crore, the programme will allow eligible Indian researchers, universities, startups and institutions to directly apply for EU funding for collaborative research projects. India's association will cover Pillar II, Global Challenges and Industrial Competitiveness, and is expected to take effect from January 1, 2027. | भारत यूरोपीय संघ के प्रमुख अनुसंधान एवं नवाचार कार्यक्रम होराइजन यूरोप से जुड़ने वाले चुनिंदा गैर-यूरोपीय संघ देशों में शामिल होने जा रहा है। लगभग 9.24 लाख करोड़ रुपये के बजट वाला यह कार्यक्रम भारतीय शोधकर्ताओं, विश्वविद्यालयों, स्टार्टअप और संस्थानों को संयुक्त अनुसंधान परियोजनाओं के लिए सीधे यूरोपीय संघ से फंडिंग प्राप्त करने का अवसर देगा। भारत की भागीदारी इसके पिलर-II के अंतर्गत होगी और यह 1 जनवरी 2027 से लागू होने की उम्मीद है।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "Horizon Europe is the European Union's flagship research and innovation programme. | होराइजन यूरोप यूरोपीय संघ का प्रमुख अनुसंधान एवं नवाचार कार्यक्रम है।",
+                        "The European Union was established by the Maastricht Treaty, which came into force in 1993. | यूरोपीय संघ की स्थापना मास्ट्रिख्ट संधि के तहत हुई, जो 1993 में लागू हुई।",
+                        "Brussels is the headquarters of several major European Union institutions. | ब्रुसेल्स यूरोपीय संघ की कई प्रमुख संस्थाओं का मुख्यालय है।",
+                        "Research and innovation contribute to scientific advancement and economic development. | अनुसंधान और नवाचार वैज्ञानिक प्रगति तथा आर्थिक विकास में योगदान देते हैं।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Which EU research programme will India join from January 2027? | भारत जनवरी 2027 से यूरोपीय संघ के किस अनुसंधान कार्यक्रम में शामिल होगा?",
+                            "options": [
+                                "Horizon Europe | होराइजन यूरोप",
+                                "Erasmus Mundus | इरास्मस मुंडस",
+                                "Copernicus | कोपरनिकस",
+                                "Galileo | गैलीलियो"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Which pillar of Horizon Europe will India's association cover? | होराइजन यूरोप के किस पिलर में भारत की भागीदारी होगी?",
+                            "options": [
+                                "Pillar I",
+                                "Pillar II",
+                                "Pillar III",
+                                "Pillar IV"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "When is India's association with Horizon Europe expected to take effect? | भारत की होराइजन यूरोप में भागीदारी कब से लागू होने की उम्मीद है?",
+                            "options": [
+                                "1 January 2027",
+                                "1 April 2027",
+                                "15 August 2027",
+                                "1 January 2028"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Where is the headquarters of the European Commission located? | यूरोपीय आयोग का मुख्यालय कहाँ स्थित है?",
+                            "options": [
+                                "Paris | पेरिस",
+                                "Brussels | ब्रुसेल्स",
+                                "Berlin | बर्लिन",
+                                "Rome | रोम"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "What is the main purpose of Horizon Europe? | होराइजन यूरोप का मुख्य उद्देश्य क्या है?",
+                            "options": [
+                                "Research and innovation | अनुसंधान एवं नवाचार",
+                                "Military recruitment | सैन्य भर्ती",
+                                "Tourism promotion | पर्यटन को बढ़ावा देना",
+                                "Sports development | खेल विकास"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "id": 2,
+                    "category": "India-US Relations and Maritime Cooperation",
+                    "title": "India and US Navies Sign Submarine Rescue Assistance Agreement | भारत और अमेरिका की नौसेनाओं के बीच पनडुब्बी बचाव सहायता समझौता",
+                    "summary": "The Indian Navy and the US Navy signed a Memorandum of Arrangement in Washington DC for mutual submarine rescue assistance. The agreement establishes a framework for providing assistance to the crews of submarines in distress, subject to operational availability. It also includes familiarisation programmes, access to shore facilities and annual tabletop exercises. India's rescue capabilities include the indigenously built Diving Support Vessels INS Nistar and INS Nipun. | भारतीय नौसेना और अमेरिकी नौसेना ने वाशिंगटन डीसी में पारस्परिक पनडुब्बी बचाव सहायता के लिए एक समझौता किया। इसके तहत आपात स्थिति में फँसी पनडुब्बियों के चालक दल को सहायता प्रदान करने की व्यवस्था बनाई गई है। समझौते में प्रशिक्षण कार्यक्रम, तटीय सुविधाओं तक पहुँच और वार्षिक अभ्यास भी शामिल हैं। भारत की बचाव क्षमताओं में स्वदेशी रूप से निर्मित INS निस्तार और INS निपुण शामिल हैं।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "INS stands for Indian Naval Ship. | INS का पूरा नाम इंडियन नेवल शिप है।",
+                        "The Indian Navy operates under the Ministry of Defence. | भारतीय नौसेना रक्षा मंत्रालय के अंतर्गत कार्य करती है।",
+                        "Washington DC is the capital of the United States. | वाशिंगटन डीसी अमेरिका की राजधानी है।",
+                        "Hindustan Shipyard Limited is located in Visakhapatnam, Andhra Pradesh. | हिंदुस्तान शिपयार्ड लिमिटेड आंध्र प्रदेश के विशाखापत्तनम में स्थित है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Which two countries signed the submarine rescue assistance agreement? | किन दो देशों ने पनडुब्बी बचाव सहायता समझौते पर हस्ताक्षर किए?",
+                            "options": [
+                                "India and USA | भारत और अमेरिका",
+                                "India and Russia | भारत और रूस",
+                                "India and France | भारत और फ्रांस",
+                                "India and Japan | भारत और जापान"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Where was the agreement signed? | समझौते पर कहाँ हस्ताक्षर किए गए?",
+                            "options": [
+                                "New Delhi",
+                                "Washington DC",
+                                "London",
+                                "Paris"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "Which two Indian vessels are mentioned in the report? | रिपोर्ट में भारत के किन दो जहाजों का उल्लेख किया गया है?",
+                            "options": [
+                                "INS Nistar and INS Nipun",
+                                "INS Vikrant and INS Arihant",
+                                "INS Delhi and INS Kolkata",
+                                "INS Chennai and INS Mumbai"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Under which ministry does the Indian Navy operate? | भारतीय नौसेना किस मंत्रालय के अंतर्गत कार्य करती है?",
+                            "options": [
+                                "Ministry of Home Affairs",
+                                "Ministry of Defence",
+                                "Ministry of External Affairs",
+                                "Ministry of Finance"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "What is the primary objective of the agreement? | समझौते का प्रमुख उद्देश्य क्या है?",
+                            "options": [
+                                "Mutual submarine rescue assistance | पारस्परिक पनडुब्बी बचाव सहायता",
+                                "Agricultural development | कृषि विकास",
+                                "Tourism promotion | पर्यटन को बढ़ावा देना",
+                                "Space exploration | अंतरिक्ष अन्वेषण"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "id": 3,
+                    "category": "Wildlife Conservation and Indian Judiciary",
+                    "title": "Supreme Court Orders Nine-Member Inquiry into Vantara Animal Acquisitions | सुप्रीम कोर्ट ने वंतारा में पशुओं के अधिग्रहण की जाँच के लिए नौ सदस्यीय समिति गठित की",
+                    "summary": "The Supreme Court ordered an exhaustive inquiry by a nine-member Special Commission into allegations concerning animal acquisitions and care at Vantara, a wildlife rescue and rehabilitation centre in Jamnagar, Gujarat. The commission will be headed by former Supreme Court judge Justice J Chelameswar. The inquiry will examine acquisitions and events after September 15, 2025, including records and standards of animal care. | सुप्रीम कोर्ट ने गुजरात के जामनगर स्थित वन्यजीव बचाव एवं पुनर्वास केंद्र वंतारा में पशुओं के अधिग्रहण और उनकी देखभाल से संबंधित आरोपों की विस्तृत जाँच के लिए नौ सदस्यीय विशेष आयोग गठित किया है। इसकी अध्यक्षता सुप्रीम कोर्ट के पूर्व न्यायाधीश न्यायमूर्ति जे. चेलमेश्वर करेंगे। आयोग 15 सितंबर 2025 के बाद के अधिग्रहण और घटनाओं से जुड़े रिकॉर्ड तथा पशुओं की देखभाल के मानकों की जाँच करेगा।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "Vantara is located in Jamnagar, Gujarat. | वंतारा गुजरात के जामनगर में स्थित है।",
+                        "The Supreme Court of India is the highest judicial court in India. | भारत का सर्वोच्च न्यायालय देश की सर्वोच्च न्यायिक संस्था है।",
+                        "Wildlife conservation aims to protect wild animals and their natural habitats. | वन्यजीव संरक्षण का उद्देश्य जंगली जानवरों और उनके प्राकृतिक आवासों की रक्षा करना है।",
+                        "The Wildlife Protection Act was enacted in India in 1972. | भारत में वन्यजीव संरक्षण अधिनियम 1972 में लागू किया गया था।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Which court ordered an inquiry into Vantara? | वंतारा के संबंध में जाँच का आदेश किस न्यायालय ने दिया?",
+                            "options": [
+                                "Supreme Court of India | भारत का सर्वोच्च न्यायालय",
+                                "Delhi High Court | दिल्ली उच्च न्यायालय",
+                                "Gujarat High Court | गुजरात उच्च न्यायालय",
+                                "National Green Tribunal | राष्ट्रीय हरित अधिकरण"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Where is Vantara located? | वंतारा कहाँ स्थित है?",
+                            "options": [
+                                "Jaipur",
+                                "Jamnagar",
+                                "Bhopal",
+                                "Lucknow"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "How many members will the Special Commission have? | विशेष आयोग में कितने सदस्य होंगे?",
+                            "options": [
+                                "Five",
+                                "Seven",
+                                "Nine",
+                                "Eleven"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "Who will head the inquiry commission? | जाँच आयोग की अध्यक्षता कौन करेंगे?",
+                            "options": [
+                                "Justice J Chelameswar",
+                                "Justice D Y Chandrachud",
+                                "Justice Sanjiv Khanna",
+                                "Justice U U Lalit"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "In which year was the Wildlife Protection Act enacted? | वन्यजीव संरक्षण अधिनियम किस वर्ष लागू हुआ था?",
+                            "options": [
+                                "1962",
+                                "1972",
+                                "1982",
+                                "1992"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                },
+                {
+                    "id": 4,
+                    "category": "Indian Art, Culture and Heritage",
+                    "title": "ASI Report Finds Only Around 160 of 657 Objects Returned by US as Genuine Antiquities | ASI रिपोर्ट के अनुसार अमेरिका से लौटाई गई 657 वस्तुओं में लगभग 160 ही वास्तविक प्राचीन वस्तुएँ",
+                    "summary": "A report by the Archaeological Survey of India found that only a little over 160 of the 657 objects returned by the United States could be classified as genuine antiquities. The objects were returned following investigations into international trafficking networks and were valued at nearly 14 million US dollars. Under the Antiquities and Art Treasures Act, 1972, an object generally needs to be at least 100 years old to qualify as an antiquity, while certain manuscripts and documents have a 75-year criterion. | भारतीय पुरातत्व सर्वेक्षण की रिपोर्ट के अनुसार अमेरिका से भारत लौटाई गई 657 वस्तुओं में से केवल 160 से कुछ अधिक वस्तुओं को वास्तविक प्राचीन वस्तु माना जा सकता है। ये वस्तुएँ अंतरराष्ट्रीय तस्करी नेटवर्क की जाँच के बाद भारत को वापस की गई थीं और इनका मूल्य लगभग 14 मिलियन अमेरिकी डॉलर था। प्राचीन वस्तु एवं कला निधि अधिनियम, 1972 के अनुसार सामान्यतः किसी वस्तु को प्राचीन माने जाने के लिए कम से कम 100 वर्ष पुराना होना आवश्यक है, जबकि कुछ पांडुलिपियों और दस्तावेजों के लिए यह अवधि 75 वर्ष है।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "ASI stands for Archaeological Survey of India. | ASI का पूरा नाम भारतीय पुरातत्व सर्वेक्षण है।",
+                        "The Archaeological Survey of India was established in 1861. | भारतीय पुरातत्व सर्वेक्षण की स्थापना 1861 में हुई थी।",
+                        "The Antiquities and Art Treasures Act was enacted in 1972. | प्राचीन वस्तु एवं कला निधि अधिनियम 1972 में लागू हुआ था।",
+                        "The Ministry of Culture administers the Archaeological Survey of India. | भारतीय पुरातत्व सर्वेक्षण संस्कृति मंत्रालय के अंतर्गत कार्य करता है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Which organisation examined the returned objects? | लौटाई गई वस्तुओं की जाँच किस संस्था ने की?",
+                            "options": [
+                                "ASI",
+                                "ISRO",
+                                "DRDO",
+                                "NITI Aayog"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "How many objects were returned by the United States? | अमेरिका ने भारत को कितनी वस्तुएँ लौटाई थीं?",
+                            "options": [
+                                "357",
+                                "457",
+                                "657",
+                                "757"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "Approximately how many returned objects were classified as genuine antiquities? | लगभग कितनी लौटाई गई वस्तुओं को वास्तविक प्राचीन वस्तु माना गया?",
+                            "options": [
+                                "Around 100",
+                                "A little over 160",
+                                "Around 300",
+                                "More than 500"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "In which year was the Antiquities and Art Treasures Act enacted? | प्राचीन वस्तु एवं कला निधि अधिनियम किस वर्ष लागू हुआ?",
+                            "options": [
+                                "1952",
+                                "1962",
+                                "1972",
+                                "1982"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "What is the general minimum age of an object to qualify as an antiquity under the Act? | अधिनियम के अनुसार किसी वस्तु को सामान्यतः प्राचीन मानने के लिए उसकी न्यूनतम आयु कितनी होनी चाहिए?",
+                            "options": [
+                                "50 years",
+                                "75 years",
+                                "100 years",
+                                "150 years"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                },
+                {
+                    "id": 5,
+                    "category": "Environment, Health and Science",
+                    "title": "Air Pollution Linked to Increasing Respiratory Problems and Dementia Risks | वायु प्रदूषण को बढ़ती श्वसन समस्याओं और डिमेंशिया के जोखिम से जोड़ा गया",
+                    "summary": "Former AIIMS Director Dr Randeep Guleria highlighted the long-term health effects of air pollution. According to his observations, indoor and outdoor pollution can contribute to respiratory diseases, including COPD, even among non-smokers. PM2.5 pollution is associated with increased respiratory emergencies and may also affect blood vessels and cognitive health. Long-term exposure has been linked in research to memory loss and a higher risk of dementia. | AIIMS के पूर्व निदेशक डॉ. रणदीप गुलेरिया ने वायु प्रदूषण के दीर्घकालिक स्वास्थ्य प्रभावों पर प्रकाश डाला। उनके अनुसार घर के अंदर और बाहर का प्रदूषण धूम्रपान न करने वाले लोगों में भी COPD जैसी श्वसन बीमारियों का कारण बन सकता है। PM2.5 प्रदूषण श्वसन संबंधी आपात स्थितियों से जुड़ा है और रक्त वाहिकाओं तथा मस्तिष्क के स्वास्थ्य को भी प्रभावित कर सकता है। लंबे समय तक प्रदूषण के संपर्क में रहने को स्मृति हानि और डिमेंशिया के बढ़ते जोखिम से भी जोड़ा गया है।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "PM2.5 refers to particulate matter with a diameter of up to 2.5 micrometres. | PM2.5 का अर्थ 2.5 माइक्रोमीटर या उससे कम व्यास वाले सूक्ष्म कण हैं।",
+                        "AQI stands for Air Quality Index. | AQI का पूरा नाम वायु गुणवत्ता सूचकांक है।",
+                        "COPD stands for Chronic Obstructive Pulmonary Disease. | COPD का पूरा नाम क्रॉनिक ऑब्सट्रक्टिव पल्मोनरी डिजीज है।",
+                        "The Central Pollution Control Board was established in 1974. | केंद्रीय प्रदूषण नियंत्रण बोर्ड की स्थापना 1974 में हुई थी।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Who highlighted the health effects of air pollution in the report? | रिपोर्ट में वायु प्रदूषण के स्वास्थ्य प्रभावों पर किसने प्रकाश डाला?",
+                            "options": [
+                                "Dr Randeep Guleria",
+                                "Dr Devi Shetty",
+                                "Dr A P J Abdul Kalam",
+                                "Dr K Sivan"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "What is the full form of AQI? | AQI का पूरा नाम क्या है?",
+                            "options": [
+                                "Air Quality Index",
+                                "Air Quantity Indicator",
+                                "Atmospheric Quality Information",
+                                "Air Quotient Index"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "What is the approximate maximum particle diameter of PM2.5? | PM2.5 कणों का अधिकतम व्यास कितना होता है?",
+                            "options": [
+                                "2.5 micrometres",
+                                "5 micrometres",
+                                "10 micrometres",
+                                "25 micrometres"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "What is the full form of COPD? | COPD का पूरा नाम क्या है?",
+                            "options": [
+                                "Chronic Obstructive Pulmonary Disease",
+                                "Central Oxygen Protection Disease",
+                                "Chronic Organic Pulmonary Disorder",
+                                "Common Obstructive Physical Disease"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "In which year was the Central Pollution Control Board established? | केंद्रीय प्रदूषण नियंत्रण बोर्ड की स्थापना किस वर्ष हुई थी?",
+                            "options": [
+                                "1969",
+                                "1974",
+                                "1984",
+                                "1992"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                },
+                {
+                    "id": 6,
+                    "category": "Indian Constitution, Higher Education and Judiciary",
+                    "title": "Supreme Court Agrees to Hear Plea on UGC Equity Regulations | सुप्रीम कोर्ट ने UGC के समानता संबंधी नियमों पर याचिका सुनने की सहमति दी",
+                    "summary": "The Supreme Court agreed to hear an application questioning the Terms of Reference of a committee appointed by the University Grants Commission to review the 2026 equity regulations concerning caste discrimination in higher educational institutions. The petitioners questioned the committee's terms and composition. The court indicated that important constitutional questions of law would be examined by the court itself. | सुप्रीम कोर्ट ने उच्च शिक्षण संस्थानों में जातिगत भेदभाव से संबंधित 2026 के समानता नियमों की समीक्षा के लिए विश्वविद्यालय अनुदान आयोग द्वारा गठित समिति के कार्यक्षेत्र को चुनौती देने वाली याचिका पर सुनवाई की सहमति दी। याचिकाकर्ताओं ने समिति के कार्यक्षेत्र और संरचना पर सवाल उठाए। न्यायालय ने संकेत दिया कि महत्वपूर्ण संवैधानिक कानूनी प्रश्नों पर निर्णय न्यायालय स्वयं करेगा।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "UGC stands for University Grants Commission. | UGC का पूरा नाम विश्वविद्यालय अनुदान आयोग है।",
+                        "The University Grants Commission was established in 1956. | विश्वविद्यालय अनुदान आयोग की स्थापना 1956 में हुई थी।",
+                        "Article 14 of the Indian Constitution provides equality before the law. | भारतीय संविधान का अनुच्छेद 14 कानून के समक्ष समानता प्रदान करता है।",
+                        "The Supreme Court of India is located in New Delhi. | भारत का सर्वोच्च न्यायालय नई दिल्ली में स्थित है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Which institution appointed the committee mentioned in the report? | रिपोर्ट में उल्लिखित समिति का गठन किस संस्था ने किया?",
+                            "options": [
+                                "UGC",
+                                "UPSC",
+                                "NCERT",
+                                "NITI Aayog"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Which court agreed to hear the application? | किस न्यायालय ने याचिका पर सुनवाई की सहमति दी?",
+                            "options": [
+                                "Supreme Court",
+                                "High Court",
+                                "District Court",
+                                "Family Court"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "What is the full form of UGC? | UGC का पूरा नाम क्या है?",
+                            "options": [
+                                "University Grants Commission",
+                                "Union Government Council",
+                                "University General Committee",
+                                "Universal Grants Council"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Which constitutional article guarantees equality before the law? | संविधान का कौन-सा अनुच्छेद कानून के समक्ष समानता की गारंटी देता है?",
+                            "options": [
+                                "Article 14",
+                                "Article 19",
+                                "Article 21",
+                                "Article 32"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "In which year was UGC established? | UGC की स्थापना किस वर्ष हुई थी?",
+                            "options": [
+                                "1947",
+                                "1950",
+                                "1956",
+                                "1962"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                },
+                {
+                    "id": 7,
+                    "category": "Environment, Wildlife and Infrastructure",
+                    "title": "Mekedatu Survey and Projects in Tiger Corridors Get Wildlife Panel Recommendations | मेकेदातु सर्वेक्षण और टाइगर कॉरिडोर की परियोजनाओं को वन्यजीव समिति की सिफारिश",
+                    "summary": "The National Board for Wildlife's Standing Committee recommended several infrastructure proposals with conditions and wildlife safeguards. These included the Mekedatu survey in the Cauvery basin, road-related work in the Tadoba-Indravati tiger corridor and the Dindi reservoir project in Telangana's Amrabad Tiger Reserve. The 92nd Standing Committee meeting, chaired by Union Environment Minister Bhupender Yadav, considered 101 proposals across different sectors. | राष्ट्रीय वन्यजीव बोर्ड की स्थायी समिति ने वन्यजीव सुरक्षा उपायों और शर्तों के साथ कई बुनियादी ढाँचा परियोजनाओं की सिफारिश की। इनमें कावेरी बेसिन में मेकेदातु सर्वेक्षण, ताडोबा-इंद्रावती टाइगर कॉरिडोर में सड़क संबंधी कार्य और तेलंगाना के अमराबाद टाइगर रिजर्व में डिंडी जलाशय परियोजना शामिल हैं। केंद्रीय पर्यावरण मंत्री भूपेंद्र यादव की अध्यक्षता में हुई 92वीं स्थायी समिति की बैठक में विभिन्न क्षेत्रों के 101 प्रस्तावों पर विचार किया गया।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "The Cauvery River flows through Karnataka and Tamil Nadu. | कावेरी नदी कर्नाटक और तमिलनाडु से होकर बहती है।",
+                        "Amrabad Tiger Reserve is located in Telangana. | अमराबाद टाइगर रिजर्व तेलंगाना में स्थित है।",
+                        "The National Board for Wildlife is a statutory advisory body under the Wildlife Protection Act, 1972. | राष्ट्रीय वन्यजीव बोर्ड वन्यजीव संरक्षण अधिनियम, 1972 के अंतर्गत एक वैधानिक सलाहकार निकाय है।",
+                        "A wildlife corridor connects habitats and helps animals move between them. | वन्यजीव कॉरिडोर विभिन्न प्राकृतिक आवासों को जोड़ता है और जानवरों की आवाजाही में सहायता करता है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Which river basin is associated with the Mekedatu project? | मेकेदातु परियोजना किस नदी बेसिन से संबंधित है?",
+                            "options": [
+                                "Cauvery",
+                                "Ganga",
+                                "Godavari",
+                                "Narmada"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "In which state is Amrabad Tiger Reserve located? | अमराबाद टाइगर रिजर्व किस राज्य में स्थित है?",
+                            "options": [
+                                "Karnataka",
+                                "Telangana",
+                                "Madhya Pradesh",
+                                "Maharashtra"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "Who chaired the 92nd Standing Committee meeting? | 92वीं स्थायी समिति की बैठक की अध्यक्षता किसने की?",
+                            "options": [
+                                "Bhupender Yadav",
+                                "Ashwini Vaishnaw",
+                                "Amit Shah",
+                                "Nitin Gadkari"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "How many proposals were considered in the reported meeting? | रिपोर्ट की गई बैठक में कितने प्रस्तावों पर विचार किया गया?",
+                            "options": [
+                                "51",
+                                "75",
+                                "101",
+                                "150"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "Which Act provides the statutory framework for the National Board for Wildlife? | राष्ट्रीय वन्यजीव बोर्ड को वैधानिक आधार किस अधिनियम से मिलता है?",
+                            "options": [
+                                "Wildlife Protection Act, 1972",
+                                "Environment Protection Act, 1986",
+                                "Forest Rights Act, 2006",
+                                "Water Act, 1974"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "id": 8,
+                    "category": "India-Israel Relations and International Diplomacy",
+                    "title": "PM Modi and Israeli PM Gadi Eisenkot Agree to Strengthen Bilateral Relations | प्रधानमंत्री मोदी और इजरायल के प्रधानमंत्री गादी आइजेनकोट ने द्विपक्षीय संबंध मजबूत करने पर सहमति जताई",
+                    "summary": "Prime Minister Narendra Modi spoke with Israel's new Prime Minister Gadi Eisenkot in their first phone conversation following the change of leadership in Israel. Both leaders agreed to strengthen bilateral relations. India and Israel have also begun negotiations for a Free Trade Agreement after signing a bilateral investment treaty and agreements between their financial markets. | इजरायल में नेतृत्व परिवर्तन के बाद प्रधानमंत्री नरेंद्र मोदी ने इजरायल के नए प्रधानमंत्री गादी आइजेनकोट से पहली बार फोन पर बातचीत की। दोनों नेताओं ने द्विपक्षीय संबंधों को मजबूत करने पर सहमति जताई। भारत और इजरायल ने द्विपक्षीय निवेश संधि तथा अपने वित्तीय बाजारों के बीच समझौतों के बाद मुक्त व्यापार समझौते के लिए बातचीत भी शुरू की है।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "The capital of Israel is Jerusalem. | इजरायल की राजधानी यरुशलम है।",
+                        "India and Israel established full diplomatic relations in 1992. | भारत और इजरायल ने 1992 में पूर्ण राजनयिक संबंध स्थापित किए थे।",
+                        "A Free Trade Agreement aims to reduce or remove trade barriers between countries. | मुक्त व्यापार समझौते का उद्देश्य देशों के बीच व्यापारिक बाधाओं को कम या समाप्त करना है।",
+                        "The Ministry of External Affairs manages India's diplomatic relations. | विदेश मंत्रालय भारत के राजनयिक संबंधों का संचालन करता है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Whom did Prime Minister Narendra Modi speak with? | प्रधानमंत्री नरेंद्र मोदी ने किससे बातचीत की?",
+                            "options": [
+                                "Gadi Eisenkot",
+                                "Benjamin Netanyahu",
+                                "Emmanuel Macron",
+                                "Olaf Scholz"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Which country is Gadi Eisenkot associated with? | गादी आइजेनकोट किस देश से संबंधित हैं?",
+                            "options": [
+                                "Israel",
+                                "France",
+                                "Germany",
+                                "Japan"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "In which year did India and Israel establish full diplomatic relations? | भारत और इजरायल ने पूर्ण राजनयिक संबंध किस वर्ष स्थापित किए?",
+                            "options": [
+                                "1982",
+                                "1992",
+                                "2002",
+                                "2012"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "What trade agreement are India and Israel negotiating? | भारत और इजरायल किस व्यापार समझौते पर बातचीत कर रहे हैं?",
+                            "options": [
+                                "Free Trade Agreement",
+                                "Defence Cooperation Treaty",
+                                "Climate Treaty",
+                                "Border Agreement"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Which Indian ministry handles diplomatic relations? | भारत का कौन-सा मंत्रालय राजनयिक संबंधों का संचालन करता है?",
+                            "options": [
+                                "Ministry of External Affairs",
+                                "Ministry of Home Affairs",
+                                "Ministry of Finance",
+                                "Ministry of Agriculture"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "id": 9,
+                    "category": "Indian Economy and International Trade",
+                    "title": "India Explains 17% US Tariff Agreement and Investment Commitments | भारत ने अमेरिका के साथ 17% टैरिफ समझौते और निवेश प्रतिबद्धताओं को स्पष्ट किया",
+                    "summary": "Commerce and Industry Minister Piyush Goyal explained India's position regarding the 17% tariff under the US trade agreement. He stated that the arrangement was accepted considering the prevailing circumstances and that the rate could move downward in the future. He also mentioned Canada's commitment to invest 250 billion US dollars in India over 15 years under the India-Canada trade agreement. India's stated intention to purchase 500 billion US dollars of US goods over five years was also discussed. | वाणिज्य एवं उद्योग मंत्री पीयूष गोयल ने अमेरिका के साथ व्यापार समझौते के तहत 17 प्रतिशत टैरिफ को लेकर भारत का पक्ष स्पष्ट किया। उन्होंने कहा कि वर्तमान परिस्थितियों को देखते हुए इस व्यवस्था को स्वीकार किया गया है और भविष्य में टैरिफ दर कम हो सकती है। उन्होंने भारत-कनाडा व्यापार समझौते के तहत अगले 15 वर्षों में कनाडा द्वारा भारत में 250 अरब अमेरिकी डॉलर के निवेश की प्रतिबद्धता का भी उल्लेख किया। अगले पाँच वर्षों में अमेरिका से 500 अरब डॉलर की वस्तुएँ खरीदने के भारत के इरादे पर भी चर्चा हुई।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "The Ministry of Commerce and Industry handles India's trade-related policies. | वाणिज्य एवं उद्योग मंत्रालय भारत की व्यापार संबंधी नीतियों का संचालन करता है।",
+                        "A tariff is a tax imposed on imported or exported goods. | टैरिफ आयात या निर्यात की जाने वाली वस्तुओं पर लगाया जाने वाला कर है।",
+                        "FDI stands for Foreign Direct Investment. | FDI का पूरा नाम प्रत्यक्ष विदेशी निवेश है।",
+                        "The World Trade Organization was established in 1995. | विश्व व्यापार संगठन की स्थापना 1995 में हुई थी।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Who explained India's position on the US trade agreement? | अमेरिका के साथ व्यापार समझौते पर भारत का पक्ष किसने स्पष्ट किया?",
+                            "options": [
+                                "Piyush Goyal",
+                                "Nirmala Sitharaman",
+                                "S Jaishankar",
+                                "Amit Shah"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "What tariff rate was mentioned in the US trade agreement? | अमेरिका के साथ व्यापार समझौते में किस टैरिफ दर का उल्लेख किया गया?",
+                            "options": [
+                                "10%",
+                                "15%",
+                                "17%",
+                                "25%"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "How much investment has Canada committed to India over 15 years, as reported? | रिपोर्ट के अनुसार कनाडा ने 15 वर्षों में भारत में कितने निवेश की प्रतिबद्धता जताई?",
+                            "options": [
+                                "100 billion US dollars",
+                                "150 billion US dollars",
+                                "250 billion US dollars",
+                                "500 billion US dollars"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "What is the full form of FDI? | FDI का पूरा नाम क्या है?",
+                            "options": [
+                                "Foreign Direct Investment",
+                                "Financial Development Index",
+                                "Foreign Domestic Income",
+                                "Federal Direct Import"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "In which year was the World Trade Organization established? | विश्व व्यापार संगठन की स्थापना किस वर्ष हुई थी?",
+                            "options": [
+                                "1985",
+                                "1990",
+                                "1995",
+                                "2000"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                },
+                {
+                    "id": 10,
+                    "category": "Child Rights, Digital Governance and Technology",
+                    "title": "India Considers New Guidelines to Regulate Children's Access to Online Platforms | भारत बच्चों की ऑनलाइन प्लेटफॉर्म तक पहुँच को नियंत्रित करने के लिए नए दिशानिर्देशों पर विचार कर रहा है",
+                    "summary": "The National Commission for Protection of Child Rights proposed draft guidelines for regulating children's access to social media, online gaming and digital platforms. The proposals include age-based safeguards, limits on certain platform features and stronger parental controls. The suggested measures aim to improve children's digital safety and reduce risks associated with excessive screen use and algorithm-driven content. The guidelines have been released for public consultation. | राष्ट्रीय बाल अधिकार संरक्षण आयोग ने बच्चों की सोशल मीडिया, ऑनलाइन गेमिंग और डिजिटल प्लेटफॉर्म तक पहुँच को नियंत्रित करने के लिए मसौदा दिशानिर्देश प्रस्तावित किए हैं। इनमें आयु के अनुसार सुरक्षा उपाय, कुछ डिजिटल सुविधाओं पर सीमाएँ और मजबूत अभिभावकीय नियंत्रण शामिल हैं। इन प्रस्तावों का उद्देश्य बच्चों की डिजिटल सुरक्षा बढ़ाना और अत्यधिक स्क्रीन उपयोग तथा एल्गोरिदम आधारित सामग्री से जुड़े जोखिमों को कम करना है। दिशानिर्देशों को सार्वजनिक सुझावों के लिए जारी किया गया है।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "NCPCR stands for National Commission for Protection of Child Rights. | NCPCR का पूरा नाम राष्ट्रीय बाल अधिकार संरक्षण आयोग है।",
+                        "The Commission was established under the Commission for Protection of Child Rights Act, 2005. | आयोग की स्थापना बाल अधिकार संरक्षण आयोग अधिनियम, 2005 के अंतर्गत हुई थी।",
+                        "The United Nations Convention on the Rights of the Child was adopted in 1989. | संयुक्त राष्ट्र बाल अधिकार अभिसमय 1989 में अपनाया गया था।",
+                        "Article 21A of the Indian Constitution provides for free and compulsory education for children aged 6 to 14 years. | भारतीय संविधान का अनुच्छेद 21A छह से चौदह वर्ष के बच्चों के लिए निःशुल्क एवं अनिवार्य शिक्षा का प्रावधान करता है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Which commission proposed the draft guidelines for children's digital safety? | बच्चों की डिजिटल सुरक्षा के लिए मसौदा दिशानिर्देश किस आयोग ने प्रस्तावित किए?",
+                            "options": [
+                                "NCPCR",
+                                "UPSC",
+                                "UGC",
+                                "Election Commission"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "What is the full form of NCPCR? | NCPCR का पूरा नाम क्या है?",
+                            "options": [
+                                "National Commission for Protection of Child Rights",
+                                "National Council for Public Child Research",
+                                "National Committee for Primary Child Rights",
+                                "National Commission for Public and Civil Rights"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "In which year was the Commission for Protection of Child Rights Act enacted? | बाल अधिकार संरक्षण आयोग अधिनियम किस वर्ष लागू हुआ?",
+                            "options": [
+                                "1995",
+                                "2000",
+                                "2005",
+                                "2010"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "In which year was the UN Convention on the Rights of the Child adopted? | संयुक्त राष्ट्र बाल अधिकार अभिसमय किस वर्ष अपनाया गया?",
+                            "options": [
+                                "1979",
+                                "1989",
+                                "1999",
+                                "2005"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "Which constitutional article provides free and compulsory education for children aged 6 to 14? | 6 से 14 वर्ष के बच्चों के लिए निःशुल्क एवं अनिवार्य शिक्षा किस अनुच्छेद में है?",
+                            "options": [
+                                "Article 14",
+                                "Article 19",
+                                "Article 21A",
+                                "Article 32"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                }
+            ]
         }
     ]
 }
