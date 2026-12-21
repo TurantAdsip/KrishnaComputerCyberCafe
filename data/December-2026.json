@@ -13358,6 +13358,674 @@
             ]
         }
     ]
-}
+},
+           {
+            "id": "2026-12-21",
+            "date": "21 December 2026",
+            "totalNews": 10,
+            "description": "Daily Current Affairs for 21 December 2026 from The Indian Express for UPSC, SSC, Banking, Railway, Defence and other competitive examinations.",
+            "news": [
+                {
+                    "id": 1,
+                    "category": "India-Pakistan Relations and Border Security",
+                    "title": "India and Pakistan Summon Each Other's Envoys After Ferozepur Border Incident | फिरोजपुर सीमा घटना के बाद भारत और पाकिस्तान ने एक-दूसरे के राजनयिकों को तलब किया",
+                    "summary": "India and Pakistan summoned each other's diplomatic representatives following an incident along the international border in Punjab's Ferozepur sector. The Border Security Force (BSF) reported that a Pakistani intruder was killed during the incident. India stated that the individual had crossed the international border, while Pakistan raised objections through diplomatic channels. The incident has brought border security and bilateral diplomatic relations into focus. | पंजाब के फिरोजपुर सेक्टर में अंतरराष्ट्रीय सीमा पर हुई घटना के बाद भारत और पाकिस्तान ने एक-दूसरे के राजनयिक प्रतिनिधियों को तलब किया। सीमा सुरक्षा बल (BSF) के अनुसार इस घटना में एक पाकिस्तानी घुसपैठिया मारा गया। भारत ने बताया कि संबंधित व्यक्ति ने अंतरराष्ट्रीय सीमा पार की थी, जबकि पाकिस्तान ने राजनयिक माध्यमों से आपत्ति जताई। इस घटना से सीमा सुरक्षा और दोनों देशों के राजनयिक संबंध चर्चा में आ गए हैं।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "The Border Security Force (BSF) was established on 1 December 1965. | सीमा सुरक्षा बल (BSF) की स्थापना 1 दिसंबर 1965 को हुई थी।",
+                        "BSF functions under the Ministry of Home Affairs. | BSF गृह मंत्रालय के अंतर्गत कार्य करता है।",
+                        "Ferozepur is located in Punjab. | फिरोजपुर पंजाब राज्य में स्थित है।",
+                        "The India-Pakistan International Border is an important part of India's national security framework. | भारत-पाकिस्तान अंतरराष्ट्रीय सीमा देश की राष्ट्रीय सुरक्षा व्यवस्था का महत्वपूर्ण हिस्सा है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Which force was involved in the Ferozepur border incident? | फिरोजपुर सीमा घटना में कौन-सा बल शामिल था?",
+                            "options": [
+                                "BSF | सीमा सुरक्षा बल",
+                                "CRPF | केंद्रीय रिजर्व पुलिस बल",
+                                "CISF | केंद्रीय औद्योगिक सुरक्षा बल",
+                                "ITBP | भारत-तिब्बत सीमा पुलिस"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "In which Indian state is Ferozepur located? | फिरोजपुर किस भारतीय राज्य में स्थित है?",
+                            "options": [
+                                "Haryana | हरियाणा",
+                                "Punjab | पंजाब",
+                                "Rajasthan | राजस्थान",
+                                "Gujarat | गुजरात"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "When was the BSF established? | BSF की स्थापना कब हुई थी?",
+                            "options": [
+                                "1947",
+                                "1962",
+                                "1965",
+                                "1971"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "Under which ministry does the BSF function? | BSF किस मंत्रालय के अंतर्गत कार्य करता है?",
+                            "options": [
+                                "Ministry of Defence | रक्षा मंत्रालय",
+                                "Ministry of Home Affairs | गृह मंत्रालय",
+                                "Ministry of External Affairs | विदेश मंत्रालय",
+                                "Ministry of Finance | वित्त मंत्रालय"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "What was the main issue following the Ferozepur incident? | फिरोजपुर घटना के बाद मुख्य मुद्दा क्या रहा?",
+                            "options": [
+                                "Border security and diplomatic relations | सीमा सुरक्षा और राजनयिक संबंध",
+                                "Agricultural trade | कृषि व्यापार",
+                                "Educational cooperation | शैक्षणिक सहयोग",
+                                "Tourism development | पर्यटन विकास"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "id": 2,
+                    "category": "Indian Judiciary and Constitutional Rights",
+                    "title": "Calcutta High Court Upholds Eviction of Around 500 Families from Railway Land | कलकत्ता हाई कोर्ट ने रेलवे भूमि से लगभग 500 परिवारों को हटाने के फैसले को बरकरार रखा",
+                    "summary": "The Calcutta High Court upheld the eviction of around 500 families occupying railway land in Howrah, West Bengal. The court dismissed a petition filed by residents of Sukanta Pally in Dasnagar. It observed that the right to livelihood and shelter does not provide an unrestricted right to occupy public land without legal authorisation. The case highlights the relationship between fundamental rights, public property and lawful occupation. | कलकत्ता हाई कोर्ट ने पश्चिम बंगाल के हावड़ा में रेलवे की जमीन पर रह रहे लगभग 500 परिवारों को हटाने के फैसले को बरकरार रखा। अदालत ने दासनगर के सुकांत पल्ली के निवासियों द्वारा दायर याचिका खारिज कर दी। अदालत ने कहा कि आजीविका और आश्रय का अधिकार बिना कानूनी अनुमति के सार्वजनिक भूमि पर कब्जा करने का असीमित अधिकार नहीं देता। यह मामला मौलिक अधिकारों, सार्वजनिक संपत्ति और कानूनी कब्जे के बीच संबंध को दर्शाता है।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "The Calcutta High Court was established in 1862. | कलकत्ता हाई कोर्ट की स्थापना 1862 में हुई थी।",
+                        "Howrah is located in West Bengal. | हावड़ा पश्चिम बंगाल में स्थित है।",
+                        "Article 21 of the Indian Constitution protects life and personal liberty. | भारतीय संविधान का अनुच्छेद 21 जीवन और व्यक्तिगत स्वतंत्रता की रक्षा करता है।",
+                        "Indian Railways functions under the Ministry of Railways. | भारतीय रेलवे रेल मंत्रालय के अंतर्गत कार्य करता है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Which High Court upheld the eviction order? | बेदखली के आदेश को किस हाई कोर्ट ने बरकरार रखा?",
+                            "options": [
+                                "Bombay High Court",
+                                "Calcutta High Court",
+                                "Delhi High Court",
+                                "Madras High Court"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "In which state is Howrah located? | हावड़ा किस राज्य में स्थित है?",
+                            "options": [
+                                "Bihar",
+                                "Odisha",
+                                "West Bengal",
+                                "Jharkhand"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "Approximately how many families were affected by the eviction order? | बेदखली के आदेश से लगभग कितने परिवार प्रभावित हुए?",
+                            "options": [
+                                "100",
+                                "250",
+                                "500",
+                                "1,000"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "Which Article protects life and personal liberty? | जीवन और व्यक्तिगत स्वतंत्रता की रक्षा किस अनुच्छेद में की गई है?",
+                            "options": [
+                                "Article 14",
+                                "Article 19",
+                                "Article 21",
+                                "Article 32"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "In which year was the Calcutta High Court established? | कलकत्ता हाई कोर्ट की स्थापना किस वर्ष हुई थी?",
+                            "options": [
+                                "1857",
+                                "1862",
+                                "1875",
+                                "1885"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                },
+                {
+                    "id": 3,
+                    "category": "International Relations and Energy Security",
+                    "title": "Iran Reports Oil Tanker Fires in the Strait of Hormuz | ईरान ने होर्मुज जलडमरूमध्य में तेल टैंकरों में आग लगने की जानकारी दी",
+                    "summary": "Iran's Islamic Revolutionary Guard Corps (IRGC) reported that four oil tankers had exploded and caught fire in the Strait of Hormuz. The development has raised concerns about maritime security and the movement of energy supplies through one of the world's most important oil transportation routes. The Strait of Hormuz connects the Persian Gulf with the Gulf of Oman and is strategically important for international energy trade. | ईरान की इस्लामिक रिवोल्यूशनरी गार्ड कॉर्प्स (IRGC) ने बताया कि होर्मुज जलडमरूमध्य में चार तेल टैंकरों में विस्फोट हुआ और उनमें आग लग गई। इस घटना से समुद्री सुरक्षा और दुनिया के सबसे महत्वपूर्ण तेल परिवहन मार्गों में से एक से होने वाली ऊर्जा आपूर्ति को लेकर चिंताएँ बढ़ गई हैं। होर्मुज जलडमरूमध्य फारस की खाड़ी को ओमान की खाड़ी से जोड़ता है और अंतरराष्ट्रीय ऊर्जा व्यापार के लिए रणनीतिक रूप से महत्वपूर्ण है।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "The Strait of Hormuz connects the Persian Gulf with the Gulf of Oman. | होर्मुज जलडमरूमध्य फारस की खाड़ी को ओमान की खाड़ी से जोड़ता है।",
+                        "IRGC stands for Islamic Revolutionary Guard Corps. | IRGC का पूरा नाम इस्लामिक रिवोल्यूशनरी गार्ड कॉर्प्स है।",
+                        "The Persian Gulf is located in Western Asia. | फारस की खाड़ी पश्चिमी एशिया में स्थित है।",
+                        "The Strait of Hormuz is an important global oil transit route. | होर्मुज जलडमरूमध्य विश्व का एक महत्वपूर्ण तेल परिवहन मार्ग है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Which organisation reported the oil tanker fires? | तेल टैंकरों में आग लगने की जानकारी किस संगठन ने दी?",
+                            "options": [
+                                "NATO",
+                                "IRGC",
+                                "UNESCO",
+                                "OPEC"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "Where is the Strait of Hormuz located? | होर्मुज जलडमरूमध्य कहाँ स्थित है?",
+                            "options": [
+                                "Western Asia | पश्चिमी एशिया",
+                                "Eastern Europe | पूर्वी यूरोप",
+                                "South America | दक्षिण अमेरिका",
+                                "Central Africa | मध्य अफ्रीका"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Which two water bodies are connected by the Strait of Hormuz? | होर्मुज जलडमरूमध्य किन दो जल क्षेत्रों को जोड़ता है?",
+                            "options": [
+                                "Red Sea and Mediterranean Sea",
+                                "Persian Gulf and Gulf of Oman",
+                                "Black Sea and Caspian Sea",
+                                "Arabian Sea and Bay of Bengal"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "What is the full form of IRGC? | IRGC का पूरा नाम क्या है?",
+                            "options": [
+                                "International Revolutionary Global Council",
+                                "Islamic Revolutionary Guard Corps",
+                                "International Regional Guard Committee",
+                                "Iranian Regional Government Council"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "Why is the Strait of Hormuz strategically important? | होर्मुज जलडमरूमध्य रणनीतिक रूप से क्यों महत्वपूर्ण है?",
+                            "options": [
+                                "Global oil transportation | वैश्विक तेल परिवहन",
+                                "Space research | अंतरिक्ष अनुसंधान",
+                                "Forest conservation | वन संरक्षण",
+                                "Agricultural production | कृषि उत्पादन"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "id": 4,
+                    "category": "International Affairs and South Asian Politics",
+                    "title": "Clashes Near Dhaka Reportedly Leave Seven Dead Amid Political Tensions in Bangladesh | बांग्लादेश में राजनीतिक तनाव के बीच ढाका के पास झड़पों में सात लोगों की मौत की खबर",
+                    "summary": "Clashes reportedly took place near Dhaka between security forces and supporters of former Prime Minister Sheikh Hasina's Awami League. Reports indicated that seven people were killed and around 50 were injured. The incident reflects continuing political tensions in Bangladesh and has drawn attention to the country's political stability and internal security situation. | बांग्लादेश में पूर्व प्रधानमंत्री शेख हसीना की अवामी लीग के समर्थकों और सुरक्षा बलों के बीच ढाका के पास झड़पें हुईं। रिपोर्टों के अनुसार इस घटना में सात लोगों की मौत हुई और लगभग 50 लोग घायल हुए। यह घटना बांग्लादेश में जारी राजनीतिक तनाव को दर्शाती है और देश की राजनीतिक स्थिरता तथा आंतरिक सुरक्षा की स्थिति पर ध्यान आकर्षित करती है।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "Dhaka is the capital of Bangladesh. | ढाका बांग्लादेश की राजधानी है।",
+                        "The official currency of Bangladesh is the Taka. | बांग्लादेश की आधिकारिक मुद्रा टका है।",
+                        "Bangladesh became independent in 1971. | बांग्लादेश 1971 में स्वतंत्र हुआ था।",
+                        "The Awami League is a political party in Bangladesh. | अवामी लीग बांग्लादेश का एक राजनीतिक दल है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Which city was near the reported clashes in Bangladesh? | बांग्लादेश में रिपोर्ट की गई झड़पें किस शहर के पास हुईं?",
+                            "options": [
+                                "Chittagong",
+                                "Dhaka",
+                                "Khulna",
+                                "Sylhet"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "Who is the former Prime Minister mentioned in the report? | रिपोर्ट में किस पूर्व प्रधानमंत्री का उल्लेख किया गया है?",
+                            "options": [
+                                "Khaleda Zia",
+                                "Sheikh Hasina",
+                                "Begum Rokeya",
+                                "Sajeeb Wazed"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "What is the capital of Bangladesh? | बांग्लादेश की राजधानी क्या है?",
+                            "options": [
+                                "Dhaka",
+                                "Kathmandu",
+                                "Thimphu",
+                                "Colombo"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "In which year did Bangladesh become independent? | बांग्लादेश किस वर्ष स्वतंत्र हुआ था?",
+                            "options": [
+                                "1947",
+                                "1952",
+                                "1971",
+                                "1975"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "What is the currency of Bangladesh? | बांग्लादेश की मुद्रा क्या है?",
+                            "options": [
+                                "Rupee",
+                                "Taka",
+                                "Riyal",
+                                "Dinar"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                },
+                {
+                    "id": 5,
+                    "category": "Sports and International Cricket",
+                    "title": "Travis Head Reportedly Receives Record Rs 138-Crore Offer from Pakistan Super League | ट्रैविस हेड को पाकिस्तान सुपर लीग से लगभग 138 करोड़ रुपये का रिकॉर्ड ऑफर मिलने की खबर",
+                    "summary": "Australian opening batter Travis Head has reportedly received a record three-year contract offer worth AUD 23.2 million, approximately Rs 138.46 crore, from the Multan Sultans franchise of the Pakistan Super League (PSL). The reported offer has attracted attention in international cricket because of its high value and the growing commercial competition among franchise-based T20 leagues. | ऑस्ट्रेलिया के सलामी बल्लेबाज ट्रैविस हेड को पाकिस्तान सुपर लीग (PSL) की फ्रेंचाइजी मुल्तान सुल्तांस की ओर से तीन साल के अनुबंध का लगभग 23.2 मिलियन ऑस्ट्रेलियाई डॉलर यानी करीब 138.46 करोड़ रुपये का रिकॉर्ड ऑफर मिलने की खबर है। इस ऑफर ने अंतरराष्ट्रीय क्रिकेट में ध्यान आकर्षित किया है। यह फ्रेंचाइजी आधारित T20 लीगों के बीच बढ़ती व्यावसायिक प्रतिस्पर्धा को भी दर्शाता है।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "Travis Head is an Australian international cricketer. | ट्रैविस हेड ऑस्ट्रेलिया के अंतरराष्ट्रीय क्रिकेट खिलाड़ी हैं।",
+                        "PSL stands for Pakistan Super League. | PSL का पूरा नाम पाकिस्तान सुपर लीग है।",
+                        "Multan Sultans is a franchise associated with the Pakistan Super League. | मुल्तान सुल्तांस पाकिस्तान सुपर लीग से जुड़ी एक फ्रेंचाइजी है।",
+                        "T20 cricket matches consist of 20 overs per team. | T20 क्रिकेट में प्रत्येक टीम 20 ओवर खेलती है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Travis Head belongs to which country? | ट्रैविस हेड किस देश से संबंधित हैं?",
+                            "options": [
+                                "India",
+                                "England",
+                                "Australia",
+                                "South Africa"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "Which franchise reportedly made the offer to Travis Head? | रिपोर्ट के अनुसार ट्रैविस हेड को किस फ्रेंचाइजी ने ऑफर दिया?",
+                            "options": [
+                                "Lahore Qalandars",
+                                "Multan Sultans",
+                                "Karachi Kings",
+                                "Peshawar Zalmi"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "What is the full form of PSL? | PSL का पूरा नाम क्या है?",
+                            "options": [
+                                "Pakistan Super League",
+                                "Premier Sports League",
+                                "Pakistan State League",
+                                "Professional Soccer League"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "How many years was the reported contract offer for? | रिपोर्ट के अनुसार अनुबंध कितने वर्षों के लिए था?",
+                            "options": [
+                                "One year",
+                                "Two years",
+                                "Three years",
+                                "Five years"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "How many overs does each team play in a standard T20 match? | सामान्य T20 मैच में प्रत्येक टीम कितने ओवर खेलती है?",
+                            "options": [
+                                "10",
+                                "20",
+                                "30",
+                                "50"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                },
+                {
+                    "id": 6,
+                    "category": "Banking, Cyber Security and Indian Economy",
+                    "title": "Cyber Attack on Bank of Maharashtra Leads to Reported Fraud of Rs 92.5 Crore | बैंक ऑफ महाराष्ट्र पर साइबर हमले से 92.5 करोड़ रुपये की धोखाधड़ी की खबर",
+                    "summary": "Pune Police reported that hackers breached the one-time password (OTP) system of Bank of Maharashtra between December 14 and December 17, allegedly siphoning off Rs 92.5 crore. The amount reportedly included Rs 3.5 crore from a BCCI account and Rs 88 crore linked to Maharashtra's Mukhya Mantri Gram Sadak Yojana. The BCCI later stated that the entire Rs 3.92 crore debited from its account had been reversed by the bank. The incident highlights the importance of cybersecurity in digital banking. | पुणे पुलिस के अनुसार हैकरों ने 14 दिसंबर से 17 दिसंबर के बीच बैंक ऑफ महाराष्ट्र की वन-टाइम पासवर्ड (OTP) प्रणाली में सेंध लगाई और कथित तौर पर 92.5 करोड़ रुपये निकाल लिए। इसमें BCCI के खाते से 3.5 करोड़ रुपये और महाराष्ट्र की मुख्यमंत्री ग्राम सड़क योजना से जुड़े 88 करोड़ रुपये शामिल बताए गए। बाद में BCCI ने बताया कि उसके खाते से डेबिट की गई पूरी 3.92 करोड़ रुपये की राशि बैंक द्वारा वापस कर दी गई। यह घटना डिजिटल बैंकिंग में साइबर सुरक्षा के महत्व को दर्शाती है।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "Bank of Maharashtra was established in 1935. | बैंक ऑफ महाराष्ट्र की स्थापना 1935 में हुई थी।",
+                        "The headquarters of Bank of Maharashtra is in Pune, Maharashtra. | बैंक ऑफ महाराष्ट्र का मुख्यालय पुणे, महाराष्ट्र में है।",
+                        "OTP stands for One-Time Password. | OTP का पूरा नाम वन-टाइम पासवर्ड है।",
+                        "BCCI stands for Board of Control for Cricket in India. | BCCI का पूरा नाम भारतीय क्रिकेट कंट्रोल बोर्ड है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Which bank was affected by the reported cyber attack? | रिपोर्ट किए गए साइबर हमले से कौन-सा बैंक प्रभावित हुआ?",
+                            "options": [
+                                "State Bank of India",
+                                "Bank of Maharashtra",
+                                "Punjab National Bank",
+                                "Canara Bank"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "Where is the headquarters of Bank of Maharashtra? | बैंक ऑफ महाराष्ट्र का मुख्यालय कहाँ है?",
+                            "options": [
+                                "Mumbai",
+                                "Pune",
+                                "Delhi",
+                                "Nagpur"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "What is the full form of OTP? | OTP का पूरा नाम क्या है?",
+                            "options": [
+                                "One-Time Password",
+                                "Online Transaction Process",
+                                "Official Transfer Protocol",
+                                "One-Time Payment"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Which organisation's account was also reportedly affected? | रिपोर्ट के अनुसार किस संगठन का खाता भी प्रभावित हुआ?",
+                            "options": [
+                                "BCCI",
+                                "ISRO",
+                                "SEBI",
+                                "NITI Aayog"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "In which year was Bank of Maharashtra established? | बैंक ऑफ महाराष्ट्र की स्थापना किस वर्ष हुई थी?",
+                            "options": [
+                                "1925",
+                                "1935",
+                                "1945",
+                                "1955"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                },
+                {
+                    "id": 7,
+                    "category": "Energy, Petroleum and International Trade",
+                    "title": "Iran Reports First Diesel Export Since September and Plans to Expand Refining Capacity | ईरान ने सितंबर के बाद पहली बार डीजल निर्यात की जानकारी दी और रिफाइनिंग क्षमता बढ़ाने की योजना बनाई",
+                    "summary": "Iran's new Oil Minister Hamid Bovard stated that the country had exported diesel for the first time since September. He also said that Iran plans to increase its oil refining capacity to one million barrels per day within 18 months. The announcement is significant in the context of petroleum production, refining infrastructure and international energy trade. | ईरान के नए तेल मंत्री हमीद बोवर्ड ने बताया कि देश ने सितंबर के बाद पहली बार डीजल का निर्यात किया है। उन्होंने यह भी कहा कि ईरान अगले 18 महीनों में अपनी तेल शोधन क्षमता बढ़ाकर प्रतिदिन 10 लाख बैरल करने की योजना बना रहा है। यह घोषणा पेट्रोलियम उत्पादन, रिफाइनिंग बुनियादी ढाँचे और अंतरराष्ट्रीय ऊर्जा व्यापार के संदर्भ में महत्वपूर्ण है।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "Diesel is a petroleum-based fuel. | डीजल पेट्रोलियम आधारित ईंधन है।",
+                        "A refinery processes crude oil into usable petroleum products. | रिफाइनरी कच्चे तेल को उपयोगी पेट्रोलियम उत्पादों में बदलती है।",
+                        "Iran is located in Western Asia. | ईरान पश्चिमी एशिया में स्थित है।",
+                        "A barrel is a commonly used unit for measuring crude oil volume. | बैरल कच्चे तेल की मात्रा मापने की एक प्रचलित इकाई है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Which country reported the diesel export? | किस देश ने डीजल निर्यात की जानकारी दी?",
+                            "options": [
+                                "Iraq",
+                                "Iran",
+                                "Saudi Arabia",
+                                "Kuwait"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "Who is the Oil Minister mentioned in the report? | रिपोर्ट में किस तेल मंत्री का उल्लेख किया गया है?",
+                            "options": [
+                                "Hamid Bovard",
+                                "Abbas Araghchi",
+                                "Masoud Pezeshkian",
+                                "Ali Bagheri"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "What is the planned oil refining capacity mentioned in the report? | रिपोर्ट में नियोजित तेल शोधन क्षमता कितनी बताई गई है?",
+                            "options": [
+                                "500,000 barrels per day",
+                                "750,000 barrels per day",
+                                "1 million barrels per day",
+                                "2 million barrels per day"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "Within what period does Iran plan to achieve the stated refining capacity? | ईरान कितने समय में बताई गई शोधन क्षमता हासिल करना चाहता है?",
+                            "options": [
+                                "6 months",
+                                "12 months",
+                                "18 months",
+                                "36 months"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "What does a petroleum refinery primarily process? | पेट्रोलियम रिफाइनरी मुख्य रूप से किसका प्रसंस्करण करती है?",
+                            "options": [
+                                "Crude oil",
+                                "Natural cotton",
+                                "Iron ore",
+                                "Coal ash"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "id": 8,
+                    "category": "Education and Uttar Pradesh Current Affairs",
+                    "title": "UPESSC Rejects Rumours About Cancellation of Assistant TGT Recruitment Examination | UPESSC ने सहायक TGT भर्ती परीक्षा रद्द होने की अफवाहों को खारिज किया",
+                    "summary": "The Uttar Pradesh Education Service Selection Commission (UPESSC) rejected social media rumours claiming that the Assistant TGT recruitment examination had been cancelled. The commission reiterated that the examination would take place as scheduled on December 23 and 24, 2026. The clarification is important for candidates preparing for the recruitment examination and highlights the need to rely on official examination notifications. | उत्तर प्रदेश शिक्षा सेवा चयन आयोग (UPESSC) ने सोशल मीडिया पर सहायक TGT भर्ती परीक्षा रद्द होने संबंधी अफवाहों को खारिज किया। आयोग ने दोहराया कि परीक्षा निर्धारित कार्यक्रम के अनुसार 23 और 24 दिसंबर 2026 को आयोजित होगी। यह स्पष्टीकरण भर्ती परीक्षा की तैयारी कर रहे अभ्यर्थियों के लिए महत्वपूर्ण है और आधिकारिक परीक्षा सूचनाओं पर भरोसा करने की आवश्यकता को दर्शाता है।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "UPESSC stands for Uttar Pradesh Education Service Selection Commission. | UPESSC का पूरा नाम उत्तर प्रदेश शिक्षा सेवा चयन आयोग है।",
+                        "TGT stands for Trained Graduate Teacher. | TGT का पूरा नाम प्रशिक्षित स्नातक शिक्षक है।",
+                        "Uttar Pradesh is the most populous state of India. | उत्तर प्रदेश भारत का सर्वाधिक जनसंख्या वाला राज्य है।",
+                        "Lucknow is the capital of Uttar Pradesh. | लखनऊ उत्तर प्रदेश की राजधानी है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Which commission rejected the rumours about the Assistant TGT examination? | सहायक TGT परीक्षा से संबंधित अफवाहों को किस आयोग ने खारिज किया?",
+                            "options": [
+                                "UPSC",
+                                "UPESSC",
+                                "SSC",
+                                "NTA"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "What is the full form of TGT? | TGT का पूरा नाम क्या है?",
+                            "options": [
+                                "Trained Graduate Teacher",
+                                "Technical General Training",
+                                "Teacher Guidance Test",
+                                "Training Graduate Test"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "On which dates was the examination scheduled? | परीक्षा किन तारीखों को निर्धारित थी?",
+                            "options": [
+                                "20 and 21 December",
+                                "21 and 22 December",
+                                "23 and 24 December",
+                                "25 and 26 December"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "What is the capital of Uttar Pradesh? | उत्तर प्रदेश की राजधानी क्या है?",
+                            "options": [
+                                "Kanpur",
+                                "Prayagraj",
+                                "Varanasi",
+                                "Lucknow"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "question": "What should candidates rely on for authentic examination updates? | परीक्षा की सही जानकारी के लिए अभ्यर्थियों को किस पर भरोसा करना चाहिए?",
+                            "options": [
+                                "Unverified social media posts",
+                                "Official notifications",
+                                "Anonymous messages",
+                                "Unofficial rumours"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                },
+                {
+                    "id": 9,
+                    "category": "Higher Education, Law and Indian Judiciary",
+                    "title": "CLAT Aspirant Moves Delhi High Court Challenging CLAT UG 2027 Answer Key and Results | CLAT अभ्यर्थी ने UG 2027 की उत्तर कुंजी और परिणाम को दिल्ली हाई कोर्ट में चुनौती दी",
+                    "summary": "A CLAT aspirant named Priyanshu Raj filed a petition before the Delhi High Court challenging the final answer key and results of the Common Law Admission Test (CLAT) UG 2027. The petition reportedly alleged that several answers were incorrect and that candidates were not given an opportunity to raise objections through the grievance filing portal. The matter highlights issues relating to transparency and fairness in competitive entrance examinations. | प्रियांशु राज नामक CLAT अभ्यर्थी ने कॉमन लॉ एडमिशन टेस्ट (CLAT) UG 2027 की अंतिम उत्तर कुंजी और परिणाम को दिल्ली हाई कोर्ट में चुनौती देते हुए याचिका दायर की। याचिका में कथित तौर पर कई उत्तरों को गलत बताया गया और कहा गया कि अभ्यर्थियों को शिकायत पोर्टल के माध्यम से आपत्तियाँ दर्ज कराने का अवसर नहीं मिला। यह मामला प्रतियोगी प्रवेश परीक्षाओं में पारदर्शिता और निष्पक्षता के महत्व को दर्शाता है।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "CLAT stands for Common Law Admission Test. | CLAT का पूरा नाम कॉमन लॉ एडमिशन टेस्ट है।",
+                        "CLAT is used for admission to participating National Law Universities. | CLAT का उपयोग भाग लेने वाले राष्ट्रीय विधि विश्वविद्यालयों में प्रवेश के लिए किया जाता है।",
+                        "The Delhi High Court is located in New Delhi. | दिल्ली हाई कोर्ट नई दिल्ली में स्थित है।",
+                        "The Supreme Court of India is the highest judicial court in the country. | भारत का सर्वोच्च न्यायालय देश की सर्वोच्च न्यायिक संस्था है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "What is the full form of CLAT? | CLAT का पूरा नाम क्या है?",
+                            "options": [
+                                "Common Law Admission Test",
+                                "Central Legal Assessment Test",
+                                "Common Learning Aptitude Test",
+                                "Central Law Academic Trial"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Which court received the petition challenging CLAT UG 2027 results? | CLAT UG 2027 के परिणाम को चुनौती देने वाली याचिका किस न्यायालय में दायर हुई?",
+                            "options": [
+                                "Supreme Court",
+                                "Delhi High Court",
+                                "Allahabad High Court",
+                                "Bombay High Court"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "Which examination was challenged in the petition? | याचिका में किस परीक्षा को चुनौती दी गई?",
+                            "options": [
+                                "NEET UG",
+                                "JEE Main",
+                                "CLAT UG 2027",
+                                "CUET PG"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "What issue was raised regarding the examination? | परीक्षा के संबंध में कौन-सा मुद्दा उठाया गया?",
+                            "options": [
+                                "Incorrect answers and grievance process | गलत उत्तर और शिकायत प्रक्रिया",
+                                "Examination centre location only | केवल परीक्षा केंद्र का स्थान",
+                                "School admission fees | स्कूल प्रवेश शुल्क",
+                                "University hostel facilities | विश्वविद्यालय छात्रावास सुविधाएँ"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "CLAT primarily facilitates admission to which institutions? | CLAT मुख्य रूप से किन संस्थानों में प्रवेश के लिए आयोजित किया जाता है?",
+                            "options": [
+                                "Medical colleges",
+                                "National Law Universities",
+                                "Engineering colleges",
+                                "Agricultural universities"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                },
+                {
+                    "id": 10,
+                    "category": "Indian Polity, Parliament and Taxation",
+                    "title": "Parliament Winter Session Begins on December 21; Three GST Amendment Bills on Agenda | संसद का शीतकालीन सत्र 21 दिसंबर से शुरू; तीन GST संशोधन विधेयक एजेंडे में",
+                    "summary": "The Winter Session of Parliament is scheduled from December 21 to December 30, 2026. Finance Minister Nirmala Sitharaman is scheduled to introduce three GST amendment bills in the Lok Sabha: the Central Goods and Services Tax (Amendment) Bill, the Integrated Goods and Services Tax (Amendment) Bill and the Union Territory Goods and Services Tax (Amendment) Bill. The session also includes the Corporate Laws (Amendment) Bill, 2026. The proposed legislation relates to changes in India's indirect taxation and corporate legal framework. | संसद का शीतकालीन सत्र 21 दिसंबर से 30 दिसंबर 2026 तक निर्धारित है। वित्त मंत्री निर्मला सीतारमण लोकसभा में GST से संबंधित तीन संशोधन विधेयक पेश करने वाली हैं: केंद्रीय वस्तु एवं सेवा कर संशोधन विधेयक, एकीकृत वस्तु एवं सेवा कर संशोधन विधेयक और केंद्र शासित प्रदेश वस्तु एवं सेवा कर संशोधन विधेयक। सत्र में कॉर्पोरेट कानून (संशोधन) विधेयक, 2026 भी शामिल है। प्रस्तावित कानून भारत की अप्रत्यक्ष कर व्यवस्था और कॉर्पोरेट कानूनी ढाँचे से संबंधित हैं।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "The Winter Session of Parliament is scheduled from December 21 to December 30, 2026. | संसद का शीतकालीन सत्र 21 दिसंबर से 30 दिसंबर 2026 तक निर्धारित है।",
+                        "The President of India summons and prorogues Parliament under Article 85. | भारत के राष्ट्रपति अनुच्छेद 85 के तहत संसद का सत्र बुलाते और सत्रावसान करते हैं।",
+                        "GST was introduced in India on 1 July 2017. | भारत में GST 1 जुलाई 2017 को लागू किया गया था।",
+                        "The 101st Constitutional Amendment Act, 2016 provided the constitutional framework for GST. | 101वें संविधान संशोधन अधिनियम, 2016 ने GST के लिए संवैधानिक आधार प्रदान किया।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "When is the Winter Session of Parliament scheduled to begin? | संसद का शीतकालीन सत्र कब शुरू होने वाला है?",
+                            "options": [
+                                "1 December 2026",
+                                "15 December 2026",
+                                "21 December 2026",
+                                "30 December 2026"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "Who is scheduled to introduce the three GST Amendment Bills in the Lok Sabha? | लोकसभा में तीन GST संशोधन विधेयक कौन पेश करने वाली हैं?",
+                            "options": [
+                                "Amit Shah",
+                                "Nirmala Sitharaman",
+                                "Piyush Goyal",
+                                "Rajnath Singh"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "In which year was GST implemented in India? | भारत में GST किस वर्ष लागू हुआ था?",
+                            "options": [
+                                "2014",
+                                "2015",
+                                "2016",
+                                "2017"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "question": "Which Constitutional Amendment provided the framework for GST? | GST के लिए संवैधानिक आधार किस संशोधन ने प्रदान किया?",
+                            "options": [
+                                "99th Amendment",
+                                "100th Amendment",
+                                "101st Amendment",
+                                "102nd Amendment"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "Which Article deals with the summoning and prorogation of Parliament? | संसद का सत्र बुलाने और सत्रावसान करने का प्रावधान किस अनुच्छेद में है?",
+                            "options": [
+                                "Article 72",
+                                "Article 85",
+                                "Article 110",
+                                "Article 123"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                }
+            ]
+        }
     ]
 }
