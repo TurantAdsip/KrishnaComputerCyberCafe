@@ -14026,6 +14026,674 @@
                     ]
                 }
             ]
+        },
+           {
+            "id": "2026-12-22",
+            "date": "22 December 2026",
+            "totalNews": 10,
+            "description": "Daily Current Affairs for 22 December 2026 from The Indian Express for UPSC, SSC, Banking, Railway, Defence and other competitive examinations.",
+            "news": [
+                {
+                    "id": 1,
+                    "category": "Indian Polity and GST Reforms",
+                    "title": "Centre Introduces Three GST Amendment Bills in Lok Sabha | केंद्र सरकार ने लोकसभा में तीन GST संशोधन विधेयक पेश किए",
+                    "summary": "The Centre introduced three GST-related amendment bills in the Lok Sabha during the Winter Session of Parliament 2026. These include the Central Goods and Services Tax (Amendment) Bill, 2026, the Integrated Goods and Services Tax (Amendment) Bill, 2026 and the Union Territory Goods and Services Tax (Amendment) Bill, 2026. The proposed amendments are related to India's indirect taxation framework. | केंद्र सरकार ने संसद के शीतकालीन सत्र 2026 के दौरान लोकसभा में GST से संबंधित तीन संशोधन विधेयक पेश किए। इनमें केंद्रीय वस्तु एवं सेवा कर (संशोधन) विधेयक, 2026, एकीकृत वस्तु एवं सेवा कर (संशोधन) विधेयक, 2026 और केंद्र शासित प्रदेश वस्तु एवं सेवा कर (संशोधन) विधेयक, 2026 शामिल हैं। ये प्रस्तावित संशोधन भारत की अप्रत्यक्ष कर व्यवस्था से संबंधित हैं।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "GST was implemented in India on 1 July 2017. | भारत में GST 1 जुलाई 2017 को लागू किया गया था।",
+                        "The 101st Constitutional Amendment Act, 2016 provided the constitutional framework for GST. | 101वें संविधान संशोधन अधिनियम, 2016 ने GST के लिए संवैधानिक आधार प्रदान किया।",
+                        "GST Council is constituted under Article 279A of the Indian Constitution. | GST परिषद का गठन भारतीय संविधान के अनुच्छेद 279A के तहत किया गया है।",
+                        "The GST Council is chaired by the Union Finance Minister. | GST परिषद की अध्यक्षता केंद्रीय वित्त मंत्री करते हैं।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "How many GST-related amendment bills were introduced in the Lok Sabha? | लोकसभा में GST से संबंधित कितने संशोधन विधेयक पेश किए गए?",
+                            "options": [
+                                "One | एक",
+                                "Two | दो",
+                                "Three | तीन",
+                                "Four | चार"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "In which year were the GST Amendment Bills mentioned in the news introduced? | समाचार में उल्लिखित GST संशोधन विधेयक किस वर्ष पेश किए गए?",
+                            "options": [
+                                "2024",
+                                "2025",
+                                "2026",
+                                "2027"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "When was GST implemented in India? | भारत में GST कब लागू किया गया था?",
+                            "options": [
+                                "1 January 2017",
+                                "1 July 2017",
+                                "1 April 2018",
+                                "1 August 2017"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "Which Article deals with the GST Council? | GST परिषद का उल्लेख किस अनुच्छेद में है?",
+                            "options": [
+                                "Article 280",
+                                "Article 279A",
+                                "Article 356",
+                                "Article 368"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "Who chairs the GST Council? | GST परिषद की अध्यक्षता कौन करता है?",
+                            "options": [
+                                "Prime Minister",
+                                "President",
+                                "Union Finance Minister",
+                                "RBI Governor"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                },
+                {
+                    "id": 2,
+                    "category": "Environment, Wildlife and Biodiversity",
+                    "title": "14-Year-Old Royal Bengal Tigress Nethra Dies at Chennai Zoo | चेन्नई के चिड़ियाघर में 14 वर्षीय रॉयल बंगाल बाघिन नेत्रा की मौत",
+                    "summary": "A 14-year-old Royal Bengal tigress named Nethra died at Arignar Anna Zoological Park in Vandalur, Chennai. According to zoo authorities, this was the second tiger death at the facility in less than a week. The incident brought attention to wildlife conservation and the management of animals in zoological parks. | चेन्नई के वंडालूर स्थित अरिग्नार अन्ना प्राणी उद्यान में नेत्रा नाम की 14 वर्षीय रॉयल बंगाल बाघिन की मौत हो गई। चिड़ियाघर प्रशासन के अनुसार, एक सप्ताह से भी कम समय में इस केंद्र में यह दूसरी बाघ की मौत थी। इस घटना ने वन्यजीव संरक्षण और चिड़ियाघरों में जानवरों के प्रबंधन पर ध्यान आकर्षित किया।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "The Royal Bengal Tiger is India's national animal. | रॉयल बंगाल टाइगर भारत का राष्ट्रीय पशु है।",
+                        "The scientific name of the tiger is Panthera tigris. | बाघ का वैज्ञानिक नाम पैंथेरा टाइग्रिस है।",
+                        "Project Tiger was launched in India in 1973. | भारत में प्रोजेक्ट टाइगर 1973 में शुरू किया गया था।",
+                        "Arignar Anna Zoological Park is located in Vandalur, Tamil Nadu. | अरिग्नार अन्ना प्राणी उद्यान तमिलनाडु के वंडालूर में स्थित है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "What was the name of the Royal Bengal tigress that died? | मृत रॉयल बंगाल बाघिन का नाम क्या था?",
+                            "options": [
+                                "Nethra",
+                                "Tara",
+                                "Avni",
+                                "Maya"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "How old was the tigress Nethra? | बाघिन नेत्रा की उम्र कितनी थी?",
+                            "options": [
+                                "10 years",
+                                "12 years",
+                                "14 years",
+                                "16 years"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "Where is Arignar Anna Zoological Park located? | अरिग्नार अन्ना प्राणी उद्यान कहाँ स्थित है?",
+                            "options": [
+                                "Mysuru",
+                                "Vandalur",
+                                "Hyderabad",
+                                "Bhopal"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "What is the scientific name of the tiger? | बाघ का वैज्ञानिक नाम क्या है?",
+                            "options": [
+                                "Panthera leo",
+                                "Panthera tigris",
+                                "Elephas maximus",
+                                "Acinonyx jubatus"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "In which year was Project Tiger launched? | प्रोजेक्ट टाइगर किस वर्ष शुरू किया गया था?",
+                            "options": [
+                                "1969",
+                                "1971",
+                                "1973",
+                                "1980"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                },
+                {
+                    "id": 3,
+                    "category": "International Relations and Maritime Security",
+                    "title": "Iran's IRGC Says It Is Preparing to Break US Naval Blockade | ईरान की IRGC ने अमेरिकी नौसैनिक नाकेबंदी तोड़ने की तैयारी की बात कही",
+                    "summary": "The deputy commander-in-chief of Iran's Islamic Revolutionary Guard Corps (IRGC) stated that the organisation was preparing to break the US naval blockade at an appropriate time. The statement highlights continuing tensions between Iran and the United States and raises concerns about maritime security and international relations. | ईरान की इस्लामिक रिवोल्यूशनरी गार्ड कॉर्प्स (IRGC) के डिप्टी कमांडर-इन-चीफ ने कहा कि संगठन उचित समय पर अमेरिकी नौसैनिक नाकेबंदी तोड़ने की तैयारी कर रहा है। यह बयान ईरान और अमेरिका के बीच जारी तनाव तथा समुद्री सुरक्षा और अंतरराष्ट्रीय संबंधों से जुड़ी चिंताओं को दर्शाता है।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "IRGC stands for Islamic Revolutionary Guard Corps. | IRGC का पूरा नाम इस्लामिक रिवोल्यूशनरी गार्ड कॉर्प्स है।",
+                        "Tehran is the capital of Iran. | तेहरान ईरान की राजधानी है।",
+                        "Iran is located in Western Asia. | ईरान पश्चिमी एशिया में स्थित है।",
+                        "The Persian Gulf is an important region for international energy transportation. | फारस की खाड़ी अंतरराष्ट्रीय ऊर्जा परिवहन के लिए महत्वपूर्ण क्षेत्र है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Which organisation made the statement regarding the US naval blockade? | अमेरिकी नौसैनिक नाकेबंदी के संबंध में किस संगठन ने बयान दिया?",
+                            "options": [
+                                "NATO",
+                                "IRGC",
+                                "UNESCO",
+                                "OPEC"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "What is the full form of IRGC? | IRGC का पूरा नाम क्या है?",
+                            "options": [
+                                "International Regional Guard Council",
+                                "Islamic Revolutionary Guard Corps",
+                                "International Rescue Government Committee",
+                                "Iranian Regional General Council"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "Which country is associated with the IRGC? | IRGC किस देश से संबंधित है?",
+                            "options": [
+                                "Iraq",
+                                "Iran",
+                                "Saudi Arabia",
+                                "Turkey"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "What is the capital of Iran? | ईरान की राजधानी क्या है?",
+                            "options": [
+                                "Baghdad",
+                                "Tehran",
+                                "Doha",
+                                "Kabul"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "In which region is Iran located? | ईरान किस क्षेत्र में स्थित है?",
+                            "options": [
+                                "Western Asia",
+                                "Eastern Europe",
+                                "South America",
+                                "Central Africa"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "id": 4,
+                    "category": "International Health and Disease Surveillance",
+                    "title": "Three MERS-CoV Cases Reported in China, Including One Death | चीन में MERS-CoV के तीन मामले सामने आए, एक व्यक्ति की मौत",
+                    "summary": "Three cases of Middle East Respiratory Syndrome Coronavirus (MERS-CoV) were reported in China, including one death. According to the World Health Organization (WHO), these were the first confirmed infections reported since 2015. The development highlights the importance of international disease surveillance and public health monitoring. | चीन में मिडिल ईस्ट रेस्पिरेटरी सिंड्रोम कोरोना वायरस (MERS-CoV) के तीन मामले सामने आए, जिनमें एक व्यक्ति की मौत हुई। विश्व स्वास्थ्य संगठन (WHO) के अनुसार, 2015 के बाद ये पहले पुष्ट संक्रमण थे। यह घटना अंतरराष्ट्रीय रोग निगरानी और सार्वजनिक स्वास्थ्य व्यवस्था के महत्व को दर्शाती है।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "MERS stands for Middle East Respiratory Syndrome. | MERS का पूरा नाम मिडिल ईस्ट रेस्पिरेटरी सिंड्रोम है।",
+                        "MERS is caused by a coronavirus known as MERS-CoV. | MERS बीमारी MERS-CoV नामक कोरोना वायरस से होती है।",
+                        "WHO stands for World Health Organization. | WHO का पूरा नाम विश्व स्वास्थ्य संगठन है।",
+                        "The headquarters of WHO is in Geneva, Switzerland. | WHO का मुख्यालय जिनेवा, स्विट्जरलैंड में है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "How many MERS-CoV cases were reported in China? | चीन में MERS-CoV के कितने मामले सामने आए?",
+                            "options": [
+                                "One",
+                                "Two",
+                                "Three",
+                                "Five"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "How many deaths were reported among these cases? | इन मामलों में कितनी मौतें रिपोर्ट की गईं?",
+                            "options": [
+                                "One",
+                                "Two",
+                                "Three",
+                                "Four"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "What is the full form of MERS? | MERS का पूरा नाम क्या है?",
+                            "options": [
+                                "Middle East Respiratory Syndrome",
+                                "Medical Emergency Response System",
+                                "Modern Epidemic Research System",
+                                "Middle European Respiratory Situation"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Which organisation reported the information about the first confirmed infections since 2015? | 2015 के बाद पहले पुष्ट संक्रमण की जानकारी किस संगठन ने दी?",
+                            "options": [
+                                "UNICEF",
+                                "WHO",
+                                "UNESCO",
+                                "WTO"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "Where is the headquarters of WHO located? | WHO का मुख्यालय कहाँ स्थित है?",
+                            "options": [
+                                "Paris",
+                                "New York",
+                                "Geneva",
+                                "London"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                },
+                {
+                    "id": 5,
+                    "category": "Sports and International Cricket",
+                    "title": "New Zealand Defeats Australia by 77 Runs in Adelaide Test | एडिलेड टेस्ट में न्यूजीलैंड ने ऑस्ट्रेलिया को 77 रनों से हराया",
+                    "summary": "New Zealand defeated Australia by 77 runs in the second Test match at Adelaide. The victory marked New Zealand's first Test win in Australia in 15 years. New Zealand also took a 1-0 lead in the four-match series. The result was an important development in international Test cricket. | न्यूजीलैंड ने एडिलेड में खेले गए दूसरे टेस्ट मैच में ऑस्ट्रेलिया को 77 रनों से हराया। यह ऑस्ट्रेलिया की धरती पर न्यूजीलैंड की 15 वर्षों में पहली टेस्ट जीत थी। इस जीत के साथ न्यूजीलैंड ने चार मैचों की सीरीज में 1-0 की बढ़त हासिल की। यह अंतरराष्ट्रीय टेस्ट क्रिकेट की एक महत्वपूर्ण उपलब्धि रही।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "The first official Test cricket match was played in 1877. | पहला आधिकारिक टेस्ट क्रिकेट मैच 1877 में खेला गया था।",
+                        "A standard Test match can last up to five days. | एक सामान्य टेस्ट मैच अधिकतम पाँच दिनों तक चल सकता है।",
+                        "The International Cricket Council (ICC) is the global governing body of cricket. | अंतरराष्ट्रीय क्रिकेट परिषद (ICC) क्रिकेट की वैश्विक संचालन संस्था है।",
+                        "Adelaide is a city in South Australia. | एडिलेड दक्षिण ऑस्ट्रेलिया का एक शहर है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Which team defeated Australia in the Adelaide Test? | एडिलेड टेस्ट में ऑस्ट्रेलिया को किस टीम ने हराया?",
+                            "options": [
+                                "India",
+                                "England",
+                                "New Zealand",
+                                "South Africa"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "By how many runs did New Zealand win? | न्यूजीलैंड ने कितने रनों से जीत हासिल की?",
+                            "options": [
+                                "25 runs",
+                                "50 runs",
+                                "77 runs",
+                                "100 runs"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "Where was the second Test match played? | दूसरा टेस्ट मैच कहाँ खेला गया?",
+                            "options": [
+                                "Sydney",
+                                "Adelaide",
+                                "Melbourne",
+                                "Perth"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "How many years had passed since New Zealand's previous Test victory in Australia? | ऑस्ट्रेलिया में न्यूजीलैंड की पिछली टेस्ट जीत के बाद कितने वर्ष बीत चुके थे?",
+                            "options": [
+                                "5 years",
+                                "10 years",
+                                "15 years",
+                                "20 years"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "Which organisation governs international cricket? | अंतरराष्ट्रीय क्रिकेट का संचालन कौन-सी संस्था करती है?",
+                            "options": [
+                                "FIFA",
+                                "ICC",
+                                "IOC",
+                                "BCCI"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                },
+                {
+                    "id": 6,
+                    "category": "Indian Economy and Digital Banking",
+                    "title": "UPI-Linked Fraud Cases Reach Record 19.45 Lakh | UPI से जुड़े धोखाधड़ी के मामले रिकॉर्ड 19.45 लाख तक पहुँचे",
+                    "summary": "According to information from the Ministry of Finance, UPI-linked fraud cases reached a record 19.45 lakh during the first eight months of financial year 2026-27. The reported financial losses amounted to Rs 1,701.29 crore. The development highlights the growing importance of digital payment security and cyber awareness in India. | वित्त मंत्रालय से मिली जानकारी के अनुसार, वित्त वर्ष 2026-27 के पहले आठ महीनों में UPI से जुड़े धोखाधड़ी के मामले रिकॉर्ड 19.45 लाख तक पहुँच गए। इन मामलों में कुल वित्तीय नुकसान 1,701.29 करोड़ रुपये बताया गया। यह घटना भारत में डिजिटल भुगतान सुरक्षा और साइबर जागरूकता के बढ़ते महत्व को दर्शाती है।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "UPI stands for Unified Payments Interface. | UPI का पूरा नाम यूनिफाइड पेमेंट्स इंटरफेस है।",
+                        "UPI was developed by the National Payments Corporation of India (NPCI). | UPI का विकास नेशनल पेमेंट्स कॉरपोरेशन ऑफ इंडिया (NPCI) ने किया था।",
+                        "NPCI was established in 2008. | NPCI की स्थापना 2008 में हुई थी।",
+                        "The Reserve Bank of India regulates payment systems in India. | भारतीय रिजर्व बैंक भारत में भुगतान प्रणालियों का नियमन करता है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "How many UPI-linked fraud cases were reported? | UPI से जुड़े धोखाधड़ी के कितने मामले रिपोर्ट किए गए?",
+                            "options": [
+                                "9.45 lakh",
+                                "12.45 lakh",
+                                "19.45 lakh",
+                                "25.45 lakh"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "What was the reported financial loss due to UPI-linked frauds? | UPI से जुड़े धोखाधड़ी के मामलों में कितना वित्तीय नुकसान बताया गया?",
+                            "options": [
+                                "Rs 701.29 crore",
+                                "Rs 1,201.29 crore",
+                                "Rs 1,701.29 crore",
+                                "Rs 2,701.29 crore"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "Which organisation developed UPI? | UPI का विकास किस संस्था ने किया?",
+                            "options": [
+                                "SEBI",
+                                "NPCI",
+                                "NABARD",
+                                "IRDAI"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "What is the full form of UPI? | UPI का पूरा नाम क्या है?",
+                            "options": [
+                                "Unified Payments Interface",
+                                "Universal Payment Institution",
+                                "United Payments Integration",
+                                "Unified Public Information"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "In which year was NPCI established? | NPCI की स्थापना किस वर्ष हुई थी?",
+                            "options": [
+                                "2005",
+                                "2006",
+                                "2008",
+                                "2010"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                },
+                {
+                    "id": 7,
+                    "category": "Banking and Financial Awareness",
+                    "title": "Public Sector Banks Issue Over 12,000 Gold Loan Auction Notices | सार्वजनिक क्षेत्र के बैंकों ने 12,000 से अधिक गोल्ड लोन नीलामी नोटिस जारी किए",
+                    "summary": "Public sector banks reportedly issued more than 12,000 auction notices to borrowers who had taken loans against gold amid a sharp fall in gold prices. More than 53,000 gold loan accounts also received margin call notices. The development highlights the relationship between gold prices, collateral value and banking risk management. | सोने की कीमतों में तेज गिरावट के बीच सार्वजनिक क्षेत्र के बैंकों ने सोने के बदले ऋण लेने वाले ग्राहकों को 12,000 से अधिक नीलामी नोटिस जारी किए। 53,000 से अधिक गोल्ड लोन खातों को मार्जिन कॉल नोटिस भी मिले। यह घटनाक्रम सोने की कीमतों, गिरवी रखी संपत्ति के मूल्य और बैंकिंग जोखिम प्रबंधन के बीच संबंध को दर्शाता है।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "A gold loan is a secured loan backed by gold jewellery or other eligible gold assets. | गोल्ड लोन सोने के आभूषण या अन्य पात्र सोने की संपत्ति के बदले दिया जाने वाला सुरक्षित ऋण है।",
+                        "Public sector banks have majority ownership held by the government. | सार्वजनिक क्षेत्र के बैंकों में सरकार की बहुसंख्यक हिस्सेदारी होती है।",
+                        "RBI stands for Reserve Bank of India. | RBI का पूरा नाम भारतीय रिजर्व बैंक है।",
+                        "Collateral is an asset pledged to secure a loan. | कोलैटरल वह संपत्ति है जिसे ऋण की सुरक्षा के लिए गिरवी रखा जाता है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "How many gold loan auction notices were reportedly issued by public sector banks? | सार्वजनिक क्षेत्र के बैंकों ने कितने गोल्ड लोन नीलामी नोटिस जारी किए?",
+                            "options": [
+                                "5,000",
+                                "8,000",
+                                "12,000 से अधिक",
+                                "20,000"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "More than how many gold loan accounts received margin call notices? | कितने से अधिक गोल्ड लोन खातों को मार्जिन कॉल नोटिस मिले?",
+                            "options": [
+                                "10,000",
+                                "25,000",
+                                "40,000",
+                                "53,000"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "question": "What was the major reason behind the reported auction notices? | नीलामी नोटिस जारी होने का प्रमुख कारण क्या बताया गया?",
+                            "options": [
+                                "Rise in gold prices",
+                                "Sharp fall in gold prices",
+                                "Increase in exports",
+                                "Reduction in bank deposits"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "What is collateral in banking? | बैंकिंग में कोलैटरल क्या होता है?",
+                            "options": [
+                                "An asset pledged against a loan",
+                                "A bank employee",
+                                "A type of savings account",
+                                "A government tax"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Which institution regulates banking in India? | भारत में बैंकिंग का नियमन कौन-सी संस्था करती है?",
+                            "options": [
+                                "SEBI",
+                                "RBI",
+                                "NITI Aayog",
+                                "NABARD only"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                },
+                {
+                    "id": 8,
+                    "category": "Education and National Testing Agency",
+                    "title": "NTA Refunds Rs 294.83 Crore to Over 19 Lakh Candidates After NEET UG Re-Conduct | NEET UG दोबारा आयोजित होने के बाद NTA ने 19 लाख से अधिक अभ्यर्थियों को 294.83 करोड़ रुपये लौटाए",
+                    "summary": "The Ministry of Education stated that the National Testing Agency (NTA) collected approximately Rs 345 crore as application fees for NEET UG 2026. Following the re-conduct of the examination after an alleged paper leak, NTA had refunded Rs 294.83 crore to 19,32,508 candidates. The development highlights examination administration, transparency and accountability in the education system. | शिक्षा मंत्रालय ने बताया कि राष्ट्रीय परीक्षा एजेंसी (NTA) ने NEET UG 2026 के आवेदन शुल्क के रूप में लगभग 345 करोड़ रुपये एकत्र किए थे। कथित पेपर लीक के बाद परीक्षा दोबारा आयोजित किए जाने पर NTA ने 19,32,508 अभ्यर्थियों को 294.83 करोड़ रुपये वापस किए। यह घटनाक्रम परीक्षा प्रबंधन, पारदर्शिता और शिक्षा व्यवस्था में जवाबदेही के महत्व को दर्शाता है।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "NTA stands for National Testing Agency. | NTA का पूरा नाम राष्ट्रीय परीक्षा एजेंसी है।",
+                        "NTA was established in November 2017. | NTA की स्थापना नवंबर 2017 में हुई थी।",
+                        "NEET UG is an entrance examination for undergraduate medical courses in India. | NEET UG भारत में स्नातक चिकित्सा पाठ्यक्रमों में प्रवेश के लिए आयोजित परीक्षा है।",
+                        "The Ministry of Education is responsible for national education policy and related matters. | शिक्षा मंत्रालय राष्ट्रीय शिक्षा नीति और संबंधित विषयों के लिए जिम्मेदार है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Which agency refunded the examination fees to candidates? | अभ्यर्थियों को परीक्षा शुल्क किस एजेंसी ने वापस किया?",
+                            "options": [
+                                "UPSC",
+                                "SSC",
+                                "NTA",
+                                "CBSE"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "How much money was reportedly refunded by NTA? | NTA द्वारा कितनी राशि वापस किए जाने की जानकारी दी गई?",
+                            "options": [
+                                "Rs 194.83 crore",
+                                "Rs 294.83 crore",
+                                "Rs 345 crore",
+                                "Rs 494.83 crore"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "How many candidates received the reported refund? | कितने अभ्यर्थियों को बताई गई राशि वापस की गई?",
+                            "options": [
+                                "9,32,508",
+                                "15,32,508",
+                                "19,32,508",
+                                "29,32,508"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "What is the full form of NTA? | NTA का पूरा नाम क्या है?",
+                            "options": [
+                                "National Testing Agency",
+                                "National Training Association",
+                                "New Testing Authority",
+                                "National Teachers Academy"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "NEET UG is primarily associated with admission to which courses? | NEET UG मुख्य रूप से किन पाठ्यक्रमों में प्रवेश से संबंधित है?",
+                            "options": [
+                                "Engineering",
+                                "Undergraduate medical courses",
+                                "Law courses",
+                                "Management courses"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                },
+                {
+                    "id": 9,
+                    "category": "Higher Education and Jammu and Kashmir",
+                    "title": "TISS Professor Abdul Shaban Appointed Vice-Chancellor of IUST | TISS के प्रोफेसर अब्दुल शबान IUST के कुलपति नियुक्त",
+                    "summary": "Professor Abdul Shaban of the Tata Institute of Social Sciences (TISS) was appointed Vice-Chancellor of the Islamic University of Science and Technology (IUST) in Awantipora, Jammu and Kashmir. The appointment is significant for higher education administration and academic leadership in the region. | टाटा इंस्टीट्यूट ऑफ सोशल साइंसेज (TISS) के प्रोफेसर अब्दुल शबान को जम्मू-कश्मीर के अवंतीपोरा स्थित इस्लामिक यूनिवर्सिटी ऑफ साइंस एंड टेक्नोलॉजी (IUST) का कुलपति नियुक्त किया गया। यह नियुक्ति उच्च शिक्षा प्रशासन और क्षेत्र में शैक्षणिक नेतृत्व के लिहाज से महत्वपूर्ण है।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "TISS stands for Tata Institute of Social Sciences. | TISS का पूरा नाम टाटा इंस्टीट्यूट ऑफ सोशल साइंसेज है।",
+                        "IUST is located in Awantipora, Jammu and Kashmir. | IUST जम्मू-कश्मीर के अवंतीपोरा में स्थित है।",
+                        "A Vice-Chancellor is the academic and administrative head of a university. | कुलपति किसी विश्वविद्यालय का शैक्षणिक और प्रशासनिक प्रमुख होता है।",
+                        "The University Grants Commission (UGC) is a statutory body established in 1956. | विश्वविद्यालय अनुदान आयोग (UGC) 1956 में स्थापित एक वैधानिक संस्था है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Who was appointed Vice-Chancellor of IUST? | IUST का कुलपति किसे नियुक्त किया गया?",
+                            "options": [
+                                "Abdul Shaban",
+                                "Abdul Kalam",
+                                "Ashok Kumar",
+                                "Rajiv Kumar"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "From which institution did Professor Abdul Shaban come? | प्रोफेसर अब्दुल शबान किस संस्थान से संबंधित थे?",
+                            "options": [
+                                "IIT Delhi",
+                                "TISS",
+                                "IIM Ahmedabad",
+                                "JNU"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "Where is IUST located? | IUST कहाँ स्थित है?",
+                            "options": [
+                                "Srinagar city",
+                                "Awantipora",
+                                "Jammu city",
+                                "Leh"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "What is the full form of TISS? | TISS का पूरा नाम क्या है?",
+                            "options": [
+                                "Technical Institute of Social Studies",
+                                "Tata Institute of Social Sciences",
+                                "Training Institute of Social Science",
+                                "Technology Institute of Scientific Studies"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "Which body is responsible for coordination and maintenance of standards in higher education in India? | भारत में उच्च शिक्षा के मानकों के समन्वय और रखरखाव के लिए कौन-सी संस्था जिम्मेदार है?",
+                            "options": [
+                                "UGC",
+                                "SEBI",
+                                "RBI",
+                                "FSSAI"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "id": 10,
+                    "category": "Sports and Indian Premier League",
+                    "title": "Glenn Phillips Rejects Pakistan Super League Offer to Honour IPL Contract | ग्लेन फिलिप्स ने IPL अनुबंध का सम्मान करने के लिए पाकिस्तान सुपर लीग का ऑफर ठुकराया",
+                    "summary": "New Zealand all-rounder and Gujarat Titans player Glenn Phillips reportedly rejected an offer from a Pakistan Super League (PSL) franchise. He stated that he wanted to honour his existing contract with the Indian Premier League (IPL). The development highlights the commercial importance of franchise-based T20 cricket leagues and player contractual commitments. | न्यूजीलैंड के ऑलराउंडर और गुजरात टाइटंस के खिलाड़ी ग्लेन फिलिप्स ने कथित तौर पर पाकिस्तान सुपर लीग (PSL) की एक फ्रेंचाइजी का ऑफर ठुकरा दिया। उन्होंने अपने मौजूदा इंडियन प्रीमियर लीग (IPL) अनुबंध का सम्मान करने की बात कही। यह घटनाक्रम फ्रेंचाइजी आधारित T20 क्रिकेट लीगों के व्यावसायिक महत्व और खिलाड़ियों की अनुबंध संबंधी प्रतिबद्धताओं को दर्शाता है।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "Glenn Phillips is an international cricketer from New Zealand. | ग्लेन फिलिप्स न्यूजीलैंड के अंतरराष्ट्रीय क्रिकेट खिलाड़ी हैं।",
+                        "IPL stands for Indian Premier League. | IPL का पूरा नाम इंडियन प्रीमियर लीग है।",
+                        "PSL stands for Pakistan Super League. | PSL का पूरा नाम पाकिस्तान सुपर लीग है।",
+                        "BCCI stands for Board of Control for Cricket in India. | BCCI का पूरा नाम भारतीय क्रिकेट कंट्रोल बोर्ड है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Which player reportedly rejected the PSL franchise offer? | PSL फ्रेंचाइजी का ऑफर किस खिलाड़ी ने ठुकराया?",
+                            "options": [
+                                "Travis Head",
+                                "Glenn Phillips",
+                                "Kane Williamson",
+                                "David Warner"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "Glenn Phillips belongs to which country? | ग्लेन फिलिप्स किस देश से संबंधित हैं?",
+                            "options": [
+                                "Australia",
+                                "England",
+                                "New Zealand",
+                                "South Africa"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "Which IPL franchise is associated with Glenn Phillips in the news? | समाचार में ग्लेन फिलिप्स किस IPL फ्रेंचाइजी से जुड़े हैं?",
+                            "options": [
+                                "Mumbai Indians",
+                                "Chennai Super Kings",
+                                "Gujarat Titans",
+                                "Delhi Capitals"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "What is the full form of IPL? | IPL का पूरा नाम क्या है?",
+                            "options": [
+                                "Indian Premier League",
+                                "International Players League",
+                                "Indian Professional League",
+                                "International Premier League"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Which organisation governs cricket in India? | भारत में क्रिकेट का संचालन कौन-सी संस्था करती है?",
+                            "options": [
+                                "ICC",
+                                "BCCI",
+                                "FIFA",
+                                "IOA"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                }
+            ]
         }
     ]
 }
