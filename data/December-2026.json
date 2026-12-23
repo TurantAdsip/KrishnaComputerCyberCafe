@@ -14694,6 +14694,674 @@
                     ]
                 }
             ]
+        },
+          {
+            "id": "2026-12-23",
+            "date": "23 December 2026",
+            "totalNews": 10,
+            "description": "Daily Current Affairs for 23 December 2026 from The Indian Express for UPSC, SSC, Banking, Railway, Defence and other competitive examinations.",
+            "news": [
+                {
+                    "id": 1,
+                    "category": "Indian Polity and Parliamentary Affairs",
+                    "title": "Centre Agrees to Debate on Tribal Affairs in Parliament on December 28 | केंद्र सरकार 28 दिसंबर को संसद में आदिवासी मामलों पर चर्चा के लिए सहमत",
+                    "summary": "The Centre agreed to hold a short-duration discussion on tribal affairs in the Lok Sabha on December 28 following discussions between the government and Opposition leaders. The decision helped end a two-day parliamentary deadlock during the Winter Session. However, the discussion on the Special Intensive Revision (SIR) of electoral rolls is likely to take place during the Budget Session. | सरकार और विपक्ष के नेताओं के बीच बातचीत के बाद केंद्र सरकार 28 दिसंबर को लोकसभा में आदिवासी मामलों पर अल्पकालिक चर्चा के लिए सहमत हुई। इस निर्णय से संसद के शीतकालीन सत्र में दो दिनों से जारी गतिरोध समाप्त हुआ। हालांकि, मतदाता सूची के विशेष गहन पुनरीक्षण (SIR) पर चर्चा बजट सत्र में होने की संभावना है।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "The Parliament of India consists of the President, Lok Sabha and Rajya Sabha. | भारतीय संसद में राष्ट्रपति, लोकसभा और राज्यसभा शामिल हैं।",
+                        "Lok Sabha is the Lower House of Parliament. | लोकसभा संसद का निचला सदन है।",
+                        "Rajya Sabha is the Upper House of Parliament. | राज्यसभा संसद का उच्च सदन है।",
+                        "The Speaker presides over the proceedings of the Lok Sabha. | लोकसभा अध्यक्ष सदन की कार्यवाही की अध्यक्षता करते हैं।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "On which date is the discussion on tribal affairs scheduled in the Lok Sabha? | लोकसभा में आदिवासी मामलों पर चर्चा किस तारीख को निर्धारित है?",
+                            "options": [
+                                "24 December",
+                                "26 December",
+                                "28 December",
+                                "30 December"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "Which House of Parliament will hold the discussion on tribal affairs? | आदिवासी मामलों पर चर्चा संसद के किस सदन में होगी?",
+                            "options": [
+                                "Rajya Sabha",
+                                "Lok Sabha",
+                                "Both Houses",
+                                "State Assembly"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "Who is the Speaker of the Lok Sabha? | लोकसभा के अध्यक्ष कौन हैं?",
+                            "options": [
+                                "Jagdeep Dhankhar",
+                                "Om Birla",
+                                "Amit Shah",
+                                "Narendra Modi"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "What does SIR stand for in electoral administration? | चुनावी प्रशासन में SIR का पूरा नाम क्या है?",
+                            "options": [
+                                "Special Indian Registration",
+                                "Special Intensive Revision",
+                                "State Information Report",
+                                "Systematic Internal Review"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "Which session is expected to discuss the SIR issue? | SIR मुद्दे पर चर्चा किस सत्र में होने की संभावना है?",
+                            "options": [
+                                "Monsoon Session",
+                                "Winter Session",
+                                "Budget Session",
+                                "Special Session"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                },
+                {
+                    "id": 2,
+                    "category": "International Relations and Indian Foreign Policy",
+                    "title": "India First and Vasudhaiva Kutumbakam Can Be Harmonised: Government on Trade Pacts | व्यापार समझौतों पर सरकार ने कहा – इंडिया फर्स्ट और वसुधैव कुटुम्बकम में सामंजस्य संभव",
+                    "summary": "External Affairs Minister S. Jaishankar told Parliament that India has strengthened relations with major global powers while maintaining its strategic autonomy. Commerce Minister Piyush Goyal highlighted trade agreements with the United States, European Union and Canada. These agreements are expected to support exports, investment, employment and economic cooperation. | विदेश मंत्री एस. जयशंकर ने संसद में कहा कि भारत ने अपनी रणनीतिक स्वायत्तता बनाए रखते हुए प्रमुख वैश्विक शक्तियों के साथ संबंध मजबूत किए हैं। वाणिज्य मंत्री पीयूष गोयल ने अमेरिका, यूरोपीय संघ और कनाडा के साथ व्यापार समझौतों पर प्रकाश डाला। इन समझौतों से निर्यात, निवेश, रोजगार और आर्थिक सहयोग को बढ़ावा मिलने की उम्मीद है।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "S. Jaishankar is the External Affairs Minister of India. | एस. जयशंकर भारत के विदेश मंत्री हैं।",
+                        "Vasudhaiva Kutumbakam means The World Is One Family. | वसुधैव कुटुम्बकम का अर्थ है पूरी दुनिया एक परिवार है।",
+                        "The European Union is a political and economic union of European countries. | यूरोपीय संघ यूरोपीय देशों का राजनीतिक और आर्थिक संघ है।",
+                        "The Ministry of Commerce and Industry deals with India's trade-related matters. | वाणिज्य एवं उद्योग मंत्रालय भारत के व्यापार संबंधी मामलों को देखता है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Who is India's External Affairs Minister? | भारत के विदेश मंत्री कौन हैं?",
+                            "options": [
+                                "Rajnath Singh",
+                                "S. Jaishankar",
+                                "Piyush Goyal",
+                                "Amit Shah"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "What is the meaning of Vasudhaiva Kutumbakam? | वसुधैव कुटुम्बकम का क्या अर्थ है?",
+                            "options": [
+                                "Unity in Diversity",
+                                "The World Is One Family",
+                                "Peace Through Strength",
+                                "Knowledge Is Power"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "Which minister highlighted India's recent trade agreements in Parliament? | संसद में भारत के हालिया व्यापार समझौतों पर किस मंत्री ने प्रकाश डाला?",
+                            "options": [
+                                "Nirmala Sitharaman",
+                                "Piyush Goyal",
+                                "S. Jaishankar",
+                                "Ashwini Vaishnaw"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "Which of the following is a partner in India's trade agreements discussed in the news? | समाचार में चर्चा किए गए भारत के व्यापार समझौतों में निम्नलिखित में से कौन भागीदार है?",
+                            "options": [
+                                "Canada",
+                                "Brazil only",
+                                "Nepal only",
+                                "Bhutan only"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "What does strategic autonomy mean in foreign policy? | विदेश नीति में रणनीतिक स्वायत्तता का क्या अर्थ है?",
+                            "options": [
+                                "Dependence on one country",
+                                "Independent decision-making",
+                                "Ending international relations",
+                                "Avoiding all trade"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                },
+                {
+                    "id": 3,
+                    "category": "Indian Judiciary and Constitutional Institutions",
+                    "title": "Supreme Court Reaches Its Full Sanctioned Strength of 38 Judges | सुप्रीम कोर्ट में न्यायाधीशों की स्वीकृत संख्या 38 पूरी हुई",
+                    "summary": "The Centre notified the appointments of Ashwani Kumar Mishra and K. M. Nataraj as judges of the Supreme Court. Their appointments brought the total strength of the Supreme Court to its full sanctioned capacity of 38 judges. Mishra was serving as Chief Justice of the Punjab and Haryana High Court, while Nataraj was an Additional Solicitor General. | केंद्र सरकार ने अश्वनी कुमार मिश्रा और के. एम. नटराज को सुप्रीम कोर्ट का न्यायाधीश नियुक्त करने की अधिसूचना जारी की। इन नियुक्तियों के बाद सुप्रीम कोर्ट में न्यायाधीशों की कुल संख्या स्वीकृत क्षमता 38 तक पहुंच गई। मिश्रा पंजाब एवं हरियाणा हाईकोर्ट के मुख्य न्यायाधीश थे, जबकि नटराज अतिरिक्त सॉलिसिटर जनरल थे।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "The Supreme Court of India was established on 28 January 1950. | भारत का सर्वोच्च न्यायालय 28 जनवरी 1950 को स्थापित हुआ था।",
+                        "Article 124 deals with the establishment and constitution of the Supreme Court. | अनुच्छेद 124 सर्वोच्च न्यायालय की स्थापना और गठन से संबंधित है।",
+                        "The Chief Justice of India is the head of the Supreme Court. | भारत के मुख्य न्यायाधीश सर्वोच्च न्यायालय के प्रमुख होते हैं।",
+                        "The President appoints Supreme Court judges under the Constitution. | संविधान के अनुसार राष्ट्रपति सर्वोच्च न्यायालय के न्यायाधीशों की नियुक्ति करते हैं।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "What is the sanctioned strength of the Supreme Court of India mentioned in the news? | समाचार में भारत के सर्वोच्च न्यायालय की स्वीकृत न्यायाधीश संख्या कितनी बताई गई है?",
+                            "options": [
+                                "31",
+                                "34",
+                                "36",
+                                "38"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "question": "Who were appointed as the two new Supreme Court judges? | सुप्रीम कोर्ट के दो नए न्यायाधीश किसे नियुक्त किया गया?",
+                            "options": [
+                                "Ashwani Kumar Mishra and K. M. Nataraj",
+                                "Surya Kant and Om Birla",
+                                "Arjun Ram Meghwal and Piyush Goyal",
+                                "Vikram Nath and B. V. Nagarathna"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Which Article of the Indian Constitution deals with the Supreme Court? | भारतीय संविधान का कौन-सा अनुच्छेद सर्वोच्च न्यायालय से संबंधित है?",
+                            "options": [
+                                "Article 110",
+                                "Article 124",
+                                "Article 148",
+                                "Article 280"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "When was the Supreme Court of India established? | भारत का सर्वोच्च न्यायालय कब स्थापित हुआ था?",
+                            "options": [
+                                "15 August 1947",
+                                "26 January 1950",
+                                "28 January 1950",
+                                "2 October 1950"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "Who appoints the judges of the Supreme Court of India? | भारत के सर्वोच्च न्यायालय के न्यायाधीशों की नियुक्ति कौन करता है?",
+                            "options": [
+                                "Prime Minister",
+                                "President",
+                                "Lok Sabha Speaker",
+                                "Chief Election Commissioner"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                },
+                {
+                    "id": 4,
+                    "category": "Environment, Forest Conservation and Wildlife",
+                    "title": "Around 8,000 Odisha Forest Staff Protest for Better Workplace Safety | बेहतर कार्यस्थल सुरक्षा की मांग को लेकर ओडिशा के लगभग 8,000 वन कर्मचारी हड़ताल पर",
+                    "summary": "Nearly 8,000 frontline forest personnel in Odisha staged a protest demanding improved safety measures while performing their duties. Their demands include better compensation for families of personnel who die in service, cashless healthcare facilities and modern drones for wildlife monitoring. The protest has affected forest protection activities in the state. | ओडिशा में लगभग 8,000 अग्रिम पंक्ति के वन कर्मचारियों ने अपनी ड्यूटी के दौरान बेहतर सुरक्षा उपायों की मांग को लेकर प्रदर्शन किया। उनकी मांगों में सेवा के दौरान जान गंवाने वाले कर्मचारियों के परिवारों के लिए बेहतर मुआवजा, कैशलेस स्वास्थ्य सुविधा और वन्यजीव निगरानी के लिए आधुनिक ड्रोन शामिल हैं। इस प्रदर्शन से राज्य में वन संरक्षण गतिविधियां प्रभावित हुई हैं।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "Odisha is located on the eastern coast of India. | ओडिशा भारत के पूर्वी तट पर स्थित है।",
+                        "Bhubaneswar is the capital of Odisha. | भुवनेश्वर ओडिशा की राजधानी है।",
+                        "The Forest Department is responsible for forest protection and management. | वन विभाग वनों के संरक्षण और प्रबंधन के लिए जिम्मेदार है।",
+                        "The Wildlife Protection Act was enacted in India in 1972. | भारत में वन्यजीव संरक्षण अधिनियम 1972 में लागू किया गया था।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "In which state did nearly 8,000 forest personnel protest? | लगभग 8,000 वन कर्मचारियों ने किस राज्य में प्रदर्शन किया?",
+                            "options": [
+                                "Jharkhand",
+                                "Odisha",
+                                "Chhattisgarh",
+                                "West Bengal"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "What was the main demand of the protesting forest staff? | प्रदर्शनकारी वन कर्मचारियों की मुख्य मांग क्या थी?",
+                            "options": [
+                                "Better workplace safety",
+                                "Reduction in forest area",
+                                "Closure of national parks",
+                                "Removal of wildlife laws"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Which technology did the employees demand for wildlife monitoring? | वन्यजीव निगरानी के लिए कर्मचारियों ने किस तकनीक की मांग की?",
+                            "options": [
+                                "Submarines",
+                                "Modern drones",
+                                "Railway engines",
+                                "Satellite phones only"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "What is the capital of Odisha? | ओडिशा की राजधानी क्या है?",
+                            "options": [
+                                "Cuttack",
+                                "Puri",
+                                "Bhubaneswar",
+                                "Rourkela"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "In which year was the Wildlife Protection Act enacted? | वन्यजीव संरक्षण अधिनियम किस वर्ष लागू हुआ था?",
+                            "options": [
+                                "1962",
+                                "1972",
+                                "1982",
+                                "1992"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                },
+                {
+                    "id": 5,
+                    "category": "Internal Security and Women Safety",
+                    "title": "Delhi Police Plans to Install 5,130 CCTV Cameras Across 1,319 Parks | दिल्ली पुलिस 1,319 पार्कों में 5,130 CCTV कैमरे लगाएगी",
+                    "summary": "Delhi Police announced a plan to install 5,130 CCTV cameras across 1,319 parks by January 26. The initiative follows directions from Union Home Minister Amit Shah for a three-month action plan aimed at improving women's safety in Delhi. The project is intended to strengthen public surveillance and security in parks. | दिल्ली पुलिस ने 26 जनवरी तक 1,319 पार्कों में 5,130 CCTV कैमरे लगाने की योजना घोषित की है। यह पहल केंद्रीय गृह मंत्री अमित शाह के निर्देशों के बाद महिलाओं की सुरक्षा बेहतर बनाने के लिए तैयार तीन महीने की कार्ययोजना का हिस्सा है। इस परियोजना का उद्देश्य पार्कों में सार्वजनिक निगरानी और सुरक्षा को मजबूत करना है।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "Delhi is the National Capital Territory of India. | दिल्ली भारत का राष्ट्रीय राजधानी क्षेत्र है।",
+                        "Delhi Police comes under the administrative control of the Ministry of Home Affairs. | दिल्ली पुलिस गृह मंत्रालय के प्रशासनिक नियंत्रण में आती है।",
+                        "The Ministry of Home Affairs is headed by the Union Home Minister. | गृह मंत्रालय का नेतृत्व केंद्रीय गृह मंत्री करते हैं।",
+                        "Republic Day is celebrated in India on 26 January. | भारत में गणतंत्र दिवस 26 जनवरी को मनाया जाता है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "How many CCTV cameras are planned to be installed in Delhi parks? | दिल्ली के पार्कों में कितने CCTV कैमरे लगाने की योजना है?",
+                            "options": [
+                                "3,130",
+                                "4,500",
+                                "5,130",
+                                "6,130"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "Across how many parks will the cameras be installed? | कितने पार्कों में कैमरे लगाए जाएंगे?",
+                            "options": [
+                                "1,019",
+                                "1,219",
+                                "1,319",
+                                "1,519"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "By which date is the CCTV installation planned to be completed? | CCTV कैमरे लगाने का काम किस तारीख तक पूरा करने की योजना है?",
+                            "options": [
+                                "15 January",
+                                "26 January",
+                                "15 February",
+                                "31 March"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "Which Union Minister gave directions for the safety action plan? | सुरक्षा कार्ययोजना के लिए किस केंद्रीय मंत्री ने निर्देश दिए?",
+                            "options": [
+                                "Defence Minister",
+                                "Union Home Minister",
+                                "Finance Minister",
+                                "Education Minister"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "Under which ministry does Delhi Police function administratively? | दिल्ली पुलिस प्रशासनिक रूप से किस मंत्रालय के अंतर्गत आती है?",
+                            "options": [
+                                "Ministry of Defence",
+                                "Ministry of Home Affairs",
+                                "Ministry of Law",
+                                "Ministry of Education"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                },
+                {
+                    "id": 6,
+                    "category": "Environment and Wildlife Conservation",
+                    "title": "Environment Ministry Approves 280 Mobile Tower Proposals in Protected Wildlife Areas | पर्यावरण मंत्रालय ने संरक्षित वन्यजीव क्षेत्रों में मोबाइल टावरों के 280 प्रस्तावों को मंजूरी दी",
+                    "summary": "The Union Environment Ministry informed the Lok Sabha that 280 proposals seeking permission to install mobile towers in protected wildlife areas were approved during 2023-2025. The issue highlights the need to balance communication infrastructure development with wildlife conservation and environmental protection. | केंद्रीय पर्यावरण मंत्रालय ने लोकसभा को बताया कि 2023 से 2025 के दौरान संरक्षित वन्यजीव क्षेत्रों में मोबाइल टावर लगाने के 280 प्रस्तावों को मंजूरी दी गई। यह विषय संचार अवसंरचना के विकास और वन्यजीव संरक्षण तथा पर्यावरण सुरक्षा के बीच संतुलन की आवश्यकता को दर्शाता है।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "The Ministry of Environment, Forest and Climate Change deals with environmental protection in India. | पर्यावरण, वन एवं जलवायु परिवर्तन मंत्रालय भारत में पर्यावरण संरक्षण से संबंधित कार्य करता है।",
+                        "National parks and wildlife sanctuaries are important protected areas. | राष्ट्रीय उद्यान और वन्यजीव अभयारण्य महत्वपूर्ण संरक्षित क्षेत्र हैं।",
+                        "The Wildlife Protection Act was passed in 1972. | वन्यजीव संरक्षण अधिनियम 1972 में पारित किया गया था।",
+                        "Biodiversity refers to the variety of life forms on Earth. | जैव विविधता का अर्थ पृथ्वी पर पाए जाने वाले विभिन्न जीवों की विविधता है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "How many mobile tower proposals were approved in protected wildlife areas? | संरक्षित वन्यजीव क्षेत्रों में मोबाइल टावरों के कितने प्रस्ताव स्वीकृत हुए?",
+                            "options": [
+                                "180",
+                                "220",
+                                "280",
+                                "380"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "During which period were the proposals approved? | प्रस्तावों को किस अवधि के दौरान मंजूरी दी गई?",
+                            "options": [
+                                "2020-2022",
+                                "2021-2023",
+                                "2023-2025",
+                                "2024-2026"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "Which ministry provided this information in the Lok Sabha? | लोकसभा में यह जानकारी किस मंत्रालय ने दी?",
+                            "options": [
+                                "Ministry of Agriculture",
+                                "Ministry of Environment",
+                                "Ministry of Finance",
+                                "Ministry of Tourism"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "In which year was the Wildlife Protection Act enacted? | वन्यजीव संरक्षण अधिनियम किस वर्ष लागू हुआ?",
+                            "options": [
+                                "1965",
+                                "1972",
+                                "1986",
+                                "1992"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "What does biodiversity mean? | जैव विविधता का क्या अर्थ है?",
+                            "options": [
+                                "Variety of life forms",
+                                "Only forest trees",
+                                "Only aquatic animals",
+                                "Industrial development"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "id": 7,
+                    "category": "Science, Technology and Space",
+                    "title": "SpaceX Launches Starship Version 3 on Its 16th Test Flight | SpaceX ने स्टारशिप वर्जन 3 की 16वीं परीक्षण उड़ान लॉन्च की",
+                    "summary": "SpaceX launched its Starship Version 3 on its 16th test flight. The rocket reached Earth's orbit and deployed 24 Starlink satellites. The Super Heavy booster also returned to the launch pad. The mission represents an important development in reusable rocket technology and commercial space exploration. | SpaceX ने अपने स्टारशिप वर्जन 3 को 16वीं परीक्षण उड़ान पर लॉन्च किया। रॉकेट पृथ्वी की कक्षा तक पहुंचा और उसने 24 Starlink उपग्रह तैनात किए। सुपर हेवी बूस्टर भी लॉन्च पैड पर वापस लौटा। यह मिशन पुनः उपयोग योग्य रॉकेट तकनीक और व्यावसायिक अंतरिक्ष अन्वेषण के क्षेत्र में एक महत्वपूर्ण विकास है।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "SpaceX is an American aerospace company. | SpaceX एक अमेरिकी एयरोस्पेस कंपनी है।",
+                        "Starship is a fully reusable space transportation system being developed by SpaceX. | स्टारशिप SpaceX द्वारा विकसित की जा रही पूर्णतः पुनः उपयोग योग्य अंतरिक्ष परिवहन प्रणाली है।",
+                        "Starlink is a satellite-based internet service. | Starlink उपग्रह आधारित इंटरनेट सेवा है।",
+                        "Earth completes one revolution around the Sun in approximately 365 days. | पृथ्वी सूर्य की एक परिक्रमा लगभग 365 दिनों में पूरी करती है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Which company launched Starship Version 3? | स्टारशिप वर्जन 3 किस कंपनी ने लॉन्च किया?",
+                            "options": [
+                                "NASA",
+                                "ISRO",
+                                "SpaceX",
+                                "ESA"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "Which test flight number was this Starship mission? | स्टारशिप का यह कौन-सा परीक्षण मिशन था?",
+                            "options": [
+                                "10th",
+                                "12th",
+                                "16th",
+                                "20th"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "How many Starlink satellites were deployed during the flight? | उड़ान के दौरान कितने Starlink उपग्रह तैनात किए गए?",
+                            "options": [
+                                "12",
+                                "18",
+                                "24",
+                                "30"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "What is Starlink primarily designed to provide? | Starlink मुख्य रूप से कौन-सी सेवा प्रदान करने के लिए बनाया गया है?",
+                            "options": [
+                                "Satellite internet",
+                                "Weather forecasting only",
+                                "Television production",
+                                "Railway services"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Which component returned to the launch pad? | कौन-सा हिस्सा लॉन्च पैड पर वापस लौटा?",
+                            "options": [
+                                "Starlink satellite",
+                                "Super Heavy booster",
+                                "Moon lander",
+                                "Space station"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                },
+                {
+                    "id": 8,
+                    "category": "Sports and International Cricket",
+                    "title": "India to Face Sri Lanka in First T20I of Three-Match Series at Rajkot | राजकोट में तीन मैचों की T20 सीरीज के पहले मुकाबले में भारत का सामना श्रीलंका से",
+                    "summary": "India and Sri Lanka are scheduled to play the first T20 International of their three-match series at Niranjan Shah Stadium in Rajkot on December 23. Shreyas Iyer will lead the Indian squad for the match. The series is an important international cricket event for both teams. | भारत और श्रीलंका के बीच तीन मैचों की T20 अंतरराष्ट्रीय सीरीज का पहला मुकाबला 23 दिसंबर को राजकोट के निरंजन शाह स्टेडियम में निर्धारित है। इस मुकाबले में भारतीय टीम की कप्तानी श्रेयस अय्यर करेंगे। यह दोनों टीमों के लिए एक महत्वपूर्ण अंतरराष्ट्रीय क्रिकेट आयोजन है।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "The Board of Control for Cricket in India (BCCI) governs cricket in India. | भारतीय क्रिकेट कंट्रोल बोर्ड (BCCI) भारत में क्रिकेट का संचालन करता है।",
+                        "The International Cricket Council (ICC) is the global governing body of cricket. | अंतरराष्ट्रीय क्रिकेट परिषद (ICC) क्रिकेट की वैश्विक संचालन संस्था है।",
+                        "Rajkot is located in Gujarat. | राजकोट गुजरात में स्थित है।",
+                        "A T20 International cricket match consists of 20 overs per team. | T20 अंतरराष्ट्रीय क्रिकेट मैच में प्रत्येक टीम 20 ओवर खेलती है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Which two teams are scheduled to play the first T20I? | पहले T20 अंतरराष्ट्रीय मैच में कौन-सी दो टीमें खेलने वाली हैं?",
+                            "options": [
+                                "India and Australia",
+                                "India and Sri Lanka",
+                                "India and England",
+                                "India and South Africa"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "Where is the first T20I scheduled to be played? | पहला T20 अंतरराष्ट्रीय मैच कहाँ खेला जाना निर्धारित है?",
+                            "options": [
+                                "Mumbai",
+                                "Delhi",
+                                "Rajkot",
+                                "Chennai"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "Who is scheduled to lead the Indian squad? | भारतीय टीम का नेतृत्व कौन करने वाले हैं?",
+                            "options": [
+                                "Rohit Sharma",
+                                "Shreyas Iyer",
+                                "Virat Kohli",
+                                "Hardik Pandya"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "How many matches are included in the T20I series? | T20 अंतरराष्ट्रीय सीरीज में कितने मैच शामिल हैं?",
+                            "options": [
+                                "One",
+                                "Two",
+                                "Three",
+                                "Five"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "Which organisation governs international cricket? | अंतरराष्ट्रीय क्रिकेट का संचालन कौन-सी संस्था करती है?",
+                            "options": [
+                                "FIFA",
+                                "ICC",
+                                "BCCI",
+                                "IOC"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                },
+                {
+                    "id": 9,
+                    "category": "Sports and Indian Premier League",
+                    "title": "Kolkata Knight Riders Appoint Ben Stokes as Captain for IPL 2027 | कोलकाता नाइट राइडर्स ने IPL 2027 के लिए बेन स्टोक्स को कप्तान नियुक्त किया",
+                    "summary": "Kolkata Knight Riders announced Ben Stokes as their new captain for the upcoming IPL 2027 season. The franchise signed the England all-rounder for Rs 14 crore in the recent IPL auction. His appointment is an important development ahead of the next edition of the Indian Premier League. | कोलकाता नाइट राइडर्स ने आगामी IPL 2027 सीजन के लिए बेन स्टोक्स को अपना नया कप्तान घोषित किया। फ्रेंचाइजी ने हालिया IPL नीलामी में इंग्लैंड के इस ऑलराउंडर को 14 करोड़ रुपये में खरीदा। उनकी नियुक्ति इंडियन प्रीमियर लीग के अगले सीजन से पहले एक महत्वपूर्ण घटनाक्रम है।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "IPL stands for Indian Premier League. | IPL का पूरा नाम इंडियन प्रीमियर लीग है।",
+                        "The IPL is a professional T20 cricket league in India. | IPL भारत की एक पेशेवर T20 क्रिकेट लीग है।",
+                        "BCCI organises the Indian Premier League. | BCCI इंडियन प्रीमियर लीग का आयोजन करता है।",
+                        "Ben Stokes is an international cricketer from England. | बेन स्टोक्स इंग्लैंड के अंतरराष्ट्रीय क्रिकेट खिलाड़ी हैं।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Who was announced as the captain of KKR for IPL 2027? | IPL 2027 के लिए KKR का कप्तान किसे घोषित किया गया?",
+                            "options": [
+                                "Jos Buttler",
+                                "Ben Stokes",
+                                "David Warner",
+                                "Kane Williamson"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "Which IPL franchise appointed Ben Stokes as captain? | किस IPL फ्रेंचाइजी ने बेन स्टोक्स को कप्तान नियुक्त किया?",
+                            "options": [
+                                "Mumbai Indians",
+                                "Chennai Super Kings",
+                                "Kolkata Knight Riders",
+                                "Delhi Capitals"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "For how much money was Ben Stokes signed in the auction? | नीलामी में बेन स्टोक्स को कितनी राशि में खरीदा गया?",
+                            "options": [
+                                "Rs 10 crore",
+                                "Rs 12 crore",
+                                "Rs 14 crore",
+                                "Rs 18 crore"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "Ben Stokes belongs to which country? | बेन स्टोक्स किस देश से संबंधित हैं?",
+                            "options": [
+                                "Australia",
+                                "England",
+                                "New Zealand",
+                                "South Africa"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "Which organisation governs cricket in India? | भारत में क्रिकेट का संचालन कौन-सी संस्था करती है?",
+                            "options": [
+                                "ICC",
+                                "FIFA",
+                                "BCCI",
+                                "IOA"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                },
+                {
+                    "id": 10,
+                    "category": "Education and Higher Education",
+                    "title": "IIT Delhi Alumni Contribute Rs 39.04 Crore for Infrastructure Development; CUET PG 2027 Applications Begin | IIT दिल्ली के पूर्व छात्रों ने बुनियादी ढांचे के विकास के लिए 39.04 करोड़ रुपये दिए; CUET PG 2027 के आवेदन शुरू",
+                    "summary": "More than 100 alumni from the 2001 batch of IIT Delhi contributed Rs 39.04 crore towards the institute's infrastructure development. Separately, the National Testing Agency started the application process for CUET PG 2027, with examinations scheduled to begin from March 2. These developments highlight alumni participation in higher education and upcoming postgraduate entrance examinations. | IIT दिल्ली के 2001 बैच के 100 से अधिक पूर्व छात्रों ने संस्थान के बुनियादी ढांचे के विकास के लिए 39.04 करोड़ रुपये का योगदान दिया। इसके अलावा, राष्ट्रीय परीक्षा एजेंसी ने CUET PG 2027 की आवेदन प्रक्रिया शुरू कर दी है। परीक्षाएं 2 मार्च से आयोजित होने वाली हैं। ये घटनाक्रम उच्च शिक्षा में पूर्व छात्रों की भागीदारी और आगामी स्नातकोत्तर प्रवेश परीक्षाओं को दर्शाते हैं।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "IIT stands for Indian Institute of Technology. | IIT का पूरा नाम भारतीय प्रौद्योगिकी संस्थान है।",
+                        "IIT Delhi is located in New Delhi. | IIT दिल्ली नई दिल्ली में स्थित है।",
+                        "NTA stands for National Testing Agency. | NTA का पूरा नाम राष्ट्रीय परीक्षा एजेंसी है।",
+                        "CUET stands for Common University Entrance Test. | CUET का पूरा नाम कॉमन यूनिवर्सिटी एंट्रेंस टेस्ट है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "How much did IIT Delhi alumni contribute towards infrastructure development? | IIT दिल्ली के पूर्व छात्रों ने बुनियादी ढांचे के विकास के लिए कितना योगदान दिया?",
+                            "options": [
+                                "Rs 19.04 crore",
+                                "Rs 29.04 crore",
+                                "Rs 39.04 crore",
+                                "Rs 49.04 crore"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "Which batch of IIT Delhi alumni made the contribution? | IIT दिल्ली के किस बैच के पूर्व छात्रों ने यह योगदान दिया?",
+                            "options": [
+                                "1991 batch",
+                                "2001 batch",
+                                "2011 batch",
+                                "2021 batch"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "Which agency started the CUET PG 2027 application process? | CUET PG 2027 की आवेदन प्रक्रिया किस एजेंसी ने शुरू की?",
+                            "options": [
+                                "UPSC",
+                                "SSC",
+                                "NTA",
+                                "CBSE"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "From which date are CUET PG 2027 examinations scheduled to begin? | CUET PG 2027 की परीक्षाएं किस तारीख से शुरू होने वाली हैं?",
+                            "options": [
+                                "1 February",
+                                "15 February",
+                                "2 March",
+                                "15 March"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "What is the full form of CUET? | CUET का पूरा नाम क्या है?",
+                            "options": [
+                                "Common University Entrance Test",
+                                "Central University Education Test",
+                                "Common Undergraduate Examination Test",
+                                "Central Unified Entrance Trial"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                }
+            ]
         }
     ]
 }
