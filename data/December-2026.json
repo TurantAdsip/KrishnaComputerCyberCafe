@@ -15362,6 +15362,674 @@
                     ]
                 }
             ]
+        },
+          {
+            "id": "2026-12-24",
+            "date": "24 December 2026",
+            "totalNews": 10,
+            "description": "Daily Current Affairs for 24 December 2026 from The Indian Express for UPSC, SSC, Banking, Railway, Defence and other competitive examinations.",
+            "news": [
+                {
+                    "id": 1,
+                    "category": "Sports, Law and Anti-Doping Regulations",
+                    "title": "National Anti-Doping (Amendment) Bill Gets Rajya Sabha Approval | राष्ट्रीय डोपिंग रोधी (संशोधन) विधेयक को राज्यसभा की मंजूरी",
+                    "summary": "The Rajya Sabha approved the National Anti-Doping (Amendment) Bill, which incorporates changes in international anti-doping regulations. The Bill was passed by a voice vote. It also provides for penalties, including imprisonment for those involved in facilitating doping violations. The amendment aims to strengthen India's anti-doping framework and improve compliance with international standards. | राज्यसभा ने राष्ट्रीय डोपिंग रोधी (संशोधन) विधेयक को मंजूरी दी, जिसमें अंतरराष्ट्रीय डोपिंग नियमों में किए गए बदलाव शामिल हैं। विधेयक ध्वनि मत से पारित हुआ। इसमें डोपिंग उल्लंघनों में सहायता करने वालों के लिए कारावास सहित दंड का प्रावधान है। इसका उद्देश्य भारत की डोपिंग रोधी व्यवस्था को मजबूत करना है।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "NADA stands for National Anti-Doping Agency. | NADA का पूरा नाम राष्ट्रीय डोपिंग रोधी एजेंसी है।",
+                        "The World Anti-Doping Agency (WADA) was established in 1999. | विश्व डोपिंग रोधी एजेंसी (WADA) की स्थापना 1999 में हुई थी।",
+                        "The Rajya Sabha is the Upper House of the Indian Parliament. | राज्यसभा भारतीय संसद का उच्च सदन है।",
+                        "The National Anti-Doping Act was enacted in 2022. | राष्ट्रीय डोपिंग रोधी अधिनियम 2022 में लागू किया गया था।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Which House approved the National Anti-Doping (Amendment) Bill? | राष्ट्रीय डोपिंग रोधी (संशोधन) विधेयक को किस सदन ने मंजूरी दी?",
+                            "options": [
+                                "Lok Sabha",
+                                "Rajya Sabha",
+                                "State Assembly",
+                                "Both State Houses"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "In which year was the National Anti-Doping Act enacted? | राष्ट्रीय डोपिंग रोधी अधिनियम किस वर्ष लागू हुआ?",
+                            "options": [
+                                "2018",
+                                "2020",
+                                "2022",
+                                "2024"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "What is the full form of WADA? | WADA का पूरा नाम क्या है?",
+                            "options": [
+                                "World Athletic Development Agency",
+                                "World Anti-Doping Agency",
+                                "World Association of Drug Administration",
+                                "World Anti-Drug Association"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "In which year was WADA established? | WADA की स्थापना किस वर्ष हुई थी?",
+                            "options": [
+                                "1995",
+                                "1997",
+                                "1999",
+                                "2001"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "How was the amendment Bill passed in the Rajya Sabha? | राज्यसभा में संशोधन विधेयक किस प्रकार पारित हुआ?",
+                            "options": [
+                                "Secret ballot",
+                                "Voice vote",
+                                "Presidential order",
+                                "Joint sitting"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                },
+                {
+                    "id": 2,
+                    "category": "Education and Competitive Examinations",
+                    "title": "Rajya Sabha MPs Raise Concerns Over CLAT Examination Irregularities | राज्यसभा सांसदों ने CLAT परीक्षा में अनियमितताओं पर चिंता जताई",
+                    "summary": "Members of Parliament raised concerns in the Rajya Sabha regarding alleged irregularities in the Common Law Admission Test (CLAT) examination and cyberattacks. The issue was raised during Zero Hour, with concerns about examination fairness and the difficulties faced by students. The discussion highlighted the importance of transparency, cybersecurity and reliability in national-level entrance examinations. | सांसदों ने राज्यसभा में कॉमन लॉ एडमिशन टेस्ट (CLAT) परीक्षा में कथित अनियमितताओं और साइबर हमलों को लेकर चिंता जताई। यह मुद्दा शून्यकाल के दौरान उठाया गया। चर्चा में परीक्षा की निष्पक्षता, पारदर्शिता और साइबर सुरक्षा के महत्व पर जोर दिया गया।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "CLAT stands for Common Law Admission Test. | CLAT का पूरा नाम कॉमन लॉ एडमिशन टेस्ट है।",
+                        "CLAT is conducted for admission to participating National Law Universities. | CLAT का आयोजन भाग लेने वाले राष्ट्रीय विधि विश्वविद्यालयों में प्रवेश के लिए किया जाता है।",
+                        "Zero Hour is the period when MPs raise matters of public importance in Parliament. | शून्यकाल वह अवधि है जिसमें सांसद संसद में जनमहत्व के मुद्दे उठाते हैं।",
+                        "The Consortium of National Law Universities coordinates CLAT. | नेशनल लॉ यूनिवर्सिटीज का कंसोर्टियम CLAT का समन्वय करता है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "What is the full form of CLAT? | CLAT का पूरा नाम क्या है?",
+                            "options": [
+                                "Common Law Admission Test",
+                                "Central Legal Aptitude Test",
+                                "Common Learning Assessment Test",
+                                "Central Law Academic Test"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "In which House was the issue of CLAT irregularities raised? | CLAT अनियमितताओं का मुद्दा किस सदन में उठाया गया?",
+                            "options": [
+                                "Lok Sabha",
+                                "Rajya Sabha",
+                                "Vidhan Sabha",
+                                "Gram Sabha"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "During which parliamentary period was the issue raised? | यह मुद्दा संसद की किस अवधि में उठाया गया?",
+                            "options": [
+                                "Question Hour",
+                                "Zero Hour",
+                                "Budget Session only",
+                                "Adjournment"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "CLAT is primarily associated with admission to which field? | CLAT मुख्य रूप से किस क्षेत्र में प्रवेश से संबंधित है?",
+                            "options": [
+                                "Medical education",
+                                "Law education",
+                                "Engineering",
+                                "Agriculture"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "Which issue was also highlighted along with examination irregularities? | परीक्षा अनियमितताओं के साथ किस मुद्दे को भी उठाया गया?",
+                            "options": [
+                                "Cybersecurity",
+                                "Space exploration",
+                                "Agricultural exports",
+                                "Railway fares"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "id": 3,
+                    "category": "Indian Economy and Public Finance",
+                    "title": "Nirmala Sitharaman Explains Need for Additional Funds Amid Fertiliser and Natural Gas Price Rise | उर्वरक और प्राकृतिक गैस की कीमतों में वृद्धि के बीच वित्त मंत्री ने अतिरिक्त धन की आवश्यकता बताई",
+                    "summary": "Finance Minister Nirmala Sitharaman informed Parliament that rising fertiliser and natural gas prices, partly linked to the West Asia crisis, have increased the requirement for additional government funds. She stated that the government had maintained adequate supplies despite international price pressures. The issue highlights India's dependence on imported energy and fertiliser inputs and the importance of budgetary support for essential sectors. | वित्त मंत्री निर्मला सीतारमण ने संसद को बताया कि पश्चिम एशिया संकट से जुड़ी उर्वरक और प्राकृतिक गैस की बढ़ती कीमतों के कारण सरकार को अतिरिक्त धन की आवश्यकता हुई है। उन्होंने कहा कि अंतरराष्ट्रीय कीमतों के दबाव के बावजूद पर्याप्त आपूर्ति सुनिश्चित की गई। यह मुद्दा भारत की ऊर्जा और उर्वरक आयात पर निर्भरता को दर्शाता है।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "The Finance Ministry is responsible for managing the financial affairs of the Union Government. | वित्त मंत्रालय केंद्र सरकार के वित्तीय मामलों का प्रबंधन करता है।",
+                        "A subsidy is financial assistance provided by the government. | सब्सिडी सरकार द्वारा दी जाने वाली वित्तीय सहायता है।",
+                        "Natural gas is an important source of energy. | प्राकृतिक गैस ऊर्जा का एक महत्वपूर्ण स्रोत है।",
+                        "Fertilisers help improve agricultural productivity. | उर्वरक कृषि उत्पादकता बढ़ाने में मदद करते हैं।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Who explained the need for additional funds in Parliament? | संसद में अतिरिक्त धन की आवश्यकता किसने बताई?",
+                            "options": [
+                                "Piyush Goyal",
+                                "Nirmala Sitharaman",
+                                "Rajnath Singh",
+                                "Amit Shah"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "Which two commodities were highlighted due to price increases? | कीमतों में वृद्धि के कारण किन दो वस्तुओं को प्रमुखता से बताया गया?",
+                            "options": [
+                                "Gold and silver",
+                                "Fertiliser and natural gas",
+                                "Coal and iron",
+                                "Cotton and wheat"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "Which geopolitical region was linked to international price pressures? | अंतरराष्ट्रीय कीमतों के दबाव को किस भू-राजनीतिक क्षेत्र से जोड़ा गया?",
+                            "options": [
+                                "Central Asia",
+                                "West Asia",
+                                "South America",
+                                "Eastern Europe"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "Which ministry manages the Union Government's finances? | केंद्र सरकार के वित्त का प्रबंधन कौन-सा मंत्रालय करता है?",
+                            "options": [
+                                "Ministry of Home Affairs",
+                                "Ministry of Finance",
+                                "Ministry of Defence",
+                                "Ministry of Agriculture"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "What is the primary purpose of fertilisers? | उर्वरकों का मुख्य उद्देश्य क्या है?",
+                            "options": [
+                                "Improve agricultural productivity",
+                                "Generate electricity",
+                                "Produce petroleum",
+                                "Control banking rates"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "id": 4,
+                    "category": "Banking, Cybersecurity and Financial Awareness",
+                    "title": "Bank of Maharashtra Cyber Heist: Police Trace Rs 51 Crore Withdrawals Across 13 States | बैंक ऑफ महाराष्ट्र साइबर धोखाधड़ी: 13 राज्यों में 51 करोड़ रुपये की निकासी का पता चला",
+                    "summary": "Police investigating the cyberattack on Bank of Maharashtra reported that around Rs 51 crore had been withdrawn across 13 states. Investigators said cybercriminals breached the bank's internal maker-checker payment verification mechanism to process unauthorised bulk transactions. The incident highlights the importance of strong digital banking controls, transaction monitoring and cybersecurity in the financial sector. | बैंक ऑफ महाराष्ट्र पर हुए साइबर हमले की जांच कर रही पुलिस ने बताया कि 13 राज्यों में लगभग 51 करोड़ रुपये की निकासी हुई। जांचकर्ताओं के अनुसार साइबर अपराधियों ने बैंक की आंतरिक मेकर-चेकर भुगतान सत्यापन प्रणाली का दुरुपयोग करके अनधिकृत लेनदेन किए। यह घटना डिजिटल बैंकिंग सुरक्षा के महत्व को दर्शाती है।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "Bank of Maharashtra is a public sector bank headquartered in Pune. | बैंक ऑफ महाराष्ट्र का मुख्यालय पुणे में है और यह एक सार्वजनिक क्षेत्र का बैंक है।",
+                        "Cybersecurity protects computer systems and digital information from cyber threats. | साइबर सुरक्षा कंप्यूटर प्रणालियों और डिजिटल जानकारी को साइबर खतरों से बचाती है।",
+                        "RBI stands for Reserve Bank of India. | RBI का पूरा नाम भारतीय रिजर्व बैंक है।",
+                        "The maker-checker system involves separate roles for transaction initiation and verification. | मेकर-चेकर प्रणाली में लेनदेन शुरू करने और सत्यापित करने की जिम्मेदारी अलग-अलग होती है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Which bank was affected by the cyber heist? | साइबर धोखाधड़ी से कौन-सा बैंक प्रभावित हुआ?",
+                            "options": [
+                                "State Bank of India",
+                                "Bank of Maharashtra",
+                                "Punjab National Bank",
+                                "Canara Bank"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "Across how many states were Rs 51 crore withdrawals reported? | 51 करोड़ रुपये की निकासी कितने राज्यों में बताई गई?",
+                            "options": [
+                                "8",
+                                "10",
+                                "13",
+                                "15"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "Which banking mechanism was reportedly breached? | कथित रूप से बैंक की किस प्रणाली का उल्लंघन हुआ?",
+                            "options": [
+                                "Maker-checker mechanism",
+                                "ATM cash counter",
+                                "Cheque book printing",
+                                "Locker management"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Where is Bank of Maharashtra headquartered? | बैंक ऑफ महाराष्ट्र का मुख्यालय कहाँ है?",
+                            "options": [
+                                "Mumbai",
+                                "Pune",
+                                "Delhi",
+                                "Chennai"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "What is the primary purpose of cybersecurity? | साइबर सुरक्षा का मुख्य उद्देश्य क्या है?",
+                            "options": [
+                                "Increase inflation",
+                                "Protect digital systems and information",
+                                "Print currency",
+                                "Control rainfall"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                },
+                {
+                    "id": 5,
+                    "category": "Industrial Safety and Environment",
+                    "title": "Four Workers Killed After Toxic Gas Leak at Steel Factory in Durgapur | दुर्गापुर की स्टील फैक्ट्री में जहरीली गैस के रिसाव से चार श्रमिकों की मौत",
+                    "summary": "Four workers died following a toxic gas leak at a steel factory operated by Shyam Steel in Durgapur, West Bengal. The incident occurred while contract workers were cleaning residue from a gas outlet inside a pollution-control chamber. The incident raised concerns about industrial workplace safety, hazardous gas exposure and the need for strict compliance with factory safety regulations. | पश्चिम बंगाल के दुर्गापुर में श्याम स्टील की फैक्ट्री में जहरीली गैस के रिसाव के बाद चार श्रमिकों की मौत हो गई। यह घटना उस समय हुई जब ठेका कर्मचारी प्रदूषण नियंत्रण कक्ष के अंदर गैस आउटलेट से अवशेष साफ कर रहे थे। इस घटना ने औद्योगिक सुरक्षा और श्रमिकों के संरक्षण पर सवाल उठाए हैं।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "Durgapur is an industrial city in West Bengal. | दुर्गापुर पश्चिम बंगाल का एक औद्योगिक शहर है।",
+                        "Kolkata is the capital of West Bengal. | कोलकाता पश्चिम बंगाल की राजधानी है।",
+                        "The Factories Act, 1948 was enacted to regulate working conditions in factories. | कारखाना अधिनियम, 1948 कारखानों में कार्य परिस्थितियों को नियंत्रित करने के लिए बनाया गया था।",
+                        "Industrial safety aims to prevent workplace accidents and occupational hazards. | औद्योगिक सुरक्षा का उद्देश्य कार्यस्थल दुर्घटनाओं और व्यावसायिक खतरों को रोकना है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "In which city did the toxic gas leak occur? | जहरीली गैस का रिसाव किस शहर में हुआ?",
+                            "options": [
+                                "Kolkata",
+                                "Durgapur",
+                                "Asansol",
+                                "Siliguri"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "Which state is Durgapur located in? | दुर्गापुर किस राज्य में स्थित है?",
+                            "options": [
+                                "Odisha",
+                                "Jharkhand",
+                                "West Bengal",
+                                "Bihar"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "How many workers died in the reported incident? | इस घटना में कितने श्रमिकों की मौत हुई?",
+                            "options": [
+                                "Two",
+                                "Three",
+                                "Four",
+                                "Six"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "Which company operated the steel facility? | स्टील फैक्ट्री का संचालन किस कंपनी द्वारा किया जाता था?",
+                            "options": [
+                                "Tata Steel",
+                                "Shyam Steel",
+                                "SAIL",
+                                "JSW Steel"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "In which year was the Factories Act enacted? | कारखाना अधिनियम किस वर्ष लागू किया गया था?",
+                            "options": [
+                                "1935",
+                                "1948",
+                                "1956",
+                                "1972"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                },
+                {
+                    "id": 6,
+                    "category": "Internal Security and State Administration",
+                    "title": "Bihar IPS Officer Suspended Following Investigation Into Triple Murder | बिहार में तिहरे हत्याकांड की जांच के बाद IPS अधिकारी निलंबित",
+                    "summary": "An IPS officer in Bihar was suspended after a report highlighted his alleged failure to respond to official directions to report for duty. The officer was heading the Special Investigation Team (SIT) investigating a triple murder that took place on December 18. The development has raised questions about police accountability, administrative discipline and the effectiveness of criminal investigations. | बिहार में एक IPS अधिकारी को आधिकारिक निर्देशों के अनुसार ड्यूटी पर उपस्थित न होने के आरोपों के बाद निलंबित कर दिया गया। अधिकारी 18 दिसंबर को हुए तिहरे हत्याकांड की जांच कर रही विशेष जांच टीम (SIT) का नेतृत्व कर रहे थे। यह घटना पुलिस जवाबदेही और प्रशासनिक अनुशासन के महत्व को दर्शाती है।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "IPS stands for Indian Police Service. | IPS का पूरा नाम भारतीय पुलिस सेवा है।",
+                        "The Indian Police Service is an All India Service. | भारतीय पुलिस सेवा एक अखिल भारतीय सेवा है।",
+                        "SIT stands for Special Investigation Team. | SIT का पूरा नाम विशेष जांच दल है।",
+                        "The Ministry of Home Affairs is responsible for internal security at the Union level. | केंद्रीय स्तर पर आंतरिक सुरक्षा की जिम्मेदारी गृह मंत्रालय की होती है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "In which state was the IPS officer suspended? | IPS अधिकारी को किस राज्य में निलंबित किया गया?",
+                            "options": [
+                                "Uttar Pradesh",
+                                "Bihar",
+                                "Jharkhand",
+                                "Odisha"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "Which investigation was the officer heading? | अधिकारी किस मामले की जांच का नेतृत्व कर रहे थे?",
+                            "options": [
+                                "Bank fraud",
+                                "Triple murder",
+                                "Cyberattack",
+                                "Land dispute"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "On which date did the reported triple murder take place? | रिपोर्ट के अनुसार तिहरा हत्याकांड किस तारीख को हुआ?",
+                            "options": [
+                                "15 December",
+                                "18 December",
+                                "20 December",
+                                "22 December"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "What is the full form of SIT? | SIT का पूरा नाम क्या है?",
+                            "options": [
+                                "Special Investigation Team",
+                                "State Intelligence Taskforce",
+                                "Security Investigation Tribunal",
+                                "Special Internal Tribunal"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "What is the full form of IPS? | IPS का पूरा नाम क्या है?",
+                            "options": [
+                                "Indian Public Service",
+                                "Indian Police Service",
+                                "International Police System",
+                                "Indian Protection Service"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                },
+                {
+                    "id": 7,
+                    "category": "International Relations and Civil Aviation",
+                    "title": "PM Modi Meets Indian Pilot Smit Machhchar for His Courage | प्रधानमंत्री मोदी ने साहस के लिए भारतीय पायलट स्मित मच्छर से मुलाकात की",
+                    "summary": "Prime Minister Narendra Modi met Indian pilot Smit Machhchar and appreciated his courage. The pilot was reported to have intervened when his Omani co-pilot attempted to take control of a Tel Aviv-bound flight. The incident attracted attention to aviation safety, professional responsibility and the role of pilots in protecting passengers during emergencies. | प्रधानमंत्री नरेंद्र मोदी ने भारतीय पायलट स्मित मच्छर से मुलाकात की और उनके साहस की सराहना की। रिपोर्ट के अनुसार, तेल अवीव जा रही उड़ान में उनके ओमानी सह-पायलट द्वारा विमान का नियंत्रण लेने के प्रयास के दौरान उन्होंने हस्तक्षेप किया। इस घटना ने विमानन सुरक्षा और यात्रियों की सुरक्षा में पायलटों की भूमिका को चर्चा में ला दिया।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "Aviation refers to the operation and development of aircraft. | विमानन का अर्थ विमानों के संचालन और विकास से है।",
+                        "The Directorate General of Civil Aviation (DGCA) regulates civil aviation in India. | नागरिक उड्डयन महानिदेशालय (DGCA) भारत में नागरिक विमानन को नियंत्रित करता है।",
+                        "Tel Aviv is a major city in Israel. | तेल अवीव इजरायल का एक प्रमुख शहर है।",
+                        "The International Civil Aviation Organization (ICAO) was established in 1944. | अंतरराष्ट्रीय नागरिक उड्डयन संगठन (ICAO) की स्थापना 1944 में हुई थी।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Which Indian pilot was appreciated by Prime Minister Narendra Modi? | प्रधानमंत्री नरेंद्र मोदी ने किस भारतीय पायलट की सराहना की?",
+                            "options": [
+                                "Smit Machhchar",
+                                "Arjun Singh",
+                                "Rakesh Sharma",
+                                "Vikram Batra"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Which city was the flight heading towards? | विमान किस शहर की ओर जा रहा था?",
+                            "options": [
+                                "Dubai",
+                                "Tel Aviv",
+                                "London",
+                                "Muscat"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "Which country's co-pilot was involved in the reported incident? | रिपोर्ट की गई घटना में किस देश का सह-पायलट शामिल था?",
+                            "options": [
+                                "Oman",
+                                "India",
+                                "Japan",
+                                "France"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Which organisation regulates civil aviation in India? | भारत में नागरिक विमानन को कौन नियंत्रित करता है?",
+                            "options": [
+                                "RBI",
+                                "DGCA",
+                                "SEBI",
+                                "NITI Aayog"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "In which year was ICAO established? | ICAO की स्थापना किस वर्ष हुई थी?",
+                            "options": [
+                                "1939",
+                                "1944",
+                                "1950",
+                                "1962"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                },
+                {
+                    "id": 8,
+                    "category": "Mining, Industrial Regulation and Public Safety",
+                    "title": "Owner of Firm Operating Chinakuri Mine Arrested in Kolkata | चिनाकुरी खदान का संचालन करने वाली कंपनी का मालिक कोलकाता में गिरफ्तार",
+                    "summary": "The owner of Innovative Mining Projects Private Limited (IMPPL), the firm operating the Chinakuri mine in West Bengal, was arrested at Kolkata Airport. The arrest came following the December 13 mine explosion in Asansol. The incident brought attention to mining safety, regulatory compliance and accountability of companies operating industrial and mining facilities. | पश्चिम बंगाल की चिनाकुरी खदान का संचालन करने वाली कंपनी इनोवेटिव माइनिंग प्रोजेक्ट्स प्राइवेट लिमिटेड (IMPPL) के मालिक को कोलकाता हवाई अड्डे से गिरफ्तार किया गया। यह गिरफ्तारी 13 दिसंबर को आसनसोल में हुई खदान दुर्घटना के बाद हुई। इस घटना ने खनन सुरक्षा और कंपनियों की जवाबदेही को चर्चा में ला दिया।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "Chinakuri is associated with coal mining in West Bengal. | चिनाकुरी पश्चिम बंगाल में कोयला खनन से संबंधित है।",
+                        "Asansol is located in West Bengal. | आसनसोल पश्चिम बंगाल में स्थित है।",
+                        "Coal is a fossil fuel. | कोयला एक जीवाश्म ईंधन है।",
+                        "The Mines Act, 1952 provides for the safety and health of workers employed in mines. | खान अधिनियम, 1952 खदानों में कार्यरत श्रमिकों की सुरक्षा और स्वास्थ्य से संबंधित है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Where was the owner of the firm operating Chinakuri mine arrested? | चिनाकुरी खदान संचालित करने वाली कंपनी के मालिक को कहाँ गिरफ्तार किया गया?",
+                            "options": [
+                                "Delhi Airport",
+                                "Kolkata Airport",
+                                "Mumbai Airport",
+                                "Patna Airport"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "Which company was operating the Chinakuri mine? | चिनाकुरी खदान का संचालन कौन-सी कंपनी कर रही थी?",
+                            "options": [
+                                "Coal India Limited",
+                                "Innovative Mining Projects Private Limited",
+                                "Hindustan Zinc",
+                                "NMDC"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "On which date did the reported mine explosion occur? | रिपोर्ट के अनुसार खदान में विस्फोट किस तारीख को हुआ?",
+                            "options": [
+                                "10 December",
+                                "13 December",
+                                "18 December",
+                                "20 December"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "In which state is Asansol located? | आसनसोल किस राज्य में स्थित है?",
+                            "options": [
+                                "Bihar",
+                                "Odisha",
+                                "West Bengal",
+                                "Jharkhand"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "In which year was the Mines Act enacted? | खान अधिनियम किस वर्ष लागू किया गया था?",
+                            "options": [
+                                "1948",
+                                "1952",
+                                "1962",
+                                "1972"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                },
+                {
+                    "id": 9,
+                    "category": "Indian Education and History",
+                    "title": "Education Minister Highlights Need for Regional History in School Textbooks | शिक्षा मंत्री ने स्कूल की पाठ्यपुस्तकों में क्षेत्रीय इतिहास शामिल करने की आवश्यकता बताई",
+                    "summary": "Union Education Minister Pralhad Joshi highlighted that India's history is vast and that school textbooks should include a wider range of historical perspectives. He said that states and Union Territories could incorporate region-specific historical content into their textbooks. The discussion highlights the importance of regional history, cultural diversity and balanced historical education. | केंद्रीय शिक्षा मंत्री प्रह्लाद जोशी ने कहा कि भारत का इतिहास व्यापक है और स्कूल की पाठ्यपुस्तकों में विभिन्न ऐतिहासिक दृष्टिकोणों को शामिल किया जाना चाहिए। उन्होंने कहा कि राज्य और केंद्र शासित प्रदेश अपनी पाठ्यपुस्तकों में क्षेत्रीय इतिहास को शामिल कर सकते हैं। यह चर्चा क्षेत्रीय इतिहास और सांस्कृतिक विविधता के महत्व को दर्शाती है।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "The Ministry of Education is responsible for education policy at the Union level. | शिक्षा मंत्रालय केंद्र स्तर पर शिक्षा नीति के लिए जिम्मेदार है।",
+                        "India has 28 states and 8 Union Territories. | भारत में 28 राज्य और 8 केंद्र शासित प्रदेश हैं।",
+                        "NCERT stands for National Council of Educational Research and Training. | NCERT का पूरा नाम राष्ट्रीय शैक्षिक अनुसंधान और प्रशिक्षण परिषद है।",
+                        "History studies past events, societies and civilisations. | इतिहास में अतीत की घटनाओं, समाजों और सभ्यताओं का अध्ययन किया जाता है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Who highlighted the need to include regional history in textbooks? | पाठ्यपुस्तकों में क्षेत्रीय इतिहास शामिल करने की आवश्यकता किसने बताई?",
+                            "options": [
+                                "Dharmendra Pradhan",
+                                "Pralhad Joshi",
+                                "Piyush Goyal",
+                                "Amit Shah"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "Which educational material was discussed in the news? | समाचार में किस शैक्षिक सामग्री पर चर्चा हुई?",
+                            "options": [
+                                "School textbooks",
+                                "University examination papers",
+                                "Sports manuals",
+                                "Banking reports"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "How many states are there in India? | भारत में कितने राज्य हैं?",
+                            "options": [
+                                "27",
+                                "28",
+                                "29",
+                                "30"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "How many Union Territories are there in India? | भारत में कितने केंद्र शासित प्रदेश हैं?",
+                            "options": [
+                                "6",
+                                "7",
+                                "8",
+                                "9"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "What is the full form of NCERT? | NCERT का पूरा नाम क्या है?",
+                            "options": [
+                                "National Council of Educational Research and Training",
+                                "National Committee of Education and Research Technology",
+                                "National Centre for Educational Resources and Training",
+                                "National Council of Examination and Research Teaching"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "id": 10,
+                    "category": "Energy, Environment and Public Safety",
+                    "title": "Nine Workers Die in Odisha; Initial Probe Points to Generator Use Overnight | ओडिशा में नौ श्रमिकों की मौत, शुरुआती जांच में रातभर जनरेटर चलने की बात सामने आई",
+                    "summary": "Nine workers died in Odisha in an incident that is being investigated by authorities. Initial findings suggested that the workers had switched on a generator after a power outage and kept it running overnight inside a locked room. The incident highlights the importance of workplace safety, proper ventilation and awareness about the risks associated with generator use in enclosed spaces. | ओडिशा में एक घटना में नौ श्रमिकों की मौत हो गई। प्रारंभिक जांच के अनुसार, बिजली आपूर्ति बाधित होने के बाद श्रमिकों ने जनरेटर चालू किया और उसे रातभर बंद कमरे में चलने दिया। यह घटना कार्यस्थल सुरक्षा, उचित वेंटिलेशन और जनरेटर के सुरक्षित उपयोग के महत्व को दर्शाती है।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "Odisha is located on the eastern coast of India. | ओडिशा भारत के पूर्वी तट पर स्थित है।",
+                        "Bhubaneswar is the capital of Odisha. | भुवनेश्वर ओडिशा की राजधानी है।",
+                        "A generator converts mechanical energy into electrical energy. | जनरेटर यांत्रिक ऊर्जा को विद्युत ऊर्जा में परिवर्तित करता है।",
+                        "Workplace safety regulations aim to protect employees from occupational hazards. | कार्यस्थल सुरक्षा नियमों का उद्देश्य कर्मचारियों को व्यावसायिक खतरों से बचाना है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "In which state did the reported incident involving nine workers occur? | नौ श्रमिकों से जुड़ी घटना किस राज्य में हुई?",
+                            "options": [
+                                "Bihar",
+                                "Odisha",
+                                "Jharkhand",
+                                "Chhattisgarh"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "How many workers died in the reported incident? | रिपोर्ट की गई घटना में कितने श्रमिकों की मौत हुई?",
+                            "options": [
+                                "Five",
+                                "Seven",
+                                "Nine",
+                                "Eleven"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "What equipment was reportedly used after the power outage? | बिजली आपूर्ति बाधित होने के बाद किस उपकरण का उपयोग किया गया?",
+                            "options": [
+                                "Transformer",
+                                "Generator",
+                                "Solar panel",
+                                "Electric motor"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "What is the capital of Odisha? | ओडिशा की राजधानी क्या है?",
+                            "options": [
+                                "Cuttack",
+                                "Puri",
+                                "Bhubaneswar",
+                                "Rourkela"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "What does a generator convert into electrical energy? | जनरेटर किस ऊर्जा को विद्युत ऊर्जा में परिवर्तित करता है?",
+                            "options": [
+                                "Chemical energy",
+                                "Mechanical energy",
+                                "Nuclear energy",
+                                "Sound energy"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                }
+            ]
         }
     ]
 }
