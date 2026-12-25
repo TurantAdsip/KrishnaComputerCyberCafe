@@ -16030,6 +16030,674 @@
                     ]
                 }
             ]
+        },
+            {
+            "id": "2026-12-25",
+            "date": "25 December 2026",
+            "totalNews": 10,
+            "description": "Daily Current Affairs for 25 December 2026 from The Indian Express for UPSC, SSC, Banking, Railway, Defence and other competitive examinations.",
+            "news": [
+                {
+                    "id": 1,
+                    "category": "Indian Economy and GST Reforms",
+                    "title": "Lok Sabha Passes Three GST Amendment Bills | लोकसभा ने तीन GST संशोधन विधेयक पारित किए",
+                    "summary": "The Lok Sabha passed three GST amendment Bills aimed at simplifying tax administration, reducing litigation and providing relief to businesses. The proposed changes include removing GST officers' arrest powers, increasing the criminal prosecution threshold from Rs 1 crore to Rs 5 crore and decriminalising certain offences. The Bills were passed by voice vote and will be considered by the Rajya Sabha. The proposed changes are scheduled for implementation from April 1, 2027, subject to the legislative process. | लोकसभा ने कर प्रशासन को सरल बनाने, मुकदमेबाजी कम करने और व्यवसायों को राहत देने के उद्देश्य से तीन GST संशोधन विधेयक पारित किए। प्रस्तावित बदलावों में GST अधिकारियों की गिरफ्तारी की शक्तियां हटाना, आपराधिक अभियोजन की सीमा 1 करोड़ रुपये से बढ़ाकर 5 करोड़ रुपये करना और कुछ अपराधों को अपराध की श्रेणी से बाहर करना शामिल है। विधेयक ध्वनि मत से पारित हुए और अब राज्यसभा में विचार के लिए जाएंगे। प्रस्तावित बदलाव 1 अप्रैल 2027 से लागू होने के लिए निर्धारित हैं।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "GST stands for Goods and Services Tax. | GST का पूरा नाम वस्तु एवं सेवा कर है।",
+                        "GST was introduced in India on 1 July 2017. | भारत में GST 1 जुलाई 2017 को लागू किया गया था।",
+                        "The GST Council is constituted under Article 279A of the Indian Constitution. | GST परिषद का गठन भारतीय संविधान के अनुच्छेद 279A के तहत किया गया है।",
+                        "The GST Council is chaired by the Union Finance Minister. | GST परिषद की अध्यक्षता केंद्रीय वित्त मंत्री करते हैं।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Which House passed the three GST Amendment Bills? | तीन GST संशोधन विधेयक किस सदन ने पारित किए?",
+                            "options": [
+                                "Rajya Sabha",
+                                "Lok Sabha",
+                                "State Assembly",
+                                "NITI Aayog"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "Who presented the GST amendment proposals in Parliament? | संसद में GST संशोधन प्रस्ताव किसने प्रस्तुत किए?",
+                            "options": [
+                                "Amit Shah",
+                                "Piyush Goyal",
+                                "Nirmala Sitharaman",
+                                "Rajnath Singh"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "What is the proposed new criminal prosecution threshold under the GST amendments? | GST संशोधनों के तहत आपराधिक अभियोजन की प्रस्तावित नई सीमा कितनी है?",
+                            "options": [
+                                "Rs 1 crore",
+                                "Rs 2 crore",
+                                "Rs 5 crore",
+                                "Rs 10 crore"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "Under which Article is the GST Council constituted? | GST परिषद का गठन किस अनुच्छेद के तहत किया गया है?",
+                            "options": [
+                                "Article 280",
+                                "Article 279A",
+                                "Article 324",
+                                "Article 356"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "On which date was GST introduced in India? | भारत में GST किस तारीख को लागू किया गया था?",
+                            "options": [
+                                "1 April 2016",
+                                "1 July 2017",
+                                "1 January 2018",
+                                "1 April 2019"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                },
+                {
+                    "id": 2,
+                    "category": "Rural Development and Employment",
+                    "title": "Centre Approves Additional 50 Days of Employment Under VB-G RAM G | केंद्र ने VB-G RAM G के तहत अतिरिक्त 50 दिनों के रोजगार को मंजूरी दी",
+                    "summary": "The Central Government approved an additional 50 days of guaranteed employment for rural households in drought-affected areas of five states under the Viksit Bharat–G RAM G programme. The states are Karnataka, Andhra Pradesh, Rajasthan, Telangana and Maharashtra. This will increase the total guaranteed employment from 125 days to 175 days during the financial year 2026-27 in the notified drought-affected areas. The initiative aims to strengthen rural livelihoods and provide additional income support to drought-affected families. | केंद्र सरकार ने Viksit Bharat–G RAM G कार्यक्रम के तहत पांच राज्यों के सूखा प्रभावित क्षेत्रों में ग्रामीण परिवारों के लिए अतिरिक्त 50 दिनों के रोजगार को मंजूरी दी। इन राज्यों में कर्नाटक, आंध्र प्रदेश, राजस्थान, तेलंगाना और महाराष्ट्र शामिल हैं। इससे वित्त वर्ष 2026-27 में अधिसूचित सूखा प्रभावित क्षेत्रों में कुल गारंटीकृत रोजगार 125 दिनों से बढ़कर 175 दिन हो जाएगा। इस पहल का उद्देश्य ग्रामीण आजीविका को मजबूत करना और प्रभावित परिवारों को अतिरिक्त आय सहायता देना है।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "Rural development is administered by the Ministry of Rural Development. | ग्रामीण विकास का प्रशासन ग्रामीण विकास मंत्रालय द्वारा किया जाता है।",
+                        "Karnataka, Andhra Pradesh, Rajasthan, Telangana and Maharashtra are the five states covered in this announcement. | इस घोषणा में कर्नाटक, आंध्र प्रदेश, राजस्थान, तेलंगाना और महाराष्ट्र पांच राज्य शामिल हैं।",
+                        "A financial year in India runs from 1 April to 31 March. | भारत में वित्त वर्ष 1 अप्रैल से 31 मार्च तक होता है।",
+                        "Rural employment programmes aim to improve livelihood security in villages. | ग्रामीण रोजगार कार्यक्रमों का उद्देश्य गांवों में आजीविका सुरक्षा बढ़ाना है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "How many additional days of employment were approved? | कितने अतिरिक्त दिनों के रोजगार को मंजूरी दी गई?",
+                            "options": [
+                                "25 days",
+                                "30 days",
+                                "50 days",
+                                "75 days"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "How many total employment days will be available after the additional approval? | अतिरिक्त मंजूरी के बाद कुल कितने दिनों का रोजगार उपलब्ध होगा?",
+                            "options": [
+                                "100 days",
+                                "125 days",
+                                "150 days",
+                                "175 days"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "question": "How many states are covered under this announcement? | इस घोषणा के तहत कितने राज्य शामिल हैं?",
+                            "options": [
+                                "Three",
+                                "Four",
+                                "Five",
+                                "Seven"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "Which ministry approved the additional employment proposal? | अतिरिक्त रोजगार प्रस्ताव को किस मंत्रालय ने मंजूरी दी?",
+                            "options": [
+                                "Ministry of Finance",
+                                "Ministry of Rural Development",
+                                "Ministry of Education",
+                                "Ministry of Defence"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "Which of the following states is included in the announcement? | निम्नलिखित में से कौन-सा राज्य इस घोषणा में शामिल है?",
+                            "options": [
+                                "Punjab",
+                                "Bihar",
+                                "Rajasthan",
+                                "Kerala"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                },
+                {
+                    "id": 3,
+                    "category": "International Relations and Migration Policy",
+                    "title": "India Signs 34 Migration and Mobility Pacts with 30 Countries | भारत ने 30 देशों के साथ 34 प्रवासन और गतिशीलता समझौते किए",
+                    "summary": "External Affairs Minister S. Jaishankar informed the Rajya Sabha that India has signed 34 migration and mobility agreements or Memorandums of Understanding with 30 countries. These agreements aim to facilitate education, employment opportunities and safe migration for Indian citizens. The agreements include arrangements with countries such as the United Kingdom, Germany and Japan. The government also highlighted the importance of protecting Indian students and professionals working abroad and ensuring fair visa opportunities. | विदेश मंत्री एस. जयशंकर ने राज्यसभा को बताया कि भारत ने 30 देशों के साथ 34 प्रवासन और गतिशीलता समझौते या समझौता ज्ञापन किए हैं। इन समझौतों का उद्देश्य भारतीय नागरिकों के लिए शिक्षा, रोजगार के अवसर और सुरक्षित प्रवासन को बढ़ावा देना है। इनमें यूनाइटेड किंगडम, जर्मनी और जापान जैसे देशों के साथ समझौते शामिल हैं। सरकार ने विदेश में कार्यरत भारतीय छात्रों और पेशेवरों की सुरक्षा तथा उचित वीजा अवसरों के महत्व पर भी जोर दिया।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "S. Jaishankar is India's External Affairs Minister. | एस. जयशंकर भारत के विदेश मंत्री हैं।",
+                        "The Ministry of External Affairs handles India's foreign relations. | विदेश मंत्रालय भारत के विदेशी संबंधों का संचालन करता है।",
+                        "A Memorandum of Understanding is commonly abbreviated as MoU. | समझौता ज्ञापन को सामान्यतः MoU कहा जाता है।",
+                        "The Rajya Sabha is the Upper House of the Indian Parliament. | राज्यसभा भारतीय संसद का उच्च सदन है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "How many migration and mobility agreements has India signed according to the report? | रिपोर्ट के अनुसार भारत ने कितने प्रवासन और गतिशीलता समझौते किए हैं?",
+                            "options": [
+                                "20",
+                                "24",
+                                "30",
+                                "34"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "question": "With how many countries has India signed these agreements? | भारत ने ये समझौते कितने देशों के साथ किए हैं?",
+                            "options": [
+                                "20",
+                                "25",
+                                "30",
+                                "35"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "Who informed the Rajya Sabha about these agreements? | इन समझौतों के बारे में राज्यसभा को किसने जानकारी दी?",
+                            "options": [
+                                "Amit Shah",
+                                "S. Jaishankar",
+                                "Nirmala Sitharaman",
+                                "Piyush Goyal"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "Which ministry handles India's foreign relations? | भारत के विदेशी संबंधों का संचालन कौन-सा मंत्रालय करता है?",
+                            "options": [
+                                "Ministry of Home Affairs",
+                                "Ministry of External Affairs",
+                                "Ministry of Finance",
+                                "Ministry of Commerce"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "What is the full form of MoU? | MoU का पूरा नाम क्या है?",
+                            "options": [
+                                "Memorandum of Understanding",
+                                "Ministry of Union",
+                                "Management of Universities",
+                                "Movement of Units"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "id": 4,
+                    "category": "Artificial Intelligence and Cybersecurity",
+                    "title": "Government Seeks Views on AI Models and Encryption Safeguards | सरकार ने AI मॉडल और एन्क्रिप्शन सुरक्षा पर सुझाव मांगे",
+                    "summary": "The Indian Government has invited stakeholders to provide their views on issues related to cyber-capable Artificial Intelligence models and safeguards for encryption. The government has posed 26 questions to stakeholders to assess whether India needs a dedicated law for Artificial Intelligence. The consultation highlights the need to balance technological innovation, cybersecurity, data protection and digital privacy. It also brings attention to the challenges of regulating advanced AI technologies while protecting encrypted communications. | भारत सरकार ने साइबर क्षमता वाले आर्टिफिशियल इंटेलिजेंस मॉडल और एन्क्रिप्शन सुरक्षा से जुड़े मुद्दों पर हितधारकों से सुझाव मांगे हैं। सरकार ने यह आकलन करने के लिए हितधारकों के सामने 26 प्रश्न रखे हैं कि क्या भारत को आर्टिफिशियल इंटेलिजेंस के लिए एक अलग कानून की आवश्यकता है। यह परामर्श तकनीकी नवाचार, साइबर सुरक्षा, डेटा संरक्षण और डिजिटल गोपनीयता के बीच संतुलन की आवश्यकता को दर्शाता है।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "AI stands for Artificial Intelligence. | AI का पूरा नाम आर्टिफिशियल इंटेलिजेंस है।",
+                        "Cybersecurity protects digital systems, networks and information. | साइबर सुरक्षा डिजिटल सिस्टम, नेटवर्क और जानकारी की रक्षा करती है।",
+                        "Encryption converts readable information into coded information. | एन्क्रिप्शन पढ़ी जा सकने वाली जानकारी को कोडेड जानकारी में बदलता है।",
+                        "Data privacy concerns the proper handling and protection of personal information. | डेटा गोपनीयता व्यक्तिगत जानकारी के उचित प्रबंधन और सुरक्षा से संबंधित है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "How many questions has the government posed to stakeholders? | सरकार ने हितधारकों के सामने कितने प्रश्न रखे हैं?",
+                            "options": [
+                                "10",
+                                "15",
+                                "26",
+                                "40"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "Which technology is the main focus of the government consultation? | सरकारी परामर्श का मुख्य केंद्र कौन-सी तकनीक है?",
+                            "options": [
+                                "Artificial Intelligence",
+                                "Biotechnology",
+                                "Nuclear Energy",
+                                "Satellite Navigation"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "What is the full form of AI? | AI का पूरा नाम क्या है?",
+                            "options": [
+                                "Automated Information",
+                                "Artificial Intelligence",
+                                "Advanced Internet",
+                                "Artificial Integration"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "What does encryption primarily help protect? | एन्क्रिप्शन मुख्य रूप से किसकी सुरक्षा में मदद करता है?",
+                            "options": [
+                                "Digital information",
+                                "Agricultural land",
+                                "Road transport",
+                                "Physical buildings"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "What is the government assessing through this consultation? | इस परामर्श के माध्यम से सरकार किसका आकलन कर रही है?",
+                            "options": [
+                                "A new railway policy",
+                                "A dedicated AI law",
+                                "A new banking currency",
+                                "A national sports policy"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                },
+                {
+                    "id": 5,
+                    "category": "Infrastructure and Hydropower",
+                    "title": "Government Explores Backup Options for Siang Dam Project | सरकार ने सियांग बांध परियोजना के वैकल्पिक विकल्पों पर विचार किया",
+                    "summary": "The government is exploring alternative options for the proposed 11,200 MW Siang Upper Multipurpose Project in Arunachal Pradesh amid protests by local communities. The proposed project has faced concerns regarding displacement, environmental impact and local consent. A pre-feasibility and geological assessment is expected to take around six to eight months. Depending on the findings, the government may consider changing the project design or shifting it to another location. The project is also being discussed in the context of hydropower generation and water management. | स्थानीय समुदायों के विरोध के बीच सरकार अरुणाचल प्रदेश में प्रस्तावित 11,200 मेगावाट की सियांग अपर मल्टीपर्पज परियोजना के वैकल्पिक विकल्पों पर विचार कर रही है। इस परियोजना को लेकर विस्थापन, पर्यावरणीय प्रभाव और स्थानीय सहमति से संबंधित चिंताएं सामने आई हैं। प्रारंभिक व्यवहार्यता और भूवैज्ञानिक अध्ययन में लगभग छह से आठ महीने लगने की संभावना है। अध्ययन के निष्कर्षों के आधार पर सरकार परियोजना की रूपरेखा बदलने या इसे किसी अन्य स्थान पर स्थानांतरित करने पर विचार कर सकती है।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "The Siang River is located in Arunachal Pradesh. | सियांग नदी अरुणाचल प्रदेश में स्थित है।",
+                        "Hydropower generates electricity using the energy of flowing water. | जलविद्युत बहते पानी की ऊर्जा से बिजली उत्पन्न करती है।",
+                        "NHPC stands for National Hydroelectric Power Corporation. | NHPC का पूरा नाम नेशनल हाइड्रोइलेक्ट्रिक पावर कॉर्पोरेशन है।",
+                        "A pre-feasibility study evaluates the preliminary viability of a project. | प्रारंभिक व्यवहार्यता अध्ययन किसी परियोजना की शुरुआती संभावनाओं का आकलन करता है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "In which state is the Siang Upper Multipurpose Project proposed? | सियांग अपर मल्टीपर्पज परियोजना किस राज्य में प्रस्तावित है?",
+                            "options": [
+                                "Assam",
+                                "Arunachal Pradesh",
+                                "Sikkim",
+                                "Meghalaya"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "What is the proposed capacity of the Siang project? | सियांग परियोजना की प्रस्तावित क्षमता कितनी है?",
+                            "options": [
+                                "5,000 MW",
+                                "7,500 MW",
+                                "11,200 MW",
+                                "15,000 MW"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "How long is the proposed study expected to take? | प्रस्तावित अध्ययन में कितना समय लगने की संभावना है?",
+                            "options": [
+                                "One to two months",
+                                "Three to four months",
+                                "Six to eight months",
+                                "Two years"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "Which type of energy is associated with the project? | यह परियोजना किस प्रकार की ऊर्जा से संबंधित है?",
+                            "options": [
+                                "Solar energy",
+                                "Hydropower",
+                                "Wind energy",
+                                "Geothermal energy"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "What does NHPC stand for? | NHPC का पूरा नाम क्या है?",
+                            "options": [
+                                "National Hydroelectric Power Corporation",
+                                "National Highway Planning Council",
+                                "National Hydro Protection Committee",
+                                "National Human Power Corporation"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "id": 6,
+                    "category": "Civil Aviation and Infrastructure",
+                    "title": "Navi Mumbai Airport Records 4.7 Million Passengers in First Year | नवी मुंबई एयरपोर्ट ने पहले वर्ष में 47 लाख यात्रियों का रिकॉर्ड दर्ज किया",
+                    "summary": "Navi Mumbai International Airport recorded approximately 4.7 million passengers during its first year of operations. The airport also handled 44,947 metric tonnes of cargo and added 14 new international routes. Despite the growth in passenger traffic, last-mile connectivity and cargo movement continue to remain important challenges. The development highlights the growing role of aviation infrastructure in improving regional connectivity and supporting economic activity. | नवी मुंबई अंतरराष्ट्रीय हवाई अड्डे ने संचालन के पहले वर्ष में लगभग 47 लाख यात्रियों को सेवा प्रदान की। हवाई अड्डे ने 44,947 मीट्रिक टन माल का परिवहन भी किया और 14 नए अंतरराष्ट्रीय मार्ग जोड़े। यात्रियों की संख्या में वृद्धि के बावजूद अंतिम छोर तक परिवहन सुविधा और माल ढुलाई की चुनौतियां बनी हुई हैं। यह विकास क्षेत्रीय कनेक्टिविटी और आर्थिक गतिविधियों को बढ़ावा देने में विमानन बुनियादी ढांचे की भूमिका को दर्शाता है।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "Navi Mumbai is located in Maharashtra. | नवी मुंबई महाराष्ट्र में स्थित है।",
+                        "DGCA stands for Directorate General of Civil Aviation. | DGCA का पूरा नाम नागरिक उड्डयन महानिदेशालय है।",
+                        "ICAO stands for International Civil Aviation Organization. | ICAO का पूरा नाम अंतरराष्ट्रीय नागरिक उड्डयन संगठन है।",
+                        "Cargo refers to goods transported by air, sea, rail or road. | कार्गो का अर्थ हवाई, समुद्री, रेल या सड़क मार्ग से भेजा जाने वाला माल है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "How many passengers did Navi Mumbai International Airport record in its first year? | नवी मुंबई अंतरराष्ट्रीय हवाई अड्डे ने पहले वर्ष में कितने यात्रियों को सेवा दी?",
+                            "options": [
+                                "2.5 million",
+                                "3.2 million",
+                                "4.7 million",
+                                "6.5 million"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "How much cargo did the airport handle during the reported period? | रिपोर्ट की गई अवधि में हवाई अड्डे ने कितना कार्गो संभाला?",
+                            "options": [
+                                "20,000 MT",
+                                "30,500 MT",
+                                "44,947 MT",
+                                "60,000 MT"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "How many new international routes were added? | कितने नए अंतरराष्ट्रीय मार्ग जोड़े गए?",
+                            "options": [
+                                "5",
+                                "10",
+                                "14",
+                                "20"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "In which state is Navi Mumbai located? | नवी मुंबई किस राज्य में स्थित है?",
+                            "options": [
+                                "Gujarat",
+                                "Maharashtra",
+                                "Goa",
+                                "Karnataka"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "Which organisation regulates civil aviation in India? | भारत में नागरिक विमानन को कौन-सा संगठन नियंत्रित करता है?",
+                            "options": [
+                                "RBI",
+                                "SEBI",
+                                "DGCA",
+                                "NITI Aayog"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                },
+                {
+                    "id": 7,
+                    "category": "Indian Polity and Constitutional Representation",
+                    "title": "Centre Notifies Goa's Scheduled Tribe Population Figures | केंद्र ने गोवा की अनुसूचित जनजाति जनसंख्या के आंकड़े अधिसूचित किए",
+                    "summary": "The Central Government notified Goa's Scheduled Tribe population figures based on the 2001 Census. The notified population is 1,33,156, representing approximately 9.9 per cent of the state's total population recorded in that Census. The notification is intended to facilitate the readjustment of Scheduled Tribe representation in Goa's Assembly constituencies ahead of the 2027 Assembly elections. The development is significant for electoral representation and the constitutional framework concerning Scheduled Tribes. | केंद्र सरकार ने 2001 की जनगणना के आधार पर गोवा की अनुसूचित जनजाति जनसंख्या के आंकड़ों को अधिसूचित किया। अधिसूचित जनसंख्या 1,33,156 है, जो उस जनगणना में दर्ज राज्य की कुल जनसंख्या का लगभग 9.9 प्रतिशत है। इस अधिसूचना का उद्देश्य 2027 के विधानसभा चुनावों से पहले गोवा के विधानसभा निर्वाचन क्षेत्रों में अनुसूचित जनजातियों के प्रतिनिधित्व का पुनर्समायोजन करना है। यह विकास चुनावी प्रतिनिधित्व और अनुसूचित जनजातियों से संबंधित संवैधानिक व्यवस्था के लिए महत्वपूर्ण है।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "Goa became a state of India on 30 May 1987. | गोवा 30 मई 1987 को भारत का राज्य बना।",
+                        "Panaji is the capital of Goa. | पणजी गोवा की राजधानी है।",
+                        "Article 342 deals with the specification of Scheduled Tribes. | अनुच्छेद 342 अनुसूचित जनजातियों के विनिर्देशन से संबंधित है।",
+                        "The Election Commission of India is a constitutional body under Article 324. | भारत निर्वाचन आयोग अनुच्छेद 324 के तहत एक संवैधानिक निकाय है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Which state's Scheduled Tribe population figures were notified by the Centre? | केंद्र ने किस राज्य की अनुसूचित जनजाति जनसंख्या के आंकड़े अधिसूचित किए?",
+                            "options": [
+                                "Sikkim",
+                                "Goa",
+                                "Tripura",
+                                "Manipur"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "Which Census was used for the notified population figures? | अधिसूचित जनसंख्या के आंकड़ों के लिए किस जनगणना का उपयोग किया गया?",
+                            "options": [
+                                "1991 Census",
+                                "2001 Census",
+                                "2011 Census",
+                                "2021 Census"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "What was the notified Scheduled Tribe population of Goa? | गोवा की अधिसूचित अनुसूचित जनजाति जनसंख्या कितनी थी?",
+                            "options": [
+                                "1,00,000",
+                                "1,20,500",
+                                "1,33,156",
+                                "1,50,000"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "Which Article of the Constitution deals with Scheduled Tribes? | संविधान का कौन-सा अनुच्छेद अनुसूचित जनजातियों से संबंधित है?",
+                            "options": [
+                                "Article 324",
+                                "Article 342",
+                                "Article 356",
+                                "Article 370"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "What is the capital of Goa? | गोवा की राजधानी क्या है?",
+                            "options": [
+                                "Margao",
+                                "Panaji",
+                                "Vasco da Gama",
+                                "Mapusa"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                },
+                {
+                    "id": 8,
+                    "category": "Social Justice and Parliamentary Bills",
+                    "title": "Rajya Sabha Takes Up Private Bill for 45-Day Paid Elderly Care Leave | राज्यसभा में 45 दिन के सवैतनिक बुजुर्ग देखभाल अवकाश संबंधी निजी विधेयक पेश",
+                    "summary": "A private member's Bill titled the Sacred Bond (Parent Care Leave) Bill, 2026 was introduced in the Rajya Sabha by BJP MP Sumitra Balmik. The proposed Bill seeks to provide 45 days of paid leave for elderly care responsibilities. The proposal highlights the challenges associated with India's ageing population and the need for policies supporting family-based elderly care. The Bill was taken up for consideration and should not be treated as an enacted law. | भाजपा सांसद सुमित्रा बाल्मिक ने राज्यसभा में Sacred Bond (Parent Care Leave) Bill, 2026 नामक एक निजी सदस्य विधेयक पेश किया। प्रस्तावित विधेयक का उद्देश्य बुजुर्गों की देखभाल की जिम्मेदारियों के लिए 45 दिनों का सवैतनिक अवकाश प्रदान करना है। यह प्रस्ताव भारत की बढ़ती वृद्ध आबादी और परिवार आधारित बुजुर्ग देखभाल को समर्थन देने वाली नीतियों की आवश्यकता को दर्शाता है। यह विधेयक विचार के लिए प्रस्तुत किया गया था, इसे लागू कानून नहीं समझना चाहिए।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "A private member's Bill is introduced by a Member of Parliament who is not a minister. | निजी सदस्य विधेयक ऐसा विधेयक है जिसे कोई गैर-मंत्री सांसद प्रस्तुत करता है।",
+                        "The Rajya Sabha is also known as the Council of States. | राज्यसभा को राज्यों की परिषद भी कहा जाता है।",
+                        "The Lok Sabha is the Lower House of Parliament. | लोकसभा संसद का निम्न सदन है।",
+                        "The ageing population refers to an increasing proportion of elderly people in a population. | वृद्ध होती जनसंख्या का अर्थ आबादी में बुजुर्ग लोगों के अनुपात में वृद्धि है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "What is the proposed duration of paid elderly care leave under the Bill? | विधेयक के तहत प्रस्तावित सवैतनिक बुजुर्ग देखभाल अवकाश कितने दिनों का है?",
+                            "options": [
+                                "15 days",
+                                "30 days",
+                                "45 days",
+                                "60 days"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "In which House was the private member's Bill introduced? | निजी सदस्य विधेयक किस सदन में पेश किया गया?",
+                            "options": [
+                                "Lok Sabha",
+                                "Rajya Sabha",
+                                "State Assembly",
+                                "Legislative Council"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "Who introduced the Sacred Bond (Parent Care Leave) Bill, 2026? | Sacred Bond (Parent Care Leave) Bill, 2026 किसने पेश किया?",
+                            "options": [
+                                "Nirmala Sitharaman",
+                                "Sumitra Balmik",
+                                "Droupadi Murmu",
+                                "Smriti Irani"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "What is another name for the Rajya Sabha? | राज्यसभा का दूसरा नाम क्या है?",
+                            "options": [
+                                "House of the People",
+                                "Council of States",
+                                "People's Council",
+                                "National Assembly"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "What is a private member's Bill? | निजी सदस्य विधेयक क्या होता है?",
+                            "options": [
+                                "A Bill introduced by a non-minister MP",
+                                "A Bill introduced only by the President",
+                                "A Bill introduced by the Supreme Court",
+                                "A Bill introduced by a Governor"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "id": 9,
+                    "category": "Environment, Geography and Regional Development",
+                    "title": "Lakshadweep Construction Curbs Raise Concerns Over Supply Costs | लक्षद्वीप में निर्माण प्रतिबंधों से आवश्यक वस्तुओं की आपूर्ति महंगी होने की चिंता",
+                    "summary": "Restrictions on construction materials in Lakshadweep have affected the economics of cargo transportation and increased concerns about the cost of daily supplies. The introduction of a new planning regulation has also raised concerns among residents about land ownership and development. The issue highlights the challenges faced by island regions that depend heavily on mainland supplies for construction materials and essential commodities. | लक्षद्वीप में निर्माण सामग्री पर लगाए गए प्रतिबंधों ने माल परिवहन की लागत और दैनिक आवश्यक वस्तुओं की कीमतों को लेकर चिंताएं बढ़ा दी हैं। नए नियोजन नियमों ने भूमि स्वामित्व और विकास को लेकर भी स्थानीय निवासियों की चिंताएं बढ़ाई हैं। यह मुद्दा द्वीपीय क्षेत्रों की उन चुनौतियों को दर्शाता है जो निर्माण सामग्री और आवश्यक वस्तुओं के लिए मुख्य भूमि पर निर्भर रहते हैं।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "Lakshadweep is a Union Territory of India. | लक्षद्वीप भारत का एक केंद्र शासित प्रदेश है।",
+                        "Lakshadweep is located in the Arabian Sea. | लक्षद्वीप अरब सागर में स्थित है।",
+                        "Kavaratti is the capital of Lakshadweep. | कवरत्ती लक्षद्वीप की राजधानी है।",
+                        "Lakshadweep is an archipelago consisting of coral islands. | लक्षद्वीप प्रवाल द्वीपों का एक समूह है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Lakshadweep is located in which sea? | लक्षद्वीप किस सागर में स्थित है?",
+                            "options": [
+                                "Bay of Bengal",
+                                "Arabian Sea",
+                                "Red Sea",
+                                "Andaman Sea"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "What is the capital of Lakshadweep? | लक्षद्वीप की राजधानी क्या है?",
+                            "options": [
+                                "Agatti",
+                                "Kavaratti",
+                                "Minicoy",
+                                "Amini"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "Lakshadweep is which type of administrative unit? | लक्षद्वीप किस प्रकार की प्रशासनिक इकाई है?",
+                            "options": [
+                                "State",
+                                "Union Territory",
+                                "Autonomous State",
+                                "District of Kerala"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "What type of islands are associated with Lakshadweep? | लक्षद्वीप किस प्रकार के द्वीपों से संबंधित है?",
+                            "options": [
+                                "Volcanic islands",
+                                "Coral islands",
+                                "River islands",
+                                "Continental islands"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "Which issue was highlighted in the Lakshadweep report? | लक्षद्वीप की रिपोर्ट में किस मुद्दे को प्रमुखता दी गई?",
+                            "options": [
+                                "Construction material restrictions",
+                                "Metro rail expansion",
+                                "Coal mining",
+                                "Desertification"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "id": 10,
+                    "category": "India-Nepal Relations and Diplomacy",
+                    "title": "PM Modi Reaffirms Commitment to Strengthen India-Nepal Friendship | प्रधानमंत्री मोदी ने भारत-नेपाल मित्रता मजबूत करने की प्रतिबद्धता दोहराई",
+                    "summary": "Prime Minister Narendra Modi held a telephone conversation with Nepal's Prime Minister and reaffirmed India's commitment to taking bilateral friendship to new heights. According to the Nepal Prime Minister's Office, both leaders discussed the effective implementation of decisions and agreements reached during the Nepal Prime Minister's recent state visit to India. The conversation highlighted the importance of diplomatic engagement, regional cooperation and strong relations between the neighbouring countries. | प्रधानमंत्री नरेंद्र मोदी ने नेपाल के प्रधानमंत्री से टेलीफोन पर बातचीत की और भारत-नेपाल मित्रता को नई ऊंचाइयों तक ले जाने की प्रतिबद्धता दोहराई। नेपाल के प्रधानमंत्री कार्यालय के अनुसार, दोनों नेताओं ने नेपाल के प्रधानमंत्री की हालिया भारत यात्रा के दौरान हुए निर्णयों और समझौतों के प्रभावी क्रियान्वयन पर चर्चा की। इस बातचीत ने कूटनीतिक संवाद, क्षेत्रीय सहयोग और पड़ोसी देशों के बीच मजबूत संबंधों के महत्व को उजागर किया।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "Nepal is a landlocked country in South Asia. | नेपाल दक्षिण एशिया का एक स्थलरुद्ध देश है।",
+                        "Kathmandu is the capital of Nepal. | काठमांडू नेपाल की राजधानी है।",
+                        "India and Nepal share an open border. | भारत और नेपाल के बीच खुली सीमा है।",
+                        "The Ministry of External Affairs manages India's diplomatic relations. | विदेश मंत्रालय भारत के कूटनीतिक संबंधों का प्रबंधन करता है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Which country's Prime Minister held a telephone conversation with Narendra Modi? | नरेंद्र मोदी ने किस देश के प्रधानमंत्री से टेलीफोन पर बातचीत की?",
+                            "options": [
+                                "Bhutan",
+                                "Nepal",
+                                "Bangladesh",
+                                "Sri Lanka"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "Who is the Prime Minister of India mentioned in the report? | रिपोर्ट में भारत के किस प्रधानमंत्री का उल्लेख किया गया है?",
+                            "options": [
+                                "Amit Shah",
+                                "Narendra Modi",
+                                "S. Jaishankar",
+                                "Rajnath Singh"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "What is the capital of Nepal? | नेपाल की राजधानी क्या है?",
+                            "options": [
+                                "Pokhara",
+                                "Kathmandu",
+                                "Thimphu",
+                                "Dhaka"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "Nepal is located in which region? | नेपाल किस क्षेत्र में स्थित है?",
+                            "options": [
+                                "South Asia",
+                                "West Asia",
+                                "Central Asia",
+                                "East Africa"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Which ministry handles India's diplomatic relations? | भारत के कूटनीतिक संबंधों का संचालन कौन-सा मंत्रालय करता है?",
+                            "options": [
+                                "Ministry of Defence",
+                                "Ministry of Finance",
+                                "Ministry of External Affairs",
+                                "Ministry of Agriculture"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                }
+            ]
         }
     ]
 }
