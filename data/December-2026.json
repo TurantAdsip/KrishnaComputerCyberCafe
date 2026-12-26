@@ -16698,6 +16698,674 @@
                     ]
                 }
             ]
+        },
+              {
+            "id": "2026-12-26",
+            "date": "26 December 2026",
+            "totalNews": 10,
+            "description": "Daily Current Affairs for 26 December 2026 from The Indian Express for UPSC, SSC, Banking, Railway, Defence and other competitive examinations.",
+            "news": [
+                {
+                    "id": 1,
+                    "category": "Mining Safety and Labour Regulations",
+                    "title": "Parliamentary Panel Flags Shortage of Mine Safety Staff | संसदीय समिति ने खान सुरक्षा कर्मचारियों की कमी पर चिंता जताई",
+                    "summary": "The Parliamentary Standing Committee on Labour, Textiles and Skill Development has asked the Ministry of Labour and Employment to fill vacant posts in the Directorate General of Mines Safety (DGMS). The committee highlighted that shortages of technical and inspection staff affect the frequency and quality of mine inspections. It also recommended modern monitoring systems, data analytics and risk-based inspection tools to improve mine safety. | श्रम, वस्त्र एवं कौशल विकास संबंधी संसदीय स्थायी समिति ने श्रम एवं रोजगार मंत्रालय से खान सुरक्षा महानिदेशालय (DGMS) के रिक्त पदों को भरने के लिए कहा है। समिति ने बताया कि तकनीकी और निरीक्षण कर्मचारियों की कमी से खदानों में निरीक्षण की गुणवत्ता और आवृत्ति प्रभावित होती है। समिति ने खान सुरक्षा सुधारने के लिए आधुनिक निगरानी प्रणाली, डेटा एनालिटिक्स और जोखिम-आधारित निरीक्षण उपकरणों की भी सिफारिश की।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "DGMS stands for Directorate General of Mines Safety. | DGMS का पूरा नाम खान सुरक्षा महानिदेशालय है।",
+                        "DGMS functions under the Ministry of Labour and Employment. | DGMS श्रम एवं रोजगार मंत्रालय के अंतर्गत कार्य करता है।",
+                        "UPSC stands for Union Public Service Commission. | UPSC का पूरा नाम संघ लोक सेवा आयोग है।",
+                        "The OSH&WC Code, 2020 deals with occupational safety, health and working conditions. | OSH&WC संहिता, 2020 व्यावसायिक सुरक्षा, स्वास्थ्य और कार्य परिस्थितियों से संबंधित है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Which organisation regulates mine safety in India? | भारत में खान सुरक्षा का नियमन कौन-सा संगठन करता है?",
+                            "options": [
+                                "SEBI",
+                                "DGMS",
+                                "NITI Aayog",
+                                "RBI"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "DGMS stands for what? | DGMS का पूरा नाम क्या है?",
+                            "options": [
+                                "Directorate General of Mines Safety",
+                                "Department of Geological Management Services",
+                                "Directorate of General Mining Studies",
+                                "Department of Government Mine Security"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Which ministry is associated with DGMS? | DGMS किस मंत्रालय से संबंधित है?",
+                            "options": [
+                                "Ministry of Finance",
+                                "Ministry of Education",
+                                "Ministry of Labour and Employment",
+                                "Ministry of Home Affairs"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "Which committee highlighted the shortage of mine safety staff? | खान सुरक्षा कर्मचारियों की कमी को किस समिति ने उजागर किया?",
+                            "options": [
+                                "Standing Committee on Labour, Textiles and Skill Development",
+                                "Public Accounts Committee",
+                                "Finance Commission",
+                                "Election Commission"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "What does OSH&WC relate to? | OSH&WC किससे संबंधित है?",
+                            "options": [
+                                "Banking regulations",
+                                "Occupational safety and health",
+                                "Foreign trade",
+                                "Space research"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                },
+                {
+                    "id": 2,
+                    "category": "Agriculture and Environmental Protection",
+                    "title": "Centre's Audit Finds One-Third of Stubble Management Machines Non-Functional | केंद्र के ऑडिट में पराली प्रबंधन की एक-तिहाई मशीनें खराब पाई गईं",
+                    "summary": "An internal assessment by the Union Agriculture Ministry found that more than 1.2 lakh out of over 3.5 lakh Crop Residue Management (CRM) machines distributed since 2018-19 were not functional. These machines are intended to help farmers manage paddy stubble without burning it. The report highlighted operational problems in Haryana and Punjab, while 97.6 per cent of surveyed machines in Uttar Pradesh were functional. The government has also developed a survey module on the Krishi Mapper application. | केंद्रीय कृषि मंत्रालय के आंतरिक आकलन में पाया गया कि 2018-19 से वितरित 3.5 लाख से अधिक फसल अवशेष प्रबंधन (CRM) मशीनों में से 1.2 लाख से अधिक मशीनें काम नहीं कर रही थीं। इन मशीनों का उद्देश्य किसानों को धान की पराली बिना जलाए उसका प्रबंधन करने में सहायता देना है। रिपोर्ट में हरियाणा और पंजाब में मशीनों की कार्यक्षमता संबंधी समस्याएं सामने आईं, जबकि उत्तर प्रदेश में सर्वेक्षण की गई 97.6 प्रतिशत मशीनें चालू थीं। सरकार ने कृषि मैपर एप्लिकेशन पर सर्वे मॉड्यूल भी विकसित किया है।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "CRM stands for Crop Residue Management. | CRM का पूरा नाम फसल अवशेष प्रबंधन है।",
+                        "Stubble burning contributes to winter air pollution in the Indo-Gangetic Plains. | पराली जलाने से सर्दियों में भारत के गंगा-सिंधु मैदानों में वायु प्रदूषण बढ़ता है।",
+                        "The Ministry of Agriculture and Farmers Welfare handles agricultural policy at the Union level. | कृषि एवं किसान कल्याण मंत्रालय केंद्र स्तर पर कृषि नीतियों का संचालन करता है।",
+                        "Krishi Mapper is a geospatial mapping platform of the Agriculture Ministry. | कृषि मैपर कृषि मंत्रालय का भू-स्थानिक मानचित्रण प्लेटफॉर्म है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "What is the full form of CRM in the report? | रिपोर्ट में CRM का पूरा नाम क्या है?",
+                            "options": [
+                                "Crop Residue Management",
+                                "Central Resource Management",
+                                "Climate Regulation Mechanism",
+                                "Crop Revenue Monitoring"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "How many machines were found non-functional? | कितनी मशीनें काम नहीं कर रही थीं?",
+                            "options": [
+                                "50,000",
+                                "80,000",
+                                "More than 1.2 lakh",
+                                "More than 2.5 lakh"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "Which state had 97.6 per cent of surveyed machines functional? | किस राज्य में सर्वेक्षण की गई 97.6 प्रतिशत मशीनें चालू थीं?",
+                            "options": [
+                                "Punjab",
+                                "Haryana",
+                                "Uttar Pradesh",
+                                "Rajasthan"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "Since which year were the machines distributed? | मशीनों का वितरण किस वर्ष से शुरू हुआ था?",
+                            "options": [
+                                "2015-16",
+                                "2016-17",
+                                "2018-19",
+                                "2020-21"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "Which environmental problem is associated with stubble burning? | पराली जलाने से कौन-सी पर्यावरणीय समस्या जुड़ी है?",
+                            "options": [
+                                "Water pollution",
+                                "Air pollution",
+                                "Noise pollution",
+                                "Soil salinity"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                },
+                {
+                    "id": 3,
+                    "category": "Digital Governance and Information Technology",
+                    "title": "Ashwini Vaishnaw Calls for Transparency in Social Media Algorithms | अश्विनी वैष्णव ने सोशल मीडिया एल्गोरिदम में पारदर्शिता की मांग की",
+                    "summary": "Union Minister Ashwini Vaishnaw emphasised that social media platforms and internet service providers must respond to citizens' concerns and make their algorithms more transparent. The proposed measures include a three-tier grievance redressal mechanism, user verification for messaging applications and cooperation in investigations involving VPN services. The discussion focuses on online safety, platform accountability, child protection and digital governance. | केंद्रीय मंत्री अश्विनी वैष्णव ने जोर दिया कि सोशल मीडिया प्लेटफॉर्म और इंटरनेट सेवा प्रदाताओं को नागरिकों की शिकायतों पर कार्रवाई करनी चाहिए तथा अपने एल्गोरिदम को अधिक पारदर्शी बनाना चाहिए। प्रस्तावित उपायों में तीन-स्तरीय शिकायत निवारण व्यवस्था, मैसेजिंग एप्लिकेशन के लिए यूजर वेरिफिकेशन और VPN सेवाओं से जुड़े मामलों में जांच एजेंसियों के साथ सहयोग शामिल हैं। इस चर्चा का मुख्य उद्देश्य ऑनलाइन सुरक्षा, प्लेटफॉर्म की जवाबदेही, बच्चों की सुरक्षा और डिजिटल शासन को मजबूत करना है।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "Ashwini Vaishnaw is associated with the Ministry of Electronics and Information Technology. | अश्विनी वैष्णव इलेक्ट्रॉनिक्स एवं सूचना प्रौद्योगिकी मंत्रालय से जुड़े हैं।",
+                        "MeitY stands for Ministry of Electronics and Information Technology. | MeitY का पूरा नाम इलेक्ट्रॉनिक्स एवं सूचना प्रौद्योगिकी मंत्रालय है।",
+                        "An algorithm is a set of instructions used to solve a problem or perform a task. | एल्गोरिदम किसी समस्या को हल करने या कार्य करने के निर्देशों का समूह है।",
+                        "A grievance redressal mechanism helps resolve complaints. | शिकायत निवारण व्यवस्था शिकायतों का समाधान करने में सहायता करती है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Who called for greater transparency in social media algorithms? | सोशल मीडिया एल्गोरिदम में अधिक पारदर्शिता की मांग किसने की?",
+                            "options": [
+                                "Amit Shah",
+                                "Ashwini Vaishnaw",
+                                "Piyush Goyal",
+                                "Rajnath Singh"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "What is an algorithm? | एल्गोरिदम क्या है?",
+                            "options": [
+                                "A set of instructions",
+                                "A banking account",
+                                "A type of currency",
+                                "A communication satellite"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "How many tiers are proposed in the grievance redressal mechanism? | शिकायत निवारण व्यवस्था में कितने स्तर प्रस्तावित हैं?",
+                            "options": [
+                                "One",
+                                "Two",
+                                "Three",
+                                "Five"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "What does VPN stand for? | VPN का पूरा नाम क्या है?",
+                            "options": [
+                                "Virtual Private Network",
+                                "Verified Public Network",
+                                "Visual Processing Node",
+                                "Virtual Payment Number"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Which issue is a major focus of the proposed digital measures? | प्रस्तावित डिजिटल उपायों का प्रमुख उद्देश्य क्या है?",
+                            "options": [
+                                "Online safety",
+                                "Agricultural production",
+                                "Railway construction",
+                                "Forest conservation"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "id": 4,
+                    "category": "Indian Railways and Infrastructure",
+                    "title": "Railway Amendment Bill 2026 Proposes Framework for Bullet Train Operations | रेलवे संशोधन विधेयक 2026 में बुलेट ट्रेन संचालन के लिए कानूनी ढांचे का प्रस्ताव",
+                    "summary": "The Railway (Amendment) Bill, 2026 proposes a legal framework for high-speed rail operations in India. It seeks to give additional powers to the Commission of Railway Safety to certify high-speed rail systems. The Bill also proposes stricter penalties for passenger-related offences and provisions for quicker National Investigation Agency investigations into organised crime and sabotage cases. | रेलवे (संशोधन) विधेयक, 2026 भारत में हाई-स्पीड रेल संचालन के लिए कानूनी ढांचा बनाने का प्रस्ताव करता है। इसमें उच्च गति वाली रेल प्रणालियों को प्रमाणित करने के लिए रेलवे सुरक्षा आयोग को अतिरिक्त शक्तियां देने की बात कही गई है। विधेयक में यात्रियों से संबंधित अपराधों के लिए कड़े दंड तथा संगठित अपराध और तोड़फोड़ से जुड़े मामलों में राष्ट्रीय जांच एजेंसी द्वारा तेज जांच के प्रावधान भी प्रस्तावित हैं।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "Indian Railways operates under the Ministry of Railways. | भारतीय रेलवे रेल मंत्रालय के अंतर्गत कार्य करता है।",
+                        "CRS stands for Commission of Railway Safety. | CRS का पूरा नाम रेलवे सुरक्षा आयोग है।",
+                        "NIA stands for National Investigation Agency. | NIA का पूरा नाम राष्ट्रीय जांच एजेंसी है।",
+                        "India's first passenger train ran between Mumbai and Thane in 1853. | भारत की पहली यात्री ट्रेन 1853 में मुंबई और ठाणे के बीच चली थी।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Which Bill proposes a legal framework for high-speed rail? | हाई-स्पीड रेल के लिए कानूनी ढांचे का प्रस्ताव किस विधेयक में है?",
+                            "options": [
+                                "Finance Bill 2026",
+                                "Railway Amendment Bill 2026",
+                                "Education Bill 2026",
+                                "Banking Amendment Bill 2026"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "What is the full form of CRS? | CRS का पूरा नाम क्या है?",
+                            "options": [
+                                "Central Railway Service",
+                                "Commission of Railway Safety",
+                                "Council of Railway Security",
+                                "Central Rail System"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "Which agency is associated with investigations into organised crime and sabotage? | संगठित अपराध और तोड़फोड़ की जांच किस एजेंसी से संबंधित है?",
+                            "options": [
+                                "NIA",
+                                "SEBI",
+                                "RBI",
+                                "ISRO"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Indian Railways comes under which ministry? | भारतीय रेलवे किस मंत्रालय के अंतर्गत आता है?",
+                            "options": [
+                                "Ministry of Home Affairs",
+                                "Ministry of Commerce",
+                                "Ministry of Railways",
+                                "Ministry of Finance"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "In which year did India's first passenger train operate? | भारत की पहली यात्री ट्रेन किस वर्ष चली थी?",
+                            "options": [
+                                "1853",
+                                "1885",
+                                "1905",
+                                "1947"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "id": 5,
+                    "category": "International Trade and Information Technology",
+                    "title": "Nasscom Says Offshoring Is Not a Zero-Sum Game | नैसकॉम ने कहा कि ऑफशोरिंग शून्य-योग वाला खेल नहीं है",
+                    "summary": "The US administration initiated a review of the offshoring of white-collar American jobs by companies. In response, India's technology industry body Nasscom stated that Indian technology companies support American businesses, generate employment and contribute to innovation in the United States. The report noted that India's Global Capability Centre market reached approximately 98.4 billion dollars in FY2026 and employed around 2.8 million professionals. | अमेरिकी प्रशासन ने कंपनियों द्वारा व्हाइट-कॉलर नौकरियों को विदेशों में स्थानांतरित करने की समीक्षा शुरू की। इसके जवाब में भारत की प्रौद्योगिकी उद्योग संस्था नैसकॉम ने कहा कि भारतीय टेक कंपनियां अमेरिकी व्यवसायों को सहयोग देती हैं, रोजगार सृजित करती हैं और अमेरिका में नवाचार को बढ़ावा देती हैं। रिपोर्ट के अनुसार, वित्त वर्ष 2026 में भारत का ग्लोबल कैपेबिलिटी सेंटर बाजार लगभग 98.4 अरब डॉलर तक पहुंच गया और इसमें करीब 28 लाख पेशेवर कार्यरत थे।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "Nasscom stands for National Association of Software and Service Companies. | नैसकॉम का पूरा नाम नेशनल एसोसिएशन ऑफ सॉफ्टवेयर एंड सर्विस कंपनीज है।",
+                        "GCC stands for Global Capability Centre. | GCC का पूरा नाम ग्लोबल कैपेबिलिटी सेंटर है।",
+                        "Offshoring refers to shifting business activities or services to another country. | ऑफशोरिंग का अर्थ व्यावसायिक गतिविधियों या सेवाओं को दूसरे देश में स्थानांतरित करना है।",
+                        "The United States is located in North America. | संयुक्त राज्य अमेरिका उत्तरी अमेरिका में स्थित है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Which Indian organisation commented on the US offshoring review? | अमेरिकी ऑफशोरिंग समीक्षा पर किस भारतीय संस्था ने प्रतिक्रिया दी?",
+                            "options": [
+                                "FICCI",
+                                "Nasscom",
+                                "SEBI",
+                                "IRDAI"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "What is the full form of GCC? | GCC का पूरा नाम क्या है?",
+                            "options": [
+                                "Global Capability Centre",
+                                "General Corporate Council",
+                                "Government Communication Centre",
+                                "Global Commerce Committee"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "What was the reported value of India's GCC market in FY2026? | वित्त वर्ष 2026 में भारत के GCC बाजार का रिपोर्टेड मूल्य कितना था?",
+                            "options": [
+                                "$48.4 billion",
+                                "$68.4 billion",
+                                "$98.4 billion",
+                                "$120 billion"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "Approximately how many professionals were employed in India's GCC market? | भारत के GCC बाजार में लगभग कितने पेशेवर कार्यरत थे?",
+                            "options": [
+                                "1 million",
+                                "2.8 million",
+                                "5 million",
+                                "8 million"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "What does offshoring mean? | ऑफशोरिंग का क्या अर्थ है?",
+                            "options": [
+                                "Shifting business activities to another country",
+                                "Closing all businesses",
+                                "Increasing import duties",
+                                "Reducing digital services"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "id": 6,
+                    "category": "Economy and Industrial Development",
+                    "title": "ADB Recommends $21 Billion Policy Push for West Bengal Manufacturing | ADB ने पश्चिम बंगाल के विनिर्माण क्षेत्र के लिए 21 अरब डॉलर की नीति पहल की सिफारिश की",
+                    "summary": "The Asian Development Bank recommended a policy-driven investment strategy to strengthen West Bengal's manufacturing sector. The recommendations include improving the ease of doing business, increasing the availability of industrial land, converting wasteland for industrial use and redeveloping unused industrial assets. The proposal aims to improve the state's investment environment and attract domestic as well as foreign investors. | एशियाई विकास बैंक ने पश्चिम बंगाल के विनिर्माण क्षेत्र को मजबूत करने के लिए नीतिगत निवेश रणनीति की सिफारिश की। सुझावों में कारोबार करने में आसानी बढ़ाना, औद्योगिक भूमि की उपलब्धता बढ़ाना, बंजर भूमि को औद्योगिक उपयोग में लाना और अनुपयोगी औद्योगिक संपत्तियों का पुनर्विकास शामिल है। इस प्रस्ताव का उद्देश्य राज्य में निवेश का वातावरण बेहतर करना और घरेलू तथा विदेशी निवेशकों को आकर्षित करना है।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "ADB stands for Asian Development Bank. | ADB का पूरा नाम एशियाई विकास बैंक है।",
+                        "ADB was established in 1966. | ADB की स्थापना 1966 में हुई थी।",
+                        "The headquarters of ADB is in Manila, Philippines. | ADB का मुख्यालय मनीला, फिलीपींस में है।",
+                        "Kolkata is the capital of West Bengal. | कोलकाता पश्चिम बंगाल की राजधानी है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Which institution recommended the policy push for West Bengal manufacturing? | पश्चिम बंगाल के विनिर्माण क्षेत्र के लिए नीति पहल की सिफारिश किस संस्था ने की?",
+                            "options": [
+                                "World Bank",
+                                "Asian Development Bank",
+                                "IMF",
+                                "WTO"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "What is the full form of ADB? | ADB का पूरा नाम क्या है?",
+                            "options": [
+                                "Asian Development Bank",
+                                "African Development Board",
+                                "Advanced Digital Bank",
+                                "Asia Domestic Bureau"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Where is the headquarters of ADB located? | ADB का मुख्यालय कहां स्थित है?",
+                            "options": [
+                                "New Delhi",
+                                "Manila",
+                                "Tokyo",
+                                "Singapore"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "In which year was ADB established? | ADB की स्थापना किस वर्ष हुई थी?",
+                            "options": [
+                                "1945",
+                                "1955",
+                                "1966",
+                                "1975"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "What is the capital of West Bengal? | पश्चिम बंगाल की राजधानी क्या है?",
+                            "options": [
+                                "Siliguri",
+                                "Howrah",
+                                "Kolkata",
+                                "Durgapur"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                },
+                {
+                    "id": 7,
+                    "category": "Science and Space Technology",
+                    "title": "NASA's Nancy Grace Roman Space Telescope Shares First Images | NASA के नैन्सी ग्रेस रोमन स्पेस टेलीस्कोप ने पहली तस्वीरें साझा कीं",
+                    "summary": "NASA's Nancy Grace Roman Space Telescope has shared its first images, offering new opportunities to study distant galaxies, exoplanets, dark matter and dark energy. The telescope uses wide-field infrared observations to survey large portions of the universe. It has reached its operational location near the second Sun-Earth Lagrange point, approximately 1.5 million kilometres from Earth. | NASA के नैन्सी ग्रेस रोमन स्पेस टेलीस्कोप ने अपनी पहली तस्वीरें साझा की हैं, जिससे दूरस्थ आकाशगंगाओं, बाह्य ग्रहों, डार्क मैटर और डार्क एनर्जी का अध्ययन करने के नए अवसर मिलेंगे। यह टेलीस्कोप ब्रह्मांड के बड़े क्षेत्रों का सर्वेक्षण करने के लिए वाइड-फील्ड इन्फ्रारेड अवलोकन तकनीक का उपयोग करता है। यह पृथ्वी से लगभग 15 लाख किलोमीटर दूर सूर्य-पृथ्वी के दूसरे लैग्रेंज बिंदु के पास अपने परिचालन स्थान पर पहुंच चुका है।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "NASA stands for National Aeronautics and Space Administration. | NASA का पूरा नाम नेशनल एरोनॉटिक्स एंड स्पेस एडमिनिस्ट्रेशन है।",
+                        "The Nancy Grace Roman Space Telescope is named after astronomer Nancy Grace Roman. | नैन्सी ग्रेस रोमन स्पेस टेलीस्कोप का नाम खगोलशास्त्री नैन्सी ग्रेस रोमन के नाम पर रखा गया है।",
+                        "Infrared astronomy helps observe objects that may be difficult to detect in visible light. | इन्फ्रारेड खगोल विज्ञान उन वस्तुओं को देखने में मदद करता है जिन्हें सामान्य प्रकाश में देखना कठिन होता है।",
+                        "L2 is the second Sun-Earth Lagrange point. | L2 सूर्य-पृथ्वी प्रणाली का दूसरा लैग्रेंज बिंदु है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Which space agency operates the Nancy Grace Roman Space Telescope? | नैन्सी ग्रेस रोमन स्पेस टेलीस्कोप का संचालन कौन-सी अंतरिक्ष एजेंसी करती है?",
+                            "options": [
+                                "ISRO",
+                                "ESA",
+                                "NASA",
+                                "JAXA"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "The Roman Space Telescope primarily uses which observations? | रोमन स्पेस टेलीस्कोप मुख्य रूप से किस प्रकार के अवलोकन करता है?",
+                            "options": [
+                                "Infrared",
+                                "Ultraviolet only",
+                                "Radio only",
+                                "X-ray only"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Near which Lagrange point has the telescope reached its operational location? | टेलीस्कोप किस लैग्रेंज बिंदु के पास अपने परिचालन स्थान पर पहुंचा है?",
+                            "options": [
+                                "L1",
+                                "L2",
+                                "L3",
+                                "L5"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "Which of the following will the telescope help scientists study? | टेलीस्कोप वैज्ञानिकों को निम्नलिखित में से किसका अध्ययन करने में मदद करेगा?",
+                            "options": [
+                                "Dark matter",
+                                "Ocean tides",
+                                "Earthquakes",
+                                "Volcanic eruptions"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "What is an exoplanet? | एक्सोप्लैनेट क्या है?",
+                            "options": [
+                                "A planet outside our Solar System",
+                                "A moon of Earth",
+                                "A type of asteroid",
+                                "A star inside the Sun"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "id": 8,
+                    "category": "Indian Economy and Power Sector Reforms",
+                    "title": "State-Owned DISCOMs Explore Stock Market Listings | सरकारी बिजली वितरण कंपनियां शेयर बाजार में सूचीबद्ध होने पर विचार कर रही हैं",
+                    "summary": "Several states are exploring stock market listings for their state-owned electricity distribution companies, commonly known as DISCOMs. The renewed interest comes amid financial stress in the power distribution sector and the 16th Finance Commission's recommendation regarding privatisation of power distribution. Maharashtra, Chhattisgarh and Assam are among the states considering or preparing listing plans. The initiative is being discussed as a possible way to improve transparency, financial discipline and access to capital. | कई राज्य अपनी सरकारी बिजली वितरण कंपनियों, जिन्हें सामान्यतः DISCOMs कहा जाता है, को शेयर बाजार में सूचीबद्ध करने पर विचार कर रहे हैं। बिजली वितरण क्षेत्र की वित्तीय चुनौतियों और 16वें वित्त आयोग की निजीकरण संबंधी सिफारिश के बीच यह रुचि बढ़ी है। महाराष्ट्र, छत्तीसगढ़ और असम उन राज्यों में शामिल हैं जो सूचीबद्ध करने की योजनाओं पर विचार कर रहे हैं या तैयारी कर रहे हैं। इस पहल को पारदर्शिता, वित्तीय अनुशासन और पूंजी तक पहुंच बढ़ाने के संभावित उपाय के रूप में देखा जा रहा है।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "DISCOM stands for Distribution Company. | DISCOM का अर्थ डिस्ट्रीब्यूशन कंपनी है।",
+                        "Electricity distribution is the final stage of delivering electricity to consumers. | बिजली वितरण उपभोक्ताओं तक बिजली पहुंचाने का अंतिम चरण है।",
+                        "The Finance Commission is constituted under Article 280 of the Indian Constitution. | वित्त आयोग का गठन भारतीय संविधान के अनुच्छेद 280 के तहत किया जाता है।",
+                        "An IPO stands for Initial Public Offering. | IPO का पूरा नाम इनिशियल पब्लिक ऑफरिंग है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "What does DISCOM refer to? | DISCOM किसे कहा जाता है?",
+                            "options": [
+                                "Electricity Distribution Company",
+                                "Digital Communication Company",
+                                "District Commercial Committee",
+                                "Domestic Currency Commission"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Under which Article is the Finance Commission constituted? | वित्त आयोग का गठन किस अनुच्छेद के तहत होता है?",
+                            "options": [
+                                "Article 110",
+                                "Article 148",
+                                "Article 280",
+                                "Article 324"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "What is the full form of IPO? | IPO का पूरा नाम क्या है?",
+                            "options": [
+                                "International Payment Order",
+                                "Initial Public Offering",
+                                "Indian Power Organisation",
+                                "Investment Policy Office"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "Which sector is directly associated with DISCOMs? | DISCOMs सीधे किस क्षेत्र से संबंधित हैं?",
+                            "options": [
+                                "Power distribution",
+                                "Telecommunications",
+                                "Railways",
+                                "Agriculture"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Which of the following states is exploring DISCOM listing plans? | निम्नलिखित में से कौन-सा राज्य DISCOM सूचीबद्ध करने की योजना पर विचार कर रहा है?",
+                            "options": [
+                                "Assam",
+                                "Sikkim",
+                                "Goa",
+                                "Meghalaya"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "id": 9,
+                    "category": "Indian Polity and Local Elections",
+                    "title": "BJP-SAD Alliance Wins 18 Wards in Chandigarh Civic Elections | चंडीगढ़ निकाय चुनाव में BJP-SAD गठबंधन ने 18 वार्ड जीते",
+                    "summary": "The BJP-Shiromani Akali Dal alliance secured 18 of the 35 wards in the Chandigarh Municipal Corporation elections. The BJP won 17 wards and the SAD secured one, while Congress won 12 wards and AAP won two. The election recorded a voter turnout of 75.30 per cent on December 23, 2026. The result is being viewed as an important political signal ahead of the 2027 Punjab Assembly elections. | चंडीगढ़ नगर निगम चुनाव में भाजपा-शिरोमणि अकाली दल गठबंधन ने 35 में से 18 वार्डों में जीत हासिल की। भाजपा ने 17 वार्ड और SAD ने एक वार्ड जीता, जबकि कांग्रेस को 12 और आम आदमी पार्टी को दो वार्ड मिले। 23 दिसंबर 2026 को हुए चुनाव में 75.30 प्रतिशत मतदान दर्ज किया गया। इस परिणाम को 2027 के पंजाब विधानसभा चुनाव से पहले एक महत्वपूर्ण राजनीतिक संकेत के रूप में देखा जा रहा है।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "Chandigarh is a Union Territory and the capital of both Punjab and Haryana. | चंडीगढ़ एक केंद्र शासित प्रदेश है और पंजाब तथा हरियाणा दोनों की राजधानी है।",
+                        "The Chandigarh Municipal Corporation administers civic services in the city. | चंडीगढ़ नगर निगम शहर की नागरिक सेवाओं का प्रशासन करता है।",
+                        "The Shiromani Akali Dal is commonly abbreviated as SAD. | शिरोमणि अकाली दल का संक्षिप्त नाम SAD है।",
+                        "The Election Commission of India is established under Article 324. | भारत निर्वाचन आयोग का प्रावधान अनुच्छेद 324 के तहत है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "How many wards are there in the Chandigarh Municipal Corporation election? | चंडीगढ़ नगर निगम चुनाव में कितने वार्ड हैं?",
+                            "options": [
+                                "25",
+                                "30",
+                                "35",
+                                "40"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "How many wards did the BJP-SAD alliance win? | भाजपा-SAD गठबंधन ने कितने वार्ड जीते?",
+                            "options": [
+                                "12",
+                                "15",
+                                "18",
+                                "22"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "What was the voter turnout in the Chandigarh civic elections? | चंडीगढ़ निकाय चुनाव में मतदान प्रतिशत कितना था?",
+                            "options": [
+                                "60.8%",
+                                "65.5%",
+                                "70.2%",
+                                "75.30%"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "question": "How many wards did the Congress win? | कांग्रेस ने कितने वार्ड जीते?",
+                            "options": [
+                                "10",
+                                "12",
+                                "15",
+                                "17"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "Chandigarh is the joint capital of which states? | चंडीगढ़ किन राज्यों की संयुक्त राजधानी है?",
+                            "options": [
+                                "Punjab and Haryana",
+                                "Punjab and Himachal Pradesh",
+                                "Haryana and Rajasthan",
+                                "Delhi and Haryana"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "id": 10,
+                    "category": "Education and Social Welfare",
+                    "title": "West Bengal to Upgrade 12,000 Shishu Shiksha Kendras to Primary Schools | पश्चिम बंगाल के 12,000 शिशु शिक्षा केंद्र प्राथमिक विद्यालयों में अपग्रेड होंगे",
+                    "summary": "West Bengal announced plans to upgrade 12,000 Shishu Shiksha Kendras into primary schools. The state also proposed changes to scholarship eligibility for students of Classes 5 to 8, allowing those scoring at least 50 per cent marks to apply. Under the Kanyaratna initiative, annual financial assistance for girls is proposed to increase from Rs 1,000 to Rs 2,000 from 2027. The state also plans to gradually align government schools with the National Education Policy framework. | पश्चिम बंगाल ने 12,000 शिशु शिक्षा केंद्रों को प्राथमिक विद्यालयों में अपग्रेड करने की योजना की घोषणा की। राज्य ने कक्षा 5 से 8 तक के विद्यार्थियों के लिए छात्रवृत्ति पात्रता में बदलाव का भी प्रस्ताव रखा है, जिसके तहत कम से कम 50 प्रतिशत अंक प्राप्त करने वाले विद्यार्थी आवेदन कर सकेंगे। कन्यारत्न पहल के अंतर्गत लड़कियों को मिलने वाली वार्षिक वित्तीय सहायता 2027 से 1,000 रुपये से बढ़ाकर 2,000 रुपये करने का प्रस्ताव है। राज्य सरकारी विद्यालयों को राष्ट्रीय शिक्षा नीति के ढांचे के अनुरूप लाने की भी योजना बना रहा है।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "Kolkata is the capital of West Bengal. | कोलकाता पश्चिम बंगाल की राजधानी है।",
+                        "NEP stands for National Education Policy. | NEP का पूरा नाम राष्ट्रीय शिक्षा नीति है।",
+                        "The National Education Policy 2020 was approved by the Union Cabinet in July 2020. | राष्ट्रीय शिक्षा नीति 2020 को जुलाई 2020 में केंद्रीय मंत्रिमंडल ने मंजूरी दी थी।",
+                        "PM SHRI stands for PM Schools for Rising India. | PM SHRI का पूरा नाम पीएम स्कूल्स फॉर राइजिंग इंडिया है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "How many Shishu Shiksha Kendras are proposed to be upgraded? | कितने शिशु शिक्षा केंद्रों को अपग्रेड करने का प्रस्ताव है?",
+                            "options": [
+                                "5,000",
+                                "8,000",
+                                "10,000",
+                                "12,000"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "question": "In which state will these education centres be upgraded? | इन शिक्षा केंद्रों को किस राज्य में अपग्रेड किया जाएगा?",
+                            "options": [
+                                "Bihar",
+                                "West Bengal",
+                                "Odisha",
+                                "Assam"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "What is the proposed annual Kanyaratna assistance from 2027? | 2027 से प्रस्तावित वार्षिक कन्यारत्न सहायता कितनी होगी?",
+                            "options": [
+                                "Rs 1,000",
+                                "Rs 1,500",
+                                "Rs 2,000",
+                                "Rs 5,000"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "What is the proposed minimum marks requirement for scholarship applications? | छात्रवृत्ति आवेदन के लिए प्रस्तावित न्यूनतम अंक कितने हैं?",
+                            "options": [
+                                "35%",
+                                "40%",
+                                "50%",
+                                "60%"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "What is the full form of NEP? | NEP का पूरा नाम क्या है?",
+                            "options": [
+                                "National Education Policy",
+                                "New Examination Programme",
+                                "National Employment Plan",
+                                "New Education Programme"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                }
+            ]
         }
     ]
 }
