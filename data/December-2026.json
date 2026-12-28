@@ -17366,6 +17366,1342 @@
                     ]
                 }
             ]
+        },
+             {
+            "id": "2026-12-27",
+            "date": "27 December 2026",
+            "totalNews": 10,
+            "description": "Daily Current Affairs for 27 December 2026 from The Indian Express for UPSC, SSC, Banking, Railway, Defence and other competitive examinations.",
+            "news": [
+                {
+                    "id": 1,
+                    "category": "International Relations and India-Bangladesh Relations",
+                    "title": "Sheikh Hasina Announces Plan to Return to Bangladesh on December 28 | शेख हसीना ने 28 दिसंबर को बांग्लादेश लौटने की घोषणा की",
+                    "summary": "Former Bangladesh Prime Minister Sheikh Hasina announced her intention to return to Bangladesh on December 28. She has been living in India since August 2024. Her proposed return has raised diplomatic and political questions between India and Bangladesh. The Benapole land port on the India-Bangladesh border is an important point in the developments. | बांग्लादेश की पूर्व प्रधानमंत्री शेख हसीना ने 28 दिसंबर को बांग्लादेश लौटने की इच्छा जताई। वह अगस्त 2024 से भारत में रह रही हैं। उनकी प्रस्तावित वापसी ने भारत और बांग्लादेश के बीच कूटनीतिक एवं राजनीतिक सवाल खड़े किए हैं। भारत-बांग्लादेश सीमा पर स्थित बेनापोल लैंड पोर्ट इस घटनाक्रम का महत्वपूर्ण केंद्र है।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "Sheikh Hasina was the former Prime Minister of Bangladesh. | शेख हसीना बांग्लादेश की पूर्व प्रधानमंत्री थीं।",
+                        "Bangladesh became independent in 1971. | बांग्लादेश 1971 में स्वतंत्र हुआ था।",
+                        "India and Bangladesh share borders with five Indian states. | भारत के पांच राज्य बांग्लादेश के साथ सीमा साझा करते हैं।",
+                        "The five states are West Bengal, Assam, Meghalaya, Tripura and Mizoram. | पांच राज्य पश्चिम बंगाल, असम, मेघालय, त्रिपुरा और मिजोरम हैं।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "When did Sheikh Hasina announce her proposed return to Bangladesh? | शेख हसीना ने बांग्लादेश लौटने की प्रस्तावित तारीख क्या बताई?",
+                            "options": [
+                                "December 25",
+                                "December 26",
+                                "December 28",
+                                "December 31"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "Since which year has Sheikh Hasina been living in India? | शेख हसीना किस वर्ष से भारत में रह रही हैं?",
+                            "options": [
+                                "2022",
+                                "2023",
+                                "2024",
+                                "2025"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "Which land port was mentioned in connection with Hasina's proposed return? | हसीना की प्रस्तावित वापसी के संबंध में किस लैंड पोर्ट का उल्लेख किया गया?",
+                            "options": [
+                                "Petrapole",
+                                "Benapole",
+                                "Attari",
+                                "Raxaul"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "In which year did Bangladesh become independent? | बांग्लादेश किस वर्ष स्वतंत्र हुआ?",
+                            "options": [
+                                "1947",
+                                "1965",
+                                "1971",
+                                "1975"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "How many Indian states share a border with Bangladesh? | भारत के कितने राज्य बांग्लादेश के साथ सीमा साझा करते हैं?",
+                            "options": [
+                                "3",
+                                "4",
+                                "5",
+                                "6"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                },
+                {
+                    "id": 2,
+                    "category": "Environment and Mining Safety",
+                    "title": "Meghalaya Mine Explosion Highlights Dangers of Rat-Hole Mining | मेघालय खदान विस्फोट ने रैट-होल माइनिंग के खतरों को उजागर किया",
+                    "summary": "An explosion in an illegal rat-hole coal mine near Thangsko village in Meghalaya's East Jaintia Hills brought attention to the dangers of unsafe mining practices. Rat-hole mining involves extracting coal through narrow horizontal passages. The National Green Tribunal banned this practice in 2014 and retained the ban in 2015 because of safety and environmental concerns. | मेघालय के ईस्ट जयंतिया हिल्स में थांगस्को गांव के पास एक अवैध रैट-होल कोयला खदान में विस्फोट ने असुरक्षित खनन की समस्या को फिर से उजागर किया। रैट-होल माइनिंग में संकरी क्षैतिज सुरंगों के माध्यम से कोयला निकाला जाता है। राष्ट्रीय हरित अधिकरण (NGT) ने सुरक्षा और पर्यावरण संबंधी चिंताओं के कारण 2014 में इस पर प्रतिबंध लगाया और 2015 में इसे बरकरार रखा।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "Rat-hole mining is associated with Meghalaya. | रैट-होल माइनिंग मेघालय से संबंधित है।",
+                        "The National Green Tribunal was established in 2010. | राष्ट्रीय हरित अधिकरण की स्थापना 2010 में हुई थी।",
+                        "The National Green Tribunal deals with environmental cases. | राष्ट्रीय हरित अधिकरण पर्यावरण संबंधी मामलों से निपटता है।",
+                        "DGMS stands for Directorate General of Mines Safety. | DGMS का पूरा नाम खान सुरक्षा महानिदेशालय है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Rat-hole mining is mainly associated with which Indian state? | रैट-होल माइनिंग मुख्य रूप से किस भारतीय राज्य से संबंधित है?",
+                            "options": [
+                                "Assam",
+                                "Meghalaya",
+                                "Sikkim",
+                                "Nagaland"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "Which organisation banned rat-hole mining in 2014? | 2014 में रैट-होल माइनिंग पर किस संस्था ने प्रतिबंध लगाया?",
+                            "options": [
+                                "NITI Aayog",
+                                "RBI",
+                                "National Green Tribunal",
+                                "SEBI"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "What is primarily extracted through rat-hole mining? | रैट-होल माइनिंग के माध्यम से मुख्य रूप से क्या निकाला जाता है?",
+                            "options": [
+                                "Gold",
+                                "Coal",
+                                "Iron ore",
+                                "Copper"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "In which year was the National Green Tribunal established? | राष्ट्रीय हरित अधिकरण की स्थापना किस वर्ष हुई?",
+                            "options": [
+                                "2005",
+                                "2008",
+                                "2010",
+                                "2014"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "What does DGMS stand for? | DGMS का पूरा नाम क्या है?",
+                            "options": [
+                                "Directorate General of Mines Safety",
+                                "Department of Geological Mining Services",
+                                "Directorate of Government Mineral Studies",
+                                "Department of General Mining Security"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "id": 3,
+                    "category": "Digital Governance and Cybersecurity",
+                    "title": "Government Proposes Stronger Online Safety and Three-Tier Grievance Redressal | सरकार ने ऑनलाइन सुरक्षा और तीन-स्तरीय शिकायत निवारण व्यवस्था का प्रस्ताव दिया",
+                    "summary": "Union Minister Ashwini Vaishnaw emphasised that social media platforms must take responsibility for users' online safety. The government's consultation paper on online safety focuses on protecting children, women and elderly citizens. It proposes a three-tier grievance redressal mechanism involving online service providers, state-level authorities and an independent national-level body. | केंद्रीय मंत्री अश्विनी वैष्णव ने जोर दिया कि सोशल मीडिया प्लेटफॉर्म को उपयोगकर्ताओं की ऑनलाइन सुरक्षा की जिम्मेदारी लेनी चाहिए। सरकार के ऑनलाइन सुरक्षा संबंधी परामर्श पत्र में बच्चों, महिलाओं और बुजुर्गों की सुरक्षा पर विशेष ध्यान दिया गया है। इसमें ऑनलाइन सेवा प्रदाताओं, राज्य स्तरीय प्राधिकरणों और एक स्वतंत्र राष्ट्रीय निकाय से जुड़ी तीन-स्तरीय शिकायत निवारण व्यवस्था का प्रस्ताव है।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "MeitY stands for Ministry of Electronics and Information Technology. | MeitY का पूरा नाम इलेक्ट्रॉनिक्स एवं सूचना प्रौद्योगिकी मंत्रालय है।",
+                        "Ashwini Vaishnaw is a Union Minister. | अश्विनी वैष्णव केंद्रीय मंत्री हैं।",
+                        "Cyberstalking is a form of online harassment. | साइबरस्टॉकिंग ऑनलाइन उत्पीड़न का एक रूप है।",
+                        "Digital governance uses technology to deliver public services. | डिजिटल गवर्नेंस में सार्वजनिक सेवाएं देने के लिए तकनीक का उपयोग किया जाता है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Who emphasised stronger online safety measures? | ऑनलाइन सुरक्षा के मजबूत उपायों पर किसने जोर दिया?",
+                            "options": [
+                                "Amit Shah",
+                                "Ashwini Vaishnaw",
+                                "Piyush Goyal",
+                                "Nitin Gadkari"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "How many tiers are proposed in the grievance redressal mechanism? | शिकायत निवारण व्यवस्था में कितने स्तर प्रस्तावित हैं?",
+                            "options": [
+                                "One",
+                                "Two",
+                                "Three",
+                                "Four"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "Which group is specifically covered under the online safety proposal? | ऑनलाइन सुरक्षा प्रस्ताव में किस समूह की विशेष सुरक्षा पर ध्यान दिया गया है?",
+                            "options": [
+                                "Only businessmen",
+                                "Children, women and elderly citizens",
+                                "Only government employees",
+                                "Only tourists"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "What does MeitY stand for? | MeitY का पूरा नाम क्या है?",
+                            "options": [
+                                "Ministry of Electronics and Information Technology",
+                                "Ministry of Economic and Industrial Technology",
+                                "Management of Electronic Information Technology",
+                                "Ministry of Energy and Information Technology"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Which of the following is an example of online harassment? | निम्नलिखित में से कौन ऑनलाइन उत्पीड़न का उदाहरण है?",
+                            "options": [
+                                "Cyberstalking",
+                                "Online education",
+                                "Digital banking",
+                                "E-commerce"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "id": 4,
+                    "category": "Indian Railways and Infrastructure",
+                    "title": "India to Develop Its Own Bullet Train for Mumbai-Ahmedabad Corridor | भारत मुंबई-अहमदाबाद कॉरिडोर के लिए अपनी बुलेट ट्रेन विकसित करेगा",
+                    "summary": "Railway Minister Ashwini Vaishnaw stated that India and Japan have agreed to proceed with India's own bullet train for the Mumbai-Ahmedabad High-Speed Rail Corridor. The project will use Indian-made trains and European signalling systems. The government is also working on the Bharat Train Control System to strengthen railway signalling technology and standardisation. | रेल मंत्री अश्विनी वैष्णव ने बताया कि भारत और जापान मुंबई-अहमदाबाद हाई-स्पीड रेल कॉरिडोर के लिए भारत में निर्मित बुलेट ट्रेन के साथ आगे बढ़ने पर सहमत हुए हैं। इस परियोजना में भारतीय निर्मित ट्रेन और यूरोपीय सिग्नलिंग प्रणाली का उपयोग किया जाएगा। सरकार रेलवे सिग्नलिंग तकनीक और मानकीकरण को मजबूत करने के लिए भारत ट्रेन कंट्रोल सिस्टम पर भी काम कर रही है।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "Mumbai-Ahmedabad is India's first bullet train corridor. | मुंबई-अहमदाबाद भारत का पहला बुलेट ट्रेन कॉरिडोर है।",
+                        "The Mumbai-Ahmedabad High-Speed Rail project is approximately 508 km long. | मुंबई-अहमदाबाद हाई-स्पीड रेल परियोजना लगभग 508 किलोमीटर लंबी है।",
+                        "Indian Railways functions under the Ministry of Railways. | भारतीय रेलवे रेल मंत्रालय के अंतर्गत कार्य करता है।",
+                        "Ashwini Vaishnaw is associated with the Railways Ministry. | अश्विनी वैष्णव रेल मंत्रालय से जुड़े हैं।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Which corridor is India's first bullet train project? | भारत की पहली बुलेट ट्रेन परियोजना कौन-सा कॉरिडोर है?",
+                            "options": [
+                                "Delhi-Mumbai",
+                                "Mumbai-Ahmedabad",
+                                "Chennai-Bengaluru",
+                                "Pune-Hyderabad"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "Who announced the decision regarding India's own bullet train? | भारत की अपनी बुलेट ट्रेन के संबंध में निर्णय की जानकारी किसने दी?",
+                            "options": [
+                                "Nitin Gadkari",
+                                "Ashwini Vaishnaw",
+                                "Piyush Goyal",
+                                "Rajnath Singh"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "What is the approximate length of the Mumbai-Ahmedabad High-Speed Rail project? | मुंबई-अहमदाबाद हाई-स्पीड रेल परियोजना की अनुमानित लंबाई कितनी है?",
+                            "options": [
+                                "308 km",
+                                "408 km",
+                                "508 km",
+                                "608 km"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "Which country's Shinkansen technology was originally associated with the project? | इस परियोजना के साथ मूल रूप से किस देश की शिंकानसेन तकनीक जुड़ी थी?",
+                            "options": [
+                                "China",
+                                "Japan",
+                                "Germany",
+                                "France"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "What does BTCS stand for? | BTCS का पूरा नाम क्या है?",
+                            "options": [
+                                "Bharat Train Control System",
+                                "Basic Transport Communication Service",
+                                "Bullet Train Construction Scheme",
+                                "Bharat Technical Control Service"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "id": 5,
+                    "category": "Economy and Precious Metals",
+                    "title": "Gold and Silver Markets Look Towards 2027 After Price Corrections | कीमतों में गिरावट के बाद सोना और चांदी बाजार की नजरें 2027 पर",
+                    "summary": "The Indian Express reported that gold and silver markets may experience a recovery in 2027 after significant price corrections during 2026. Global interest rates, US government debt, geopolitical developments and central bank policies are important factors influencing precious metal prices. Silver is also affected by industrial demand, while gold is widely considered a safe-haven asset. | द इंडियन एक्सप्रेस के अनुसार, 2026 में कीमतों में बड़ी गिरावट के बाद 2027 में सोने और चांदी के बाजार में सुधार की संभावना है। वैश्विक ब्याज दरें, अमेरिकी सरकारी ऋण, भू-राजनीतिक घटनाक्रम और केंद्रीय बैंकों की नीतियां कीमती धातुओं की कीमतों को प्रभावित करती हैं। चांदी की कीमत पर औद्योगिक मांग का भी प्रभाव पड़ता है, जबकि सोने को सुरक्षित निवेश संपत्ति माना जाता है।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "Gold is considered a safe-haven asset. | सोने को सुरक्षित निवेश संपत्ति माना जाता है।",
+                        "Silver has both investment and industrial uses. | चांदी का उपयोग निवेश और औद्योगिक दोनों क्षेत्रों में होता है।",
+                        "ETF stands for Exchange-Traded Fund. | ETF का पूरा नाम एक्सचेंज ट्रेडेड फंड है।",
+                        "The Reserve Bank of India is India's central bank. | भारतीय रिजर्व बैंक भारत का केंद्रीय बैंक है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Which two precious metals were discussed in the 2027 market outlook? | 2027 के बाजार अनुमान में किन दो कीमती धातुओं की चर्चा की गई?",
+                            "options": [
+                                "Gold and Silver",
+                                "Copper and Iron",
+                                "Aluminium and Zinc",
+                                "Platinum and Nickel"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "What is a major factor influencing global gold prices? | वैश्विक सोने की कीमतों को प्रभावित करने वाला प्रमुख कारक क्या है?",
+                            "options": [
+                                "Interest rates",
+                                "School holidays",
+                                "Population census",
+                                "Railway fares"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "What does ETF stand for? | ETF का पूरा नाम क्या है?",
+                            "options": [
+                                "Electronic Transfer Fund",
+                                "Exchange-Traded Fund",
+                                "Economic Trading Finance",
+                                "External Trade Facility"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "Which metal has significant industrial demand in addition to investment demand? | निवेश मांग के अलावा किस धातु की औद्योगिक मांग भी महत्वपूर्ण है?",
+                            "options": [
+                                "Silver",
+                                "Gold only",
+                                "Diamond",
+                                "Coal"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Which institution is India's central bank? | भारत का केंद्रीय बैंक कौन-सा है?",
+                            "options": [
+                                "SBI",
+                                "SEBI",
+                                "RBI",
+                                "NABARD"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                },
+                {
+                    "id": 6,
+                    "category": "International Relations and Defence Technology",
+                    "title": "South Korea Begins Preparations for Its First Nuclear-Powered Submarine | दक्षिण कोरिया ने अपनी पहली परमाणु ऊर्जा संचालित पनडुब्बी की तैयारी शुरू की",
+                    "summary": "South Korean President Lee Jae Myung stated that the country had begun preparations to build its first nuclear-powered submarine. However, securing nuclear fuel from the United States remains an unresolved issue. South Korea considers the proposed submarine important for strengthening its defence capabilities and reducing its security dependence on the United States. | दक्षिण कोरिया के राष्ट्रपति ली जे म्युंग ने बताया कि देश ने अपनी पहली परमाणु ऊर्जा संचालित पनडुब्बी बनाने की तैयारी शुरू कर दी है। हालांकि, अमेरिका से परमाणु ईंधन प्राप्त करना अभी एक अनसुलझा मुद्दा है। दक्षिण कोरिया इस प्रस्तावित पनडुब्बी को अपनी रक्षा क्षमताओं को मजबूत करने और अमेरिका पर सुरक्षा निर्भरता कम करने के लिए महत्वपूर्ण मानता है।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "Seoul is the capital of South Korea. | सियोल दक्षिण कोरिया की राजधानी है।",
+                        "South Korea is located in East Asia. | दक्षिण कोरिया पूर्वी एशिया में स्थित है।",
+                        "The Korean Peninsula is located in East Asia. | कोरियाई प्रायद्वीप पूर्वी एशिया में स्थित है।",
+                        "Nuclear-powered submarines use nuclear reactors for propulsion. | परमाणु ऊर्जा संचालित पनडुब्बियां चलने के लिए परमाणु रिएक्टरों का उपयोग करती हैं।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Which country began preparations for its first nuclear-powered submarine? | किस देश ने अपनी पहली परमाणु ऊर्जा संचालित पनडुब्बी की तैयारी शुरू की?",
+                            "options": [
+                                "Japan",
+                                "South Korea",
+                                "Australia",
+                                "India"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "Who is the President of South Korea mentioned in the report? | रिपोर्ट में दक्षिण कोरिया के किस राष्ट्रपति का उल्लेख है?",
+                            "options": [
+                                "Yoon Suk Yeol",
+                                "Lee Jae Myung",
+                                "Kim Jong Un",
+                                "Moon Jae-in"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "Which country is involved in the nuclear fuel issue? | परमाणु ईंधन के मुद्दे में कौन-सा देश शामिल है?",
+                            "options": [
+                                "Russia",
+                                "China",
+                                "United States",
+                                "France"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "What is the capital of South Korea? | दक्षिण कोरिया की राजधानी क्या है?",
+                            "options": [
+                                "Tokyo",
+                                "Seoul",
+                                "Beijing",
+                                "Bangkok"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "In which region is South Korea located? | दक्षिण कोरिया किस क्षेत्र में स्थित है?",
+                            "options": [
+                                "South Asia",
+                                "East Asia",
+                                "West Asia",
+                                "Central Asia"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                },
+                {
+                    "id": 7,
+                    "category": "International Trade and Economic Cooperation",
+                    "title": "India and Poland Aim to Double Bilateral Trade by 2030 | भारत और पोलैंड का 2030 तक द्विपक्षीय व्यापार दोगुना करने का लक्ष्य",
+                    "summary": "India and Poland are exploring ways to double their bilateral trade by 2030. Polish Ambassador Piotr Antoni Switalski highlighted an action plan covering the period 2024-2028. The cooperation framework includes security, trade, technology, education and cultural exchanges. The initiative aims to strengthen economic and diplomatic relations between the two countries. | भारत और पोलैंड 2030 तक अपने द्विपक्षीय व्यापार को दोगुना करने के उपायों पर काम कर रहे हैं। पोलैंड के राजदूत पिओत्र एंटोनी स्विताल्स्की ने 2024-2028 की अवधि को कवर करने वाली कार्ययोजना का उल्लेख किया। सहयोग के प्रमुख क्षेत्रों में सुरक्षा, व्यापार, तकनीक, शिक्षा और सांस्कृतिक आदान-प्रदान शामिल हैं। इस पहल का उद्देश्य दोनों देशों के आर्थिक और कूटनीतिक संबंधों को मजबूत करना है।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "Warsaw is the capital of Poland. | वारसॉ पोलैंड की राजधानी है।",
+                        "Poland is a member of the European Union. | पोलैंड यूरोपीय संघ का सदस्य है।",
+                        "India and Poland maintain diplomatic relations. | भारत और पोलैंड के बीच कूटनीतिक संबंध हैं।",
+                        "Bilateral trade refers to trade between two countries. | द्विपक्षीय व्यापार का अर्थ दो देशों के बीच व्यापार है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "By which year do India and Poland aim to double bilateral trade? | भारत और पोलैंड किस वर्ष तक द्विपक्षीय व्यापार दोगुना करना चाहते हैं?",
+                            "options": [
+                                "2027",
+                                "2028",
+                                "2030",
+                                "2035"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "Who is the Polish envoy mentioned in the report? | रिपोर्ट में किस पोलिश राजदूत का उल्लेख किया गया है?",
+                            "options": [
+                                "Piotr Antoni Switalski",
+                                "Andrzej Duda",
+                                "Donald Tusk",
+                                "Radoslaw Sikorski"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "What is the duration of the action plan mentioned in the report? | रिपोर्ट में उल्लिखित कार्ययोजना की अवधि क्या है?",
+                            "options": [
+                                "2020-2024",
+                                "2022-2026",
+                                "2024-2028",
+                                "2025-2030"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "What is the capital of Poland? | पोलैंड की राजधानी क्या है?",
+                            "options": [
+                                "Prague",
+                                "Warsaw",
+                                "Vienna",
+                                "Budapest"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "Poland is a member of which organisation? | पोलैंड किस संगठन का सदस्य है?",
+                            "options": [
+                                "ASEAN",
+                                "SAARC",
+                                "European Union",
+                                "BIMSTEC"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                },
+                {
+                    "id": 8,
+                    "category": "Indian Governance and Internal Security",
+                    "title": "PM Modi Highlights Transformation of Regions Affected by Naxalism in Mann Ki Baat | प्रधानमंत्री मोदी ने मन की बात में नक्सल प्रभावित क्षेत्रों में बदलाव का उल्लेख किया",
+                    "summary": "Prime Minister Narendra Modi highlighted the transformation of regions affected by Left-Wing Extremism during his Mann Ki Baat address on December 27. He stated that India had made significant progress in addressing Naxalism and Maoist violence. The address also referred to development, economic growth, agricultural exports and the improvement of border villages. | प्रधानमंत्री नरेंद्र मोदी ने 27 दिसंबर को मन की बात कार्यक्रम में वामपंथी उग्रवाद से प्रभावित क्षेत्रों में हुए बदलाव का उल्लेख किया। उन्होंने कहा कि भारत ने नक्सलवाद और माओवादी हिंसा से निपटने में महत्वपूर्ण प्रगति की है। संबोधन में विकास, आर्थिक वृद्धि, कृषि निर्यात और सीमावर्ती गांवों के सुधार का भी उल्लेख किया गया।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "Mann Ki Baat is a radio programme of Prime Minister Narendra Modi. | मन की बात प्रधानमंत्री नरेंद्र मोदी का रेडियो कार्यक्रम है।",
+                        "Left-Wing Extremism is commonly associated with Naxalism and Maoism. | वामपंथी उग्रवाद सामान्यतः नक्सलवाद और माओवाद से संबंधित है।",
+                        "The Ministry of Home Affairs deals with internal security matters. | गृह मंत्रालय आंतरिक सुरक्षा से संबंधित मामलों को देखता है।",
+                        "Agricultural exports contribute to international trade. | कृषि निर्यात अंतरराष्ट्रीय व्यापार में योगदान देता है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Who addressed the nation through Mann Ki Baat on December 27, 2026? | 27 दिसंबर 2026 को मन की बात के माध्यम से देश को किसने संबोधित किया?",
+                            "options": [
+                                "President of India",
+                                "Narendra Modi",
+                                "Home Minister",
+                                "Finance Minister"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "Which issue was highlighted during the address? | संबोधन के दौरान किस मुद्दे पर प्रकाश डाला गया?",
+                            "options": [
+                                "Naxalism",
+                                "Ocean pollution",
+                                "Space tourism",
+                                "Foreign tourism"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Naxalism is associated with which broader issue? | नक्सलवाद किस व्यापक समस्या से संबंधित है?",
+                            "options": [
+                                "Left-Wing Extremism",
+                                "Cyber trade",
+                                "Water conservation",
+                                "Banking reforms"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Which ministry primarily handles internal security matters? | आंतरिक सुरक्षा के मामलों को मुख्य रूप से कौन-सा मंत्रालय देखता है?",
+                            "options": [
+                                "Ministry of Finance",
+                                "Ministry of Home Affairs",
+                                "Ministry of Education",
+                                "Ministry of Agriculture"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "Mann Ki Baat is primarily a programme based on which medium? | मन की बात मुख्य रूप से किस माध्यम पर आधारित कार्यक्रम है?",
+                            "options": [
+                                "Radio",
+                                "Newspaper",
+                                "Cinema",
+                                "Magazine"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "id": 9,
+                    "category": "Indian Politics and Political History",
+                    "title": "Congress Pays Tribute to Former Prime Minister Manmohan Singh | कांग्रेस ने पूर्व प्रधानमंत्री मनमोहन सिंह को श्रद्धांजलि दी",
+                    "summary": "The Congress leadership paid tribute to former Prime Minister Manmohan Singh, remembering his contribution to India's economic development and public life. Party leaders highlighted his quiet wisdom, compassionate leadership and lasting legacy. Singh is widely remembered for his role in India's 1991 economic reforms and his tenure as Prime Minister from 2004 to 2014. | कांग्रेस नेतृत्व ने पूर्व प्रधानमंत्री मनमोहन सिंह को श्रद्धांजलि देते हुए भारत के आर्थिक विकास और सार्वजनिक जीवन में उनके योगदान को याद किया। पार्टी नेताओं ने उनकी शांत बुद्धिमत्ता, संवेदनशील नेतृत्व और स्थायी विरासत का उल्लेख किया। सिंह को 1991 के आर्थिक सुधारों में उनकी भूमिका और 2004 से 2014 तक प्रधानमंत्री के रूप में उनके कार्यकाल के लिए व्यापक रूप से याद किया जाता है।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "Manmohan Singh served as the 13th Prime Minister of India. | मनमोहन सिंह भारत के 13वें प्रधानमंत्री थे।",
+                        "He served as Prime Minister from 2004 to 2014. | उन्होंने 2004 से 2014 तक प्रधानमंत्री के रूप में कार्य किया।",
+                        "The economic reforms of 1991 were introduced during P. V. Narasimha Rao's government. | 1991 के आर्थिक सुधार पी. वी. नरसिम्हा राव की सरकार के दौरान शुरू किए गए थे।",
+                        "Manmohan Singh was an economist by profession. | मनमोहन सिंह पेशे से अर्थशास्त्री थे।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Which former Prime Minister was remembered by Congress on December 27? | 27 दिसंबर को कांग्रेस ने किस पूर्व प्रधानमंत्री को याद किया?",
+                            "options": [
+                                "Atal Bihari Vajpayee",
+                                "Manmohan Singh",
+                                "Rajiv Gandhi",
+                                "Morarji Desai"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "From which year to which year did Manmohan Singh serve as Prime Minister? | मनमोहन सिंह ने किस वर्ष से किस वर्ष तक प्रधानमंत्री के रूप में कार्य किया?",
+                            "options": [
+                                "1991-1996",
+                                "1998-2004",
+                                "2004-2014",
+                                "2014-2024"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "Manmohan Singh was associated with which profession? | मनमोहन सिंह किस पेशे से जुड़े थे?",
+                            "options": [
+                                "Scientist",
+                                "Economist",
+                                "Army Officer",
+                                "Lawyer"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "In which year were India's major economic reforms introduced? | भारत में प्रमुख आर्थिक सुधार किस वर्ष शुरू किए गए?",
+                            "options": [
+                                "1985",
+                                "1991",
+                                "2000",
+                                "2005"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "Who was the Prime Minister of India when the 1991 economic reforms were introduced? | 1991 के आर्थिक सुधारों के समय भारत के प्रधानमंत्री कौन थे?",
+                            "options": [
+                                "Manmohan Singh",
+                                "Atal Bihari Vajpayee",
+                                "P. V. Narasimha Rao",
+                                "Rajiv Gandhi"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                },
+                {
+                    "id": 10,
+                    "category": "Global Economy, Technology and Climate Change",
+                    "title": "Five Global Shifts to Watch in 2027: AI, Critical Minerals and Climate Pressures | 2027 में देखने योग्य पांच वैश्विक बदलाव: AI, महत्वपूर्ण खनिज और जलवायु दबाव",
+                    "summary": "The Indian Express UPSC Essentials highlighted five major global shifts that could influence the world in 2027. These include US-China competition, global conflicts, artificial intelligence, critical minerals and climate pressures. These developments may shape international relations, economic policies, technological competition and energy security. | द इंडियन एक्सप्रेस UPSC Essentials ने 2027 में दुनिया को प्रभावित करने वाले पांच प्रमुख वैश्विक बदलावों पर प्रकाश डाला। इनमें अमेरिका-चीन प्रतिस्पर्धा, वैश्विक संघर्ष, आर्टिफिशियल इंटेलिजेंस, महत्वपूर्ण खनिज और जलवायु संबंधी दबाव शामिल हैं। ये घटनाक्रम अंतरराष्ट्रीय संबंधों, आर्थिक नीतियों, तकनीकी प्रतिस्पर्धा और ऊर्जा सुरक्षा को प्रभावित कर सकते हैं।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "AI stands for Artificial Intelligence. | AI का पूरा नाम आर्टिफिशियल इंटेलिजेंस है।",
+                        "Critical minerals are important for modern technologies and clean energy systems. | महत्वपूर्ण खनिज आधुनिक तकनीक और स्वच्छ ऊर्जा प्रणालियों के लिए जरूरी हैं।",
+                        "Climate change refers to long-term changes in temperature and weather patterns. | जलवायु परिवर्तन का अर्थ तापमान और मौसम के पैटर्न में दीर्घकालिक बदलाव है।",
+                        "The United States and China are major global economic powers. | अमेरिका और चीन प्रमुख वैश्विक आर्थिक शक्तियां हैं।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Which technology was highlighted as a major global shift for 2027? | 2027 के प्रमुख वैश्विक बदलाव के रूप में किस तकनीक का उल्लेख किया गया?",
+                            "options": [
+                                "Artificial Intelligence",
+                                "Typewriters",
+                                "Steam engines",
+                                "Telegraph"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Which two countries were mentioned in the context of global competition? | वैश्विक प्रतिस्पर्धा के संदर्भ में किन दो देशों का उल्लेख किया गया?",
+                            "options": [
+                                "India and Nepal",
+                                "US and China",
+                                "France and Italy",
+                                "Japan and Thailand"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "Critical minerals are important for which sector? | महत्वपूर्ण खनिज किस क्षेत्र के लिए जरूरी हैं?",
+                            "options": [
+                                "Modern technology and clean energy",
+                                "Traditional handwriting",
+                                "Paper printing only",
+                                "Tourism only"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "What does AI stand for? | AI का पूरा नाम क्या है?",
+                            "options": [
+                                "Automated Internet",
+                                "Artificial Intelligence",
+                                "Advanced Information",
+                                "Applied Integration"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "Which issue is directly associated with long-term changes in weather patterns? | मौसम के पैटर्न में दीर्घकालिक बदलाव किस मुद्दे से संबंधित हैं?",
+                            "options": [
+                                "Climate change",
+                                "Banking reform",
+                                "Digital payments",
+                                "International trade"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "2026-12-28",
+            "date": "28 December 2026",
+            "totalNews": 10,
+            "description": "Daily Current Affairs for 28 December 2026 from The Indian Express for UPSC, SSC, Banking, Railway, Defence and other competitive examinations.",
+            "news": [
+                {
+                    "id": 1,
+                    "category": "International Relations and India-Bangladesh Relations",
+                    "title": "Sheikh Hasina's Proposed Return to Bangladesh Raises Border Tensions | शेख हसीना की बांग्लादेश वापसी की योजना से सीमा पर तनाव बढ़ा",
+                    "summary": "Former Bangladesh Prime Minister Sheikh Hasina's proposed return to Bangladesh on December 28 has become a major diplomatic and political issue. She travelled from Delhi to Kolkata and was expected to proceed towards the Petrapole-Benapole border crossing. Bangladesh has revoked her passport and sought her extradition from India. The developments have increased political tension between the two countries. | बांग्लादेश की पूर्व प्रधानमंत्री शेख हसीना की 28 दिसंबर को प्रस्तावित वापसी एक बड़ा कूटनीतिक और राजनीतिक मुद्दा बन गई है। वह दिल्ली से कोलकाता पहुंचीं और पेट्रापोल-बेनापोल सीमा की ओर जाने वाली थीं। बांग्लादेश ने उनका पासपोर्ट रद्द कर भारत से उनके प्रत्यर्पण की मांग की है। इस घटनाक्रम से दोनों देशों के बीच राजनीतिक तनाव बढ़ा है।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "Sheikh Hasina served as the Prime Minister of Bangladesh. | शेख हसीना ने बांग्लादेश की प्रधानमंत्री के रूप में कार्य किया है।",
+                        "Bangladesh became independent in 1971. | बांग्लादेश 1971 में स्वतंत्र हुआ था।",
+                        "Petrapole is located in West Bengal, India. | पेट्रापोल भारत के पश्चिम बंगाल में स्थित है।",
+                        "India and Bangladesh share a border of approximately 4,096 km. | भारत और बांग्लादेश लगभग 4,096 किलोमीटर लंबी सीमा साझा करते हैं।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "On which date was Sheikh Hasina expected to return to Bangladesh? | शेख हसीना किस तारीख को बांग्लादेश लौटने वाली थीं?",
+                            "options": [
+                                "December 25",
+                                "December 26",
+                                "December 28",
+                                "December 31"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "Which Indian city did Sheikh Hasina travel to from Delhi? | शेख हसीना दिल्ली से किस भारतीय शहर पहुंचीं?",
+                            "options": [
+                                "Mumbai",
+                                "Kolkata",
+                                "Chennai",
+                                "Patna"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "Which border crossing was mentioned in the report? | रिपोर्ट में किस सीमा क्रॉसिंग का उल्लेख किया गया?",
+                            "options": [
+                                "Attari-Wagah",
+                                "Petrapole-Benapole",
+                                "Raxaul-Birgunj",
+                                "Moreh-Tamu"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "In which year did Bangladesh become independent? | बांग्लादेश किस वर्ष स्वतंत्र हुआ?",
+                            "options": [
+                                "1947",
+                                "1965",
+                                "1971",
+                                "1975"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "Which Indian state has the Petrapole border crossing? | पेट्रापोल सीमा क्रॉसिंग भारत के किस राज्य में है?",
+                            "options": [
+                                "Assam",
+                                "Tripura",
+                                "West Bengal",
+                                "Meghalaya"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                },
+                {
+                    "id": 2,
+                    "category": "Social Welfare and Drug Prevention",
+                    "title": "PM Modi Calls for Nasha Mukt Bharat Jan Andolan | प्रधानमंत्री मोदी ने नशा मुक्त भारत जन आंदोलन का आह्वान किया",
+                    "summary": "Prime Minister Narendra Modi called for transforming Nasha Mukt Bharat into a Jan Andolan. During the sixth National Conference of Chief Secretaries, he emphasised awareness, education, cultural activities and public participation to address drug abuse. He suggested including drug-prevention awareness in educational curricula and developing rehabilitation centres as supportive spaces. The approach involves government departments, families, educational institutions and civil society. | प्रधानमंत्री नरेंद्र मोदी ने नशा मुक्त भारत को जन आंदोलन बनाने का आह्वान किया। मुख्य सचिवों के छठे राष्ट्रीय सम्मेलन में उन्होंने नशे की समस्या से निपटने के लिए जागरूकता, शिक्षा, सांस्कृतिक गतिविधियों और जनभागीदारी पर जोर दिया। उन्होंने शैक्षणिक पाठ्यक्रम में नशा रोकथाम संबंधी जागरूकता शामिल करने तथा पुनर्वास केंद्रों को सहयोगपूर्ण स्थान बनाने का सुझाव दिया। इस पहल में सरकारी विभागों, परिवारों, शिक्षण संस्थानों और नागरिक समाज की भागीदारी शामिल है।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "Nasha Mukt Bharat Abhiyaan was launched in 2020. | नशा मुक्त भारत अभियान 2020 में शुरू किया गया था।",
+                        "The Ministry of Social Justice and Empowerment is associated with the campaign. | सामाजिक न्याय एवं अधिकारिता मंत्रालय इस अभियान से संबंधित है।",
+                        "Rehabilitation helps individuals reintegrate into society. | पुनर्वास लोगों को समाज में दोबारा शामिल होने में मदद करता है।",
+                        "The Chief Secretary is the senior-most civil servant of a state. | मुख्य सचिव किसी राज्य का सर्वोच्च वरिष्ठ प्रशासनिक अधिकारी होता है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Who called for making Nasha Mukt Bharat a Jan Andolan? | नशा मुक्त भारत को जन आंदोलन बनाने का आह्वान किसने किया?",
+                            "options": [
+                                "Amit Shah",
+                                "Narendra Modi",
+                                "Rajnath Singh",
+                                "Nitin Gadkari"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "Which conference discussed the Nasha Mukt Bharat initiative? | नशा मुक्त भारत पहल पर किस सम्मेलन में चर्चा हुई?",
+                            "options": [
+                                "National Governors Conference",
+                                "Sixth National Conference of Chief Secretaries",
+                                "National Education Conference",
+                                "NITI Aayog Governing Council"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "In which year was Nasha Mukt Bharat Abhiyaan launched? | नशा मुक्त भारत अभियान किस वर्ष शुरू हुआ?",
+                            "options": [
+                                "2018",
+                                "2019",
+                                "2020",
+                                "2022"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "Which ministry is associated with Nasha Mukt Bharat Abhiyaan? | नशा मुक्त भारत अभियान किस मंत्रालय से संबंधित है?",
+                            "options": [
+                                "Ministry of Finance",
+                                "Ministry of Social Justice and Empowerment",
+                                "Ministry of Defence",
+                                "Ministry of Commerce"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "What approach did the Prime Minister emphasise? | प्रधानमंत्री ने किस दृष्टिकोण पर जोर दिया?",
+                            "options": [
+                                "Only enforcement",
+                                "Whole-of-Government and Whole-of-Society",
+                                "Only international cooperation",
+                                "Only financial assistance"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                },
+                {
+                    "id": 3,
+                    "category": "Agriculture and International Trade",
+                    "title": "Tobacco Farmers Seek Foreign Investment Amid Export Challenges | निर्यात चुनौतियों के बीच तंबाकू किसानों ने विदेशी निवेश की मांग की",
+                    "summary": "Tobacco farmers in Karnataka and Andhra Pradesh are facing difficulties due to rising cultivation costs, weaker export demand and lower auction prices. Farmers have sought greater foreign investment and more buyers to improve market competition and returns. The report discusses Flue-Cured Virginia (FCV) tobacco, an important commercial crop grown in parts of these states. | कर्नाटक और आंध्र प्रदेश के तंबाकू किसान बढ़ती खेती लागत, कमजोर निर्यात मांग और नीलामी में कम कीमतों के कारण कठिनाइयों का सामना कर रहे हैं। किसानों ने बाजार में प्रतिस्पर्धा और बेहतर आय के लिए अधिक विदेशी निवेश तथा खरीदारों की मांग की है। रिपोर्ट में फ्ल्यू-क्योर्ड वर्जीनिया (FCV) तंबाकू का उल्लेख है, जो इन राज्यों के कुछ क्षेत्रों में उगाई जाने वाली एक व्यावसायिक फसल है।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "The Tobacco Board of India was established in 1976. | भारतीय तंबाकू बोर्ड की स्थापना 1976 में हुई थी।",
+                        "The headquarters of the Tobacco Board is in Guntur, Andhra Pradesh. | तंबाकू बोर्ड का मुख्यालय गुंटूर, आंध्र प्रदेश में है।",
+                        "FCV stands for Flue-Cured Virginia. | FCV का पूरा नाम फ्ल्यू-क्योर्ड वर्जीनिया है।",
+                        "Agricultural exports contribute to India's international trade. | कृषि निर्यात भारत के अंतरराष्ट्रीय व्यापार में योगदान देता है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Which two states were highlighted in the tobacco farming report? | तंबाकू खेती संबंधी रिपोर्ट में किन दो राज्यों का उल्लेख किया गया?",
+                            "options": [
+                                "Punjab and Haryana",
+                                "Karnataka and Andhra Pradesh",
+                                "Bihar and Jharkhand",
+                                "Assam and Meghalaya"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "What does FCV stand for? | FCV का पूरा नाम क्या है?",
+                            "options": [
+                                "Foreign Crop Variety",
+                                "Flue-Cured Virginia",
+                                "Farmers Commercial Value",
+                                "Food Crop Verification"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "In which year was the Tobacco Board of India established? | भारतीय तंबाकू बोर्ड की स्थापना किस वर्ष हुई?",
+                            "options": [
+                                "1965",
+                                "1970",
+                                "1976",
+                                "1985"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "Where is the headquarters of the Tobacco Board located? | तंबाकू बोर्ड का मुख्यालय कहां स्थित है?",
+                            "options": [
+                                "Hyderabad",
+                                "Guntur",
+                                "Bengaluru",
+                                "Vijayawada"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "Which problem was highlighted by tobacco farmers? | तंबाकू किसानों ने किस समस्या को उजागर किया?",
+                            "options": [
+                                "Rising cultivation costs",
+                                "Excess railway coaches",
+                                "Shortage of school buildings",
+                                "Declining tourism"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "id": 4,
+                    "category": "Cybersecurity and Artificial Intelligence",
+                    "title": "AI-Powered Cyber Attacks Target Fintech Firms and Banks | AI आधारित साइबर हमलों का निशाना बने फिनटेक संस्थान और बैंक",
+                    "summary": "Cybersecurity investigators in Bengaluru have reported a new wave of AI-powered cyber attacks targeting fintech companies and banks. According to police sources, the financial amounts involved in these incidents can run into several crores. The development highlights the growing importance of cybersecurity, digital payment protection and stronger monitoring systems in India's financial sector. | बेंगलुरु में साइबर सुरक्षा जांचकर्ताओं ने फिनटेक कंपनियों और बैंकों को निशाना बनाने वाले AI आधारित साइबर हमलों की नई लहर की जानकारी दी है। पुलिस सूत्रों के अनुसार, इन घटनाओं में शामिल वित्तीय रकम कई करोड़ रुपये तक हो सकती है। यह घटनाक्रम भारत के वित्तीय क्षेत्र में साइबर सुरक्षा, डिजिटल भुगतान की सुरक्षा और मजबूत निगरानी प्रणालियों के महत्व को दर्शाता है।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "AI stands for Artificial Intelligence. | AI का पूरा नाम आर्टिफिशियल इंटेलिजेंस है।",
+                        "RBI regulates India's banking system. | RBI भारत की बैंकिंग प्रणाली का नियमन करता है।",
+                        "CERT-In stands for Indian Computer Emergency Response Team. | CERT-In का पूरा नाम इंडियन कंप्यूटर इमरजेंसी रिस्पॉन्स टीम है।",
+                        "Digital payments include UPI, cards and internet banking. | डिजिटल भुगतान में UPI, कार्ड और इंटरनेट बैंकिंग शामिल हैं।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Which technology is being used in the reported cyber attacks? | रिपोर्ट किए गए साइबर हमलों में किस तकनीक का उपयोग किया जा रहा है?",
+                            "options": [
+                                "Artificial Intelligence",
+                                "Solar Energy",
+                                "Biotechnology",
+                                "GPS Navigation"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Which city was mentioned in the report? | रिपोर्ट में किस शहर का उल्लेख किया गया?",
+                            "options": [
+                                "Delhi",
+                                "Bengaluru",
+                                "Jaipur",
+                                "Lucknow"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "Which sector was targeted by the reported attacks? | रिपोर्ट किए गए हमलों का निशाना कौन-सा क्षेत्र बना?",
+                            "options": [
+                                "Agriculture only",
+                                "Fintech firms and banks",
+                                "Tourism only",
+                                "Railways only"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "What does CERT-In stand for? | CERT-In का पूरा नाम क्या है?",
+                            "options": [
+                                "Central Electronic Research Team",
+                                "Indian Computer Emergency Response Team",
+                                "Cyber Economic Regulation Institute",
+                                "Computer Education and Research Institute"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "Which institution regulates banks in India? | भारत में बैंकों का नियमन कौन-सी संस्था करती है?",
+                            "options": [
+                                "SEBI",
+                                "RBI",
+                                "NABARD",
+                                "IRDAI"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                },
+                {
+                    "id": 5,
+                    "category": "Indian Economy and Economic Growth",
+                    "title": "India's Growth Holds Up in 2026, but Challenges Remain for 2027 | 2026 में भारत की आर्थिक वृद्धि मजबूत रही, लेकिन 2027 में चुनौतियां बरकरार",
+                    "summary": "The Indian Express analysed India's economic performance in 2026 and highlighted the challenges ahead. Despite geopolitical uncertainty and changing global capital flows, India's growth remained relatively strong. Key challenges for 2027 include maintaining economic growth, controlling inflation, increasing private capital expenditure and generating employment. | द इंडियन एक्सप्रेस ने 2026 में भारत के आर्थिक प्रदर्शन का विश्लेषण करते हुए आने वाली चुनौतियों पर प्रकाश डाला। भू-राजनीतिक अनिश्चितताओं और वैश्विक पूंजी प्रवाह में बदलाव के बावजूद भारत की आर्थिक वृद्धि अपेक्षाकृत मजबूत रही। 2027 की प्रमुख चुनौतियों में आर्थिक विकास बनाए रखना, महंगाई नियंत्रित करना, निजी पूंजीगत व्यय बढ़ाना और रोजगार पैदा करना शामिल हैं।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "GDP stands for Gross Domestic Product. | GDP का पूरा नाम सकल घरेलू उत्पाद है।",
+                        "Inflation refers to a sustained increase in the general price level. | मुद्रास्फीति का अर्थ सामान्य कीमतों में लगातार वृद्धि है।",
+                        "RBI is India's central bank. | RBI भारत का केंद्रीय बैंक है।",
+                        "Capital expenditure creates or improves long-term assets. | पूंजीगत व्यय से दीर्घकालिक संपत्तियों का निर्माण या सुधार होता है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Which country's economic performance was analysed in the report? | रिपोर्ट में किस देश के आर्थिक प्रदर्शन का विश्लेषण किया गया?",
+                            "options": [
+                                "China",
+                                "India",
+                                "Japan",
+                                "Germany"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "Which issue was identified as a challenge for 2027? | 2027 के लिए किस मुद्दे को चुनौती बताया गया?",
+                            "options": [
+                                "Controlling inflation",
+                                "Ending all exports",
+                                "Stopping digital payments",
+                                "Reducing education"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "What does GDP stand for? | GDP का पूरा नाम क्या है?",
+                            "options": [
+                                "Gross Domestic Product",
+                                "General Development Plan",
+                                "Global Domestic Price",
+                                "Government Development Programme"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Which institution is responsible for monetary policy in India? | भारत में मौद्रिक नीति की जिम्मेदारी किस संस्था की है?",
+                            "options": [
+                                "SEBI",
+                                "RBI",
+                                "NITI Aayog",
+                                "FICCI"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "What is capital expenditure mainly used for? | पूंजीगत व्यय का मुख्य उपयोग किसके लिए होता है?",
+                            "options": [
+                                "Creating long-term assets",
+                                "Paying only daily expenses",
+                                "Reducing exports",
+                                "Printing newspapers"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "id": 6,
+                    "category": "Disaster Management and Geography",
+                    "title": "Heavy Snowfall Leaves Truck Drivers Stranded in Kargil | भारी बर्फबारी के कारण कारगिल में ट्रक चालक फंसे",
+                    "summary": "Truck drivers and cleaners remained stranded in Kargil for nearly two weeks because of severe snowfall and difficult road conditions. Their food supplies were gradually declining, while local residents helped them during the difficult period. The situation highlighted the challenges of winter transportation, road connectivity and emergency support in the Himalayan region. | भारी बर्फबारी और कठिन सड़क परिस्थितियों के कारण ट्रक चालक और क्लीनर लगभग दो सप्ताह तक कारगिल में फंसे रहे। उनके खाद्य भंडार धीरे-धीरे कम हो रहे थे, जबकि स्थानीय निवासियों ने कठिन समय में उनकी सहायता की। इस स्थिति ने हिमालयी क्षेत्र में सर्दियों के दौरान परिवहन, सड़क संपर्क और आपातकालीन सहायता की चुनौतियों को उजागर किया।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "Kargil is located in the Union Territory of Ladakh. | कारगिल केंद्र शासित प्रदेश लद्दाख में स्थित है।",
+                        "Ladakh became a Union Territory on 31 October 2019. | लद्दाख 31 अक्टूबर 2019 को केंद्र शासित प्रदेश बना।",
+                        "The Himalayas influence the climate of northern India. | हिमालय उत्तरी भारत की जलवायु को प्रभावित करता है।",
+                        "Disaster management includes preparedness, response and recovery. | आपदा प्रबंधन में तैयारी, प्रतिक्रिया और पुनर्वास शामिल हैं।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Where were the truck drivers stranded due to snowfall? | बर्फबारी के कारण ट्रक चालक कहां फंसे थे?",
+                            "options": [
+                                "Shimla",
+                                "Kargil",
+                                "Dehradun",
+                                "Gangtok"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "Kargil is located in which Union Territory? | कारगिल किस केंद्र शासित प्रदेश में स्थित है?",
+                            "options": [
+                                "Jammu and Kashmir",
+                                "Ladakh",
+                                "Chandigarh",
+                                "Delhi"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "On which date did Ladakh become a Union Territory? | लद्दाख किस तारीख को केंद्र शासित प्रदेश बना?",
+                            "options": [
+                                "15 August 2019",
+                                "31 October 2019",
+                                "26 January 2020",
+                                "2 October 2019"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "Which mountain range influences the climate of northern India? | कौन-सी पर्वत श्रृंखला उत्तरी भारत की जलवायु को प्रभावित करती है?",
+                            "options": [
+                                "Aravalli",
+                                "Western Ghats",
+                                "Himalayas",
+                                "Satpura"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "Which issue was highlighted by the incident? | इस घटना ने किस मुद्दे को उजागर किया?",
+                            "options": [
+                                "Winter road connectivity",
+                                "Coastal erosion",
+                                "Desert agriculture",
+                                "Marine pollution"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "id": 7,
+                    "category": "Land Rights and Refugee Rehabilitation",
+                    "title": "Partition-Era Refugees in Gadchiroli Move Closer to Land and Housing Rights | गढ़चिरौली में विभाजनकालीन शरणार्थियों को जमीन और आवास अधिकार मिलने की दिशा में प्रगति",
+                    "summary": "The Maharashtra government has announced steps towards transferring houses and land to settlers in Gadchiroli whose families migrated from former East Pakistan during the Partition period. The development is significant for rehabilitation, land ownership and social justice. It highlights the long-term challenges faced by displaced families in obtaining secure housing and property rights. | महाराष्ट्र सरकार ने गढ़चिरौली में उन परिवारों को मकान और जमीन हस्तांतरित करने की दिशा में कदम उठाने की घोषणा की है, जिनके पूर्वज विभाजन के समय तत्कालीन पूर्वी पाकिस्तान से आए थे। यह घटनाक्रम पुनर्वास, भूमि स्वामित्व और सामाजिक न्याय के लिए महत्वपूर्ण है। यह विस्थापित परिवारों को सुरक्षित आवास और संपत्ति अधिकार प्राप्त करने में आने वाली दीर्घकालिक चुनौतियों को दर्शाता है।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "Gadchiroli is a district in Maharashtra. | गढ़चिरौली महाराष्ट्र का एक जिला है।",
+                        "Maharashtra was formed on 1 May 1960. | महाराष्ट्र का गठन 1 मई 1960 को हुआ था।",
+                        "The Partition of India took place in 1947. | भारत का विभाजन 1947 में हुआ था।",
+                        "The Constitution of India protects equality and social justice. | भारतीय संविधान समानता और सामाजिक न्याय की रक्षा करता है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "In which district are the refugee rehabilitation measures being implemented? | शरणार्थी पुनर्वास के उपाय किस जिले में लागू किए जा रहे हैं?",
+                            "options": [
+                                "Pune",
+                                "Gadchiroli",
+                                "Nagpur",
+                                "Nashik"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "Which state announced the transfer of houses and land? | मकान और जमीन हस्तांतरित करने की घोषणा किस राज्य ने की?",
+                            "options": [
+                                "Gujarat",
+                                "Madhya Pradesh",
+                                "Maharashtra",
+                                "Rajasthan"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "In which year did the Partition of India take place? | भारत का विभाजन किस वर्ष हुआ था?",
+                            "options": [
+                                "1935",
+                                "1942",
+                                "1947",
+                                "1950"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "What was the former East Pakistan renamed as in 1971? | 1971 में पूर्वी पाकिस्तान का नाम बदलकर क्या रखा गया?",
+                            "options": [
+                                "Nepal",
+                                "Bangladesh",
+                                "Myanmar",
+                                "Sri Lanka"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "Which subject is directly related to the transfer of land ownership? | भूमि स्वामित्व के हस्तांतरण से कौन-सा विषय सीधे संबंधित है?",
+                            "options": [
+                                "Property rights",
+                                "Space science",
+                                "Marine biology",
+                                "Sports administration"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "id": 8,
+                    "category": "Real Estate Regulation and Consumer Protection",
+                    "title": "Homebuyers' Body Seeks Change in Ministry Responsible for RERA | घर खरीदारों के संगठन ने RERA के लिए जिम्मेदार मंत्रालय बदलने की मांग की",
+                    "summary": "The Forum for People's Collective Efforts (FPCE), a homebuyers' organisation, has written to Prime Minister Narendra Modi seeking a change in the ministry responsible for the Real Estate Regulatory Authority (RERA). It has proposed replacing the Ministry of Housing and Urban Affairs with the Department of Consumer Affairs as the nodal department. The demand focuses on strengthening consumer protection and addressing homebuyers' grievances. | घर खरीदारों के संगठन फोरम फॉर पीपल्स कलेक्टिव एफर्ट्स (FPCE) ने प्रधानमंत्री नरेंद्र मोदी को पत्र लिखकर रियल एस्टेट नियामक प्राधिकरण (RERA) के लिए जिम्मेदार मंत्रालय बदलने की मांग की है। संगठन ने आवास एवं शहरी कार्य मंत्रालय के स्थान पर उपभोक्ता मामलों के विभाग को नोडल विभाग बनाने का प्रस्ताव दिया है। इस मांग का उद्देश्य उपभोक्ता संरक्षण को मजबूत करना और घर खरीदारों की शिकायतों का समाधान करना है।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "RERA stands for Real Estate Regulatory Authority. | RERA का पूरा नाम रियल एस्टेट रेगुलेटरी अथॉरिटी है।",
+                        "The Real Estate (Regulation and Development) Act was passed in 2016. | रियल एस्टेट (विनियमन और विकास) अधिनियम 2016 में पारित हुआ था।",
+                        "The Ministry of Housing and Urban Affairs deals with housing and urban development. | आवास एवं शहरी कार्य मंत्रालय आवास और शहरी विकास से संबंधित है।",
+                        "Consumer protection aims to safeguard buyers from unfair trade practices. | उपभोक्ता संरक्षण का उद्देश्य खरीदारों को अनुचित व्यापारिक गतिविधियों से बचाना है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "What does RERA stand for? | RERA का पूरा नाम क्या है?",
+                            "options": [
+                                "Real Estate Regulatory Authority",
+                                "Regional Economic Research Agency",
+                                "Rural Employment Regulation Act",
+                                "Real Estate Revenue Association"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "In which year was the Real Estate Regulation and Development Act passed? | रियल एस्टेट विनियमन एवं विकास अधिनियम किस वर्ष पारित हुआ?",
+                            "options": [
+                                "2014",
+                                "2015",
+                                "2016",
+                                "2018"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "Which organisation made the request to the Prime Minister? | प्रधानमंत्री से यह मांग किस संगठन ने की?",
+                            "options": [
+                                "FPCE",
+                                "FICCI",
+                                "NABARD",
+                                "SEBI"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Which department did the homebuyers' body propose as the nodal department? | घर खरीदारों के संगठन ने किस विभाग को नोडल विभाग बनाने का प्रस्ताव दिया?",
+                            "options": [
+                                "Department of Consumer Affairs",
+                                "Department of Revenue",
+                                "Department of School Education",
+                                "Department of Agriculture"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Which ministry currently deals with housing and urban development? | आवास और शहरी विकास से संबंधित वर्तमान मंत्रालय कौन-सा है?",
+                            "options": [
+                                "Ministry of Finance",
+                                "Ministry of Housing and Urban Affairs",
+                                "Ministry of External Affairs",
+                                "Ministry of Defence"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                },
+                {
+                    "id": 9,
+                    "category": "Governance and Public Administration",
+                    "title": "India's Chief Secretaries Discuss National Development Priorities | भारत के मुख्य सचिवों ने राष्ट्रीय विकास की प्राथमिकताओं पर चर्चा की",
+                    "summary": "The sixth National Conference of Chief Secretaries discussed several important governance and development issues. These included Nasha Mukt Bharat, preventing the diversion of fertilisers for non-agricultural purposes, encouraging fair inter-state competition and promoting piped natural gas. The conference also discussed strategies to improve opportunities arising from India's trade agreements. | मुख्य सचिवों के छठे राष्ट्रीय सम्मेलन में शासन और विकास से जुड़े कई महत्वपूर्ण मुद्दों पर चर्चा की गई। इनमें नशा मुक्त भारत, उर्वरकों के गैर-कृषि उपयोग को रोकना, राज्यों के बीच निष्पक्ष प्रतिस्पर्धा को प्रोत्साहित करना और पाइप्ड नेचुरल गैस को बढ़ावा देना शामिल था। सम्मेलन में भारत के व्यापार समझौतों से मिलने वाले अवसरों को बेहतर बनाने की रणनीतियों पर भी चर्चा हुई।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "A Chief Secretary is the senior-most administrative officer of a state. | मुख्य सचिव राज्य का सर्वोच्च वरिष्ठ प्रशासनिक अधिकारी होता है।",
+                        "PNG stands for Piped Natural Gas. | PNG का पूरा नाम पाइप्ड नेचुरल गैस है।",
+                        "The Inter-State Council is provided under Article 263 of the Constitution. | अंतरराज्यीय परिषद का प्रावधान संविधान के अनुच्छेद 263 में है।",
+                        "The Prime Minister chairs the National Conference of Chief Secretaries. | प्रधानमंत्री मुख्य सचिवों के राष्ट्रीय सम्मेलन की अध्यक्षता करते हैं।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Which conference was mentioned in the report? | रिपोर्ट में किस सम्मेलन का उल्लेख किया गया?",
+                            "options": [
+                                "Sixth National Conference of Chief Secretaries",
+                                "National Governors Conference",
+                                "National Finance Conference",
+                                "National Police Conference"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "What does PNG stand for? | PNG का पूरा नाम क्या है?",
+                            "options": [
+                                "Public Natural Grid",
+                                "Piped Natural Gas",
+                                "Power Network Group",
+                                "Petroleum National Grid"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "Which constitutional Article provides for the Inter-State Council? | अंतरराज्यीय परिषद का प्रावधान किस संवैधानिक अनुच्छेद में है?",
+                            "options": [
+                                "Article 110",
+                                "Article 148",
+                                "Article 263",
+                                "Article 324"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "Who is the senior-most administrative officer of a state? | राज्य का सर्वोच्च वरिष्ठ प्रशासनिक अधिकारी कौन होता है?",
+                            "options": [
+                                "District Magistrate",
+                                "Chief Secretary",
+                                "Mayor",
+                                "Tehsildar"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "Which issue was discussed at the conference? | सम्मेलन में किस मुद्दे पर चर्चा हुई?",
+                            "options": [
+                                "Fertiliser diversion",
+                                "Ocean exploration",
+                                "Space tourism",
+                                "Film certification"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "id": 10,
+                    "category": "International Relations and India-European Union Cooperation",
+                    "title": "European Union Describes India as a Central Strategic Partner | यूरोपीय संघ ने भारत को प्रमुख रणनीतिक साझेदार बताया",
+                    "summary": "European Union Ambassador Jean-Eric Paquet highlighted India's growing importance in Europe's geopolitical and economic strategy. He described 2026 as an important year in India-Europe relations, referring to high-level diplomatic engagement and progress on the India-EU Free Trade Agreement. The partnership covers trade, investment, technology and broader strategic cooperation. | यूरोपीय संघ के राजदूत जीन-एरिक पाके ने यूरोप की भू-राजनीतिक और आर्थिक रणनीति में भारत के बढ़ते महत्व पर प्रकाश डाला। उन्होंने उच्चस्तरीय कूटनीतिक संपर्क और भारत-यूरोपीय संघ मुक्त व्यापार समझौते में प्रगति का उल्लेख करते हुए 2026 को भारत-यूरोप संबंधों के लिए महत्वपूर्ण वर्ष बताया। इस साझेदारी में व्यापार, निवेश, तकनीक और व्यापक रणनीतिक सहयोग शामिल हैं।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "The European Union was established by the Maastricht Treaty, which came into force in 1993. | यूरोपीय संघ की स्थापना मास्ट्रिख्ट संधि के तहत हुई, जो 1993 में लागू हुई।",
+                        "The European Union has its headquarters institutions mainly in Brussels, Belgium. | यूरोपीय संघ की प्रमुख संस्थाएं मुख्य रूप से ब्रुसेल्स, बेल्जियम में स्थित हैं।",
+                        "India and the European Union maintain strategic partnership relations. | भारत और यूरोपीय संघ के बीच रणनीतिक साझेदारी संबंध हैं।",
+                        "A Free Trade Agreement aims to reduce or remove trade barriers between partners. | मुक्त व्यापार समझौते का उद्देश्य साझेदार देशों के बीच व्यापारिक बाधाओं को कम या समाप्त करना है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Who is the European Union Ambassador mentioned in the report? | रिपोर्ट में यूरोपीय संघ के किस राजदूत का उल्लेख किया गया?",
+                            "options": [
+                                "Jean-Eric Paquet",
+                                "Josep Borrell",
+                                "Charles Michel",
+                                "Ursula von der Leyen"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Which agreement was highlighted in India-EU relations? | भारत-यूरोपीय संघ संबंधों में किस समझौते पर प्रकाश डाला गया?",
+                            "options": [
+                                "Defence Cooperation Treaty",
+                                "Free Trade Agreement",
+                                "Nuclear Test Treaty",
+                                "Border Agreement"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "In which year did the Maastricht Treaty come into force? | मास्ट्रिख्ट संधि किस वर्ष लागू हुई?",
+                            "options": [
+                                "1989",
+                                "1991",
+                                "1993",
+                                "2001"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "Which city hosts the main institutions of the European Union? | यूरोपीय संघ की प्रमुख संस्थाएं किस शहर में स्थित हैं?",
+                            "options": [
+                                "Paris",
+                                "Brussels",
+                                "Rome",
+                                "Madrid"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "What is the main objective of a Free Trade Agreement? | मुक्त व्यापार समझौते का मुख्य उद्देश्य क्या है?",
+                            "options": [
+                                "Increasing trade barriers",
+                                "Reducing trade barriers",
+                                "Ending international trade",
+                                "Banning foreign investment"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                }
+            ]
         }
     ]
 }
