@@ -18702,6 +18702,674 @@
                     ]
                 }
             ]
+        },
+         {
+            "id": "2026-12-29",
+            "date": "29 December 2026",
+            "totalNews": 10,
+            "description": "Daily Current Affairs for 29 December 2026 from The Indian Express for UPSC, SSC, Banking, Railway, Defence and other competitive examinations.",
+            "news": [
+                {
+                    "id": 1,
+                    "category": "International Relations and India-Bangladesh Relations",
+                    "title": "Sheikh Hasina Denied Entry into Bangladesh at Petrapole Border | पेट्रापोल सीमा पर शेख हसीना को बांग्लादेश में प्रवेश से रोका गया",
+                    "summary": "Former Bangladesh Prime Minister Sheikh Hasina attempted to return to Bangladesh through the Petrapole border crossing in West Bengal. However, Bangladeshi authorities denied her entry and indicated that her return could take place only through the extradition process. The development has highlighted diplomatic tensions and the complex political relationship between India and Bangladesh. | बांग्लादेश की पूर्व प्रधानमंत्री शेख हसीना ने पश्चिम बंगाल के पेट्रापोल सीमा मार्ग से बांग्लादेश लौटने का प्रयास किया। हालांकि, बांग्लादेशी अधिकारियों ने उन्हें प्रवेश देने से मना कर दिया और संकेत दिया कि उनकी वापसी केवल प्रत्यर्पण प्रक्रिया के माध्यम से हो सकती है। यह घटनाक्रम भारत और बांग्लादेश के बीच कूटनीतिक तनाव तथा जटिल राजनीतिक संबंधों को दर्शाता है।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "Sheikh Hasina served as the Prime Minister of Bangladesh. | शेख हसीना बांग्लादेश की प्रधानमंत्री रह चुकी हैं।",
+                        "Bangladesh became independent in 1971. | बांग्लादेश 1971 में स्वतंत्र हुआ था।",
+                        "Petrapole is located in West Bengal. | पेट्रापोल पश्चिम बंगाल में स्थित है।",
+                        "India and Bangladesh share an international land border. | भारत और बांग्लादेश के बीच अंतरराष्ट्रीय स्थलीय सीमा है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Which country's former Prime Minister attempted to return through the Petrapole border? | किस देश की पूर्व प्रधानमंत्री ने पेट्रापोल सीमा से लौटने का प्रयास किया?",
+                            "options": [
+                                "Nepal",
+                                "Bangladesh",
+                                "Sri Lanka",
+                                "Myanmar"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "Where is the Petrapole border crossing located? | पेट्रापोल सीमा क्रॉसिंग कहां स्थित है?",
+                            "options": [
+                                "Assam",
+                                "Tripura",
+                                "West Bengal",
+                                "Meghalaya"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "In which year did Bangladesh become independent? | बांग्लादेश किस वर्ष स्वतंत्र हुआ?",
+                            "options": [
+                                "1947",
+                                "1965",
+                                "1971",
+                                "1975"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "Who was the former Prime Minister mentioned in the report? | रिपोर्ट में किस पूर्व प्रधानमंत्री का उल्लेख किया गया?",
+                            "options": [
+                                "Khaleda Zia",
+                                "Sheikh Hasina",
+                                "Indira Gandhi",
+                                "Begum Khaleda"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "Which process was mentioned as the possible route for her return? | उनकी वापसी के संभावित तरीके के रूप में किस प्रक्रिया का उल्लेख हुआ?",
+                            "options": [
+                                "Immigration",
+                                "Extradition",
+                                "Trade agreement",
+                                "Visa lottery"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                },
+                {
+                    "id": 2,
+                    "category": "Economy, GST and Tax Reforms",
+                    "title": "Parliament Passes GST Amendments to Simplify Tax Compliance | संसद ने कर अनुपालन सरल बनाने के लिए GST संशोधन पारित किए",
+                    "summary": "Parliament passed three Bills amending the Goods and Services Tax framework. The amendments include decriminalisation of certain offences, removal of specified arrest powers of tax officials and simplification of GST registration cancellation. The changes are expected to make tax compliance easier for businesses, particularly Micro, Small and Medium Enterprises (MSMEs). The CGST and UTGST amendments will take effect from April 1, 2027, while the IGST changes will become effective from January 1, 2027. | संसद ने वस्तु एवं सेवा कर व्यवस्था में संशोधन करने वाले तीन विधेयक पारित किए। इनमें कुछ अपराधों को अपराध की श्रेणी से हटाना, कर अधिकारियों की कुछ गिरफ्तारी शक्तियों को समाप्त करना तथा GST पंजीकरण रद्द करने की प्रक्रिया को सरल बनाना शामिल है। इन बदलावों से विशेष रूप से सूक्ष्म, लघु और मध्यम उद्यमों को कर अनुपालन में सुविधा मिलने की उम्मीद है। CGST और UTGST संशोधन 1 अप्रैल 2027 तथा IGST संशोधन 1 जनवरी 2027 से लागू होंगे।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "GST stands for Goods and Services Tax. | GST का पूरा नाम वस्तु एवं सेवा कर है।",
+                        "GST was implemented in India on 1 July 2017. | भारत में GST 1 जुलाई 2017 को लागू हुआ था।",
+                        "CGST stands for Central Goods and Services Tax. | CGST का पूरा नाम केंद्रीय वस्तु एवं सेवा कर है।",
+                        "IGST stands for Integrated Goods and Services Tax. | IGST का पूरा नाम एकीकृत वस्तु एवं सेवा कर है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "What is the full form of GST? | GST का पूरा नाम क्या है?",
+                            "options": [
+                                "General Sales Tax",
+                                "Goods and Services Tax",
+                                "Government Service Tax",
+                                "Gross Supply Tax"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "In which year was GST implemented in India? | भारत में GST किस वर्ष लागू हुआ?",
+                            "options": [
+                                "2015",
+                                "2016",
+                                "2017",
+                                "2018"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "Which ministry is responsible for GST policy at the Union level? | केंद्र स्तर पर GST नीति के लिए कौन-सा मंत्रालय जिम्मेदार है?",
+                            "options": [
+                                "Ministry of Finance",
+                                "Ministry of Agriculture",
+                                "Ministry of Defence",
+                                "Ministry of Education"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "From which date will the CGST and UTGST amendments become effective? | CGST और UTGST संशोधन किस तारीख से प्रभावी होंगे?",
+                            "options": [
+                                "1 January 2027",
+                                "1 April 2027",
+                                "1 July 2027",
+                                "1 April 2028"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "Which category of businesses is particularly expected to benefit from simplified compliance? | सरल अनुपालन से विशेष रूप से किस श्रेणी के व्यवसायों को लाभ मिलने की उम्मीद है?",
+                            "options": [
+                                "MSMEs",
+                                "Only multinational companies",
+                                "Only foreign banks",
+                                "Only government offices"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "id": 3,
+                    "category": "Railways and Transport Infrastructure",
+                    "title": "Rajya Sabha Passes Railways Amendment Bill 2026 | राज्यसभा ने रेलवे संशोधन विधेयक 2026 पारित किया",
+                    "summary": "The Rajya Sabha passed the Railways (Amendment) Bill, 2026, which provides a legal framework for high-speed railways and strengthens railway safety provisions. The Bill includes provisions relating to construction, operation, maintenance, certification and safety of high-speed rail systems. Railway Minister Ashwini Vaishnaw highlighted its importance for the Mumbai-Ahmedabad Bullet Train project. | राज्यसभा ने रेलवे (संशोधन) विधेयक, 2026 पारित किया, जो हाई-स्पीड रेलवे के लिए कानूनी ढांचा प्रदान करता है और रेलवे सुरक्षा प्रावधानों को मजबूत करता है। इस विधेयक में हाई-स्पीड रेल प्रणालियों के निर्माण, संचालन, रखरखाव, प्रमाणन और सुरक्षा से संबंधित प्रावधान शामिल हैं। रेल मंत्री अश्विनी वैष्णव ने मुंबई-अहमदाबाद बुलेट ट्रेन परियोजना के लिए इसकी महत्ता बताई।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "The Ministry of Railways manages Indian Railways. | रेल मंत्रालय भारतीय रेलवे का प्रबंधन करता है।",
+                        "The first passenger train in India ran in 1853. | भारत में पहली यात्री ट्रेन 1853 में चली थी।",
+                        "The first passenger train ran between Mumbai and Thane. | पहली यात्री ट्रेन मुंबई और ठाणे के बीच चली थी।",
+                        "The Mumbai-Ahmedabad project is India's first high-speed rail project. | मुंबई-अहमदाबाद परियोजना भारत की पहली हाई-स्पीड रेल परियोजना है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Which House passed the Railways Amendment Bill, 2026, as reported? | रिपोर्ट के अनुसार रेलवे संशोधन विधेयक 2026 किस सदन ने पारित किया?",
+                            "options": [
+                                "Lok Sabha",
+                                "Rajya Sabha",
+                                "Both Houses jointly",
+                                "State Assembly"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "Who is the Union Railway Minister mentioned in the report? | रिपोर्ट में केंद्रीय रेल मंत्री कौन हैं?",
+                            "options": [
+                                "Nitin Gadkari",
+                                "Piyush Goyal",
+                                "Ashwini Vaishnaw",
+                                "Rajnath Singh"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "Which project was highlighted in connection with the Bill? | विधेयक के संदर्भ में किस परियोजना का उल्लेख किया गया?",
+                            "options": [
+                                "Delhi-Mumbai Expressway",
+                                "Mumbai-Ahmedabad Bullet Train",
+                                "Dedicated Freight Corridor only",
+                                "Chenab Bridge"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "In which year did India's first passenger train run? | भारत में पहली यात्री ट्रेन किस वर्ष चली?",
+                            "options": [
+                                "1853",
+                                "1869",
+                                "1901",
+                                "1947"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Between which two places did India's first passenger train operate? | भारत की पहली यात्री ट्रेन किन दो स्थानों के बीच चली?",
+                            "options": [
+                                "Delhi and Agra",
+                                "Mumbai and Thane",
+                                "Kolkata and Howrah",
+                                "Chennai and Bengaluru"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                },
+                {
+                    "id": 4,
+                    "category": "Science and Space Technology",
+                    "title": "Gaganyaan-1 Orbital Module Clears Environmental Tests | गगनयान-1 के ऑर्बिटल मॉड्यूल ने पर्यावरणीय परीक्षण पास किए",
+                    "summary": "The Indian Space Research Organisation (ISRO) reported that the Orbital Module of the Gaganyaan-1 mission has cleared environmental tests. This is an important development in India's human spaceflight programme. The Gaganyaan mission aims to demonstrate India's capability to send humans into space using indigenous technology. The programme involves the development of crew modules, service modules and supporting systems. | भारतीय अंतरिक्ष अनुसंधान संगठन (ISRO) ने जानकारी दी कि गगनयान-1 मिशन के ऑर्बिटल मॉड्यूल ने पर्यावरणीय परीक्षण पास कर लिए हैं। यह भारत के मानव अंतरिक्ष उड़ान कार्यक्रम की दिशा में एक महत्वपूर्ण उपलब्धि है। गगनयान मिशन का उद्देश्य स्वदेशी तकनीक के माध्यम से मनुष्यों को अंतरिक्ष में भेजने की भारत की क्षमता प्रदर्शित करना है। इस कार्यक्रम में क्रू मॉड्यूल, सर्विस मॉड्यूल और सहायक प्रणालियों का विकास शामिल है।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "ISRO stands for Indian Space Research Organisation. | ISRO का पूरा नाम भारतीय अंतरिक्ष अनुसंधान संगठन है।",
+                        "ISRO was established on 15 August 1969. | ISRO की स्थापना 15 अगस्त 1969 को हुई थी।",
+                        "The headquarters of ISRO is in Bengaluru. | ISRO का मुख्यालय बेंगलुरु में है।",
+                        "Gaganyaan is India's human spaceflight programme. | गगनयान भारत का मानव अंतरिक्ष उड़ान कार्यक्रम है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Which organisation is responsible for the Gaganyaan mission? | गगनयान मिशन के लिए कौन-सा संगठन जिम्मेदार है?",
+                            "options": [
+                                "DRDO",
+                                "ISRO",
+                                "NASA",
+                                "BARC"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "Which component of Gaganyaan-1 cleared environmental tests? | गगनयान-1 के किस भाग ने पर्यावरणीय परीक्षण पास किए?",
+                            "options": [
+                                "Launch Pad",
+                                "Orbital Module",
+                                "Satellite Dish",
+                                "Navigation Tower"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "In which year was ISRO established? | ISRO की स्थापना किस वर्ष हुई?",
+                            "options": [
+                                "1962",
+                                "1965",
+                                "1969",
+                                "1972"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "Where is the headquarters of ISRO located? | ISRO का मुख्यालय कहां स्थित है?",
+                            "options": [
+                                "New Delhi",
+                                "Hyderabad",
+                                "Bengaluru",
+                                "Mumbai"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "What is the primary objective of the Gaganyaan programme? | गगनयान कार्यक्रम का मुख्य उद्देश्य क्या है?",
+                            "options": [
+                                "Deep-sea exploration",
+                                "Human spaceflight",
+                                "Weather forecasting",
+                                "Ocean mapping"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                },
+                {
+                    "id": 5,
+                    "category": "Indian Economy and Economic Outlook",
+                    "title": "India's Economy Remains Resilient in 2026, Challenges Ahead in 2027 | 2026 में भारत की अर्थव्यवस्था मजबूत रही, 2027 में चुनौतियां बरकरार",
+                    "summary": "The Indian Express analysed India's economic performance in 2026 and identified major challenges for 2027. India's GDP growth remained close to 8% during the first two quarters of the financial year. However, important concerns include inflation, employment generation, private investment and global economic uncertainty. Strengthening private capital expenditure and maintaining sustainable economic growth will remain important priorities. | द इंडियन एक्सप्रेस ने 2026 में भारत के आर्थिक प्रदर्शन का विश्लेषण करते हुए 2027 की प्रमुख चुनौतियों को रेखांकित किया। वित्त वर्ष की पहली दो तिमाहियों में भारत की GDP वृद्धि लगभग 8% रही। हालांकि, महंगाई, रोजगार सृजन, निजी निवेश और वैश्विक आर्थिक अनिश्चितता प्रमुख चिंताएं बनी हुई हैं। निजी पूंजीगत व्यय को बढ़ाना और टिकाऊ आर्थिक विकास बनाए रखना महत्वपूर्ण प्राथमिकताएं रहेंगी।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "GDP stands for Gross Domestic Product. | GDP का पूरा नाम सकल घरेलू उत्पाद है।",
+                        "RBI is India's central bank. | RBI भारत का केंद्रीय बैंक है।",
+                        "Inflation means a sustained increase in the general price level. | मुद्रास्फीति का अर्थ सामान्य कीमतों में लगातार वृद्धि है।",
+                        "Capital expenditure creates long-term assets. | पूंजीगत व्यय से दीर्घकालिक संपत्तियों का निर्माण होता है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Which country's economic performance was analysed in the report? | रिपोर्ट में किस देश के आर्थिक प्रदर्शन का विश्लेषण किया गया?",
+                            "options": [
+                                "China",
+                                "India",
+                                "Japan",
+                                "Germany"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "Approximately what was India's GDP growth during the first two quarters mentioned? | उल्लिखित पहली दो तिमाहियों में भारत की GDP वृद्धि लगभग कितनी रही?",
+                            "options": [
+                                "4%",
+                                "5%",
+                                "8%",
+                                "10%"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "What does GDP stand for? | GDP का पूरा नाम क्या है?",
+                            "options": [
+                                "Gross Domestic Product",
+                                "General Development Plan",
+                                "Global Domestic Price",
+                                "Government Development Programme"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Which institution is India's central bank? | भारत का केंद्रीय बैंक कौन-सा है?",
+                            "options": [
+                                "SEBI",
+                                "RBI",
+                                "NABARD",
+                                "SIDBI"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "Which of the following was identified as a major economic challenge for 2027? | 2027 के लिए निम्नलिखित में से किसे प्रमुख आर्थिक चुनौती बताया गया?",
+                            "options": [
+                                "Employment generation",
+                                "Ending all exports",
+                                "Stopping manufacturing",
+                                "Removing all banks"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "id": 6,
+                    "category": "Water Resources and Inter-State Relations",
+                    "title": "Odisha and Chhattisgarh Find Common Ground on Mahanadi Water Sharing | ओडिशा और छत्तीसगढ़ महानदी जल बंटवारे पर सहमति के करीब",
+                    "summary": "Odisha and Chhattisgarh have moved towards resolving their long-standing Mahanadi water-sharing dispute. A Central Water Commission proposal reportedly suggests allocating 60.74% of monsoon water to Odisha and 39.26% to Chhattisgarh. The Mahanadi Water Disputes Tribunal will take the final decision on the disputed allocation. The development is important for inter-state water management and cooperative federalism. | ओडिशा और छत्तीसगढ़ अपने लंबे समय से चले आ रहे महानदी जल बंटवारा विवाद के समाधान की दिशा में आगे बढ़े हैं। केंद्रीय जल आयोग के एक प्रस्ताव के अनुसार मानसूनी जल का 60.74% हिस्सा ओडिशा और 39.26% हिस्सा छत्तीसगढ़ को देने का सुझाव दिया गया है। विवादित आवंटन पर अंतिम निर्णय महानदी जल विवाद न्यायाधिकरण करेगा। यह घटनाक्रम अंतरराज्यीय जल प्रबंधन और सहकारी संघवाद के लिए महत्वपूर्ण है।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "The Mahanadi originates in Chhattisgarh. | महानदी का उद्गम छत्तीसगढ़ में होता है।",
+                        "The Mahanadi flows into the Bay of Bengal. | महानदी बंगाल की खाड़ी में गिरती है।",
+                        "The Central Water Commission is associated with water resources management. | केंद्रीय जल आयोग जल संसाधन प्रबंधन से संबंधित है।",
+                        "The Inter-State Council is provided under Article 263 of the Constitution. | अंतरराज्यीय परिषद का प्रावधान संविधान के अनुच्छेद 263 में है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Which two states are involved in the Mahanadi water-sharing dispute? | महानदी जल बंटवारा विवाद में कौन-से दो राज्य शामिल हैं?",
+                            "options": [
+                                "Odisha and Chhattisgarh",
+                                "Bihar and Jharkhand",
+                                "Punjab and Haryana",
+                                "Gujarat and Rajasthan"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Which organisation proposed the reported water-sharing formula? | रिपोर्ट किए गए जल बंटवारा फार्मूले का प्रस्ताव किस संस्था ने दिया?",
+                            "options": [
+                                "RBI",
+                                "Central Water Commission",
+                                "SEBI",
+                                "NITI Aayog"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "What percentage of monsoon water has reportedly been proposed for Odisha? | ओडिशा के लिए मानसूनी जल का कितना प्रतिशत प्रस्तावित किया गया है?",
+                            "options": [
+                                "39.26%",
+                                "50%",
+                                "60.74%",
+                                "70.25%"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "Where does the Mahanadi originate? | महानदी का उद्गम कहां होता है?",
+                            "options": [
+                                "Odisha",
+                                "Chhattisgarh",
+                                "Madhya Pradesh",
+                                "Jharkhand"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "Into which water body does the Mahanadi flow? | महानदी किस जल निकाय में गिरती है?",
+                            "options": [
+                                "Arabian Sea",
+                                "Indian Ocean",
+                                "Bay of Bengal",
+                                "Red Sea"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                },
+                {
+                    "id": 7,
+                    "category": "International Relations and Global Affairs",
+                    "title": "India Calls for Restraint and Dialogue After US-Cuba Tensions | अमेरिका-क्यूबा तनाव के बाद भारत ने संयम और संवाद की अपील की",
+                    "summary": "India expressed concern over the developments involving the United States and Cuba and called for restraint and dialogue. The situation has drawn international attention because of its possible implications for regional stability and international relations. India's response emphasised peaceful engagement and diplomatic efforts to prevent further escalation. | भारत ने अमेरिका और क्यूबा से जुड़े घटनाक्रम पर चिंता व्यक्त करते हुए संयम और संवाद की अपील की। इस स्थिति ने क्षेत्रीय स्थिरता और अंतरराष्ट्रीय संबंधों पर संभावित प्रभाव के कारण वैश्विक ध्यान आकर्षित किया है। भारत की प्रतिक्रिया में आगे तनाव बढ़ने से रोकने के लिए शांतिपूर्ण बातचीत और कूटनीतिक प्रयासों पर जोर दिया गया।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "Cuba is an island country in the Caribbean region. | क्यूबा कैरेबियन क्षेत्र का एक द्वीपीय देश है।",
+                        "Havana is the capital of Cuba. | हवाना क्यूबा की राजधानी है।",
+                        "The United Nations was established in 1945. | संयुक्त राष्ट्र की स्थापना 1945 में हुई थी।",
+                        "The United Nations headquarters is located in New York. | संयुक्त राष्ट्र का मुख्यालय न्यूयॉर्क में स्थित है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Which two countries were involved in the tensions mentioned in the report? | रिपोर्ट में उल्लिखित तनाव किन दो देशों के बीच था?",
+                            "options": [
+                                "India and China",
+                                "USA and Cuba",
+                                "Russia and Japan",
+                                "France and Germany"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "What did India call for? | भारत ने किस बात की अपील की?",
+                            "options": [
+                                "More sanctions",
+                                "Restraint and dialogue",
+                                "Trade restrictions",
+                                "Military expansion"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "What is the capital of Cuba? | क्यूबा की राजधानी क्या है?",
+                            "options": [
+                                "Santiago",
+                                "Havana",
+                                "Kingston",
+                                "Nassau"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "Cuba is located in which region? | क्यूबा किस क्षेत्र में स्थित है?",
+                            "options": [
+                                "Caribbean",
+                                "Central Asia",
+                                "Scandinavia",
+                                "West Africa"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "In which year was the United Nations established? | संयुक्त राष्ट्र की स्थापना किस वर्ष हुई?",
+                            "options": [
+                                "1919",
+                                "1939",
+                                "1945",
+                                "1950"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                },
+                {
+                    "id": 8,
+                    "category": "Sports and International Achievements",
+                    "title": "Indian Chess Player Pranav V Wins World Rapid Championship | भारतीय शतरंज खिलाड़ी प्रणव वी ने विश्व रैपिड चैंपियनशिप जीती",
+                    "summary": "Indian chess player Pranav V won the Open World Rapid Championship in Istanbul, Turkey. He finished the tournament with an unbeaten score of 10 points out of 13 rounds. He became the first Indian since Viswanathan Anand in 2017 to win the Open World Rapid title. His victory was a major achievement for Indian chess and international sports. | भारतीय शतरंज खिलाड़ी प्रणव वी ने तुर्किये के इस्तांबुल में आयोजित ओपन विश्व रैपिड चैंपियनशिप जीत ली। उन्होंने 13 राउंड में 10 अंकों के अपराजित स्कोर के साथ टूर्नामेंट समाप्त किया। वह 2017 में विश्वनाथन आनंद के बाद ओपन विश्व रैपिड खिताब जीतने वाले पहले भारतीय बने। उनकी जीत भारतीय शतरंज और अंतरराष्ट्रीय खेल जगत के लिए एक बड़ी उपलब्धि है।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "FIDE is the international governing body of chess. | FIDE शतरंज की अंतरराष्ट्रीय नियामक संस्था है।",
+                        "FIDE stands for International Chess Federation. | FIDE का पूरा नाम अंतरराष्ट्रीय शतरंज महासंघ है।",
+                        "Viswanathan Anand is a renowned Indian chess Grandmaster. | विश्वनाथन आनंद प्रसिद्ध भारतीय शतरंज ग्रैंडमास्टर हैं।",
+                        "Istanbul is a major city in Türkiye. | इस्तांबुल तुर्किये का एक प्रमुख शहर है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Who won the Open World Rapid Championship mentioned in the report? | रिपोर्ट में उल्लिखित ओपन विश्व रैपिड चैंपियनशिप किसने जीती?",
+                            "options": [
+                                "R Praggnanandhaa",
+                                "Pranav V",
+                                "D Gukesh",
+                                "Magnus Carlsen"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "In which city was the championship held? | चैंपियनशिप किस शहर में आयोजित हुई?",
+                            "options": [
+                                "Paris",
+                                "London",
+                                "Istanbul",
+                                "Dubai"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "How many points did Pranav score in 13 rounds? | प्रणव ने 13 राउंड में कितने अंक प्राप्त किए?",
+                            "options": [
+                                "8",
+                                "9",
+                                "10",
+                                "12"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "Who was the previous Indian Open World Rapid champion mentioned in the report? | रिपोर्ट में उल्लिखित पिछले भारतीय ओपन विश्व रैपिड चैंपियन कौन थे?",
+                            "options": [
+                                "D Gukesh",
+                                "Viswanathan Anand",
+                                "Pentala Harikrishna",
+                                "Vidit Gujrathi"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "Which organisation governs international chess? | अंतरराष्ट्रीय शतरंज का संचालन कौन-सी संस्था करती है?",
+                            "options": [
+                                "ICC",
+                                "FIFA",
+                                "FIDE",
+                                "IOC"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                },
+                {
+                    "id": 9,
+                    "category": "Disaster Management and Geography",
+                    "title": "Heavy Snowfall Disrupts Transport in Kashmir | भारी बर्फबारी से कश्मीर में परिवहन प्रभावित",
+                    "summary": "Heavy snowfall in Jammu and Kashmir disrupted road and air connectivity, creating difficulties for travellers and tourists. Indian Railways facilitated more than 42,000 passengers in the Kashmir region over three days and operated special trains to manage passenger movement. The situation highlighted the importance of emergency transport arrangements, winter preparedness and disaster management in mountainous regions. | जम्मू-कश्मीर में भारी बर्फबारी के कारण सड़क और हवाई संपर्क प्रभावित हुआ, जिससे यात्रियों और पर्यटकों को कठिनाइयों का सामना करना पड़ा। भारतीय रेलवे ने कश्मीर क्षेत्र में तीन दिनों के दौरान 42,000 से अधिक यात्रियों की सहायता की और यात्रियों की आवाजाही के लिए विशेष ट्रेनें चलाईं। इस स्थिति ने पर्वतीय क्षेत्रों में आपातकालीन परिवहन व्यवस्था, शीतकालीन तैयारी और आपदा प्रबंधन के महत्व को उजागर किया।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "Srinagar is the summer capital of Jammu and Kashmir. | श्रीनगर जम्मू-कश्मीर की ग्रीष्मकालीन राजधानी है।",
+                        "Ladakh became a Union Territory on 31 October 2019. | लद्दाख 31 अक्टूबर 2019 को केंद्र शासित प्रदेश बना।",
+                        "The Himalayas influence the climate of northern India. | हिमालय उत्तरी भारत की जलवायु को प्रभावित करता है।",
+                        "Disaster management includes preparedness, response and recovery. | आपदा प्रबंधन में तैयारी, प्रतिक्रिया और पुनर्वास शामिल हैं।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Which region was affected by heavy snowfall? | भारी बर्फबारी से कौन-सा क्षेत्र प्रभावित हुआ?",
+                            "options": [
+                                "Rajasthan",
+                                "Jammu and Kashmir",
+                                "Gujarat",
+                                "Kerala"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "Which transport organisation facilitated more than 42,000 passengers? | किस परिवहन संगठन ने 42,000 से अधिक यात्रियों की सहायता की?",
+                            "options": [
+                                "Indian Airlines",
+                                "Indian Railways",
+                                "NHAI",
+                                "Delhi Metro"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "Which city is the summer capital of Jammu and Kashmir? | जम्मू-कश्मीर की ग्रीष्मकालीन राजधानी कौन-सी है?",
+                            "options": [
+                                "Jammu",
+                                "Srinagar",
+                                "Leh",
+                                "Kargil"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "Which mountain range influences the climate of northern India? | उत्तरी भारत की जलवायु को कौन-सी पर्वत श्रृंखला प्रभावित करती है?",
+                            "options": [
+                                "Aravalli",
+                                "Western Ghats",
+                                "Himalayas",
+                                "Satpura"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "Which of the following is a major component of disaster management? | निम्नलिखित में से कौन आपदा प्रबंधन का प्रमुख घटक है?",
+                            "options": [
+                                "Preparedness",
+                                "Ignoring warnings",
+                                "Stopping communication",
+                                "Avoiding coordination"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "id": 10,
+                    "category": "Science, Standards and Consumer Protection",
+                    "title": "Parliamentary Panel Highlights Vacant Posts at National Test House | संसदीय समिति ने राष्ट्रीय परीक्षण गृह में रिक्त पदों का मुद्दा उठाया",
+                    "summary": "A parliamentary standing committee on Consumer Affairs, Food and Public Distribution highlighted a large number of vacant posts at the National Test House. Against a sanctioned strength of 712 posts, only 377 were filled. The committee also pointed out vacancies in the Scientific Assistant category. The National Test House plays an important role in testing and quality evaluation of products, supporting standards and consumer protection in India. | उपभोक्ता मामले, खाद्य एवं सार्वजनिक वितरण संबंधी संसदीय स्थायी समिति ने राष्ट्रीय परीक्षण गृह में बड़ी संख्या में रिक्त पदों का मुद्दा उठाया। कुल 712 स्वीकृत पदों में से केवल 377 पद भरे हुए थे। समिति ने वैज्ञानिक सहायक श्रेणी में भी रिक्तियों की ओर ध्यान दिलाया। राष्ट्रीय परीक्षण गृह भारत में उत्पादों के परीक्षण और गुणवत्ता मूल्यांकन में महत्वपूर्ण भूमिका निभाता है तथा मानकों और उपभोक्ता संरक्षण को समर्थन देता है।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "The National Test House is associated with product testing and quality evaluation. | राष्ट्रीय परीक्षण गृह उत्पाद परीक्षण और गुणवत्ता मूल्यांकन से संबंधित है।",
+                        "BIS stands for Bureau of Indian Standards. | BIS का पूरा नाम भारतीय मानक ब्यूरो है।",
+                        "The Consumer Protection Act was enacted in 2019. | उपभोक्ता संरक्षण अधिनियम 2019 में लागू किया गया था।",
+                        "Consumer Affairs is part of the Ministry of Consumer Affairs, Food and Public Distribution. | उपभोक्ता मामले विभाग उपभोक्ता मामले, खाद्य एवं सार्वजनिक वितरण मंत्रालय का हिस्सा है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Which institution was highlighted for having vacant posts? | किस संस्थान में रिक्त पदों का मुद्दा उठाया गया?",
+                            "options": [
+                                "NITI Aayog",
+                                "National Test House",
+                                "RBI",
+                                "NABARD"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "What was the sanctioned strength of the National Test House? | राष्ट्रीय परीक्षण गृह में स्वीकृत पदों की संख्या कितनी थी?",
+                            "options": [
+                                "377",
+                                "500",
+                                "712",
+                                "900"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "How many posts were filled according to the report? | रिपोर्ट के अनुसार कितने पद भरे हुए थे?",
+                            "options": [
+                                "277",
+                                "377",
+                                "512",
+                                "712"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "What does BIS stand for? | BIS का पूरा नाम क्या है?",
+                            "options": [
+                                "Bureau of Indian Standards",
+                                "Banking Institute of Services",
+                                "Board of Industrial Safety",
+                                "Bureau of International Science"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "In which year was the Consumer Protection Act enacted? | उपभोक्ता संरक्षण अधिनियम किस वर्ष लागू हुआ?",
+                            "options": [
+                                "1986",
+                                "2005",
+                                "2015",
+                                "2019"
+                            ],
+                            "answer": 3
+                        }
+                    ]
+                }
+            ]
         }
     ]
 }
