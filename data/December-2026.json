@@ -19370,6 +19370,674 @@
                     ]
                 }
             ]
+        },
+          {
+            "id": "2026-12-30",
+            "date": "30 December 2026",
+            "totalNews": 10,
+            "description": "Daily Current Affairs for 30 December 2026 from The Indian Express for UPSC, SSC, Banking, Railway, Defence and other competitive examinations.",
+            "news": [
+                {
+                    "id": 1,
+                    "category": "Science and Technology",
+                    "title": "India-Based Neutrino Observatory Project Faces Closure | भारत स्थित न्यूट्रिनो वेधशाला परियोजना बंद होने की स्थिति में",
+                    "summary": "The India-Based Neutrino Observatory (INO), a major proposed scientific research project, is facing closure after years of delays, funding difficulties and opposition to its proposed location in Tamil Nadu. The project was intended to support advanced research into neutrinos, which are fundamental subatomic particles. Its closure could affect India's contribution to international particle physics research and the development of scientific expertise. | भारत स्थित न्यूट्रिनो वेधशाला (INO), एक प्रमुख प्रस्तावित वैज्ञानिक अनुसंधान परियोजना, वर्षों की देरी, वित्तीय कठिनाइयों और तमिलनाडु में प्रस्तावित स्थान के विरोध के कारण बंद होने की स्थिति में है। इस परियोजना का उद्देश्य न्यूट्रिनो नामक मूलभूत उपपरमाण्विक कणों पर उन्नत अनुसंधान करना था। इसके बंद होने से कण भौतिकी के अंतरराष्ट्रीय अनुसंधान में भारत का योगदान प्रभावित हो सकता है।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "INO stands for India-Based Neutrino Observatory. | INO का पूरा नाम इंडिया-बेस्ड न्यूट्रिनो ऑब्जर्वेटरी है।",
+                        "Neutrinos are electrically neutral subatomic particles. | न्यूट्रिनो विद्युत रूप से उदासीन उपपरमाण्विक कण होते हैं।",
+                        "Neutrinos interact very weakly with ordinary matter. | न्यूट्रिनो सामान्य पदार्थ के साथ बहुत कमजोर अंतःक्रिया करते हैं।",
+                        "Particle physics studies the fundamental constituents of matter. | कण भौतिकी पदार्थ के मूलभूत घटकों का अध्ययन करती है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "What is the full form of INO? | INO का पूरा नाम क्या है?",
+                            "options": [
+                                "Indian National Organisation",
+                                "India-Based Neutrino Observatory",
+                                "International Nuclear Organisation",
+                                "Indian Navigation Observatory"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "Which particles were the main focus of the INO project? | INO परियोजना का मुख्य अध्ययन किस कण पर केंद्रित था?",
+                            "options": [
+                                "Electrons",
+                                "Neutrinos",
+                                "Protons",
+                                "Photons"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "Neutrinos are electrically what? | न्यूट्रिनो विद्युत रूप से कैसे होते हैं?",
+                            "options": [
+                                "Positive",
+                                "Negative",
+                                "Neutral",
+                                "Highly charged"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "In which Indian state was the INO project proposed? | INO परियोजना किस भारतीय राज्य में प्रस्तावित थी?",
+                            "options": [
+                                "Kerala",
+                                "Tamil Nadu",
+                                "Karnataka",
+                                "Andhra Pradesh"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "Which branch of physics studies fundamental particles? | भौतिकी की कौन-सी शाखा मूलभूत कणों का अध्ययन करती है?",
+                            "options": [
+                                "Optics",
+                                "Particle Physics",
+                                "Thermodynamics",
+                                "Geophysics"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                },
+                {
+                    "id": 2,
+                    "category": "Economy, Intellectual Property Rights and International Trade",
+                    "title": "Government Proposes Major Changes in Geographical Indications Law | सरकार ने भौगोलिक संकेतक कानून में बड़े बदलाव प्रस्तावित किए",
+                    "summary": "The government has proposed amendments to the Geographical Indications of Goods (Registration and Protection) Act through the GI Amendment Bill, 2026. The proposed changes include stronger protection against counterfeit products, permanent validity of GI registrations and recognition of foreign geographical indications. The amendments are linked to India's proposed Geographical Indications agreement with the European Union, which aims to protect around 200 products from each side. | सरकार ने GI Amendment Bill, 2026 के माध्यम से भौगोलिक संकेतक वस्तु (पंजीकरण एवं संरक्षण) कानून में संशोधन प्रस्तावित किए हैं। इनमें नकली उत्पादों के खिलाफ मजबूत सुरक्षा, GI पंजीकरण की स्थायी वैधता और विदेशी भौगोलिक संकेतकों को मान्यता देना शामिल है। ये संशोधन यूरोपीय संघ के साथ भारत के प्रस्तावित GI समझौते से जुड़े हैं, जिसके तहत दोनों पक्षों के लगभग 200 उत्पादों को संरक्षण देने का लक्ष्य है।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "GI stands for Geographical Indication. | GI का पूरा नाम भौगोलिक संकेतक है।",
+                        "A GI tag identifies goods associated with a particular geographical origin. | GI टैग किसी विशेष भौगोलिक क्षेत्र से जुड़े उत्पादों की पहचान करता है।",
+                        "Darjeeling Tea was the first product to receive a GI tag in India. | दार्जिलिंग चाय भारत में GI टैग प्राप्त करने वाला पहला उत्पाद था।",
+                        "The GI Act was enacted in India in 1999. | भारत में GI अधिनियम 1999 में बनाया गया था।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "What is the full form of GI? | GI का पूरा नाम क्या है?",
+                            "options": [
+                                "General Information",
+                                "Geographical Indication",
+                                "Government Identification",
+                                "Global Industry"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "Which Indian product was the first to receive a GI tag? | GI टैग प्राप्त करने वाला भारत का पहला उत्पाद कौन-सा था?",
+                            "options": [
+                                "Mysore Silk",
+                                "Darjeeling Tea",
+                                "Kashmir Saffron",
+                                "Banarasi Saree"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "In which year was the GI Act enacted in India? | भारत में GI अधिनियम किस वर्ष बनाया गया था?",
+                            "options": [
+                                "1991",
+                                "1995",
+                                "1999",
+                                "2005"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "With which organisation is India negotiating a GI-related agreement? | भारत किस संगठन के साथ GI संबंधी समझौते पर बातचीत कर रहा है?",
+                            "options": [
+                                "ASEAN",
+                                "European Union",
+                                "SAARC",
+                                "African Union"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "What is a major objective of GI protection? | GI संरक्षण का प्रमुख उद्देश्य क्या है?",
+                            "options": [
+                                "Protecting products linked to geographical origins",
+                                "Increasing import duties on all goods",
+                                "Banning traditional products",
+                                "Removing product quality standards"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "id": 3,
+                    "category": "Environment, Weather and Disaster Management",
+                    "title": "Delhi's Cloud-Seeding Claims Questioned by Meteorological Department | दिल्ली में क्लाउड सीडिंग के दावों पर मौसम विभाग ने सवाल उठाए",
+                    "summary": "The Delhi government claimed that cloud-seeding activities under its pollution mitigation programme helped bring rainfall to the city. However, the India Meteorological Department (IMD) attributed the rainfall to a western disturbance. The development has raised questions about the effectiveness of artificial rain and the need for scientific assessment of weather-modification programmes. | दिल्ली सरकार ने दावा किया कि प्रदूषण नियंत्रण कार्यक्रम के तहत क्लाउड सीडिंग गतिविधियों से शहर में बारिश कराने में मदद मिली। हालांकि, भारत मौसम विज्ञान विभाग (IMD) ने बारिश का कारण पश्चिमी विक्षोभ बताया। इस घटनाक्रम ने कृत्रिम वर्षा की प्रभावशीलता और मौसम में बदलाव से जुड़ी परियोजनाओं के वैज्ञानिक मूल्यांकन की आवश्यकता पर सवाल उठाए हैं।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "IMD stands for India Meteorological Department. | IMD का पूरा नाम भारत मौसम विज्ञान विभाग है।",
+                        "IMD was established in 1875. | IMD की स्थापना 1875 में हुई थी।",
+                        "Cloud seeding is a weather modification technique. | क्लाउड सीडिंग मौसम में कृत्रिम बदलाव करने की तकनीक है।",
+                        "Western disturbances influence winter weather in northwestern India. | पश्चिमी विक्षोभ उत्तर-पश्चिमी भारत के शीतकालीन मौसम को प्रभावित करते हैं।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "What does IMD stand for? | IMD का पूरा नाम क्या है?",
+                            "options": [
+                                "Indian Meteorological Department",
+                                "India Meteorological Department",
+                                "International Meteorology Division",
+                                "Indian Monsoon Directorate"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "In which year was IMD established? | IMD की स्थापना किस वर्ष हुई थी?",
+                            "options": [
+                                "1857",
+                                "1875",
+                                "1901",
+                                "1947"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "What is cloud seeding? | क्लाउड सीडिंग क्या है?",
+                            "options": [
+                                "A weather modification technique",
+                                "A method of groundwater extraction",
+                                "A method of forest conservation",
+                                "A type of earthquake measurement"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Which phenomenon did IMD attribute the rainfall to? | IMD ने बारिश का कारण किसे बताया?",
+                            "options": [
+                                "El Nino",
+                                "Western Disturbance",
+                                "La Nina",
+                                "Cyclone"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "Which season is particularly influenced by western disturbances in northwestern India? | उत्तर-पश्चिमी भारत में पश्चिमी विक्षोभ मुख्य रूप से किस मौसम को प्रभावित करते हैं?",
+                            "options": [
+                                "Winter",
+                                "Summer",
+                                "Monsoon only",
+                                "Autumn only"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "id": 4,
+                    "category": "International Relations and India-Bangladesh Relations",
+                    "title": "India and Bangladesh Exchange Statements Over Sheikh Hasina's Return | शेख हसीना की वापसी को लेकर भारत और बांग्लादेश के बीच बयानबाजी",
+                    "summary": "India and Bangladesh exchanged statements after former Bangladesh Prime Minister Sheikh Hasina was denied entry when she attempted to return through the Petrapole border. India's Ministry of External Affairs stated that India had not allowed its territory to be used against the people of Bangladesh and expected similar cooperation from Dhaka. The development highlights diplomatic tensions and the importance of bilateral relations between the two neighbouring countries. | बांग्लादेश की पूर्व प्रधानमंत्री शेख हसीना को पेट्रापोल सीमा से वापस लौटने के प्रयास के दौरान प्रवेश नहीं दिए जाने के बाद भारत और बांग्लादेश के बीच बयानबाजी हुई। भारत के विदेश मंत्रालय ने कहा कि भारत ने अपने क्षेत्र का उपयोग बांग्लादेश की जनता के खिलाफ नहीं होने दिया है और ढाका से भी इसी प्रकार के सहयोग की अपेक्षा करता है। यह घटनाक्रम दोनों पड़ोसी देशों के बीच कूटनीतिक तनाव और द्विपक्षीय संबंधों के महत्व को दर्शाता है।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "Bangladesh became independent in 1971. | बांग्लादेश 1971 में स्वतंत्र हुआ था।",
+                        "Dhaka is the capital of Bangladesh. | ढाका बांग्लादेश की राजधानी है।",
+                        "Petrapole is located in West Bengal. | पेट्रापोल पश्चिम बंगाल में स्थित है।",
+                        "The Ministry of External Affairs handles India's foreign relations. | विदेश मंत्रालय भारत के विदेशी संबंधों का संचालन करता है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Who is the former Prime Minister mentioned in the report? | रिपोर्ट में किस पूर्व प्रधानमंत्री का उल्लेख किया गया है?",
+                            "options": [
+                                "Khaleda Zia",
+                                "Sheikh Hasina",
+                                "Indira Gandhi",
+                                "Begum Rokeya"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "In which year did Bangladesh become independent? | बांग्लादेश किस वर्ष स्वतंत्र हुआ था?",
+                            "options": [
+                                "1947",
+                                "1965",
+                                "1971",
+                                "1975"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "What is the capital of Bangladesh? | बांग्लादेश की राजधानी क्या है?",
+                            "options": [
+                                "Chittagong",
+                                "Dhaka",
+                                "Khulna",
+                                "Rajshahi"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "Petrapole is located in which Indian state? | पेट्रापोल भारत के किस राज्य में स्थित है?",
+                            "options": [
+                                "Assam",
+                                "Tripura",
+                                "West Bengal",
+                                "Meghalaya"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "Which ministry manages India's foreign relations? | भारत के विदेशी संबंधों का प्रबंधन कौन-सा मंत्रालय करता है?",
+                            "options": [
+                                "Ministry of Home Affairs",
+                                "Ministry of External Affairs",
+                                "Ministry of Finance",
+                                "Ministry of Defence"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                },
+                {
+                    "id": 5,
+                    "category": "International Relations, Trade and Investment",
+                    "title": "Luxembourg Royal Visit to India to Strengthen Economic Cooperation | आर्थिक सहयोग मजबूत करने के लिए लक्जमबर्ग के शाही परिवार का भारत दौरा",
+                    "summary": "Grand Duke Guillaume and Grand Duchess Stephanie of Luxembourg are scheduled to visit India from January 6 to 11, 2027, accompanied by a high-level business delegation. The visit will include New Delhi, Gujarat and Mumbai. Discussions are expected to cover trade, investment, finance, science and technology. Cooperation between Luxembourg's financial platforms and Gujarat's GIFT City is also expected to be strengthened. | लक्जमबर्ग के ग्रैंड ड्यूक गिलौम और ग्रैंड डचेस स्टेफनी 6 से 11 जनवरी 2027 तक भारत का दौरा करेंगे। उनके साथ उच्चस्तरीय व्यापारिक प्रतिनिधिमंडल भी आएगा। इस यात्रा में नई दिल्ली, गुजरात और मुंबई शामिल होंगे। बातचीत में व्यापार, निवेश, वित्त, विज्ञान और प्रौद्योगिकी जैसे विषय शामिल होंगे। लक्जमबर्ग के वित्तीय प्लेटफॉर्म और गुजरात के GIFT City के बीच सहयोग को भी मजबूत करने की उम्मीद है।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "Luxembourg is a landlocked country in Europe. | लक्जमबर्ग यूरोप का एक स्थलरुद्ध देश है।",
+                        "Luxembourg City is the capital of Luxembourg. | लक्जमबर्ग सिटी लक्जमबर्ग की राजधानी है।",
+                        "GIFT City is located in Gujarat. | GIFT City गुजरात में स्थित है।",
+                        "GIFT stands for Gujarat International Finance Tec-City. | GIFT का पूरा नाम गुजरात इंटरनेशनल फाइनेंस टेक-सिटी है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Which country's royal family is scheduled to visit India? | किस देश का शाही परिवार भारत आने वाला है?",
+                            "options": [
+                                "Belgium",
+                                "Luxembourg",
+                                "Netherlands",
+                                "Sweden"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "Who is the Grand Duke of Luxembourg mentioned in the report? | रिपोर्ट में लक्जमबर्ग के ग्रैंड ड्यूक कौन हैं?",
+                            "options": [
+                                "Henri",
+                                "Guillaume",
+                                "Philippe",
+                                "Albert"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "Where is GIFT City located? | GIFT City कहां स्थित है?",
+                            "options": [
+                                "Maharashtra",
+                                "Gujarat",
+                                "Rajasthan",
+                                "Karnataka"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "What is the full form of GIFT? | GIFT का पूरा नाम क्या है?",
+                            "options": [
+                                "Global International Finance Terminal",
+                                "Gujarat International Finance Tec-City",
+                                "Government Investment Finance Town",
+                                "Gujarat Industrial Finance Territory"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "What is the capital of Luxembourg? | लक्जमबर्ग की राजधानी क्या है?",
+                            "options": [
+                                "Brussels",
+                                "Amsterdam",
+                                "Luxembourg City",
+                                "Vienna"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                },
+                {
+                    "id": 6,
+                    "category": "Banking, Finance and Economy",
+                    "title": "RBI Highlights Stronger Bank Balance Sheets Alongside Emerging Risks | RBI ने बैंकों की मजबूत वित्तीय स्थिति के साथ उभरते जोखिमों को भी रेखांकित किया",
+                    "summary": "The Indian Express reported that Indian banks have strengthened their balance sheets, but certain emerging risks require attention. One major concern is the rapid increase in loans against gold jewellery. According to the RBI report cited by the newspaper, outstanding bank loans against gold jewellery increased from Rs 93,301 crore in March 2024 to Rs 5.84 lakh crore in October 2026. The development highlights the importance of monitoring credit quality and lending risks in the banking sector. | द इंडियन एक्सप्रेस के अनुसार भारतीय बैंकों की वित्तीय स्थिति मजबूत हुई है, लेकिन कुछ नए जोखिमों पर ध्यान देना आवश्यक है। एक प्रमुख चिंता सोने के आभूषणों के बदले दिए जाने वाले ऋण में तेज वृद्धि है। समाचार पत्र द्वारा उद्धृत RBI रिपोर्ट के अनुसार, सोने के आभूषणों के बदले बैंकों का बकाया ऋण मार्च 2024 के 93,301 करोड़ रुपये से बढ़कर अक्टूबर 2026 में 5.84 लाख करोड़ रुपये हो गया। यह बैंकिंग क्षेत्र में ऋण गुणवत्ता और उधार जोखिमों की निगरानी के महत्व को दर्शाता है।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "RBI stands for Reserve Bank of India. | RBI का पूरा नाम भारतीय रिजर्व बैंक है।",
+                        "RBI was established on 1 April 1935. | RBI की स्थापना 1 अप्रैल 1935 को हुई थी।",
+                        "RBI was nationalised in 1949. | RBI का राष्ट्रीयकरण 1949 में हुआ था।",
+                        "The RBI headquarters is located in Mumbai. | RBI का मुख्यालय मुंबई में स्थित है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "What is the full form of RBI? | RBI का पूरा नाम क्या है?",
+                            "options": [
+                                "Reserve Bank of India",
+                                "Regional Banking Institution",
+                                "Rural Bank of India",
+                                "Revenue Board of India"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "In which year was RBI established? | RBI की स्थापना किस वर्ष हुई थी?",
+                            "options": [
+                                "1920",
+                                "1935",
+                                "1947",
+                                "1949"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "Where is the headquarters of RBI located? | RBI का मुख्यालय कहां स्थित है?",
+                            "options": [
+                                "New Delhi",
+                                "Kolkata",
+                                "Mumbai",
+                                "Chennai"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "When was RBI nationalised? | RBI का राष्ट्रीयकरण कब हुआ था?",
+                            "options": [
+                                "1935",
+                                "1947",
+                                "1949",
+                                "1956"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "Which lending category was highlighted as an emerging concern? | किस प्रकार के ऋण को उभरती हुई चिंता बताया गया?",
+                            "options": [
+                                "Education loans",
+                                "Loans against gold jewellery",
+                                "Agricultural equipment loans",
+                                "Housing subsidies"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                },
+                {
+                    "id": 7,
+                    "category": "Energy, Environment and Infrastructure",
+                    "title": "Coal Supply Concerns Raise Possibility of Power Shortages in Summer 2027 | कोयले की आपूर्ति संबंधी चिंताओं से गर्मियों 2027 में बिजली संकट की आशंका",
+                    "summary": "India may face electricity supply challenges during the summer of 2027 as coal stocks decline and energy storage capacity remains insufficient. States and electricity distribution companies are considering advance power purchases to manage possible shortages. The situation highlights the importance of reliable fuel supplies, thermal power generation, renewable energy integration and energy storage infrastructure. | कोयले के भंडार में कमी और ऊर्जा भंडारण क्षमता पर्याप्त नहीं होने के कारण भारत को 2027 की गर्मियों में बिजली आपूर्ति संबंधी चुनौतियों का सामना करना पड़ सकता है। संभावित कमी से निपटने के लिए राज्य और बिजली वितरण कंपनियां पहले से बिजली खरीदने पर विचार कर रही हैं। यह स्थिति ईंधन की विश्वसनीय आपूर्ति, ताप विद्युत उत्पादन, नवीकरणीय ऊर्जा के एकीकरण और ऊर्जा भंडारण बुनियादी ढांचे के महत्व को दर्शाती है।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "Coal is an important fuel used in thermal power plants. | कोयला ताप विद्युत संयंत्रों में इस्तेमाल होने वाला एक महत्वपूर्ण ईंधन है।",
+                        "NTPC stands for National Thermal Power Corporation. | NTPC का पूरा नाम नेशनल थर्मल पावर कॉरपोरेशन है।",
+                        "Renewable energy includes solar and wind energy. | नवीकरणीय ऊर्जा में सौर और पवन ऊर्जा शामिल हैं।",
+                        "The Ministry of Power is responsible for electricity-related policy at the Union level. | केंद्रीय स्तर पर बिजली संबंधी नीतियों के लिए विद्युत मंत्रालय जिम्मेदार है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Which fuel supply concern was highlighted in the report? | रिपोर्ट में किस ईंधन की आपूर्ति संबंधी चिंता बताई गई?",
+                            "options": [
+                                "Petroleum",
+                                "Coal",
+                                "Natural gas",
+                                "Uranium"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "Which season may face electricity supply challenges in 2027? | 2027 में किस मौसम के दौरान बिजली आपूर्ति की चुनौतियां हो सकती हैं?",
+                            "options": [
+                                "Winter",
+                                "Summer",
+                                "Monsoon",
+                                "Autumn"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "What does NTPC stand for? | NTPC का पूरा नाम क्या है?",
+                            "options": [
+                                "National Thermal Power Corporation",
+                                "National Transport Power Council",
+                                "New Technology Power Company",
+                                "National Transmission Planning Commission"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Which of the following is a renewable energy source? | निम्नलिखित में से कौन-सा नवीकरणीय ऊर्जा स्रोत है?",
+                            "options": [
+                                "Coal",
+                                "Petroleum",
+                                "Solar energy",
+                                "Natural gas"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "Which ministry handles electricity-related policy at the Union level? | केंद्र स्तर पर बिजली संबंधी नीति कौन-सा मंत्रालय संभालता है?",
+                            "options": [
+                                "Ministry of Power",
+                                "Ministry of Tourism",
+                                "Ministry of Education",
+                                "Ministry of Culture"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "id": 8,
+                    "category": "Disaster Management, Agriculture and Federal Finance",
+                    "title": "Drought-Hit States Seek More Than Rs 78,500 Crore in Central Assistance | सूखा प्रभावित राज्यों ने 78,500 करोड़ रुपये से अधिक की केंद्रीय सहायता मांगी",
+                    "summary": "Several drought-affected states have sought more than Rs 78,500 crore in assistance from the National Disaster Response Fund (NDRF). Maharashtra has requested the highest amount, followed by Karnataka, Telangana, Rajasthan and Andhra Pradesh. The requests highlight the financial challenges caused by drought, agricultural losses and water shortages, as well as the role of disaster relief mechanisms in supporting affected states. | कई सूखा प्रभावित राज्यों ने राष्ट्रीय आपदा प्रतिक्रिया कोष (NDRF) से 78,500 करोड़ रुपये से अधिक की सहायता मांगी है। महाराष्ट्र ने सबसे अधिक राशि की मांग की है, इसके बाद कर्नाटक, तेलंगाना, राजस्थान और आंध्र प्रदेश का स्थान है। ये मांगें सूखे, कृषि नुकसान और पानी की कमी से उत्पन्न वित्तीय चुनौतियों तथा प्रभावित राज्यों की सहायता में आपदा राहत व्यवस्था की भूमिका को दर्शाती हैं।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "NDRF stands for National Disaster Response Fund. | NDRF का पूरा नाम राष्ट्रीय आपदा प्रतिक्रिया कोष है।",
+                        "The Disaster Management Act was enacted in India in 2005. | भारत में आपदा प्रबंधन अधिनियम 2005 में लागू किया गया था।",
+                        "The National Disaster Management Authority is chaired by the Prime Minister. | राष्ट्रीय आपदा प्रबंधन प्राधिकरण की अध्यक्षता प्रधानमंत्री करते हैं।",
+                        "Drought is a prolonged period of below-normal water availability. | सूखा सामान्य से कम जल उपलब्धता की लंबी अवधि को कहा जाता है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "What is the full form of NDRF in the report? | रिपोर्ट में NDRF का पूरा नाम क्या है?",
+                            "options": [
+                                "National Development Reserve Fund",
+                                "National Disaster Response Fund",
+                                "National Drought Relief Federation",
+                                "National Defence Reserve Fund"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "Which state sought the highest amount of assistance? | किस राज्य ने सबसे अधिक सहायता मांगी?",
+                            "options": [
+                                "Karnataka",
+                                "Telangana",
+                                "Maharashtra",
+                                "Rajasthan"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "In which year was the Disaster Management Act enacted? | आपदा प्रबंधन अधिनियम किस वर्ष लागू हुआ था?",
+                            "options": [
+                                "2001",
+                                "2005",
+                                "2010",
+                                "2015"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "Who chairs the National Disaster Management Authority? | राष्ट्रीय आपदा प्रबंधन प्राधिकरण की अध्यक्षता कौन करता है?",
+                            "options": [
+                                "President",
+                                "Prime Minister",
+                                "Union Home Secretary",
+                                "Chief Justice of India"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "Which of the following is a common consequence of drought? | निम्नलिखित में से कौन-सा सूखे का सामान्य परिणाम है?",
+                            "options": [
+                                "Excessive rainfall",
+                                "Water shortage",
+                                "Glacier formation",
+                                "Tsunami"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                },
+                {
+                    "id": 9,
+                    "category": "Sports and International Achievements",
+                    "title": "Indian Grandmaster Pranav Venkatesh Wins World Rapid Chess Championship | भारतीय ग्रैंडमास्टर प्रणव वेंकटेश ने विश्व रैपिड शतरंज चैंपियनशिप जीती",
+                    "summary": "Indian Grandmaster Pranav Venkatesh won the 2026 Open World Rapid Chess Championship in Istanbul, Türkiye. He finished with an unbeaten score of 10 points from 13 rounds and defeated fellow Indian R Praggnanandhaa in the final round. Pranav became the first Indian after Viswanathan Anand in 2017 to win the Open World Rapid title, marking a major achievement for Indian chess. | भारतीय ग्रैंडमास्टर प्रणव वेंकटेश ने तुर्किये के इस्तांबुल में 2026 ओपन विश्व रैपिड शतरंज चैंपियनशिप जीती। उन्होंने 13 राउंड में 10 अंकों के अपराजित स्कोर के साथ प्रतियोगिता समाप्त की और अंतिम राउंड में भारतीय खिलाड़ी आर प्रज्ञानानंद को हराया। प्रणव 2017 में विश्वनाथन आनंद के बाद ओपन विश्व रैपिड खिताब जीतने वाले पहले भारतीय बने। यह भारतीय शतरंज के लिए एक बड़ी उपलब्धि है।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "FIDE is the international governing body of chess. | FIDE शतरंज की अंतरराष्ट्रीय नियामक संस्था है।",
+                        "FIDE stands for International Chess Federation. | FIDE का पूरा नाम अंतरराष्ट्रीय शतरंज महासंघ है।",
+                        "Viswanathan Anand won the Open World Rapid title in 2017. | विश्वनाथन आनंद ने 2017 में ओपन विश्व रैपिड खिताब जीता था।",
+                        "Istanbul is a major city in Türkiye. | इस्तांबुल तुर्किये का एक प्रमुख शहर है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Who won the 2026 Open World Rapid Chess Championship? | 2026 ओपन विश्व रैपिड शतरंज चैंपियनशिप किसने जीती?",
+                            "options": [
+                                "D Gukesh",
+                                "Pranav Venkatesh",
+                                "R Praggnanandhaa",
+                                "Magnus Carlsen"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "Where was the championship held? | चैंपियनशिप कहां आयोजित हुई?",
+                            "options": [
+                                "Paris",
+                                "London",
+                                "Istanbul",
+                                "Dubai"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "How many points did Pranav score in 13 rounds? | प्रणव ने 13 राउंड में कितने अंक प्राप्त किए?",
+                            "options": [
+                                "8",
+                                "9",
+                                "10",
+                                "12"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "Who was the previous Indian Open World Rapid champion mentioned in the report? | रिपोर्ट में उल्लिखित पिछले भारतीय ओपन विश्व रैपिड चैंपियन कौन थे?",
+                            "options": [
+                                "D Gukesh",
+                                "Viswanathan Anand",
+                                "Pentala Harikrishna",
+                                "Vidit Gujrathi"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "Which organisation governs international chess? | अंतरराष्ट्रीय शतरंज का संचालन कौन-सी संस्था करती है?",
+                            "options": [
+                                "ICC",
+                                "FIFA",
+                                "FIDE",
+                                "IOC"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                },
+                {
+                    "id": 10,
+                    "category": "Indian Polity, Judiciary and Constitutional Developments",
+                    "title": "Supreme Court Faces Major Constitutional and Legal Issues in 2027 | 2027 में सुप्रीम कोर्ट के सामने कई महत्वपूर्ण संवैधानिक और कानूनी मुद्दे",
+                    "summary": "The Indian Express highlighted several important legal and constitutional matters expected before the Supreme Court in 2027. These include hearings related to delimitation and the marital rape exception. The year is also expected to be significant for the judiciary as Justice B V Nagarathna is set to make history by becoming India's first woman Chief Justice of India. The developments underline the role of the Supreme Court in protecting constitutional rights and interpreting the law. | द इंडियन एक्सप्रेस ने 2027 में सुप्रीम कोर्ट के सामने आने वाले कई महत्वपूर्ण कानूनी और संवैधानिक मामलों को रेखांकित किया है। इनमें परिसीमन और वैवाहिक बलात्कार अपवाद से संबंधित सुनवाई शामिल हैं। यह वर्ष न्यायपालिका के लिए भी महत्वपूर्ण होने की उम्मीद है क्योंकि न्यायमूर्ति बी वी नागरत्ना भारत की पहली महिला मुख्य न्यायाधीश बनने जा रही हैं। ये घटनाक्रम संवैधानिक अधिकारों की रक्षा और कानून की व्याख्या में सुप्रीम कोर्ट की भूमिका को दर्शाते हैं।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "The Supreme Court of India was established on 28 January 1950. | भारत के सर्वोच्च न्यायालय की स्थापना 28 जनवरी 1950 को हुई थी।",
+                        "Article 124 of the Constitution deals with the establishment and constitution of the Supreme Court. | संविधान का अनुच्छेद 124 सर्वोच्च न्यायालय की स्थापना और गठन से संबंधित है।",
+                        "The Chief Justice of India is the head of the Indian judiciary. | भारत के मुख्य न्यायाधीश भारतीय न्यायपालिका के प्रमुख होते हैं।",
+                        "Delimitation means redrawing the boundaries of electoral constituencies. | परिसीमन का अर्थ चुनावी निर्वाचन क्षेत्रों की सीमाओं का पुनर्निर्धारण है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "When was the Supreme Court of India established? | भारत के सर्वोच्च न्यायालय की स्थापना कब हुई थी?",
+                            "options": [
+                                "15 August 1947",
+                                "26 January 1950",
+                                "28 January 1950",
+                                "2 October 1950"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "Which Article of the Constitution deals with the Supreme Court's establishment and constitution? | संविधान का कौन-सा अनुच्छेद सर्वोच्च न्यायालय की स्थापना और गठन से संबंधित है?",
+                            "options": [
+                                "Article 32",
+                                "Article 124",
+                                "Article 148",
+                                "Article 280"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "What does delimitation mean? | परिसीमन का क्या अर्थ है?",
+                            "options": [
+                                "Redrawing electoral constituency boundaries",
+                                "Conducting a census",
+                                "Appointing judges",
+                                "Changing the national flag"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Who is expected to become India's first woman Chief Justice of India? | भारत की पहली महिला मुख्य न्यायाधीश कौन बनने वाली हैं?",
+                            "options": [
+                                "Justice Indu Malhotra",
+                                "Justice B V Nagarathna",
+                                "Justice R Banumathi",
+                                "Justice Hima Kohli"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "Who is the head of the Indian judiciary? | भारतीय न्यायपालिका का प्रमुख कौन होता है?",
+                            "options": [
+                                "President of India",
+                                "Prime Minister",
+                                "Chief Justice of India",
+                                "Law Minister"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                }
+            ]
         }
     ]
 }
