@@ -20038,6 +20038,674 @@
                     ]
                 }
             ]
+        },
+         {
+            "id": "2026-12-31",
+            "date": "31 December 2026",
+            "totalNews": 10,
+            "description": "Daily Current Affairs for 31 December 2026 from The Indian Express for UPSC, SSC, Banking, Railway, Defence and other competitive examinations.",
+            "news": [
+                {
+                    "id": 1,
+                    "category": "Indian Polity and Constitutional Developments",
+                    "title": "Government Forms Delimitation Commission | सरकार ने परिसीमन आयोग का गठन किया",
+                    "summary": "The Central Government has formed a Delimitation Commission to undertake the process of redrawing electoral constituency boundaries. A retired Supreme Court judge will head the Commission, while Chief Election Commissioner Gyanesh Kumar will be a member. The announcement comes less than a month after Parliament cleared a legislative package comprising three Bills related to delimitation. The development is important for India's electoral representation and constitutional framework. | केंद्र सरकार ने चुनावी निर्वाचन क्षेत्रों की सीमाओं के पुनर्निर्धारण के लिए परिसीमन आयोग का गठन किया है। सर्वोच्च न्यायालय के एक सेवानिवृत्त न्यायाधीश इसके अध्यक्ष होंगे, जबकि मुख्य चुनाव आयुक्त ज्ञानेश कुमार इसके सदस्य होंगे। यह घोषणा परिसीमन से संबंधित तीन विधेयकों के संसद द्वारा पारित किए जाने के एक महीने से भी कम समय बाद हुई है। यह घटनाक्रम भारत के चुनावी प्रतिनिधित्व और संवैधानिक ढांचे के लिए महत्वपूर्ण है।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "Delimitation means redrawing the boundaries of electoral constituencies. | परिसीमन का अर्थ चुनावी निर्वाचन क्षेत्रों की सीमाओं का पुनर्निर्धारण है।",
+                        "The Election Commission of India is a constitutional body under Article 324. | भारत निर्वाचन आयोग अनुच्छेद 324 के अंतर्गत एक संवैधानिक निकाय है।",
+                        "The Chief Election Commissioner heads the Election Commission of India. | मुख्य चुनाव आयुक्त भारत निर्वाचन आयोग का नेतृत्व करते हैं।",
+                        "The Constitution of India came into force on 26 January 1950. | भारतीय संविधान 26 जनवरी 1950 को लागू हुआ था।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "What is the main function of a Delimitation Commission? | परिसीमन आयोग का मुख्य कार्य क्या है?",
+                            "options": [
+                                "Redrawing electoral constituency boundaries",
+                                "Conducting bank examinations",
+                                "Appointing state governors",
+                                "Preparing the Union Budget"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Who will be a member of the newly formed Delimitation Commission? | नवगठित परिसीमन आयोग के सदस्य कौन होंगे?",
+                            "options": [
+                                "Prime Minister",
+                                "Chief Election Commissioner Gyanesh Kumar",
+                                "Finance Minister",
+                                "Union Home Secretary"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "Under which Article is the Election Commission of India established? | भारत निर्वाचन आयोग किस अनुच्छेद के अंतर्गत स्थापित है?",
+                            "options": [
+                                "Article 280",
+                                "Article 324",
+                                "Article 356",
+                                "Article 370"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "What does delimitation determine? | परिसीमन किसका निर्धारण करता है?",
+                            "options": [
+                                "Electoral constituency boundaries",
+                                "International borders",
+                                "Bank interest rates",
+                                "Tax collection rates"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "When did the Constitution of India come into force? | भारत का संविधान कब लागू हुआ?",
+                            "options": [
+                                "15 August 1947",
+                                "26 January 1950",
+                                "26 November 1949",
+                                "2 October 1950"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                },
+                {
+                    "id": 2,
+                    "category": "Indian Economy, Politics and Electoral Finance",
+                    "title": "BJP Received Rs 2,400 Crore in Donations in 2025-26 | 2025-26 में भाजपा को 2,400 करोड़ रुपये का चंदा मिला",
+                    "summary": "According to an Election Commission report, the Bharatiya Janata Party received approximately Rs 2,400 crore in donations during the financial year 2025-26. The report is significant because 2024-25 was the first financial year after the Supreme Court struck down the Electoral Bond Scheme. The scheme had operated since 2018 and enabled political parties to receive anonymous funding through electoral bonds. The development highlights the importance of transparency and accountability in political party funding. | निर्वाचन आयोग की रिपोर्ट के अनुसार भारतीय जनता पार्टी को वित्त वर्ष 2025-26 में लगभग 2,400 करोड़ रुपये का चंदा मिला। यह रिपोर्ट इसलिए महत्वपूर्ण है क्योंकि 2024-25 वह पहला वित्त वर्ष था जब सर्वोच्च न्यायालय ने चुनावी बॉन्ड योजना को रद्द कर दिया था। यह योजना 2018 से लागू थी और इसके माध्यम से राजनीतिक दलों को चुनावी बॉन्ड द्वारा गुमनाम चंदा प्राप्त होता था। यह घटनाक्रम राजनीतिक दलों की फंडिंग में पारदर्शिता और जवाबदेही के महत्व को दर्शाता है।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "The Election Commission of India was established on 25 January 1950. | भारत निर्वाचन आयोग की स्थापना 25 जनवरी 1950 को हुई थी।",
+                        "The Supreme Court of India is the highest judicial authority in the country. | भारत का सर्वोच्च न्यायालय देश का सर्वोच्च न्यायिक प्राधिकरण है।",
+                        "The Electoral Bond Scheme was introduced in 2018. | चुनावी बॉन्ड योजना 2018 में शुरू की गई थी।",
+                        "Political party funding transparency is important for democratic accountability. | लोकतांत्रिक जवाबदेही के लिए राजनीतिक दलों की फंडिंग में पारदर्शिता महत्वपूर्ण है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "How much donation did BJP receive in 2025-26 according to the report? | रिपोर्ट के अनुसार 2025-26 में भाजपा को कितना चंदा मिला?",
+                            "options": [
+                                "Rs 2,400 crore",
+                                "Rs 1,200 crore",
+                                "Rs 800 crore",
+                                "Rs 5,000 crore"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Which organisation published the political donation report? | राजनीतिक चंदे की रिपोर्ट किस संस्था ने जारी की?",
+                            "options": [
+                                "RBI",
+                                "Election Commission of India",
+                                "NITI Aayog",
+                                "SEBI"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "In which year was the Electoral Bond Scheme introduced? | चुनावी बॉन्ड योजना किस वर्ष शुरू की गई थी?",
+                            "options": [
+                                "2014",
+                                "2016",
+                                "2018",
+                                "2020"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "Which court struck down the Electoral Bond Scheme? | चुनावी बॉन्ड योजना को किस न्यायालय ने रद्द किया?",
+                            "options": [
+                                "High Court",
+                                "Supreme Court of India",
+                                "District Court",
+                                "Consumer Court"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "Which financial year was the first after the Electoral Bond Scheme was struck down? | चुनावी बॉन्ड योजना रद्द होने के बाद पहला वित्त वर्ष कौन-सा था?",
+                            "options": [
+                                "2022-23",
+                                "2023-24",
+                                "2024-25",
+                                "2025-26"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                },
+                {
+                    "id": 3,
+                    "category": "Health, Medical Education and Government Policy",
+                    "title": "National Medical Commission Proposes Raising Faculty Age to 75 | राष्ट्रीय चिकित्सा आयोग ने शिक्षकों की आयु सीमा 75 वर्ष करने का प्रस्ताव दिया",
+                    "summary": "The National Medical Commission has proposed increasing the maximum age limit for medical college faculty from 70 to 75 years. The proposal comes amid shortages of teaching staff in newly established medical colleges. The number of medical colleges in India has increased from 387 before 2014 to 846, while undergraduate and postgraduate medical seats have also increased substantially. The proposal aims to address faculty shortages and strengthen medical education infrastructure. | राष्ट्रीय चिकित्सा आयोग ने मेडिकल कॉलेजों के शिक्षकों की अधिकतम आयु सीमा 70 वर्ष से बढ़ाकर 75 वर्ष करने का प्रस्ताव दिया है। यह प्रस्ताव नए मेडिकल कॉलेजों में शिक्षकों की कमी के बीच आया है। भारत में मेडिकल कॉलेजों की संख्या 2014 से पहले 387 से बढ़कर 846 हो गई है। इसके साथ ही स्नातक और स्नातकोत्तर चिकित्सा सीटों में भी उल्लेखनीय वृद्धि हुई है। इस प्रस्ताव का उद्देश्य शिक्षकों की कमी को दूर करना और चिकित्सा शिक्षा के बुनियादी ढांचे को मजबूत करना है।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "NMC stands for National Medical Commission. | NMC का पूरा नाम राष्ट्रीय चिकित्सा आयोग है।",
+                        "The National Medical Commission Act was passed in 2019. | राष्ट्रीय चिकित्सा आयोग अधिनियम 2019 में पारित हुआ था।",
+                        "The NMC replaced the Medical Council of India. | NMC ने भारतीय चिकित्सा परिषद का स्थान लिया था।",
+                        "Medical education in India includes undergraduate and postgraduate programmes. | भारत में चिकित्सा शिक्षा में स्नातक और स्नातकोत्तर कार्यक्रम शामिल हैं।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "What is the proposed maximum age for medical college faculty? | मेडिकल कॉलेज के शिक्षकों की प्रस्तावित अधिकतम आयु कितनी है?",
+                            "options": [
+                                "75 years",
+                                "65 years",
+                                "60 years",
+                                "80 years"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "What does NMC stand for? | NMC का पूरा नाम क्या है?",
+                            "options": [
+                                "National Medical Commission",
+                                "National Management Council",
+                                "National Medical Council",
+                                "New Medical Committee"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Which organisation did the NMC replace? | NMC ने किस संस्था का स्थान लिया?",
+                            "options": [
+                                "UGC",
+                                "Medical Council of India",
+                                "AICTE",
+                                "NITI Aayog"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "In which year was the National Medical Commission Act passed? | राष्ट्रीय चिकित्सा आयोग अधिनियम किस वर्ष पारित हुआ?",
+                            "options": [
+                                "2015",
+                                "2017",
+                                "2019",
+                                "2021"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "What is one major reason behind the proposed age-limit change? | आयु सीमा में प्रस्तावित बदलाव का एक प्रमुख कारण क्या है?",
+                            "options": [
+                                "Shortage of medical faculty",
+                                "Reduction in hospitals",
+                                "Closure of universities",
+                                "Decrease in medical students"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "id": 4,
+                    "category": "Agriculture and Rural Economy",
+                    "title": "Agriculture Minister Outlines Key Priorities for Farm Sector in 2027 | कृषि मंत्री ने 2027 के लिए कृषि क्षेत्र की प्रमुख प्राथमिकताएं बताईं",
+                    "summary": "The Agriculture Minister outlined important priorities for India's agricultural sector in 2027. One of the key proposals is to promote integrated farming among small farmers. This approach encourages farmers to combine foodgrain cultivation with fruits, vegetables and animal husbandry. The report highlighted that small farmers own an average of around 0.96 hectares of land. Integrated farming can help diversify agricultural activities and improve rural livelihood opportunities. | कृषि मंत्री ने 2027 के लिए भारत के कृषि क्षेत्र की महत्वपूर्ण प्राथमिकताएं बताईं। प्रमुख प्रस्तावों में छोटे किसानों के बीच एकीकृत कृषि प्रणाली को बढ़ावा देना शामिल है। इस प्रणाली के तहत किसान खाद्यान्न की खेती के साथ फल, सब्जियां और पशुपालन जैसी गतिविधियों को भी अपनाते हैं। रिपोर्ट के अनुसार छोटे किसानों के पास औसतन लगभग 0.96 हेक्टेयर भूमि है। एकीकृत कृषि प्रणाली कृषि गतिविधियों में विविधता लाने और ग्रामीण आजीविका के अवसर बढ़ाने में मदद कर सकती है।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "Integrated farming combines crop production with activities such as horticulture and animal husbandry. | एकीकृत कृषि प्रणाली में फसल उत्पादन के साथ बागवानी और पशुपालन जैसी गतिविधियां शामिल होती हैं।",
+                        "Agriculture is a major source of livelihood in rural India. | कृषि ग्रामीण भारत में आजीविका का एक प्रमुख स्रोत है।",
+                        "The Ministry of Agriculture and Farmers Welfare handles agricultural policy at the Union level. | केंद्रीय स्तर पर कृषि नीतियों का संचालन कृषि एवं किसान कल्याण मंत्रालय करता है।",
+                        "One hectare is equal to 10,000 square metres. | एक हेक्टेयर 10,000 वर्ग मीटर के बराबर होता है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Which farming approach was highlighted for small farmers? | छोटे किसानों के लिए किस कृषि प्रणाली पर जोर दिया गया?",
+                            "options": [
+                                "Integrated farming",
+                                "Monoculture only",
+                                "Mining-based farming",
+                                "Industrial manufacturing"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "What is the average landholding mentioned for small farmers? | छोटे किसानों की बताई गई औसत भूमि कितनी है?",
+                            "options": [
+                                "0.96 hectares",
+                                "5 hectares",
+                                "10 hectares",
+                                "2.5 hectares"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Which of the following is a component of integrated farming? | निम्नलिखित में से कौन एकीकृत कृषि का हिस्सा है?",
+                            "options": [
+                                "Animal husbandry",
+                                "Space tourism",
+                                "Software development",
+                                "Mining"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Which ministry handles agricultural policy at the Union level? | केंद्रीय स्तर पर कृषि नीति कौन-सा मंत्रालय संभालता है?",
+                            "options": [
+                                "Ministry of Agriculture and Farmers Welfare",
+                                "Ministry of Tourism",
+                                "Ministry of Defence",
+                                "Ministry of Culture"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "One hectare is equal to how many square metres? | एक हेक्टेयर कितने वर्ग मीटर के बराबर होता है?",
+                            "options": [
+                                "1,000",
+                                "5,000",
+                                "10,000",
+                                "20,000"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                },
+                {
+                    "id": 5,
+                    "category": "International Trade and Indian Economy",
+                    "title": "PM Modi Asks Ministers to Highlight Benefits of Recent Trade Deals | प्रधानमंत्री मोदी ने व्यापार समझौतों के लाभ बताने को कहा",
+                    "summary": "Prime Minister Narendra Modi asked Union Ministers to inform citizens and stakeholders about the benefits of India's recently concluded trade agreements. He emphasised the need for time-bound and sector-specific plans to help Indian producers compete in international markets. Discussions covered India's trade arrangements with Canada, the United Kingdom, the European Union and the United States. The government also highlighted the importance of producing high-quality and defect-free goods to improve India's global competitiveness. | प्रधानमंत्री नरेंद्र मोदी ने केंद्रीय मंत्रियों से भारत के हालिया व्यापार समझौतों के लाभों के बारे में नागरिकों और संबंधित पक्षों को जानकारी देने को कहा। उन्होंने भारतीय उत्पादकों को अंतरराष्ट्रीय बाजार में प्रतिस्पर्धी बनाने के लिए समयबद्ध और क्षेत्र-विशिष्ट योजनाओं पर जोर दिया। चर्चा में कनाडा, यूनाइटेड किंगडम, यूरोपीय संघ और अमेरिका के साथ भारत की व्यापार व्यवस्थाएं शामिल थीं। सरकार ने भारत की वैश्विक प्रतिस्पर्धात्मकता बढ़ाने के लिए उच्च गुणवत्ता वाले और दोषरहित उत्पाद बनाने के महत्व पर भी जोर दिया।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "FTA stands for Free Trade Agreement. | FTA का पूरा नाम मुक्त व्यापार समझौता है।",
+                        "The Ministry of Commerce and Industry handles India's trade-related policy. | वाणिज्य एवं उद्योग मंत्रालय भारत की व्यापार संबंधी नीतियों का संचालन करता है।",
+                        "Exports refer to goods and services sold to other countries. | निर्यात का अर्थ दूसरे देशों को वस्तुओं और सेवाओं की बिक्री है।",
+                        "The World Trade Organization was established in 1995. | विश्व व्यापार संगठन की स्थापना 1995 में हुई थी।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Who asked Union Ministers to highlight the benefits of recent trade deals? | हालिया व्यापार समझौतों के लाभ बताने के लिए केंद्रीय मंत्रियों से किसने कहा?",
+                            "options": [
+                                "Narendra Modi",
+                                "Droupadi Murmu",
+                                "Amit Shah",
+                                "Nirmala Sitharaman"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "What does FTA stand for? | FTA का पूरा नाम क्या है?",
+                            "options": [
+                                "Free Trade Agreement",
+                                "Foreign Tax Arrangement",
+                                "Federal Transport Authority",
+                                "Financial Trade Association"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Which ministry handles India's trade-related policy? | भारत की व्यापार संबंधी नीति कौन-सा मंत्रालय संभालता है?",
+                            "options": [
+                                "Ministry of Commerce and Industry",
+                                "Ministry of Home Affairs",
+                                "Ministry of Education",
+                                "Ministry of Health"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "In which year was the World Trade Organization established? | विश्व व्यापार संगठन की स्थापना किस वर्ष हुई?",
+                            "options": [
+                                "1991",
+                                "1995",
+                                "2000",
+                                "2005"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "What is the meaning of exports? | निर्यात का क्या अर्थ है?",
+                            "options": [
+                                "Selling goods and services to other countries",
+                                "Buying goods only from domestic markets",
+                                "Collecting income tax",
+                                "Printing currency"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "id": 6,
+                    "category": "Parliamentary Affairs and Indian Polity",
+                    "title": "Parliament Winter Session Ends with High Productivity | संसद का शीतकालीन सत्र उच्च उत्पादकता के साथ समाप्त",
+                    "summary": "The Winter Session of Parliament concluded on December 31, 2026, with both Houses adjourned sine die. According to the report, the Lok Sabha recorded 141 per cent productivity, while the Rajya Sabha recorded 119 per cent productivity. The session began on December 21 and included seven sittings in each House. Parliamentary productivity indicates the amount of working time used by Parliament compared with its scheduled working time. | संसद का शीतकालीन सत्र 31 दिसंबर 2026 को दोनों सदनों के अनिश्चितकाल के लिए स्थगित होने के साथ समाप्त हुआ। रिपोर्ट के अनुसार लोकसभा की उत्पादकता 141 प्रतिशत और राज्यसभा की उत्पादकता 119 प्रतिशत रही। यह सत्र 21 दिसंबर को शुरू हुआ था और दोनों सदनों में सात-सात बैठकें हुईं। संसदीय उत्पादकता से तात्पर्य निर्धारित कार्य समय की तुलना में संसद द्वारा किए गए कार्य से है।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "The Indian Parliament consists of the President, Lok Sabha and Rajya Sabha. | भारतीय संसद में राष्ट्रपति, लोकसभा और राज्यसभा शामिल हैं।",
+                        "Lok Sabha is the Lower House of Parliament. | लोकसभा संसद का निचला सदन है।",
+                        "Rajya Sabha is the Upper House of Parliament. | राज्यसभा संसद का उच्च सदन है।",
+                        "The normal term of Lok Sabha is five years unless dissolved earlier. | लोकसभा का सामान्य कार्यकाल पांच वर्ष होता है, जब तक कि इसे पहले भंग न किया जाए।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "What was the productivity of Lok Sabha during the Winter Session? | शीतकालीन सत्र में लोकसभा की उत्पादकता कितनी रही?",
+                            "options": [
+                                "141%",
+                                "119%",
+                                "100%",
+                                "85%"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "What was the productivity of Rajya Sabha? | राज्यसभा की उत्पादकता कितनी रही?",
+                            "options": [
+                                "141%",
+                                "119%",
+                                "90%",
+                                "75%"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "On which date did the Winter Session begin? | शीतकालीन सत्र किस तारीख को शुरू हुआ?",
+                            "options": [
+                                "21 December 2026",
+                                "1 December 2026",
+                                "15 December 2026",
+                                "26 December 2026"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Which House is known as the Lower House of Parliament? | संसद का निचला सदन किसे कहा जाता है?",
+                            "options": [
+                                "Lok Sabha",
+                                "Rajya Sabha",
+                                "Vidhan Parishad",
+                                "Supreme Court"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "What does adjourned sine die mean? | अनिश्चितकाल के लिए स्थगित होने का क्या अर्थ है?",
+                            "options": [
+                                "Adjourned without fixing a date for the next sitting",
+                                "Parliament permanently abolished",
+                                "Election announced immediately",
+                                "Session extended by one year"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "id": 7,
+                    "category": "Science and Technology, Space Research",
+                    "title": "ISRO Launches and Staff Movement Debate | इसरो के प्रक्षेपण और कर्मचारियों के स्थानांतरण पर चर्चा",
+                    "summary": "Congress MP Shashi Tharoor raised questions about whether staff departures were contributing to fewer launches by the Indian Space Research Organisation (ISRO). Union Minister Jitendra Singh responded that the opening up of India's space sector and movement of some personnel from ISRO to private companies could strengthen the country's overall space ecosystem. The discussion highlights the changing role of private enterprises in India's space industry and the importance of developing scientific capabilities. | कांग्रेस सांसद शशि थरूर ने सवाल उठाया कि क्या कर्मचारियों के जाने से भारतीय अंतरिक्ष अनुसंधान संगठन (ISRO) के प्रक्षेपणों की संख्या प्रभावित हो रही है। केंद्रीय मंत्री जितेंद्र सिंह ने जवाब दिया कि भारत के अंतरिक्ष क्षेत्र को निजी कंपनियों के लिए खोलना और कुछ कर्मचारियों का ISRO से निजी क्षेत्र में जाना देश के समग्र अंतरिक्ष पारिस्थितिकी तंत्र को मजबूत कर सकता है। यह चर्चा भारत के अंतरिक्ष उद्योग में निजी कंपनियों की बदलती भूमिका और वैज्ञानिक क्षमताओं के विकास के महत्व को दर्शाती है।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "ISRO stands for Indian Space Research Organisation. | ISRO का पूरा नाम भारतीय अंतरिक्ष अनुसंधान संगठन है।",
+                        "ISRO was established on 15 August 1969. | ISRO की स्थापना 15 अगस्त 1969 को हुई थी।",
+                        "The headquarters of ISRO is located in Bengaluru. | ISRO का मुख्यालय बेंगलुरु में स्थित है।",
+                        "The Department of Space oversees India's space programme. | अंतरिक्ष विभाग भारत के अंतरिक्ष कार्यक्रम की देखरेख करता है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "What is the full form of ISRO? | ISRO का पूरा नाम क्या है?",
+                            "options": [
+                                "Indian Space Research Organisation",
+                                "International Space Research Office",
+                                "Indian Scientific Research Organisation",
+                                "International Satellite Research Organisation"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "In which year was ISRO established? | ISRO की स्थापना किस वर्ष हुई थी?",
+                            "options": [
+                                "1962",
+                                "1969",
+                                "1975",
+                                "1980"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "Where is the headquarters of ISRO located? | ISRO का मुख्यालय कहां स्थित है?",
+                            "options": [
+                                "New Delhi",
+                                "Hyderabad",
+                                "Bengaluru",
+                                "Mumbai"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "Which MP raised questions about ISRO staff departures? | ISRO के कर्मचारियों के जाने को लेकर किस सांसद ने सवाल उठाए?",
+                            "options": [
+                                "Shashi Tharoor",
+                                "Rahul Gandhi",
+                                "Akhilesh Yadav",
+                                "Mallikarjun Kharge"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Which department oversees India's space programme? | भारत के अंतरिक्ष कार्यक्रम की देखरेख कौन-सा विभाग करता है?",
+                            "options": [
+                                "Department of Space",
+                                "Department of Agriculture",
+                                "Department of Commerce",
+                                "Department of Education"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "id": 8,
+                    "category": "Education and Social Development",
+                    "title": "Bihar Takes Classrooms to Brick Kilns to Support Children's Education | बिहार में ईंट-भट्ठों तक पहुंचाई गई बच्चों की शिक्षा",
+                    "summary": "Bihar has introduced learning centres near brick kilns to improve educational access for children from migrant worker families. Around 2,000 children between six and 14 years of age are enrolled at 54 centres in Sheikhpura district. The initiative aims to help children who may otherwise face difficulties attending regular schools because of migration and family employment conditions. Eighteen other districts have also been asked to submit proposals for similar centres. | बिहार ने प्रवासी मजदूर परिवारों के बच्चों की शिक्षा तक पहुंच बढ़ाने के लिए ईंट-भट्ठों के पास शिक्षण केंद्र शुरू किए हैं। शेखपुरा जिले के 54 केंद्रों में छह से 14 वर्ष की आयु के लगभग 2,000 बच्चे नामांकित हैं। इस पहल का उद्देश्य उन बच्चों की सहायता करना है जिन्हें पलायन और परिवार की रोजगार संबंधी परिस्थितियों के कारण नियमित स्कूलों में पढ़ाई जारी रखने में कठिनाई होती है। अन्य 18 जिलों से भी ऐसे केंद्रों के लिए प्रस्ताव मांगे गए हैं।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "The Right to Education Act was enacted in 2009. | शिक्षा का अधिकार अधिनियम 2009 में बनाया गया था।",
+                        "Article 21A provides for free and compulsory education for children aged 6 to 14 years. | अनुच्छेद 21A छह से 14 वर्ष के बच्चों के लिए निःशुल्क और अनिवार्य शिक्षा का प्रावधान करता है।",
+                        "Sheikhpura is a district in Bihar. | शेखपुरा बिहार का एक जिला है।",
+                        "Inclusive education aims to provide learning opportunities to all children. | समावेशी शिक्षा का उद्देश्य सभी बच्चों को सीखने के अवसर प्रदान करना है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "In which Indian state were learning centres established near brick kilns? | ईंट-भट्ठों के पास शिक्षण केंद्र किस राज्य में स्थापित किए गए?",
+                            "options": [
+                                "Bihar",
+                                "Rajasthan",
+                                "Punjab",
+                                "Gujarat"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "How many children were enrolled in the 54 centres? | 54 केंद्रों में कितने बच्चे नामांकित थे?",
+                            "options": [
+                                "Around 2,000",
+                                "Around 500",
+                                "Around 10,000",
+                                "Around 20,000"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "In which Bihar district were these centres established? | बिहार के किस जिले में ये केंद्र स्थापित किए गए?",
+                            "options": [
+                                "Patna",
+                                "Sheikhpura",
+                                "Gaya",
+                                "Muzaffarpur"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "Which Article provides free and compulsory education for children aged 6 to 14? | छह से 14 वर्ष के बच्चों के लिए निःशुल्क और अनिवार्य शिक्षा किस अनुच्छेद में है?",
+                            "options": [
+                                "Article 14",
+                                "Article 19",
+                                "Article 21A",
+                                "Article 32"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "In which year was the Right to Education Act enacted? | शिक्षा का अधिकार अधिनियम किस वर्ष बनाया गया?",
+                            "options": [
+                                "2005",
+                                "2007",
+                                "2009",
+                                "2012"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                },
+                {
+                    "id": 9,
+                    "category": "Sports and International Achievements",
+                    "title": "Bodhana Sivanandan Wins World Blitz Chess Silver | बोधना शिवानंदन ने विश्व ब्लिट्ज शतरंज में रजत पदक जीता",
+                    "summary": "Bodhana Sivanandan, an 11-year-old British chess player of Indian origin, won the silver medal at the World Blitz Chess Championship. She reached the final and lost to China's Zhu Jiner. During the tournament, she defeated four world champions and impressed experienced chess players with her performance. Her achievement highlights the growing participation of young players in international chess competitions. | भारतीय मूल की 11 वर्षीय ब्रिटिश शतरंज खिलाड़ी बोधना शिवानंदन ने विश्व ब्लिट्ज शतरंज चैंपियनशिप में रजत पदक जीता। वह फाइनल तक पहुंचीं, जहां उन्हें चीन की झू जिनर से हार का सामना करना पड़ा। टूर्नामेंट के दौरान उन्होंने चार विश्व चैंपियनों को हराया और अपने प्रदर्शन से अनुभवी शतरंज खिलाड़ियों को प्रभावित किया। उनकी उपलब्धि अंतरराष्ट्रीय शतरंज प्रतियोगिताओं में युवा खिलाड़ियों की बढ़ती भागीदारी को दर्शाती है।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "FIDE is the international governing body of chess. | FIDE शतरंज की अंतरराष्ट्रीय नियामक संस्था है।",
+                        "FIDE stands for International Chess Federation. | FIDE का पूरा नाम अंतरराष्ट्रीय शतरंज महासंघ है।",
+                        "Blitz chess is a fast-paced format of chess. | ब्लिट्ज शतरंज तेज गति से खेला जाने वाला शतरंज प्रारूप है।",
+                        "Zhu Jiner is a Chinese chess player. | झू जिनर चीन की शतरंज खिलाड़ी हैं।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Who won the silver medal at the World Blitz Chess Championship? | विश्व ब्लिट्ज शतरंज चैंपियनशिप में रजत पदक किसने जीता?",
+                            "options": [
+                                "Bodhana Sivanandan",
+                                "Zhu Jiner",
+                                "Viswanathan Anand",
+                                "Koneru Humpy"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "How old was Bodhana Sivanandan? | बोधना शिवानंदन की आयु कितनी थी?",
+                            "options": [
+                                "9 years",
+                                "11 years",
+                                "15 years",
+                                "18 years"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "Which country does Bodhana represent? | बोधना किस देश का प्रतिनिधित्व करती हैं?",
+                            "options": [
+                                "India",
+                                "China",
+                                "United Kingdom",
+                                "France"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "Who defeated Bodhana in the final? | फाइनल में बोधना को किसने हराया?",
+                            "options": [
+                                "Ju Wenjun",
+                                "Zhu Jiner",
+                                "Hou Yifan",
+                                "Koneru Humpy"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "Which organisation governs international chess? | अंतरराष्ट्रीय शतरंज का संचालन कौन-सी संस्था करती है?",
+                            "options": [
+                                "FIFA",
+                                "ICC",
+                                "FIDE",
+                                "IOC"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                },
+                {
+                    "id": 10,
+                    "category": "Science, Technology and Urban Infrastructure",
+                    "title": "Delhi Government Surveys 1,800 km of Roads Using 3D Mapping Technology | दिल्ली सरकार ने 3D मैपिंग तकनीक से 1,800 किलोमीटर सड़कों का सर्वे किया",
+                    "summary": "The Delhi government has surveyed approximately 1,800 kilometres of roads using a Made-in-India Network Survey Vehicle equipped with laser technology and 360-degree cameras. The survey is part of a Road Asset Management System project aimed at assessing around 3,200 kilometres of roads managed by different agencies. The project will help examine pavement quality, footpaths, roadside vegetation and road infrastructure. The collected georeferenced information is expected to support better planning, road maintenance and infrastructure management. | दिल्ली सरकार ने लेजर तकनीक और 360-डिग्री कैमरों से लैस स्वदेशी नेटवर्क सर्वे वाहन की मदद से लगभग 1,800 किलोमीटर सड़कों का सर्वे किया है। यह सर्वे रोड एसेट मैनेजमेंट सिस्टम परियोजना का हिस्सा है, जिसका उद्देश्य विभिन्न एजेंसियों द्वारा प्रबंधित लगभग 3,200 किलोमीटर सड़कों का मूल्यांकन करना है। इस परियोजना के अंतर्गत सड़क की गुणवत्ता, फुटपाथ, सड़क किनारे की हरियाली और बुनियादी ढांचे की जांच की जाएगी। एकत्रित भौगोलिक जानकारी बेहतर योजना, सड़क रखरखाव और बुनियादी ढांचे के प्रबंधन में मदद करेगी।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "3D mapping represents geographical objects in three dimensions. | 3D मैपिंग भौगोलिक वस्तुओं को तीन आयामों में प्रदर्शित करती है।",
+                        "GIS stands for Geographic Information System. | GIS का पूरा नाम भौगोलिक सूचना प्रणाली है।",
+                        "Georeferenced data is linked to specific geographical locations. | भू-संदर्भित डेटा विशिष्ट भौगोलिक स्थानों से जुड़ा होता है।",
+                        "Road Asset Management helps in planning and maintaining road infrastructure. | रोड एसेट मैनेजमेंट सड़क बुनियादी ढांचे की योजना और रखरखाव में मदद करता है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "How many kilometres of roads had Delhi surveyed using 3D mapping technology? | दिल्ली ने 3D मैपिंग तकनीक से कितने किलोमीटर सड़कों का सर्वे किया?",
+                            "options": [
+                                "1,800 km",
+                                "800 km",
+                                "2,500 km",
+                                "3,200 km"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Which technology was used in the road survey? | सड़क सर्वेक्षण में किस तकनीक का उपयोग किया गया?",
+                            "options": [
+                                "3D mapping technology",
+                                "Blockchain only",
+                                "Biometric scanning",
+                                "Satellite television"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "What does GIS stand for? | GIS का पूरा नाम क्या है?",
+                            "options": [
+                                "Geographic Information System",
+                                "Global Internet Service",
+                                "General Infrastructure Survey",
+                                "Government Information Service"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "What is georeferenced data linked to? | भू-संदर्भित डेटा किससे जुड़ा होता है?",
+                            "options": [
+                                "Specific geographical locations",
+                                "Only bank accounts",
+                                "Personal passwords",
+                                "Telephone numbers"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "What is the main objective of a Road Asset Management System? | रोड एसेट मैनेजमेंट सिस्टम का मुख्य उद्देश्य क्या है?",
+                            "options": [
+                                "Planning and maintaining road infrastructure",
+                                "Managing school examinations",
+                                "Regulating international trade",
+                                "Conducting population censuses"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                }
+            ]
         }
     ]
 }
