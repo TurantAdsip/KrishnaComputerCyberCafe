@@ -1,0 +1,1341 @@
+{
+    "month": "January 2026",
+    "days": [
+        {
+            "id": "2027-01-01",
+            "date": "1 January 2027",
+            "totalNews": 10,
+            "description": "Daily Current Affairs for 1 January 2027 from The Indian Express for UPSC, SSC, Banking, Railway, Defence and other competitive examinations.",
+            "news": [
+                {
+                    "id": 1,
+                    "category": "International Relations and Indian Diplomacy",
+                    "title": "Pavan Kapoor Takes Charge as India's 36th Foreign Secretary | पवन कपूर ने भारत के 36वें विदेश सचिव का पदभार संभाला",
+                    "summary": "Pavan Kapoor took charge as India's 36th Foreign Secretary on December 30, 2026, succeeding Vikram Misri. Kapoor is a 1990-batch Indian Foreign Service officer with extensive experience in diplomacy, foreign policy and national security. His tenure has been extended until December 29, 2028. His appointment is significant for India's diplomatic engagement and international relations. | पवन कपूर ने 30 दिसंबर 2026 को भारत के 36वें विदेश सचिव के रूप में कार्यभार संभाला। उन्होंने विक्रम मिस्री का स्थान लिया। कपूर 1990 बैच के भारतीय विदेश सेवा के अधिकारी हैं और उन्हें कूटनीति, विदेश नीति तथा राष्ट्रीय सुरक्षा का व्यापक अनुभव है। उनका कार्यकाल 29 दिसंबर 2028 तक बढ़ाया गया है। उनकी नियुक्ति भारत के कूटनीतिक संबंधों और अंतरराष्ट्रीय सहभागिता की दृष्टि से महत्वपूर्ण है।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "The Indian Foreign Service (IFS) was established in 1946. | भारतीय विदेश सेवा (IFS) की स्थापना 1946 में हुई थी।",
+                        "The Ministry of External Affairs handles India's foreign relations. | विदेश मंत्रालय भारत के विदेशी संबंधों का संचालन करता है।",
+                        "The headquarters of the Ministry of External Affairs is in New Delhi. | विदेश मंत्रालय का मुख्यालय नई दिल्ली में है।",
+                        "The President of India appoints ambassadors and high commissioners. | भारत के राष्ट्रपति राजदूतों और उच्चायुक्तों की नियुक्ति करते हैं।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Who took charge as India's 36th Foreign Secretary? | भारत के 36वें विदेश सचिव के रूप में किसने कार्यभार संभाला?",
+                            "options": [
+                                "Pavan Kapoor",
+                                "Vikram Misri",
+                                "Harsh Vardhan Shringla",
+                                "Vinay Mohan Kwatra"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Which officer did Pavan Kapoor succeed? | पवन कपूर ने किस अधिकारी का स्थान लिया?",
+                            "options": [
+                                "S Jaishankar",
+                                "Vikram Misri",
+                                "Ajit Doval",
+                                "T S Tirumurti"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "Pavan Kapoor belongs to which batch of the Indian Foreign Service? | पवन कपूर भारतीय विदेश सेवा के किस बैच से संबंधित हैं?",
+                            "options": [
+                                "1988",
+                                "1989",
+                                "1990",
+                                "1992"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "Which ministry manages India's diplomatic relations? | भारत के कूटनीतिक संबंधों का संचालन कौन-सा मंत्रालय करता है?",
+                            "options": [
+                                "Ministry of Home Affairs",
+                                "Ministry of Defence",
+                                "Ministry of Finance",
+                                "Ministry of External Affairs"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "question": "In which year was the Indian Foreign Service established? | भारतीय विदेश सेवा की स्थापना किस वर्ष हुई थी?",
+                            "options": [
+                                "1946",
+                                "1947",
+                                "1950",
+                                "1952"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "id": 2,
+                    "category": "Indian Economy and National Income Accounting",
+                    "title": "India Releases Revised GDP Back Series Data | भारत ने संशोधित GDP बैक सीरीज डेटा जारी किया",
+                    "summary": "New government data on India's GDP back series has provided revised estimates of economic growth using updated methods and the 2022-23 base year. The revised series provides historical GDP estimates going back to 1950-51, allowing comparisons across different periods using a more consistent statistical framework. The data also presents a revised picture of India's economic performance during and after the COVID-19 pandemic. | भारत की GDP बैक सीरीज पर नए सरकारी आंकड़ों में 2022-23 आधार वर्ष और संशोधित पद्धतियों के आधार पर आर्थिक विकास के नए अनुमान प्रस्तुत किए गए हैं। संशोधित सीरीज में 1950-51 तक के ऐतिहासिक GDP आंकड़े शामिल हैं, जिससे विभिन्न अवधियों की आर्थिक वृद्धि की तुलना अधिक समान सांख्यिकीय ढांचे में की जा सकती है। इन आंकड़ों से कोविड-19 महामारी के दौरान और उसके बाद भारत के आर्थिक प्रदर्शन की नई तस्वीर सामने आई है।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "GDP stands for Gross Domestic Product. | GDP का पूरा नाम सकल घरेलू उत्पाद है।",
+                        "GDP measures the value of final goods and services produced within a country's domestic territory. | GDP किसी देश की घरेलू सीमा में उत्पादित अंतिम वस्तुओं और सेवाओं के मूल्य को मापता है।",
+                        "MoSPI stands for Ministry of Statistics and Programme Implementation. | MoSPI का पूरा नाम सांख्यिकी एवं कार्यक्रम कार्यान्वयन मंत्रालय है।",
+                        "A GDP base year is used as a reference year for constant-price calculations. | GDP का आधार वर्ष स्थिर कीमतों पर गणना के लिए संदर्भ वर्ष होता है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "What is the full form of GDP? | GDP का पूरा नाम क्या है?",
+                            "options": [
+                                "General Domestic Production",
+                                "Gross Domestic Product",
+                                "Gross Development Plan",
+                                "Government Domestic Policy"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "Which base year is used in the revised GDP series discussed in the report? | रिपोर्ट में चर्चा की गई संशोधित GDP सीरीज में कौन-सा आधार वर्ष उपयोग किया गया है?",
+                            "options": [
+                                "2004-05",
+                                "2011-12",
+                                "2022-23",
+                                "2024-25"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "The revised historical GDP data goes back to which financial year? | संशोधित ऐतिहासिक GDP डेटा किस वित्त वर्ष तक जाता है?",
+                            "options": [
+                                "1950-51",
+                                "1960-61",
+                                "1970-71",
+                                "1991-92"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Which ministry is responsible for official statistical programmes in India? | भारत में आधिकारिक सांख्यिकीय कार्यक्रमों के लिए कौन-सा मंत्रालय जिम्मेदार है?",
+                            "options": [
+                                "Ministry of Finance",
+                                "Ministry of Commerce",
+                                "Ministry of Home Affairs",
+                                "Ministry of Statistics and Programme Implementation"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "question": "What is the main purpose of a GDP back series? | GDP बैक सीरीज का मुख्य उद्देश्य क्या है?",
+                            "options": [
+                                "To calculate population growth",
+                                "To facilitate historical economic comparisons",
+                                "To determine election results",
+                                "To calculate rainfall"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                },
+                {
+                    "id": 3,
+                    "category": "Environment, Climate Change and Geography",
+                    "title": "2026 Becomes India's Hottest Year Since 1901 | 2026 वर्ष 1901 के बाद भारत का सबसे गर्म वर्ष बना",
+                    "summary": "According to the India Meteorological Department (IMD), 2026 was the warmest year recorded in India since 1901. The country's all-India average temperature remained 0.67 degree Celsius above normal, exceeding the previous record of 0.65 degree Celsius recorded in 2024. The report also discussed the influence of El Nino, a climate phenomenon associated with abnormal warming of the equatorial Pacific Ocean. | भारत मौसम विज्ञान विभाग (IMD) के अनुसार 2026 वर्ष 1901 के बाद भारत का सबसे गर्म वर्ष रहा। देश का अखिल भारतीय औसत तापमान सामान्य से 0.67 डिग्री सेल्सियस अधिक रहा, जो 2024 में दर्ज 0.65 डिग्री सेल्सियस के पिछले रिकॉर्ड से अधिक है। रिपोर्ट में अल नीनो के प्रभाव का भी उल्लेख किया गया, जो भूमध्यरेखीय प्रशांत महासागर के असामान्य रूप से गर्म होने से जुड़ी जलवायु घटना है।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "IMD stands for India Meteorological Department. | IMD का पूरा नाम भारत मौसम विज्ञान विभाग है।",
+                        "The India Meteorological Department was established in 1875. | भारत मौसम विज्ञान विभाग की स्थापना 1875 में हुई थी।",
+                        "The headquarters of IMD is located in New Delhi. | IMD का मुख्यालय नई दिल्ली में स्थित है।",
+                        "El Nino is associated with the warming of the central and eastern equatorial Pacific Ocean. | अल नीनो मध्य और पूर्वी भूमध्यरेखीय प्रशांत महासागर के गर्म होने से संबंधित है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "According to IMD, which year was India's hottest since 1901? | IMD के अनुसार 1901 के बाद भारत का सबसे गर्म वर्ष कौन-सा रहा?",
+                            "options": [
+                                "2024",
+                                "2025",
+                                "2026",
+                                "2023"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "How much above normal was India's average temperature in 2026? | 2026 में भारत का औसत तापमान सामान्य से कितना अधिक था?",
+                            "options": [
+                                "0.67°C",
+                                "0.45°C",
+                                "0.85°C",
+                                "1.20°C"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Which organisation released the temperature assessment? | तापमान संबंधी आकलन किस संस्था ने जारी किया?",
+                            "options": [
+                                "ISRO",
+                                "IMD",
+                                "NITI Aayog",
+                                "CPCB"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "El Nino is associated with which ocean? | अल नीनो किस महासागर से संबंधित है?",
+                            "options": [
+                                "Indian Ocean",
+                                "Arctic Ocean",
+                                "Atlantic Ocean",
+                                "Pacific Ocean"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "question": "In which year was IMD established? | IMD की स्थापना किस वर्ष हुई थी?",
+                            "options": [
+                                "1875",
+                                "1885",
+                                "1901",
+                                "1947"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "id": 4,
+                    "category": "Indian Polity and Constitutional Developments",
+                    "title": "Delhi Government Plans to Introduce Uniform Civil Code in 2027 | दिल्ली सरकार 2027 में समान नागरिक संहिता लागू करने की योजना बना रही है",
+                    "summary": "Delhi Chief Minister Rekha Gupta announced that the Delhi government plans to introduce a Uniform Civil Code (UCC) in 2027. The proposed framework is intended to provide common civil laws in areas such as marriage, divorce, inheritance and succession. The government may examine frameworks adopted or proposed by other states and consider consultations before preparing a draft. Article 44 of the Indian Constitution directs the State to endeavour to secure a Uniform Civil Code for citizens. | दिल्ली की मुख्यमंत्री रेखा गुप्ता ने घोषणा की कि दिल्ली सरकार 2027 में समान नागरिक संहिता (UCC) लागू करने की योजना बना रही है। प्रस्तावित व्यवस्था का उद्देश्य विवाह, तलाक, उत्तराधिकार और विरासत जैसे विषयों में समान नागरिक कानून उपलब्ध कराना है। सरकार अन्य राज्यों द्वारा अपनाए गए या प्रस्तावित ढांचों का अध्ययन कर सकती है और मसौदा तैयार करने से पहले विचार-विमर्श कर सकती है। भारतीय संविधान का अनुच्छेद 44 राज्य को नागरिकों के लिए समान नागरिक संहिता सुनिश्चित करने का प्रयास करने का निर्देश देता है।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "UCC stands for Uniform Civil Code. | UCC का पूरा नाम समान नागरिक संहिता है।",
+                        "Article 44 of the Indian Constitution is related to the Uniform Civil Code. | भारतीय संविधान का अनुच्छेद 44 समान नागरिक संहिता से संबंधित है।",
+                        "Article 44 is included in the Directive Principles of State Policy. | अनुच्छेद 44 राज्य के नीति-निदेशक तत्वों में शामिल है।",
+                        "The Directive Principles of State Policy are contained in Part IV of the Constitution. | राज्य के नीति-निदेशक तत्व संविधान के भाग IV में शामिल हैं।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Who announced Delhi's plan to introduce a Uniform Civil Code in 2027? | दिल्ली में 2027 में समान नागरिक संहिता लागू करने की योजना की घोषणा किसने की?",
+                            "options": [
+                                "Atishi",
+                                "Rekha Gupta",
+                                "Droupadi Murmu",
+                                "Nirmala Sitharaman"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "Which Article of the Constitution is related to the Uniform Civil Code? | संविधान का कौन-सा अनुच्छेद समान नागरिक संहिता से संबंधित है?",
+                            "options": [
+                                "Article 21",
+                                "Article 32",
+                                "Article 44",
+                                "Article 51"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "UCC is included under which part of the Constitution? | UCC संविधान के किस भाग के अंतर्गत आता है?",
+                            "options": [
+                                "Part III",
+                                "Part IV",
+                                "Part V",
+                                "Part VI"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "The Directive Principles of State Policy are mentioned in which part? | राज्य के नीति-निदेशक तत्व किस भाग में वर्णित हैं?",
+                            "options": [
+                                "Part I",
+                                "Part II",
+                                "Part III",
+                                "Part IV"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "question": "Which of the following is an area generally covered by civil laws? | निम्नलिखित में से कौन-सा विषय सामान्यतः नागरिक कानूनों के अंतर्गत आता है?",
+                            "options": [
+                                "Marriage and inheritance",
+                                "Defence operations",
+                                "Foreign policy",
+                                "Space exploration"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "id": 5,
+                    "category": "Sports Governance and National Legislation",
+                    "title": "National Anti-Doping Amendment Act 2026 Comes into Effect | राष्ट्रीय डोपिंग रोधी संशोधन अधिनियम 2026 लागू हुआ",
+                    "summary": "The National Anti-Doping (Amendment) Act, 2026 came into effect on January 1, 2027, after receiving Presidential assent. The amended law introduces criminal penalties for people who supply or administer prohibited substances to athletes. It aims to strengthen India's anti-doping framework by supplementing the existing disciplinary system with provisions dealing with offences and penalties. | राष्ट्रीय डोपिंग रोधी (संशोधन) अधिनियम, 2026 राष्ट्रपति की स्वीकृति मिलने के बाद 1 जनवरी 2027 से लागू हो गया। संशोधित कानून के तहत खिलाड़ियों को प्रतिबंधित पदार्थ उपलब्ध कराने या देने वाले व्यक्तियों के लिए आपराधिक दंड का प्रावधान किया गया है। इसका उद्देश्य मौजूदा अनुशासनात्मक व्यवस्था के साथ अपराधों और दंड से संबंधित प्रावधान जोड़कर भारत की डोपिंग रोधी व्यवस्था को मजबूत करना है।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "Doping refers to the use of prohibited substances or methods to enhance sports performance. | डोपिंग का अर्थ खेल प्रदर्शन बढ़ाने के लिए प्रतिबंधित पदार्थों या तरीकों का उपयोग करना है।",
+                        "WADA stands for World Anti-Doping Agency. | WADA का पूरा नाम विश्व डोपिंग रोधी एजेंसी है।",
+                        "The World Anti-Doping Agency was established in 1999. | विश्व डोपिंग रोधी एजेंसी की स्थापना 1999 में हुई थी।",
+                        "The National Anti-Doping Agency (NADA) is India's national anti-doping organisation. | राष्ट्रीय डोपिंग रोधी एजेंसी (NADA) भारत की राष्ट्रीय डोपिंग रोधी संस्था है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "When did the National Anti-Doping (Amendment) Act, 2026 come into effect? | राष्ट्रीय डोपिंग रोधी (संशोधन) अधिनियम, 2026 कब लागू हुआ?",
+                            "options": [
+                                "1 January 2027",
+                                "15 August 2026",
+                                "26 January 2027",
+                                "1 April 2027"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "What is the main objective of anti-doping legislation? | डोपिंग रोधी कानून का मुख्य उद्देश्य क्या है?",
+                            "options": [
+                                "Promote commercial sports",
+                                "Prevent the use and supply of prohibited substances",
+                                "Increase ticket prices",
+                                "Regulate sports broadcasting"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "What does WADA stand for? | WADA का पूरा नाम क्या है?",
+                            "options": [
+                                "World Athletics Development Association",
+                                "World Anti-Drug Administration",
+                                "World Anti-Doping Agency",
+                                "World Association of Domestic Athletes"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "In which year was WADA established? | WADA की स्थापना किस वर्ष हुई थी?",
+                            "options": [
+                                "1995",
+                                "1997",
+                                "2001",
+                                "1999"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "question": "Which organisation is India's national anti-doping body? | भारत की राष्ट्रीय डोपिंग रोधी संस्था कौन-सी है?",
+                            "options": [
+                                "NADA",
+                                "BCCI",
+                                "IOA",
+                                "SAI"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "id": 6,
+                    "category": "Indian Railways and Regional Connectivity",
+                    "title": "Northeast Frontier Railway Adds 348 Train Stoppages | पूर्वोत्तर सीमांत रेलवे ने 348 नए ट्रेन ठहराव जोड़े",
+                    "summary": "The Northeast Frontier Railway introduced a revised timetable effective January 1, 2027. The new timetable adds 348 train stoppages, includes 34 new train services and reduces journey time by 5 to 50 minutes for 37 trains. The changes also include revised departure timings, new train numbers and extensions of existing services. The initiative aims to improve connectivity in the Northeast and nearby regions. | पूर्वोत्तर सीमांत रेलवे ने 1 जनवरी 2027 से नई समय-सारणी लागू की। इसमें 348 नए ट्रेन ठहराव और 34 नई ट्रेन सेवाएं शामिल की गई हैं। इसके अलावा 37 ट्रेनों की यात्रा अवधि में 5 से 50 मिनट तक की कमी की गई है। बदलावों में प्रस्थान समय में संशोधन, नए ट्रेन नंबर और मौजूदा सेवाओं का विस्तार भी शामिल है। इस पहल का उद्देश्य पूर्वोत्तर और आसपास के क्षेत्रों में रेल संपर्क को बेहतर बनाना है।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "Northeast Frontier Railway is one of the zones of Indian Railways. | पूर्वोत्तर सीमांत रेलवे भारतीय रेलवे के जोनों में से एक है।",
+                        "The headquarters of Northeast Frontier Railway is located at Maligaon, Guwahati. | पूर्वोत्तर सीमांत रेलवे का मुख्यालय मालीगांव, गुवाहाटी में स्थित है।",
+                        "Indian Railways functions under the Ministry of Railways. | भारतीय रेलवे रेल मंत्रालय के अंतर्गत कार्य करता है।",
+                        "Indian Railways is a major public transport network in India. | भारतीय रेलवे भारत का एक प्रमुख सार्वजनिक परिवहन नेटवर्क है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "How many additional stoppages were included in the Northeast Frontier Railway timetable? | पूर्वोत्तर सीमांत रेलवे की समय-सारणी में कितने अतिरिक्त ठहराव शामिल किए गए?",
+                            "options": [
+                                "148",
+                                "248",
+                                "348",
+                                "448"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "How many trains will have reduced journey times? | कितनी ट्रेनों की यात्रा अवधि कम होगी?",
+                            "options": [
+                                "27",
+                                "37",
+                                "47",
+                                "57"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "What is the maximum reported time saving for a train? | किसी ट्रेन के लिए अधिकतम कितने समय की बचत बताई गई है?",
+                            "options": [
+                                "20 minutes",
+                                "30 minutes",
+                                "40 minutes",
+                                "50 minutes"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "question": "Where is the headquarters of Northeast Frontier Railway? | पूर्वोत्तर सीमांत रेलवे का मुख्यालय कहां है?",
+                            "options": [
+                                "Maligaon, Guwahati",
+                                "New Delhi",
+                                "Kolkata",
+                                "Mumbai"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Under which ministry does Indian Railways function? | भारतीय रेलवे किस मंत्रालय के अंतर्गत कार्य करता है?",
+                            "options": [
+                                "Ministry of Transport",
+                                "Ministry of Railways",
+                                "Ministry of Commerce",
+                                "Ministry of Home Affairs"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                },
+                {
+                    "id": 7,
+                    "category": "Banking, Digital Payments and Financial Regulation",
+                    "title": "NPCI Defers 30% UPI Market Share Cap Until December 2027 | NPCI ने UPI बाजार हिस्सेदारी की 30% सीमा दिसंबर 2027 तक टाली",
+                    "summary": "The National Payments Corporation of India (NPCI) postponed the enforcement of the 30 per cent market share cap for third-party UPI applications until December 31, 2027. The decision gives major payment applications such as PhonePe and Google Pay additional time to comply with the proposed limit. The measure is intended to reduce excessive concentration in the UPI ecosystem and support a more balanced digital payments market. | भारतीय राष्ट्रीय भुगतान निगम (NPCI) ने थर्ड-पार्टी UPI ऐप्स के लिए 30 प्रतिशत बाजार हिस्सेदारी की सीमा लागू करने की समय-सीमा 31 दिसंबर 2027 तक बढ़ा दी। इस निर्णय से PhonePe और Google Pay जैसे प्रमुख भुगतान ऐप्स को प्रस्तावित सीमा का पालन करने के लिए अतिरिक्त समय मिला है। इस व्यवस्था का उद्देश्य UPI प्रणाली में अत्यधिक बाजार एकाग्रता कम करना और डिजिटल भुगतान बाजार को अधिक संतुलित बनाना है।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "UPI stands for Unified Payments Interface. | UPI का पूरा नाम यूनिफाइड पेमेंट्स इंटरफेस है।",
+                        "UPI was developed by the National Payments Corporation of India. | UPI का विकास भारतीय राष्ट्रीय भुगतान निगम ने किया है।",
+                        "NPCI was established in 2008. | NPCI की स्थापना 2008 में हुई थी।",
+                        "RBI is India's central bank. | RBI भारत का केंद्रीय बैंक है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Which organisation postponed the 30% UPI market share cap? | UPI की 30% बाजार हिस्सेदारी सीमा किस संस्था ने टाली?",
+                            "options": [
+                                "RBI",
+                                "SEBI",
+                                "NPCI",
+                                "NABARD"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "Until which date was the UPI market share cap postponed? | UPI बाजार हिस्सेदारी की सीमा किस तारीख तक टाली गई?",
+                            "options": [
+                                "31 December 2027",
+                                "31 March 2027",
+                                "1 January 2028",
+                                "31 December 2026"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "What is the proposed UPI market share cap? | प्रस्तावित UPI बाजार हिस्सेदारी सीमा कितनी है?",
+                            "options": [
+                                "20%",
+                                "30%",
+                                "40%",
+                                "50%"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "What is the full form of UPI? | UPI का पूरा नाम क्या है?",
+                            "options": [
+                                "Universal Payment Internet",
+                                "Unified Public Investment",
+                                "United Payment Interface",
+                                "Unified Payments Interface"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "question": "In which year was NPCI established? | NPCI की स्थापना किस वर्ष हुई थी?",
+                            "options": [
+                                "2008",
+                                "2010",
+                                "2012",
+                                "2015"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "id": 8,
+                    "category": "Indian Railways and Transport Infrastructure",
+                    "title": "Northern Railway Revises Timetable of More Than 100 Trains | उत्तर रेलवे ने 100 से अधिक ट्रेनों की समय-सारणी में बदलाव किया",
+                    "summary": "Northern Railway introduced changes to its timetable from January 1, 2027. The timings of more than 100 trains were revised, while 78 trains were assigned new numbers. The changes also include modifications to the terminal stations of selected services. Passengers have been advised to check updated train timings and numbers before travelling. | उत्तर रेलवे ने 1 जनवरी 2027 से अपनी समय-सारणी में बदलाव लागू किए। 100 से अधिक ट्रेनों के आगमन और प्रस्थान समय में संशोधन किया गया, जबकि 78 ट्रेनों को नए नंबर दिए गए। कुछ सेवाओं के टर्मिनल स्टेशनों में भी बदलाव किया गया है। यात्रियों को यात्रा से पहले ट्रेन का संशोधित समय और नंबर जांचने की सलाह दी गई है।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "Northern Railway is one of the railway zones of Indian Railways. | उत्तर रेलवे भारतीय रेलवे के जोनों में से एक है।",
+                        "The headquarters of Northern Railway is located in New Delhi. | उत्तर रेलवे का मुख्यालय नई दिल्ली में स्थित है।",
+                        "Indian Railways is administered by the Ministry of Railways. | भारतीय रेलवे का प्रशासन रेल मंत्रालय द्वारा किया जाता है।",
+                        "Railway timetables provide information about train arrival and departure schedules. | रेलवे समय-सारणी ट्रेनों के आगमन और प्रस्थान की जानकारी देती है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Which railway zone revised the timings of more than 100 trains? | किस रेलवे जोन ने 100 से अधिक ट्रेनों के समय में संशोधन किया?",
+                            "options": [
+                                "Western Railway",
+                                "Northern Railway",
+                                "Southern Railway",
+                                "Central Railway"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "How many trains were assigned new numbers? | कितनी ट्रेनों को नए नंबर दिए गए?",
+                            "options": [
+                                "48",
+                                "58",
+                                "68",
+                                "78"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "question": "When did the reported new timetable take effect? | रिपोर्ट के अनुसार नई समय-सारणी कब लागू हुई?",
+                            "options": [
+                                "1 January 2027",
+                                "15 January 2027",
+                                "1 February 2027",
+                                "1 April 2027"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Where is the headquarters of Northern Railway? | उत्तर रेलवे का मुख्यालय कहां स्थित है?",
+                            "options": [
+                                "Mumbai",
+                                "Chennai",
+                                "New Delhi",
+                                "Kolkata"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "Which ministry administers Indian Railways? | भारतीय रेलवे का प्रशासन कौन-सा मंत्रालय करता है?",
+                            "options": [
+                                "Ministry of Road Transport",
+                                "Ministry of Railways",
+                                "Ministry of Civil Aviation",
+                                "Ministry of Commerce"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                },
+                {
+                    "id": 9,
+                    "category": "Education and Competitive Examinations",
+                    "title": "CSIR UGC NET December 2026 Provisional Answer Key Released | CSIR UGC NET दिसंबर 2026 की अनंतिम उत्तर कुंजी जारी",
+                    "summary": "The National Testing Agency released the provisional answer key, question papers and recorded responses for the CSIR-UGC NET December 2026 examination. Candidates were given an opportunity to raise objections against the provisional answers until January 3, 2027, at 11:50 pm. The examination was conducted in computer-based test mode across multiple cities and centres. | राष्ट्रीय परीक्षा एजेंसी ने CSIR-UGC NET दिसंबर 2026 परीक्षा की अनंतिम उत्तर कुंजी, प्रश्नपत्र और दर्ज किए गए उत्तर जारी किए। अभ्यर्थियों को अनंतिम उत्तरों के विरुद्ध 3 जनवरी 2027 को रात 11:50 बजे तक आपत्तियां दर्ज कराने का अवसर दिया गया। परीक्षा कई शहरों और केंद्रों पर कंप्यूटर आधारित परीक्षा के रूप में आयोजित की गई थी।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "NTA stands for National Testing Agency. | NTA का पूरा नाम राष्ट्रीय परीक्षा एजेंसी है।",
+                        "CSIR stands for Council of Scientific and Industrial Research. | CSIR का पूरा नाम वैज्ञानिक तथा औद्योगिक अनुसंधान परिषद है।",
+                        "UGC stands for University Grants Commission. | UGC का पूरा नाम विश्वविद्यालय अनुदान आयोग है।",
+                        "NET stands for National Eligibility Test. | NET का पूरा नाम राष्ट्रीय पात्रता परीक्षा है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Which organisation released the CSIR-UGC NET provisional answer key? | CSIR-UGC NET की अनंतिम उत्तर कुंजी किस संस्था ने जारी की?",
+                            "options": [
+                                "UPSC",
+                                "SSC",
+                                "NTA",
+                                "CBSE"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "Until which date could candidates raise objections? | अभ्यर्थी किस तारीख तक आपत्तियां दर्ज करा सकते थे?",
+                            "options": [
+                                "1 January 2027",
+                                "2 January 2027",
+                                "4 January 2027",
+                                "3 January 2027"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "question": "What does CSIR stand for? | CSIR का पूरा नाम क्या है?",
+                            "options": [
+                                "Council of Scientific and Industrial Research",
+                                "Central Science and Industrial Regulation",
+                                "Council of Social and Industrial Research",
+                                "Central Scientific Institute of Research"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "What is the full form of UGC? | UGC का पूरा नाम क्या है?",
+                            "options": [
+                                "Union Grants Council",
+                                "University Grants Commission",
+                                "United Graduate Council",
+                                "University General Committee"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "In which mode was the December 2026 examination conducted? | दिसंबर 2026 की परीक्षा किस माध्यम से आयोजित की गई?",
+                            "options": [
+                                "Offline interview",
+                                "Pen-and-paper only",
+                                "Computer-based test",
+                                "Oral examination"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                },
+                {
+                    "id": 10,
+                    "category": "Sports Administration and Governance",
+                    "title": "Sports Ministry Suspends Boxing Federation and Indian Golf Union | खेल मंत्रालय ने बॉक्सिंग महासंघ और भारतीय गोल्फ संघ को निलंबित किया",
+                    "summary": "The Sports Ministry suspended the Boxing Federation of India and the Indian Golf Union over concerns related to misgovernance and compliance with the National Sports Governance Act, 2025. The Indian Olympic Association was asked to establish independent ad-hoc committees in consultation with the relevant international sports bodies. These committees will manage day-to-day affairs, prepare new constitutions and organise elections within six months. | खेल मंत्रालय ने कुप्रबंधन और राष्ट्रीय खेल शासन अधिनियम, 2025 के अनुपालन से जुड़ी चिंताओं के कारण भारतीय बॉक्सिंग महासंघ और भारतीय गोल्फ संघ को निलंबित कर दिया। भारतीय ओलंपिक संघ को संबंधित अंतरराष्ट्रीय खेल संस्थाओं के परामर्श से स्वतंत्र तदर्थ समितियां गठित करने के लिए कहा गया। ये समितियां दैनिक कार्यों का प्रबंधन करेंगी, नए संविधान तैयार करेंगी और छह महीने के भीतर चुनाव आयोजित करेंगी।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "The Indian Olympic Association was established in 1927. | भारतीय ओलंपिक संघ की स्थापना 1927 में हुई थी।",
+                        "The International Olympic Committee (IOC) is the governing body of the Olympic Movement. | अंतरराष्ट्रीय ओलंपिक समिति (IOC) ओलंपिक आंदोलन की शासी संस्था है।",
+                        "World Boxing is an international governing body for the sport of boxing. | वर्ल्ड बॉक्सिंग मुक्केबाजी खेल की अंतरराष्ट्रीय शासी संस्था है।",
+                        "The International Golf Federation is the international governing body of golf. | अंतरराष्ट्रीय गोल्फ महासंघ गोल्फ की अंतरराष्ट्रीय शासी संस्था है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Which two sports organisations were suspended by the Sports Ministry? | खेल मंत्रालय ने किन दो खेल संस्थाओं को निलंबित किया?",
+                            "options": [
+                                "BCCI and Hockey India",
+                                "Boxing Federation of India and Indian Golf Union",
+                                "IOA and FIFA",
+                                "AIFF and BCCI"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "Which Act was cited in relation to the suspension? | निलंबन के संबंध में किस अधिनियम का उल्लेख किया गया?",
+                            "options": [
+                                "National Education Act, 2025",
+                                "National Sports Policy, 2024",
+                                "National Sports Governance Act, 2025",
+                                "Olympic Charter Act, 2026"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "Which organisation was asked to establish independent ad-hoc committees? | स्वतंत्र तदर्थ समितियां गठित करने के लिए किस संस्था से कहा गया?",
+                            "options": [
+                                "Indian Olympic Association",
+                                "NITI Aayog",
+                                "BCCI",
+                                "Sports Authority of India"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Within how many months are the committees expected to organise elections? | समितियों से कितने महीनों के भीतर चुनाव आयोजित करने की अपेक्षा है?",
+                            "options": [
+                                "Three months",
+                                "Four months",
+                                "Twelve months",
+                                "Six months"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "question": "In which year was the Indian Olympic Association established? | भारतीय ओलंपिक संघ की स्थापना किस वर्ष हुई थी?",
+                            "options": [
+                                "1920",
+                                "1927",
+                                "1936",
+                                "1948"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "2027-01-02",
+            "date": "2 January 2027",
+            "totalNews": 10,
+            "description": "Daily Current Affairs for 2 January 2027 from The Indian Express for UPSC, SSC, Banking, Railway, Defence and other competitive examinations.",
+            "news": [
+                {
+                    "id": 1,
+                    "category": "Indian Polity and Constitutional Developments",
+                    "title": "Delimitation Commission Seeks Associate Members from Parliament and Assemblies | परिसीमन आयोग ने संसद और विधानसभाओं से सहयोगी सदस्यों के नाम मांगे",
+                    "summary": "Delimitation Commission chairperson Justice Satish Chandra Sharma asked the Lok Sabha Speaker and State and Union Territory Assembly Speakers to nominate associate members. Under the Delimitation Act, 2026, five Lok Sabha MPs and five MLAs will participate in discussions concerning their respective jurisdictions. These associate members will not have voting rights. The Commission has a two-year period to redraw constituency boundaries. | परिसीमन आयोग के अध्यक्ष न्यायमूर्ति सतीश चंद्र शर्मा ने लोकसभा अध्यक्ष और राज्यों तथा केंद्रशासित प्रदेशों की विधानसभाओं के अध्यक्षों से सहयोगी सदस्यों के नाम भेजने को कहा। परिसीमन अधिनियम, 2026 के तहत पांच लोकसभा सांसद और पांच विधायक अपने संबंधित क्षेत्रों से जुड़ी चर्चाओं में भाग लेंगे। इन सदस्यों को मतदान का अधिकार नहीं होगा। आयोग को निर्वाचन क्षेत्रों की सीमाओं के पुनर्निर्धारण के लिए दो वर्ष का समय दिया गया है।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "Delimitation means redrawing the boundaries of electoral constituencies. | परिसीमन का अर्थ चुनावी निर्वाचन क्षेत्रों की सीमाओं का पुनर्निर्धारण है।",
+                        "Article 82 of the Indian Constitution deals with readjustment of constituencies after each Census. | भारतीय संविधान का अनुच्छेद 82 प्रत्येक जनगणना के बाद निर्वाचन क्षेत्रों के पुनर्समायोजन से संबंधित है।",
+                        "The Election Commission of India is a constitutional body under Article 324. | भारत निर्वाचन आयोग अनुच्छेद 324 के अंतर्गत एक संवैधानिक निकाय है।",
+                        "Lok Sabha is the Lower House of the Indian Parliament. | लोकसभा भारतीय संसद का निचला सदन है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Who is the chairperson of the Delimitation Commission? | परिसीमन आयोग के अध्यक्ष कौन हैं?",
+                            "options": [
+                                "Justice Satish Chandra Sharma",
+                                "Justice D Y Chandrachud",
+                                "Gyanesh Kumar",
+                                "Arun Mishra"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "How many Lok Sabha MPs will be nominated as associate members? | कितने लोकसभा सांसद सहयोगी सदस्य नामित किए जाएंगे?",
+                            "options": [
+                                "Three",
+                                "Five",
+                                "Seven",
+                                "Ten"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "Will associate members have voting rights? | क्या सहयोगी सदस्यों को मतदान का अधिकार होगा?",
+                            "options": [
+                                "Yes, always",
+                                "Only in Parliament",
+                                "No",
+                                "Only during elections"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "How long is the Delimitation Commission's stated term? | परिसीमन आयोग की निर्धारित अवधि कितनी है?",
+                            "options": [
+                                "One year",
+                                "Three years",
+                                "Five years",
+                                "Two years"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "question": "Which Article deals with readjustment of constituencies after the Census? | जनगणना के बाद निर्वाचन क्षेत्रों के पुनर्समायोजन से कौन-सा अनुच्छेद संबंधित है?",
+                            "options": [
+                                "Article 82",
+                                "Article 21",
+                                "Article 32",
+                                "Article 110"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "id": 2,
+                    "category": "Environment, Wildlife and Biodiversity",
+                    "title": "Five Cheetah Cubs Born at Kuno National Park | कूनो राष्ट्रीय उद्यान में पांच चीता शावकों का जन्म",
+                    "summary": "Five cheetah cubs were born to a female cheetah named Veera at Madhya Pradesh's Kuno National Park. With these births, India's cheetah population increased to 68, including 49 cheetahs born in India. Project Cheetah was launched in September 2022 with eight cheetahs brought from Namibia. The park uses monitoring systems, forest guards, cameras and satellite-collar information to monitor the animals. | मध्य प्रदेश के कूनो राष्ट्रीय उद्यान में वीरा नामक मादा चीता ने पांच शावकों को जन्म दिया। इसके साथ ही भारत में चीतों की कुल संख्या बढ़कर 68 हो गई, जिनमें 49 भारत में जन्मे चीते शामिल हैं। प्रोजेक्ट चीता की शुरुआत सितंबर 2022 में नामीबिया से लाए गए आठ चीतों के साथ हुई थी। उद्यान में चीतों की निगरानी के लिए वन रक्षक, कैमरे और सैटेलाइट कॉलर से प्राप्त जानकारी का उपयोग किया जाता है।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "Kuno National Park is located in Madhya Pradesh. | कूनो राष्ट्रीय उद्यान मध्य प्रदेश में स्थित है।",
+                        "Project Cheetah was launched on 17 September 2022. | प्रोजेक्ट चीता की शुरुआत 17 सितंबर 2022 को हुई थी।",
+                        "The first eight cheetahs under Project Cheetah were brought from Namibia. | प्रोजेक्ट चीता के तहत पहले आठ चीते नामीबिया से लाए गए थे।",
+                        "Cheetah is the fastest land animal. | चीता धरती पर सबसे तेज दौड़ने वाला स्थलीय जानवर है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Where were five cheetah cubs born? | पांच चीता शावकों का जन्म कहां हुआ?",
+                            "options": [
+                                "Gir National Park",
+                                "Kuno National Park",
+                                "Kaziranga National Park",
+                                "Ranthambore National Park"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "What is the name of the female cheetah that gave birth to the cubs? | शावकों को जन्म देने वाली मादा चीता का नाम क्या है?",
+                            "options": [
+                                "Asha",
+                                "Nirva",
+                                "Veera",
+                                "Siyaya"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "What is India's total cheetah population after the births? | इन जन्मों के बाद भारत में चीतों की कुल संख्या कितनी हो गई?",
+                            "options": [
+                                "68",
+                                "58",
+                                "49",
+                                "72"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "In which year was Project Cheetah launched? | प्रोजेक्ट चीता किस वर्ष शुरू किया गया था?",
+                            "options": [
+                                "2020",
+                                "2021",
+                                "2023",
+                                "2022"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "question": "From which country were the first eight cheetahs brought? | पहले आठ चीते किस देश से लाए गए थे?",
+                            "options": [
+                                "South Africa",
+                                "Namibia",
+                                "Botswana",
+                                "Kenya"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                },
+                {
+                    "id": 3,
+                    "category": "Media, Broadcasting and Government Policy",
+                    "title": "Government Notifies Simplified Broadcasting Regulatory Framework | सरकार ने प्रसारण क्षेत्र के लिए सरल नियामक ढांचा अधिसूचित किया",
+                    "summary": "The Central Government notified a simplified regulatory framework to improve ease of doing business in the television and radio broadcasting sector. The framework covers television channels, teleports, Direct-to-Home services, Headend-in-the-Sky, Internet Protocol Television, news agencies, private radio and community radio. The development aims to simplify regulatory processes across broadcasting services. | केंद्र सरकार ने टेलीविजन और रेडियो प्रसारण क्षेत्र में कारोबार को आसान बनाने के लिए सरल नियामक ढांचा अधिसूचित किया। यह ढांचा टेलीविजन चैनलों, टेलीपोर्ट, डायरेक्ट-टू-होम सेवाओं, हेडएंड-इन-द-स्काई, इंटरनेट प्रोटोकॉल टेलीविजन, समाचार एजेंसियों, निजी रेडियो और सामुदायिक रेडियो को कवर करता है। इस पहल का उद्देश्य प्रसारण सेवाओं से जुड़ी नियामक प्रक्रियाओं को सरल बनाना है।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "DTH stands for Direct-to-Home. | DTH का पूरा नाम डायरेक्ट-टू-होम है।",
+                        "IPTV stands for Internet Protocol Television. | IPTV का पूरा नाम इंटरनेट प्रोटोकॉल टेलीविजन है।",
+                        "Community radio generally serves a specific local community. | सामुदायिक रेडियो सामान्यतः किसी विशेष स्थानीय समुदाय की सेवा करता है।",
+                        "The Ministry of Information and Broadcasting handles broadcasting-related government policies. | सूचना एवं प्रसारण मंत्रालय प्रसारण संबंधी सरकारी नीतियों का संचालन करता है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "What is the main objective of the simplified broadcasting framework? | सरल प्रसारण ढांचे का मुख्य उद्देश्य क्या है?",
+                            "options": [
+                                "Increase television prices",
+                                "Improve ease of doing business",
+                                "Stop private broadcasting",
+                                "Abolish radio services"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "What does DTH stand for? | DTH का पूरा नाम क्या है?",
+                            "options": [
+                                "Digital Television Hub",
+                                "Direct Television House",
+                                "Direct-to-Home",
+                                "Domestic Television Highway"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "What is the full form of IPTV? | IPTV का पूरा नाम क्या है?",
+                            "options": [
+                                "Internet Protocol Television",
+                                "Indian Public Television",
+                                "International Programme Television",
+                                "Internet Private Transmission"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Which ministry handles broadcasting-related government policies? | प्रसारण संबंधी सरकारी नीतियां कौन-सा मंत्रालय संभालता है?",
+                            "options": [
+                                "Ministry of Finance",
+                                "Ministry of Education",
+                                "Ministry of Home Affairs",
+                                "Ministry of Information and Broadcasting"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "question": "Community radio primarily serves which group? | सामुदायिक रेडियो मुख्य रूप से किसकी सेवा करता है?",
+                            "options": [
+                                "International banks",
+                                "Specific local communities",
+                                "Only government offices",
+                                "Foreign companies"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                },
+                {
+                    "id": 4,
+                    "category": "Geography, Weather and Disaster Management",
+                    "title": "IMD Forecasts Snowfall in Northern India for Three Days | IMD ने उत्तर भारत में तीन दिनों तक बर्फबारी का पूर्वानुमान जारी किया",
+                    "summary": "The India Meteorological Department forecast snowfall in parts of the northern region over the next three days. The weather conditions may affect road connectivity, essential services and access to vulnerable habitations. The department also warned that low-lying urban areas could experience waterlogging and advised people to avoid unnecessary travel in affected areas. Western disturbances are an important weather system responsible for winter precipitation in northwestern India. | भारत मौसम विज्ञान विभाग ने अगले तीन दिनों तक उत्तरी क्षेत्र के कुछ हिस्सों में बर्फबारी का पूर्वानुमान जारी किया। मौसम की स्थिति से सड़क संपर्क, आवश्यक सेवाओं और संवेदनशील बस्तियों तक पहुंच प्रभावित हो सकती है। विभाग ने यह भी चेतावनी दी कि निचले शहरी क्षेत्रों में जलभराव हो सकता है और प्रभावित क्षेत्रों में अनावश्यक यात्रा से बचने की सलाह दी। पश्चिमी विक्षोभ उत्तर-पश्चिम भारत में सर्दियों के दौरान वर्षा और बर्फबारी का एक महत्वपूर्ण कारण है।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "IMD stands for India Meteorological Department. | IMD का पूरा नाम भारत मौसम विज्ञान विभाग है।",
+                        "IMD was established in 1875. | IMD की स्थापना 1875 में हुई थी।",
+                        "Western disturbances originate in the Mediterranean region and adjoining areas. | पश्चिमी विक्षोभ भूमध्यसागरीय क्षेत्र और आसपास के क्षेत्रों से उत्पन्न होते हैं।",
+                        "The Himalayas influence the climate and rainfall patterns of northern India. | हिमालय उत्तर भारत की जलवायु और वर्षा के स्वरूप को प्रभावित करता है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Which organisation issued the snowfall forecast? | बर्फबारी का पूर्वानुमान किस संस्था ने जारी किया?",
+                            "options": [
+                                "ISRO",
+                                "IMD",
+                                "NITI Aayog",
+                                "CPCB"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "For how many days was snowfall forecast? | कितने दिनों के लिए बर्फबारी का पूर्वानुमान जारी किया गया?",
+                            "options": [
+                                "One day",
+                                "Two days",
+                                "Three days",
+                                "Seven days"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "Which weather system is associated with winter precipitation in northwestern India? | उत्तर-पश्चिम भारत में शीतकालीन वर्षा किस मौसम प्रणाली से संबंधित है?",
+                            "options": [
+                                "Western Disturbance",
+                                "Southwest Monsoon",
+                                "Trade Winds",
+                                "Sea Breeze"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "In which year was IMD established? | IMD की स्थापना किस वर्ष हुई थी?",
+                            "options": [
+                                "1857",
+                                "1901",
+                                "1947",
+                                "1875"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "question": "Which mountain range strongly influences northern India's climate? | कौन-सी पर्वत श्रृंखला उत्तर भारत की जलवायु को अत्यधिक प्रभावित करती है?",
+                            "options": [
+                                "Aravalli",
+                                "Himalayas",
+                                "Western Ghats",
+                                "Vindhya"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                },
+                {
+                    "id": 5,
+                    "category": "International Relations and Indian Foreign Policy",
+                    "title": "India Reaffirms Commitment to Strong Relations with Maldives | भारत ने मालदीव के साथ मजबूत संबंधों की प्रतिबद्धता दोहराई",
+                    "summary": "India reiterated its commitment to strengthening friendly and longstanding relations with the Maldives. The statement came amid comments by Maldivian President Mohamed Muizzu regarding his country's independent foreign policy and sovereignty. India and the Maldives share important maritime, economic, cultural and security interests in the Indian Ocean region. | भारत ने मालदीव के साथ मैत्रीपूर्ण और लंबे समय से चले आ रहे संबंधों को मजबूत करने की अपनी प्रतिबद्धता दोहराई। यह बयान मालदीव के राष्ट्रपति मोहम्मद मुइज्जू की अपने देश की स्वतंत्र विदेश नीति और संप्रभुता से जुड़ी टिप्पणियों के बीच आया। भारत और मालदीव के हिंद महासागर क्षेत्र में महत्वपूर्ण समुद्री, आर्थिक, सांस्कृतिक और सुरक्षा हित साझा हैं।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "Maldives is an island country in the Indian Ocean. | मालदीव हिंद महासागर में स्थित एक द्वीपीय देश है।",
+                        "The capital of Maldives is Male. | मालदीव की राजधानी माले है।",
+                        "India and Maldives share maritime boundaries in the Indian Ocean region. | भारत और मालदीव हिंद महासागर क्षेत्र में समुद्री सीमाएं साझा करते हैं।",
+                        "The Indian Ocean is the third-largest ocean in the world. | हिंद महासागर विश्व का तीसरा सबसे बड़ा महासागर है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Which country was the subject of India's diplomatic statement? | भारत का कूटनीतिक बयान किस देश से संबंधित था?",
+                            "options": [
+                                "Sri Lanka",
+                                "Bangladesh",
+                                "Maldives",
+                                "Nepal"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "Who is the President of Maldives mentioned in the report? | रिपोर्ट में मालदीव के किस राष्ट्रपति का उल्लेख किया गया है?",
+                            "options": [
+                                "Mohamed Muizzu",
+                                "Ibrahim Mohamed Solih",
+                                "Abdulla Yameen",
+                                "Mohamed Nasheed"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "What is the capital of Maldives? | मालदीव की राजधानी क्या है?",
+                            "options": [
+                                "Colombo",
+                                "Male",
+                                "Dhaka",
+                                "Kathmandu"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "Maldives is located in which ocean? | मालदीव किस महासागर में स्थित है?",
+                            "options": [
+                                "Atlantic Ocean",
+                                "Pacific Ocean",
+                                "Arctic Ocean",
+                                "Indian Ocean"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "question": "Which of the following is an important shared interest between India and Maldives? | भारत और मालदीव के बीच कौन-सा महत्वपूर्ण साझा हित है?",
+                            "options": [
+                                "Arctic exploration",
+                                "Maritime security",
+                                "European trade policy",
+                                "Polar research"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                },
+                {
+                    "id": 6,
+                    "category": "Environment, Climate Policy and Indian Economy",
+                    "title": "255 Iron and Steel Plants Receive Emission Targets | 255 लौह और इस्पात संयंत्रों को उत्सर्जन लक्ष्य दिए गए",
+                    "summary": "The Environment Ministry notified emission intensity targets for 255 iron and steel plants. The rules also cover 745 firms under India's carbon market framework. Individual limits have been set for steel plants, sponge iron units and other manufacturers based on emissions per tonne of output. The initiative is aimed at encouraging industries to improve energy efficiency and reduce greenhouse gas emissions. | पर्यावरण मंत्रालय ने 255 लौह और इस्पात संयंत्रों के लिए उत्सर्जन तीव्रता लक्ष्य अधिसूचित किए। ये नियम भारत के कार्बन बाजार ढांचे के अंतर्गत 745 कंपनियों को भी कवर करते हैं। इस्पात संयंत्रों, स्पंज आयरन इकाइयों और अन्य निर्माताओं के लिए प्रति टन उत्पादन के आधार पर अलग-अलग उत्सर्जन सीमाएं निर्धारित की गई हैं। इस पहल का उद्देश्य उद्योगों को ऊर्जा दक्षता बढ़ाने और ग्रीनहाउस गैस उत्सर्जन कम करने के लिए प्रोत्साहित करना है।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "Carbon markets allow the trading of carbon credits or emission-related units. | कार्बन बाजार में कार्बन क्रेडिट या उत्सर्जन से संबंधित इकाइयों का व्यापार होता है।",
+                        "Carbon dioxide is a major greenhouse gas. | कार्बन डाइऑक्साइड एक प्रमुख ग्रीनहाउस गैस है।",
+                        "The Ministry of Environment, Forest and Climate Change handles environmental policy in India. | पर्यावरण, वन एवं जलवायु परिवर्तन मंत्रालय भारत में पर्यावरण संबंधी नीतियों का संचालन करता है।",
+                        "Energy efficiency means using less energy to perform the same task. | ऊर्जा दक्षता का अर्थ समान कार्य के लिए कम ऊर्जा का उपयोग करना है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "How many iron and steel plants received emission targets? | कितने लौह और इस्पात संयंत्रों को उत्सर्जन लक्ष्य दिए गए?",
+                            "options": [
+                                "155",
+                                "255",
+                                "355",
+                                "455"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "How many firms are covered under the carbon market framework mentioned in the report? | रिपोर्ट में उल्लिखित कार्बन बाजार ढांचे के अंतर्गत कितनी कंपनियां शामिल हैं?",
+                            "options": [
+                                "545",
+                                "645",
+                                "745",
+                                "845"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "Which ministry notified the emission targets? | उत्सर्जन लक्ष्य किस मंत्रालय ने अधिसूचित किए?",
+                            "options": [
+                                "Ministry of Environment, Forest and Climate Change",
+                                "Ministry of Finance",
+                                "Ministry of Education",
+                                "Ministry of Railways"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Which gas is a major greenhouse gas? | कौन-सी गैस एक प्रमुख ग्रीनहाउस गैस है?",
+                            "options": [
+                                "Oxygen",
+                                "Nitrogen",
+                                "Helium",
+                                "Carbon dioxide"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "question": "What is the main purpose of emission intensity targets? | उत्सर्जन तीव्रता लक्ष्यों का मुख्य उद्देश्य क्या है?",
+                            "options": [
+                                "Increase industrial pollution",
+                                "Encourage lower emissions per unit of output",
+                                "Stop all manufacturing",
+                                "Increase fuel consumption"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                },
+                {
+                    "id": 7,
+                    "category": "Urban Infrastructure and Environmental Governance",
+                    "title": "Mumbai Link Road Project Stopped Over Environmental Concerns | पर्यावरण संबंधी चिंताओं के कारण मुंबई लिंक रोड परियोजना का काम रोका गया",
+                    "summary": "A stop-work notice was issued to contractors working on Mumbai's Goregaon-Mulund Link Road project over alleged environmental violations inside Sanjay Gandhi National Park. The pollution control authority raised concerns about cement slurry discharge and construction debris dumping in an eco-sensitive area. The development highlights the importance of environmental compliance during large infrastructure projects. | मुंबई की गोरेगांव-मुलुंड लिंक रोड परियोजना के ठेकेदारों को संजय गांधी राष्ट्रीय उद्यान के अंदर कथित पर्यावरणीय उल्लंघनों के कारण काम रोकने का नोटिस दिया गया। प्रदूषण नियंत्रण प्राधिकरण ने पर्यावरण-संवेदनशील क्षेत्र में सीमेंट स्लरी छोड़े जाने और निर्माण मलबा डालने को लेकर चिंता जताई। यह घटना बड़ी बुनियादी ढांचा परियोजनाओं के दौरान पर्यावरणीय नियमों के पालन के महत्व को दर्शाती है।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "Sanjay Gandhi National Park is located in Maharashtra. | संजय गांधी राष्ट्रीय उद्यान महाराष्ट्र में स्थित है।",
+                        "Goregaon and Mulund are areas of Mumbai. | गोरेगांव और मुलुंड मुंबई के क्षेत्र हैं।",
+                        "Environmental Impact Assessment examines the likely environmental effects of projects. | पर्यावरण प्रभाव आकलन परियोजनाओं के संभावित पर्यावरणीय प्रभावों की जांच करता है।",
+                        "The Central Pollution Control Board was established in 1974. | केंद्रीय प्रदूषण नियंत्रण बोर्ड की स्थापना 1974 में हुई थी।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Which national park was involved in the environmental issue? | पर्यावरण संबंधी मामले में किस राष्ट्रीय उद्यान का उल्लेख किया गया?",
+                            "options": [
+                                "Jim Corbett National Park",
+                                "Sanjay Gandhi National Park",
+                                "Kanha National Park",
+                                "Periyar National Park"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "Which city is associated with the Goregaon-Mulund Link Road project? | गोरेगांव-मुलुंड लिंक रोड परियोजना किस शहर से संबंधित है?",
+                            "options": [
+                                "Pune",
+                                "Delhi",
+                                "Mumbai",
+                                "Chennai"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "What was one of the environmental concerns raised? | उठाई गई पर्यावरणीय चिंताओं में से एक क्या थी?",
+                            "options": [
+                                "Dumping of construction debris",
+                                "Excessive snowfall",
+                                "River navigation",
+                                "Noise from aircraft only"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "In which state is Sanjay Gandhi National Park located? | संजय गांधी राष्ट्रीय उद्यान किस राज्य में स्थित है?",
+                            "options": [
+                                "Gujarat",
+                                "Goa",
+                                "Madhya Pradesh",
+                                "Maharashtra"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "question": "In which year was the Central Pollution Control Board established? | केंद्रीय प्रदूषण नियंत्रण बोर्ड की स्थापना किस वर्ष हुई थी?",
+                            "options": [
+                                "1972",
+                                "1974",
+                                "1980",
+                                "1986"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                },
+                {
+                    "id": 8,
+                    "category": "Science and Technology, Artificial Intelligence",
+                    "title": "AI Agents Expected to Become Mainstream in 2027 | 2027 में AI एजेंट मुख्यधारा का हिस्सा बनने की उम्मीद",
+                    "summary": "The Indian Express technology outlook for 2027 highlighted the growing role of AI agents in digital services. AI agents can perform multi-step tasks and interact with online services on behalf of users. Their wider adoption is expected to raise questions about digital identity, privacy, cybersecurity and access permissions. The development highlights the importance of responsible AI governance and secure digital systems. | द इंडियन एक्सप्रेस के 2027 के तकनीकी आकलन में डिजिटल सेवाओं में AI एजेंटों की बढ़ती भूमिका को प्रमुखता दी गई। AI एजेंट कई चरणों वाले कार्य कर सकते हैं और उपयोगकर्ताओं की ओर से ऑनलाइन सेवाओं के साथ संवाद कर सकते हैं। इनके व्यापक उपयोग से डिजिटल पहचान, गोपनीयता, साइबर सुरक्षा और एक्सेस परमिशन से जुड़े सवाल बढ़ने की उम्मीद है। यह विकास जिम्मेदार AI शासन और सुरक्षित डिजिटल प्रणालियों के महत्व को दर्शाता है।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "AI stands for Artificial Intelligence. | AI का पूरा नाम आर्टिफिशियल इंटेलिजेंस है।",
+                        "Machine Learning is a subset of Artificial Intelligence. | मशीन लर्निंग आर्टिफिशियल इंटेलिजेंस का एक उपक्षेत्र है।",
+                        "Cybersecurity protects computers, networks and digital information. | साइबर सुरक्षा कंप्यूटर, नेटवर्क और डिजिटल जानकारी की सुरक्षा करती है।",
+                        "Data privacy concerns the proper handling and protection of personal information. | डेटा गोपनीयता व्यक्तिगत जानकारी के उचित प्रबंधन और सुरक्षा से संबंधित है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "What is the full form of AI? | AI का पूरा नाम क्या है?",
+                            "options": [
+                                "Automated Internet",
+                                "Artificial Intelligence",
+                                "Advanced Information",
+                                "Applied Integration"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "What is a major capability of AI agents? | AI एजेंटों की एक प्रमुख क्षमता क्या है?",
+                            "options": [
+                                "Only printing documents",
+                                "Only storing photographs",
+                                "Performing multi-step tasks",
+                                "Replacing all internet networks"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "Which field protects digital networks and information? | कौन-सा क्षेत्र डिजिटल नेटवर्क और जानकारी की सुरक्षा करता है?",
+                            "options": [
+                                "Cybersecurity",
+                                "Agriculture",
+                                "Geology",
+                                "Cartography"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "Machine Learning is a subset of which technology? | मशीन लर्निंग किस तकनीक का उपक्षेत्र है?",
+                            "options": [
+                                "Blockchain",
+                                "Telecommunication",
+                                "Cloud Storage",
+                                "Artificial Intelligence"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "question": "Which issue becomes important with wider use of AI agents? | AI एजेंटों के व्यापक उपयोग से कौन-सा मुद्दा महत्वपूर्ण हो जाता है?",
+                            "options": [
+                                "Ocean depth",
+                                "Data privacy",
+                                "Soil erosion only",
+                                "Road construction"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                },
+                {
+                    "id": 9,
+                    "category": "International Trade and Indian Economy",
+                    "title": "Russian Discounts and Strait of Hormuz Tensions Reshape India's Crude Oil Imports | रूसी छूट और होर्मुज जलडमरूमध्य के तनाव ने भारत के कच्चे तेल आयात को प्रभावित किया",
+                    "summary": "A report on India's December 2026 crude oil imports highlighted the changing composition of the country's oil supply basket. Russian discounts, geopolitical tensions around the Strait of Hormuz and competition from China influenced sourcing decisions. These developments underline India's dependence on international energy markets and the importance of diversifying crude oil supply sources. | दिसंबर 2026 में भारत के कच्चे तेल आयात पर एक रिपोर्ट में देश के तेल आपूर्ति स्रोतों में बदलाव को प्रमुखता दी गई। रूस द्वारा दी जाने वाली छूट, होर्मुज जलडमरूमध्य के आसपास भू-राजनीतिक तनाव और चीन से प्रतिस्पर्धा ने तेल खरीद के निर्णयों को प्रभावित किया। ये घटनाक्रम अंतरराष्ट्रीय ऊर्जा बाजारों पर भारत की निर्भरता और कच्चे तेल के आपूर्ति स्रोतों में विविधता लाने के महत्व को दर्शाते हैं।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "India is one of the major importers of crude oil. | भारत कच्चे तेल के प्रमुख आयातक देशों में से एक है।",
+                        "The Strait of Hormuz connects the Persian Gulf with the Gulf of Oman. | होर्मुज जलडमरूमध्य फारस की खाड़ी को ओमान की खाड़ी से जोड़ता है।",
+                        "Crude oil is a major source of petroleum products. | कच्चा तेल पेट्रोलियम उत्पादों का प्रमुख स्रोत है।",
+                        "OPEC stands for Organization of the Petroleum Exporting Countries. | OPEC का पूरा नाम पेट्रोलियम निर्यातक देशों का संगठन है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Which country was mentioned in connection with discounted crude oil supplies to India? | भारत को रियायती कच्चे तेल की आपूर्ति के संबंध में किस देश का उल्लेख किया गया?",
+                            "options": [
+                                "Russia",
+                                "Japan",
+                                "Australia",
+                                "Canada"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "The Strait of Hormuz connects the Persian Gulf with which gulf? | होर्मुज जलडमरूमध्य फारस की खाड़ी को किस खाड़ी से जोड़ता है?",
+                            "options": [
+                                "Gulf of Aden",
+                                "Gulf of Oman",
+                                "Gulf of Mexico",
+                                "Gulf of California"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "What is the main subject of the report? | रिपोर्ट का मुख्य विषय क्या है?",
+                            "options": [
+                                "Gold imports",
+                                "Agricultural exports",
+                                "Crude oil imports",
+                                "Textile production"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "What does OPEC stand for? | OPEC का पूरा नाम क्या है?",
+                            "options": [
+                                "Organisation of Petroleum and Energy Cooperation",
+                                "Oil Production and Export Council",
+                                "Organisation of Pacific Energy Countries",
+                                "Organization of the Petroleum Exporting Countries"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "question": "Why is diversification of crude oil sources important? | कच्चे तेल के आपूर्ति स्रोतों में विविधता क्यों महत्वपूर्ण है?",
+                            "options": [
+                                "To reduce supply dependence on limited sources",
+                                "To stop all imports",
+                                "To eliminate domestic energy demand",
+                                "To increase transport delays"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "id": 10,
+                    "category": "Media Regulation and Broadcasting Policy",
+                    "title": "Kerala's Reporter TV Loses Permission to Operate Satellite News Channel | केरल के रिपोर्टर टीवी की सैटेलाइट समाचार चैनल संचालन की अनुमति रद्द",
+                    "summary": "The Union Ministry withdrew permission for Kerala-based Reporter TV to operate as a satellite news channel. The action was reported in connection with a legal dispute and complaints regarding compliance with the government's uplinking and downlinking guidelines. The development highlights the regulatory framework governing satellite television channels in India and the role of government permissions in broadcasting operations. | केंद्र सरकार के मंत्रालय ने केरल स्थित रिपोर्टर टीवी की सैटेलाइट समाचार चैनल के रूप में संचालन की अनुमति वापस ले ली। यह कार्रवाई कानूनी विवाद और सरकार के अपलिंकिंग तथा डाउनलिंकिंग दिशा-निर्देशों के अनुपालन से जुड़ी शिकायतों के संदर्भ में सामने आई। यह घटनाक्रम भारत में सैटेलाइट टेलीविजन चैनलों को नियंत्रित करने वाले नियामक ढांचे और प्रसारण संचालन में सरकारी अनुमति की भूमिका को दर्शाता है।",
+                    "sourceName": "The Indian Express",
+                    "sourceUrl": "",
+                    "staticGK": [
+                        "Kerala is a state located in southwestern India. | केरल भारत के दक्षिण-पश्चिमी भाग में स्थित एक राज्य है।",
+                        "Thiruvananthapuram is the capital of Kerala. | तिरुवनंतपुरम केरल की राजधानी है।",
+                        "Satellite television broadcasting uses communication satellites to distribute television signals. | सैटेलाइट टेलीविजन प्रसारण में टीवी संकेतों के वितरण के लिए संचार उपग्रहों का उपयोग किया जाता है।",
+                        "The Ministry of Information and Broadcasting regulates several broadcasting-related activities in India. | सूचना एवं प्रसारण मंत्रालय भारत में कई प्रसारण संबंधी गतिविधियों को नियंत्रित करता है।"
+                    ],
+                    "mcqs": [
+                        {
+                            "question": "Which television channel lost permission to operate as a satellite news channel? | किस टेलीविजन चैनल की सैटेलाइट समाचार चैनल संचालन की अनुमति वापस ली गई?",
+                            "options": [
+                                "Asianet News",
+                                "Reporter TV",
+                                "DD News",
+                                "NDTV India"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "question": "Reporter TV is based in which Indian state? | रिपोर्टर टीवी किस भारतीय राज्य में स्थित है?",
+                            "options": [
+                                "Tamil Nadu",
+                                "Karnataka",
+                                "Kerala",
+                                "Maharashtra"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "question": "Which guidelines were mentioned in the report? | रिपोर्ट में किन दिशा-निर्देशों का उल्लेख किया गया?",
+                            "options": [
+                                "Uplinking and downlinking guidelines",
+                                "Banking guidelines",
+                                "Railway reservation guidelines",
+                                "Education guidelines"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "question": "What is the capital of Kerala? | केरल की राजधानी क्या है?",
+                            "options": [
+                                "Kochi",
+                                "Kozhikode",
+                                "Thrissur",
+                                "Thiruvananthapuram"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "question": "Which ministry handles broadcasting-related government policies? | प्रसारण संबंधी सरकारी नीतियां कौन-सा मंत्रालय संभालता है?",
+                            "options": [
+                                "Ministry of Finance",
+                                "Ministry of Information and Broadcasting",
+                                "Ministry of Agriculture",
+                                "Ministry of External Affairs"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}
